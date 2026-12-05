@@ -1,0 +1,26 @@
+[project]
+site_name = "Species calculus"
+site_description = "A mathematical research library of structures, transformations and the information they preserve."
+site_url = "https://spin-arb.github.io/species-calculus/"
+docs_dir = "website/docs"
+site_dir = "website/_build"
+copyright = "Species calculus · Independent mathematical research"
+nav = [{"Purpose" = "index.md"}, {"Word contexts" = "one-hole-word-contexts.md"}, {"Differentiation & forgetting" = "differentiation-and-forgetting.md"}, {"Literature" = "literature.md"}]
+extra_css = ["assets/site.css", "https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"]
+extra_javascript = ["https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js", "assets/math.js"]
+[project.theme]
+variant = "classic"
+font = false
+favicon = "assets/mark.svg"
+logo = "assets/mark.svg"
+features = ["navigation.top", "toc.follow"]
+[project.theme.palette]
+scheme = "default"
+primary = "custom"
+accent = "custom"
+[project.markdown_extensions.toc]
+permalink = true
+[project.markdown_extensions.pymdownx.arithmatex]
+generic = true
+[project.markdown_extensions.attr_list]
+[project.markdown_extensions.md_in_html]
