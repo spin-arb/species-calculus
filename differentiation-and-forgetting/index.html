@@ -1,0 +1,625 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="A mathematical research library of structures, transformations and the information they preserve.">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/differentiation-and-forgetting/">
+      
+      
+      
+        <link rel="prev" href="../one-hole-word-contexts/">
+      
+      
+        <link rel="next" href="../literature/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Differentiation & forgetting - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Differentiation & forgetting
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Word contexts
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation & forgetting
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation & forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#natural-forgetting" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Natural forgetting
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#which-counting-series-carry-the-derivative" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Which counting series carry the derivative?
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#all-derivative-types-still-lose-information" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        All derivative types still lose information
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#substitution-detects-the-difference" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Substitution detects the difference
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#record-and-scope" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Record and scope
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#natural-forgetting" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Natural forgetting
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#which-counting-series-carry-the-derivative" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Which counting series carry the derivative?
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#all-derivative-types-still-lose-information" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        All derivative types still lose information
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#substitution-detects-the-difference" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Substitution detects the difference
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#record-and-scope" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Record and scope
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<h1 id="differentiation-under-forgetting">Differentiation under forgetting<a class="headerlink" href="#differentiation-under-forgetting" title="Permanent link">&para;</a></h1>
+<div class="standing">
+<p>Source-stated series identities; independent arguments and counterexamples below. The underlying record has not had a second reader. Novelty is not established.</p>
+</div>
+<h2 id="natural-forgetting">Natural forgetting<a class="headerlink" href="#natural-forgetting" title="Permanent link">&para;</a></h2>
+<p>A species <span class="arithmatex">\(F\)</span> assigns a finite set <span class="arithmatex">\(F[U]\)</span> of structures to each finite set <span class="arithmatex">\(U\)</span>, with transport along bijections. Its derivative is <span class="arithmatex">\(F'[U]=F[U\sqcup\{*\}]\)</span>.</p>
+<p>If forgetting structure is a natural transformation <span class="arithmatex">\(\alpha:F\to G\)</span>, define <span class="arithmatex">\(\alpha'_U=\alpha_{U\sqcup\{*\}}\)</span>. Naturality of <span class="arithmatex">\(\alpha\)</span> applied to the bijection extending <span class="arithmatex">\(\sigma:U\to V\)</span> by fixing <span class="arithmatex">\(*\)</span> gives</p>
+<div class="arithmatex">\[
+\alpha'_V\circ F'[\sigma]=G'[\sigma]\circ\alpha'_U.
+\]</div>
+<p>Differentiation therefore acts on natural transformations, preserving their composition and identities. For example, forgetting order gives <span class="arithmatex">\(L\to E\)</span>, and differentiating gives <span class="arithmatex">\(L'\cong L\cdot L\to E'\cong E\)</span>: both orders and the position of the hole disappear. Compare <a href="../one-hole-word-contexts/">word contexts</a>.</p>
+<h2 id="which-counting-series-carry-the-derivative">Which counting series carry the derivative?<a class="headerlink" href="#which-counting-series-carry-the-derivative" title="Permanent link">&para;</a></h2>
+<p>Write <span class="arithmatex">\(F(x)\)</span> for the exponential generating series, <span class="arithmatex">\(\widetilde F(x)\)</span> for the series counting isomorphism types, and <span class="arithmatex">\(Z_F\)</span> for the cycle index. For a permutation <span class="arithmatex">\(\sigma\)</span>, let <span class="arithmatex">\(c_i(\sigma)\)</span> count its cycles of length <span class="arithmatex">\(i\)</span>. Then</p>
+<div class="arithmatex">\[
+Z_F(x_1,x_2,\ldots)=\sum_{n\geq0}\frac1{n!}
+\sum_{\sigma\in S_n}|\operatorname{Fix}F[\sigma]|
+\prod_{i\geq1}x_i^{c_i(\sigma)}.
+\]</div>
+<p>The source-stated identities are</p>
+<div class="arithmatex">\[
+F'(x)=\frac{d}{dx}F(x),\qquad
+Z_{F'}=\frac{\partial Z_F}{\partial x_1},\qquad
+\widetilde{F'}(x)=\left(\frac{\partial Z_F}{\partial x_1}\right)(x,x^2,x^3,\ldots).
+\]</div>
+<p>See Bergeron–Labelle–Leroux (1998), Proposition 1.4.8, p. 49, or (2013), Proposition 2.25, p. 44, in the <a href="../literature/">literature</a>.</p>
+<p>The type series alone does <strong>not</strong> determine the derivative’s type series. The species <span class="arithmatex">\(X^2\)</span> of orders on a two-element set and <span class="arithmatex">\(E_2\)</span> of two-element sets both have type series <span class="arithmatex">\(x^2\)</span>. Yet <span class="arithmatex">\((X^2)'=2X\)</span> and <span class="arithmatex">\(E_2'=X\)</span>, with type series <span class="arithmatex">\(2x\)</span> and <span class="arithmatex">\(x\)</span>. Their different symmetries were already forgotten.</p>
+<h2 id="all-derivative-types-still-lose-information">All derivative types still lose information<a class="headerlink" href="#all-derivative-types-still-lose-information" title="Permanent link">&para;</a></h2>
+<p>Formal Taylor expansion over <span class="arithmatex">\(\mathbb Q\)</span> gives</p>
+<div class="arithmatex">\[
+Z_F(x+t,x^2,x^3,\ldots)
+=\sum_{k\geq0}\widetilde{F^{(k)}}(x)\frac{t^k}{k!}.
+\]</div>
+<p>Consequently all the derivative type series together are equivalent to the specialisation <span class="arithmatex">\(Z_F(y,x^2,x^3,\ldots)\)</span>. Substituting <span class="arithmatex">\(y=x+t\)</span> produces the displayed series, and <span class="arithmatex">\(t=y-x\)</span> reverses the substitution. These are well-defined formal substitutions for the weighted cycle-index series of a finite species.</p>
+<p>The record gives a concrete loss of information. Let <span class="arithmatex">\(C_4\)</span> be the species of cycles of length four, and let <span class="arithmatex">\(Q=X^4/V_4\)</span>, where <span class="arithmatex">\(V_4\)</span> is the regular Klein four subgroup of <span class="arithmatex">\(S_4\)</span> acting on the positions of bijections from <span class="arithmatex">\([4]\)</span> to the underlying set. Their cycle indices are</p>
+<div class="arithmatex">\[
+Z_{C_4}=\frac{x_1^4+x_2^2+2x_4}{4},\qquad
+Z_Q=\frac{x_1^4+3x_2^2}{4}.
+\]</div>
+<p>Their difference <span class="arithmatex">\((x_4-x_2^2)/2\)</span> vanishes under the specialisation. Thus every derivative has the same type series for these two species, despite their different cycle indices.</p>
+<h2 id="substitution-detects-the-difference">Substitution detects the difference<a class="headerlink" href="#substitution-detects-the-difference" title="Permanent link">&para;</a></h2>
+<p>Put <span class="arithmatex">\(G=X+X^2\)</span>, so <span class="arithmatex">\(G(0)=0\)</span> and <span class="arithmatex">\(\widetilde G(x)=x+x^2\)</span>. The source-stated substitution formula (1998, Theorem 1.4.2(b), p. 43; 2013, Theorem 2.15, p. 39) yields</p>
+<div class="arithmatex">\[
+\widetilde{C_4\circ G}(x)-\widetilde{Q\circ G}(x)
+=\frac{\widetilde G(x^4)-\widetilde G(x^2)^2}{2}
+=-x^6.
+\]</div>
+<p>At size six, two of the four positions contain blocks of size two and the others blocks of size one. Rotations give two patterns; the Klein four action gives three. Hence retaining all derivative types is insufficient to support substitution: equality of this invariant is not a congruence for composition.</p>
+<h2 id="record-and-scope">Record and scope<a class="headerlink" href="#record-and-scope" title="Permanent link">&para;</a></h2>
+<p>These arguments are drawn from <a href="https://github.com/spin-arb/species-calculus/blob/aaa4ab7/library/laws/differentiation-and-forgetting.md">the mathematical record, §§1–6</a>. The record supplies additional constructions and finite checks, while explicitly leaving open the coarsest refinement of this invariant that supports substitution. The public exposition makes no claim that the full cycle index is a necessary answer.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>
