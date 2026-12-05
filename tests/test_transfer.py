@@ -1,7 +1,7 @@
 """The transferred protocol, run on this repository's own frontier state (frontier/TRANSFER.md).
 
 The other suites test the mechanisms on hermetic fixtures, as they did in mibz2. This one seeds a
-disposable bare remote with *this* checkout's frontier, inventory and instruction files, then
+disposable bare remote with *this* checkout's frontier, library and instruction files, then
 exercises the loop as independent participants would: `check`, `brief --rules` on a fresh clone,
 an acquisition race for one investigation, coexisting investigations in one programme, a refused
 conflicting record path, `verify` and `release`, and the swarm settings. It also covers the
@@ -91,7 +91,7 @@ class RepositoryState(unittest.TestCase):
         extra = [a for p in paths for a in ("--path", p)]
         return self.run_tool(repo, "frontier.py", "claim", "structural-identities", "--investigation",
                              slug, "--mechanism", mechanism, "--question",
-                             f"Resolve the entries of {mechanism}", "--by", "test", *extra)
+                             f"Establish the construction of {mechanism}", "--by", "test", *extra)
 
     @staticmethod
     def session(out):
@@ -132,7 +132,7 @@ class RepositoryState(unittest.TestCase):
         # Two participants race for the same investigation: exactly one acquires it.
         with concurrent.futures.ThreadPoolExecutor(2) as pool:
             runs = list(pool.map(lambda r: self.claim_investigation(
-                r, "cycle-sorts-front", "construction:cycle-sorts:p1-40", "library/constructions/cycle-sorts/"),
+                r, "cycle-sorts-front", "construction:cycle-sorts:decomposition", "library/constructions/cycle-sorts/"),
                 (a, b)))
         won = [r for r in runs if r.returncode == 0]
         self.assertEqual(len(won), 1, [r.stdout + r.stderr for r in runs])
@@ -141,11 +141,11 @@ class RepositoryState(unittest.TestCase):
         sess = self.session(won[0].stdout)
         self.assertTrue(sess, won[0].stdout)
         # A different range of the same programme coexists.
-        other = self.claim_investigation(loser, "tree-path-front", "construction:tree-path:p1-40",
+        other = self.claim_investigation(loser, "tree-path-front", "construction:tree-path:decomposition",
                                          "library/constructions/tree-path/")
         self.assertEqual(other.returncode, 0, other.stdout + other.stderr)
         # The same record path under a new slug and mechanism is refused.
-        clash = self.claim_investigation(c, "cycle-sorts-again", "construction:cycle-sorts:p41-80",
+        clash = self.claim_investigation(c, "cycle-sorts-again", "construction:cycle-sorts:alternative",
                                          "library/constructions/cycle-sorts/")
         self.assertNotEqual(clash.returncode, 0, clash.stdout)
         # The holder verifies; a wrong session does not.
@@ -157,7 +157,7 @@ class RepositoryState(unittest.TestCase):
         # Release, then the range can be acquired afresh.
         rel = self.run_tool(winner, "frontier.py", "release", hid, "--session", sess)
         self.assertEqual(rel.returncode, 0, rel.stdout + rel.stderr)
-        again = self.claim_investigation(c, "cycle-sorts-front", "construction:cycle-sorts:p1-40",
+        again = self.claim_investigation(c, "cycle-sorts-front", "construction:cycle-sorts:decomposition",
                                          "library/constructions/cycle-sorts/")
         self.assertEqual(again.returncode, 0, again.stdout + again.stderr)
 
@@ -218,18 +218,18 @@ class Adaptations(unittest.TestCase):
 
     def test_coverage_contrast_names_complementary_gaps(self):
         rows = [
-            {"target": "ch2", "part": "7.2.2.2", "documented": "80% (12 of 15)",
+            {"target": "ch2", "part": "2.3", "documented": "80% (12 of 15)",
              "verified": "10% (20 of 200)"},
-            {"target": "ch1", "part": "7.2.2.1", "documented": "5% (1 of 20)",
+            {"target": "ch1", "part": "1.2", "documented": "5% (1 of 20)",
              "verified": "90% (180 of 200)"},
-            {"target": "ch3", "part": "7.2.2.8", "documented": "unknown",
+            {"target": "ch3", "part": "3.2", "documented": "unknown",
              "verified": "0%"},
         ]
         enc = self.rc.regime_contrasts(rows)
         keys = [e["key"] for e in enc]
         self.assertIn("regime:ch1/ch2", keys)
         self.assertNotIn("surface:ch3", keys)  # unknown contributes nothing, never zero
-        same = [{"target": "v1", "part": "1-2", "documented": "0%", "verified": "0%"}]
+        same = [{"target": "intro", "part": "1-2", "documented": "0%", "verified": "0%"}]
         self.assertEqual(self.rc.regime_contrasts(same), [])  # equal coverage is no contrast
         self.assertTrue(all(e["kind"] == self.rc.REGIME for e in enc))
 
@@ -241,7 +241,7 @@ class Adaptations(unittest.TestCase):
         self.assertEqual(self.fr.config_field_errors({"release_paths": ["software"]}), [])
 
     def test_knowledge_paths_are_not_software(self):
-        res = self.fr.classify_release_paths(["library/units/ch1/7.2.2.1.toml",
+        res = self.fr.classify_release_paths(["library/structures/example.toml",
                                               "sources/registry.tsv", "research/x/log.md"])
         self.assertEqual(res["performance_inputs"], [])
 

@@ -21,4 +21,4 @@ GitHub Actions executed all seven regression shards successfully at bootstrap he
 
 ## Integration record
 
-Bootstrap PR: https://github.com/spin-arb/species-calculus/pull/3. This verification update changes documentation only; all executable/test/workflow inputs are unchanged from 75717aa917e616189eef4d332f9840a4f0c6ff0c. Final merge must enforce the exact PR head and verify it afterward. The GitHub PR and check runs preserve those immutable integration facts. Status mirrors are published from integrated master, and departure is checked after preservation.
+Bootstrap PR: https://github.com/spin-arb/species-calculus/pull/3. The final fixture polish replaces synthetic donor section labels and mechanism names with species terminology; the eight destination-specific tests pass again. Runtime and workflow inputs remain unchanged from 75717aa917e616189eef4d332f9840a4f0c6ff0c. Final merge must enforce the exact PR head and verify it afterward. The GitHub PR and check runs preserve those immutable integration facts. Status mirrors are published from integrated master, and departure is checked after preservation.
