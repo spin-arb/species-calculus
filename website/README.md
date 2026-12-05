@@ -13,7 +13,10 @@ uv run --no-project --with playwright==1.56.0 python website/tests/look.py
 The browser check uses Chromium (`CHROMIUM` overrides `/usr/bin/chromium`).
 The output is `website/_build/`. The workflow builds on website changes and
 manual dispatch; pushes to master deploy that output to `gh-pages`. Pages must
-serve that branch at `/`. No CNAME: the existing external redirect is upstream.
+serve that branch at `/`. In repository Settings → Pages, choose “Deploy from a branch”,
+`gh-pages`, `/ (root)`, then Save. Both the connector credential and the workflow
+token returned HTTP 403 when attempting initial Pages enablement on 2026-12-05;
+this one-time owner setting is required. No CNAME: the existing external redirect is upstream.
 
 Publication boundary: only `website/docs/` is input to Zensical. Never copy the
 repository root, research infrastructure, logs, supplementary sources or access
