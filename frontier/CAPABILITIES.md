@@ -1,6 +1,6 @@
 # Autonomous mathematical research
 
-The destination and full intellectual remit are [docs/REMIT.md](../docs/REMIT.md). Develop locally intelligible, evidenced constructions and arguments that others can use to invent further mathematics. Coverage is useful but depth, generality, correctness and fertility matter. The entire pinned 2013 manuscript, including exercises and references, is the initial territory. Programmes overlap and assign nothing.
+The destination and full intellectual remit are [docs/REMIT.md](../docs/REMIT.md). Develop locally intelligible, evidenced constructions and arguments that others can use to invent further mathematics. Coverage is useful but depth, generality, correctness and fertility matter. The admitted territory is the complete 1998 monograph, with its exercises and appendices, and the distinct 2013 manuscript, including its exercises and references (docs/REMIT.md, sources/registry.tsv). Programmes overlap and assign nothing.
 
 ## One consequential question, many variants
 
@@ -22,7 +22,7 @@ Use the existing claim fields. There is no parallel task system, compulsory capa
 | `why` | A named consumer: a coverage gap on the surface, a concept family others need, an ambiguity blocking structural understanding, an unresolved mathematical question |
 | `stop_test` | The frozen completeness and accuracy rule (for example "the proposed correspondence has mutually inverse maps and a naturality proof, with empty and boundary cases checked"), the sources allowed and the finite effort bound |
 | `done_when` | Integrated records and a delta, or a scoped obstruction; the next eligible action if value remains |
-| `owned_paths`, `mechanisms` (or an investigation's `--path`, `--mechanism`) | The actual records being written, as narrowly as honest (`library/constructions/cycle-sorts/`); the mechanism names the source range, such as `bll2013:ex3.24:cycles` or `bll2013:transport`, never a whole programme |
+| `owned_paths`, `mechanisms` (or an investigation's `--path`, `--mechanism`) | The actual records being written, as narrowly as honest (`library/constructions/cycle-sorts/`); the mechanism names the source range, such as `bll2013:ex3.24:cycles`, `bll1998:3.3:newton` or `bll2013:transport`, never a whole programme |
 | `needs` | Abilities needed for the current entry action (`shell`, `web`, `long-context`, `math`), not every later phase's requirements |
 | `premises`, `links` | Pinned sources (`sources/registry.tsv` rows), schema sections and records this investigation consumes or enables |
 

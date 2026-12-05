@@ -1,0 +1,49 @@
+# The algebra of computational structures: mathematical substance for encounter
+
+Condensed from four owner journal discussions in lmmx/mibz2 at commit `eda8562cdd3dfa2b9977f3b0519bc86f437cd5c4`, under `docs/journal/2026-12-05-algebra-of-computational-structures/`: `direction.md`, `algebra-of-forgetting.md`, `condensation-and-the-mathematical-library.md` and `condensation-through-displacement.md` (owner direction of 5 December 2026, [decisions.md](decisions.md)). This note is material for problem formation. It assigns nothing, creates no obligation and is not a curriculum; participants may take any of it up, recombine it or leave it.
+
+Standing is marked on each item. *Located* means checked against an admitted source at the given locator. *Journal* means asserted in the owner discussions and not yet checked here. *Lead* means a bibliographic pointer to literature that is not admitted (sources/README.md); it is not evidence.
+
+## 1. One-hole contexts and their composition
+
+- *Located.* L′ = L·L: removing the marked point of a linear order leaves the part before it and the part after it (`bll-1998` §1.4, eq. (37), p. 50, Figure 13; `bll-2013` Example 2.27, p. 45, Figure 2.18). Related: C′ = L (`bll-1998` eq. 1.4.28, p. 49) and the chain rule (F∘G)′ = (F′∘G)·G′ for G(0) = 0 (`bll-1998` Remark 1.4.10, p. 52).
+- *Journal.* Read a context (u, v) as the operation K_{u,v}(w) = uwv. Then K_{u,v} ∘ K_{a,b} = K_{ua,bv}: left parts multiply in one order and right parts in the reverse, so the pairs form the monoid M × M^op. The construction no longer depends on lists: it acts on any monoid M by x ↦ uxv. Distinct pairs may induce the same map, so the algebra of pairs and the algebra of induced actions need not coincide.
+- *Journal.* In a shared word grammar, where rule bodies are concatenations later expanded, a rule is not an occurrence of the rule. Open: does structural differentiation give a calculus of the internal contexts of a grammar, so that operations (occurrence-sensitive replacement, splitting, comparison) are derived rather than implemented one by one? What does structural sharing do to a context: a hole in a shared rule is a hole in every occurrence.
+- *Journal.* What a second user of the context algebra found missing: an economical representation of the left and right words; comparing contexts without expanding them; splitting a context at an internal position; deciding when two representations induce the same operation. These are new problems arising from use, not deficiencies to fill editorially.
+- *Leads.* C. McBride, “The derivative of a regular type is its type of one-hole contexts” and “Clowns to the left of me, jokers to the right: dissecting data structures” (dissection separates the constituents left and right of the hole); B. Yorgey, “Species and functors and types, oh my!” (2010), species as a language for data types.
+
+## 2. What can a representation afford to forget?
+
+- *Journal.* Given objects, a representation and a family O of required operations, let x ∼_O y when f(x) = f(y) for every f in O. Ask for the coarsest quotient that still supports O, and, when operations transform objects, when that equivalence is a congruence for further composition. There need be no universally optimal representation, only a family induced by different demands.
+- *Journal, checkable by inspection.* Two labelled three-step paths, 0→1→2→0 and 0→2→1→0, both labelled a a a, agree on endpoints, length and emitted word but differ in the row after one step. A summary exact for emission is wrong for splitting at an original step. Claim: exact splitting at every step position, with the row recoverable, forces the representation to determine the whole coordinate trajectory; splitting at distinguished positions only may allow much more to be forgotten. The interesting question is the smallest extra distinction that restores an operation.
+- *Journal.* Does differentiation survive forgetting? Forget then differentiate, versus differentiate then forget: when does the square commute, when does the first route cease to exist, and what added structure restores it?
+- *Located anchors for that square.* The derivative's exponential series and cycle index are determined by those of F, F′(x) = dF(x)/dx and Z_{F′} = ∂Z_F/∂x₁, while its type series is obtained from Z_F rather than from the type series of F (`bll-1998` Proposition 1.4.8, p. 49; `bll-2013` Proposition 2.25, p. 44). Y′ = 3(m−1)X², Y(0) = 0, has m nonisomorphic species solutions (`bll-1998` Exercise 1.4.24, p. 58), so differentiation itself forgets.
+- *Journal.* Which distinctions a representation needs: cardinality supports counting; isomorphism type, classification; word and length, labelled emission; ordered internal structure, splitting and local modification; full coordinate correspondence, exact permutation queries. Molecular and atomic species (`bll-1998` §2.6, from p. 139) express structure through stabiliser subgroups and so ask which apparently different objects share a symmetry type.
+
+## 3. Valuations along structures
+
+- *Journal.* A labelled path can carry values in an arbitrary monoid M and a return map can combine them along contracted paths. The same construction read in (ℕ, +), the free monoid of bytes, a transformation monoid, a checksum composition algebra or the context algebra of §1 gives lengths, emitted words, state transitions, checksum summaries or nested substitution contexts. Open: when interpretations can be transported, specialised or fused, and which representation of the path makes that economical.
+- *Journal.* These algebras need not be commutative. Weighted species (`bll-1998` §2.3, from p. 79; `bll-2013` ch. 3) carry weights through operations; extending the treatment to order-sensitive, non-commutative valuations is open territory, and the hypotheses the classical treatment needs are themselves worth locating.
+
+## 4. Words, permutations and necklaces
+
+- *Journal.* Words over a totally ordered alphabet correspond to finite multisets of primitive necklaces (Gessel–Reutenauer), and inversion of the Burrows–Wheeler transform is closely related to the inverse correspondence; a variant using alternating lexicographic order connects to continued fractions and free Lie superalgebras. Threads to relate: standardisation of words to permutations, cycle decomposition, primitive words and conjugacy, Lyndon factorisation, necklaces as cycle species, free Lie algebras, and the order structures used by BWT inversion. Species on totally ordered sets (`bll-1998` ch. 5, from p. 341) and the cycle and permutation species are the natural meeting points inside the admitted sources.
+- *Leads.* I. Gessel and C. Reutenauer on counting permutations by cycle structure and descent set; I. Gessel, A. Restivo and C. Reutenauer, “A bijection between words and multisets of necklaces” (2012); D. Perrin and A. Restivo, “Enumerative combinatorics on words”; M. Lothaire.
+
+## 5. Alternating forms and interval exchanges
+
+- *Journal, unverified.* A 2026 preprint of S. Ferenczi and L. Zamboni (arXiv 2607.03785) relates the departure and arrival orders of a discrete interval exchange to a skew-symmetric matrix Ω with uᵀΩv = 0 for the Parikh vectors u, v of periodic trajectories. Open: can such constraints certify, exclude or restrict orbit decompositions without visiting every point? Mathematics that rules out an impossible decomposition does computational work even when it constructs nothing.
+- *Journal.* A general practice: when a computational condition is hard, look for an algebra in which it becomes an identity, a vanishing relation, an invariant or a decomposition, as exterior algebra eliminates repeated vectors in extensor-coding (Brand, Dell and Husfeldt, a lead). Virtual species (`bll-1998` §2.5, from p. 120) make cancellation meaningful in the same spirit.
+
+## 6. Solving equations whose unknowns are structures
+
+- *Located from the printed contents.* `bll-1998` develops Lagrange inversion (§3.1, p. 164), the implicit species theorem (§3.2, p. 191), quadratic iterative methods (§3.3, p. 222) and combinatorial differential equations (§5.2, p. 358).
+- *Journal.* Newton iteration can act on structural specifications themselves: well-founded systems Y = H(X, Y) admit general construction methods with computational and analytic consequences, rather than one algorithm per structure. *Lead:* C. Pivoteau, B. Salvy and M. Soria, “Algorithms for combinatorial structures: well-founded systems and Newton iterations” (arXiv 1109.2688), which joins species with constructible classes in the sense of Flajolet and Sedgewick.
+
+## 7. Condensation as a criterion
+
+- *Journal.* A condensation succeeds when another researcher, who was not there, can do something new with it without reopening the source. It concerns the economics of access and use, not size: an elaborated record may be longer than its source passage. Compression, transcription, elaboration, condensation, idealisation (a more general object beneath particular manifestations) and operationalisation (an executable capability) are different transformations.
+- *Journal.* Points of condensation should be established mathematically: a correspondence between constructions developed independently, with hypotheses and proof, or a proved boundary where an apparent unity breaks. Executable generators that make new questions cheap to examine are welcome when the mathematics asks for them; no universal engine is commissioned.
+- *Journal.* Relation to mibz2: that project may send species-calculus obstructions, not feature requests; species-calculus remains an independent investigation of structural mathematics.
+
+Further *leads* named in the discussions, none admitted: A. Stepanov and P. McJones, *Elements of Programming*; R. Bird and O. de Moor, *Algebra of Programming*; P. Flajolet and R. Sedgewick, *Analytic Combinatorics*.
