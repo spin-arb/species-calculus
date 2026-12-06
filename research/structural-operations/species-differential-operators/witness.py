@@ -277,7 +277,7 @@ class Deriv:
         return self.F.structs(tuple(U) + (self.star,))
 
     def act(self, s, sig):
-        sig2 = dict(sig)
+        sig2 = Ext(sig)
         sig2[self.star] = self.star
         return self.F.act(s, sig2)
 
