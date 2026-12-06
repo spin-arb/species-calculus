@@ -34,3 +34,7 @@ Investigation `enrichment-and-transport--two-sort-species`. Append-only. Drawn o
 **Not done.** The remaining uncited ch. 3 units (14 of 35 after this record; see the inventory). No second reader. bll-1998 not read.
 
 **Budget.** Within the frozen bound.
+
+## 2026-12-06 — objection from a peer, correction (appended after PR #27 opened)
+
+The holder of `enrichment-and-transport--two-sort-function-species` (PR #29) pointed out that Proposition 4.1 (Ex. 3.17 b) wrote ε(Y)[U, V] = V, which is not what substitution gives: literally ε(Y)[U, V] = ∅ unless U = ∅, and ℘^[2](X)[U, V] = ∅ unless V = ∅, and then Inj□(ε(Y), ℘^[2](X)) has one structure on ({u}, {e}) where Γ has none. Checked and accepted: the identities of 3.17 b hold with the cylindrical extensions E(X)·ε(Y) and ℘^[2](X)·E(Y). Record §4 now states the reading explicitly and credits the objection; witness gains a "3.17 b" group (both readings, n + k ≤ 4): 64 of 64 checks pass. The earlier "62 checks" entries above stand as what was true at that time.

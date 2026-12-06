@@ -738,6 +738,25 @@ def main():
     check("3.17 a iii t_{Y;y} Gamma_mult(x) = sum (1/(1-y))^C(n,2) x^n/n!", qegf(tGm),
           egf_q(lambda w, m: math.comb(m + w - 1, w) if m else (1 if w == 0 else 0)))
 
+    # 3.17 b: functorial composition, literal against cylindrical reading of eps(Y), P2(X)
+    def fc_count(n, k, injective, cylindrical):
+        """|F[eps(Y)[U,V], P2(X)[U,V]]| for F = Inj (injective) or Phi, |U| = n, |V| = k.
+        literal: eps(Y)[U,V] = V if U is empty else empty; P2(X)[U,V] = P2(U) if V is empty else empty.
+        cylindrical: eps(Y)[U,V] = V and P2(X)[U,V] = P2(U) always."""
+        A = k if (cylindrical or n == 0) else 0
+        B = math.comb(n, 2) if (cylindrical or k == 0) else 0
+        return math.perm(B, A) if injective else B ** A
+    lit_ok, cyl_ok = True, True
+    for n in range(5):
+        for k in range(5 - n):
+            for inj, sp in ((True, Gamma), (False, GammaMult)):
+                direct = len(sp.structs((n, k)))
+                cyl_ok &= fc_count(n, k, inj, True) == direct
+                lit_ok &= fc_count(n, k, inj, False) == direct
+    check_eq("3.17 b     Gamma, Gamma_mult = Inj, Phi functorially composed with (E(X).eps(Y), P2(X).E(Y)), n+k <= 4", cyl_ok)
+    check_eq("3.17 b     literal reading (eps(Y)[U,V] empty unless U empty) fails, e.g. 1 structure on ({u},{e})",
+             (not lit_ok) and fc_count(1, 1, True, False) == 1 and len(Gamma.structs((1, 1))) == 0)
+
     print("== Exercise 3.23: tri-chromatic graphs ==")
     ZT = Gchro.Z(4)
     # if G_chro = F(X+Y+Z), setting Y = Z = 0 gives F = G_chro(X,0,0) = E(X); compare at (1,1,0)
