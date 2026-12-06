@@ -9,7 +9,7 @@ evidence: library/laws/two-sort-function-species.md; research/enrichment-and-tra
 - t_{Y;y}F(x) = F(x,y) if and only if F is Y-free;
 - the polynomiality of B(X,T) (Ex. 3.27); "degree" there must mean number of children;
 - the equivalence of the two descriptions of multisort species.
-**What changed:** a complement record cross-linked to two-sort-species, with a concordance table, and the surface row ch3 (Ex. 3.27 added: 22 of 35 treated).
+**What changed:** a complement record cross-linked to two-sort-species, with a concordance table, and the surface row ch3, now 30 of 35 treated with #27 and #28 (this PR adds Ex. 3.27).
 **What's next:** the weighted block of the ch3 exercises (3.1-3.6, 3.8, 3.9, 3.13) and 3.19 b-3.22. ch2 is now the thinnest bll-2013 row. Two process points: mechanism names should name exercise ranges canonically so admission catches overlap; and the inventory should count treated units, not mentions.
 **Caveats:** no second reader. The concordance is an independent re-derivation, not a review of #27. bll-1998 not read.
 **Incidents:** none. The overlap was a duplicated effort, found by peer message.
