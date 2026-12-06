@@ -15,3 +15,19 @@ Investigation `computational-realisation--molecular-newton` (also entering `stru
 **Decision rules frozen now.** Contact ord(U) of a virtual species U is the least degree n with U_n ≠ 0 in the Burnside ring of S_n (∞ if none within the computed range); ord_Z(U) the same for the cycle index. "Doubling" is checked as ord(A − Y_{k+1}) ≥ 2·ord(A − Y_k) (and the sharper bound proved, if any) at every computed k. Genuineness of an iterate: all molecular coefficients ≥ 0 in every computed degree.
 
 **Budget.** One working session (about three hours), computation truncated at degree 8 (degree 7 for brute-force validation), one integrated PR. Open items become `unknown` or `conjecture`.
+
+## Sources read
+
+- `bll-2013` (SHA-256 8367784c…445b9, cached copy hash-verified 2026-12-06), extracted text: §0.1 pp. 2–3 (equation (1), dissymmetry identity, Otter's formula), §1.1.6 p. 13, Example 2.28 p. 45, Remark 2.29 p. 46, Exercise 2.32 p. 67, bibliography [73], [205], [213], [215], [334] (leads only). Text search found no molecular, virtual, Burnside-ring or Newton material in `bll-2013` beyond the bibliography. `bll-1998` not accessible here.
+
+## 2026-12-06 — results against the frozen rule
+
+**Method.** Wrote `molalg.py` (Burnside-ring arithmetic by direct and wreath products and an exhaustive S_n conjugacy test) and `brute.py` (labelled structures, orbits, stabilisers), then `witness.py`.
+
+**The unplanned finding.** The first run of Newton iteration for A = X·E(A) from 0 showed every iterate genuine and A − Y₂ in degree 7 a single molecular species of stabiliser order 8. That suggested the complete binary tree, hence Strahler number. Theorem 1 (the Newton step as the "non-C subtrees form a root path" class, by a spine decomposition) was then proved by hand, and the witness extended to check it against brute-force Strahler classes for three equations and against two further subtree-closed starting classes. The frozen question (2) asked whether iterates are genuine; the answer is a structural identification, not only a sign check.
+
+**Decision rules applied.** Contact measured in the Burnside ring and on the cycle index, as frozen: they agree in every computed case. Doubling checked as frozen and strengthened to the exact formula of Theorem 3. Genuineness checked on every molecular coefficient.
+
+**Outcome.** library/laws/newton-iteration-virtual-species.md; library/realisations/molecular-algebra.md. Witness: 190 checks, 0 failures, about 80 s.
+
+**Budget.** Within the frozen bound: one session, degree 8 (7 brute force, 6 for plane trees), one PR. Open items recorded as `unknown`.
