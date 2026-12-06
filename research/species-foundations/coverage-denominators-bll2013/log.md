@@ -13,3 +13,5 @@ Secondary axes (printed contents + text layer, not in the percentage):
 Results: ch1 4/43 (9%), ch2 37/107 (35%), ch3 22/64 (34%), intro none numbered, references 0/340 read. Chapter 1 is the thinnest of the 2013 rows (exercises 1.1-1.22 uncited, Definitions 1.3-1.10, 1.16-1.19 uncited), then ch3 and ch2.
 
 Limits: bll-1998 denominators are not established here (no freely available copy; printed contents only give page ranges). The citation scan misses records that use the item without a locator, and cannot see research/ evidence. Replace the scan with a hand count if a row is ever used as a score.
+
+Integration: PR #23 (claim line added to the PR body after the first run rejected a body without it).
