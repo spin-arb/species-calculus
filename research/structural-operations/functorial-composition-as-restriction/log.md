@@ -1,0 +1,13 @@
+# Investigation log: functorial composition as restriction
+
+Investigation `structural-operations--functorial-composition-as-restriction`. Append-only. Draws on library/laws/derivative-as-restriction.md at 8c1dcd8 (provenance only; that record is not edited here).
+
+## 2026-12-06 — frozen rule, before the record was written
+
+**Question.** Read functorial composition (F□G)[U] = F[G[U]] as restriction of the S_m-set F[m] along the action homomorphism ρ_n : S_n → Sym(G[n]) (m = |G[n]|), and develop what follows: (1) an explicit natural decomposition of X^m/K □ G into molecular species (double cosets / orbits), with inverse and naturality; (2) laws with other operations: derivative, two-sort substitution, pointing, sums and Cartesian products, with sharp counterexamples where a law fails; (3) right cancellation: exactly which G make F ↦ F□G injective on isomorphism classes; (4) exactly when ℘□G ≅ ℘□H (as species, not only series); (5) whether □ descends to the invariant Z_F(y, x², x³, …) (an open row of derivative-as-restriction); (6) executable checks of the bll-2013 §2.4 formulas (Prop. 2.42, (2.31)–(2.36), the unlabelled-graph series) and of every finite claim made.
+
+**Sources allowed.** `bll-2013` (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9, fetched and verified 2026-12-06), extracted text: §2.4 (Def. 2.40, Ex. 2.41, Prop. 2.42, Def. 2.43, Prop. 2.44, Ex. 2.45, Prop. 2.46, Ex. 2.47, Lemma 2.48) and Exercises 2.48–2.59, plus Def. 2.22 (derivative) and Def. 2.35 (Cartesian product) as needed. Page numbers taken from the running heads of the extracted text. `bll-1998` is not accessible to this participant; none of its locators is newly cited. No supplementary literature as evidence; standard finite group theory (Burnside marks, normal subgroups of S_n, Aut S_6) is named as standard where used, with the argument given where it is short.
+
+**Accuracy and completeness rule.** Every assertion carries a standing. *Source-stated* only with a checked locator. *Independently proved* only with the complete argument in the record, including empty and boundary cases, and for each isomorphism forward and inverse maps, inverse verification and naturality. *Computational evidence* only for what `witness.py` checks, with its range printed. A finite check never upgrades a general claim; a contradicting check withdraws or corrects the statement and is recorded here. A suspected source discrepancy is recorded only after a computational check, with both readings stated.
+
+**Budget.** One working session (about three hours) and one integrated PR. Open questions are recorded as `unknown` or `conjecture`.
