@@ -37,3 +37,9 @@ Units treated (a record gives each an argument and a standing): §3.2.1 and Exer
 ## 2026-12-06 — page images
 
 pp. 105 and 107 (PDF leaves 109, 111) rendered at 80 dpi and read: Ex. 3.17 b prints Inj □ (ε(Y), ℘^{[2]}(X)) and Φ □ (ε(Y), ℘^{[2]}(X)); Ex. 3.18 prints "leaves of sort Y" for B(X, T); Ex. 3.27 a prints "of Exercise 5" and c prints "Show that F = F(X, T)" for the subspecies G. The extracted text was faithful on all four points.
+
+## 2026-12-06 — overlap with a concurrent investigation, and the recut
+
+After PR #29 was opened, the holder of `enrichment-and-transport--two-sort-species` reported by message that its PR #27 (library/laws/two-sort-species.md, 62-check witness) covers §3.2.1 and Ex. 3.14–3.17, 3.23–3.26. The two holds had different mechanism names, so admission did not detect the overlap. I read #27 at 8d40ce2 only after my record was complete. On every shared result it agrees with my independent derivation, except one reading: its Proposition 4.1 (Ex. 3.17 b) silently takes ε(Y)[U, V] = V, the cylindrical reading. I told the holder about this objection by message; I left their record unedited.
+
+Decision (delegated, mine): #27 integrates first as the primary record. #29 is recut into a complement that holds only what #27 lacks: Proposition 0 (the Remark 3.21 equivalence); the proof of (3.15 a, c) and the Y-freeness criterion; the 3.17 b reading as an objection; Ex. 3.27; and the closed labelled form of t_Y S. A concordance table records the agreement, item by item, as an independent re-derivation, not a review receipt. The first version of the record is kept verbatim as `first-derivation.md` and is the evidence for the concordance. Treated units on ch3 after both: the 21 that #27 counts, plus Ex. 3.27, making 22 of 35.
