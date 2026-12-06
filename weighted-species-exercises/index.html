@@ -1,0 +1,1445 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="All series formulas of bll-2013 Examples 3.12–3.16 that Exercises 3.5, 3.6 and 3.8 c ask for — (3.5), (3.6), (3.7), (3.8), (3.10)–(3.12) — and the explicit, recurrence, differential, Mehler and moment statements of Exercises 3.8 and 3.9 hold as stated, with the misprint-free readings recorded …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/weighted-species-exercises/">
+      
+      
+      
+        <link rel="prev" href="../series-invariant-hierarchy/">
+      
+      
+        <link rel="next" href="../noncommutative-weights/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Weighted species in practice: summability, first-return bijections, plethysm convention, Hermite and Laguerre models - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Weighted species in practice: summability, first-return bijections, plethysm convention, Hermite and Laguerre models
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-newton-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-axioms-and-cycle-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species as S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dissymmetry-trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The dissymmetry identity for trees
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../series-invariant-hierarchy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The three series as invariants of isomorphism (bll-2013 §1.2)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted species in practice
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted species in practice
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-summability-exercises-31-32" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Summability (Exercises 3.1, 3.2)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-partial-injections-and-the-first-return-bijection-exercise-33" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Partial injections and the first-return bijection (Exercise 3.3)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-proposition-311-for-weighted-species-exercise-34" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Proposition 3.11 for weighted species (Exercise 3.4)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-cycle-counters-block-counters-endofunctions-exercises-35-36" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Cycle counters, block counters, endofunctions (Exercises 3.5, 3.6)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-hermite-polynomials-as-involutions-exercise-38" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Hermite polynomials as involutions (Exercise 3.8)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-laguerre-configurations-exercise-39" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Laguerre configurations (Exercise 3.9)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-unknown--open" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Unknown / open
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-summability-exercises-31-32" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Summability (Exercises 3.1, 3.2)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-partial-injections-and-the-first-return-bijection-exercise-33" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Partial injections and the first-return bijection (Exercise 3.3)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-proposition-311-for-weighted-species-exercise-34" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Proposition 3.11 for weighted species (Exercise 3.4)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-cycle-counters-block-counters-endofunctions-exercises-35-36" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Cycle counters, block counters, endofunctions (Exercises 3.5, 3.6)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-hermite-polynomials-as-involutions-exercise-38" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Hermite polynomials as involutions (Exercise 3.8)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-laguerre-configurations-exercise-39" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Laguerre configurations (Exercise 3.9)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-unknown--open" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Unknown / open
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>weighted-species-exercises</code></div>
+
+<h1 id="weighted-species-in-practice-summability-first-return-bijections-plethysm-convention-hermite-and-laguerre-models">Weighted species in practice: summability, first-return bijections, plethysm convention, Hermite and Laguerre models<a class="headerlink" href="#weighted-species-in-practice-summability-first-return-bijections-plethysm-convention-hermite-and-laguerre-models" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>All series formulas of bll-2013 Examples 3.12–3.16 that Exercises 3.5, 3.6 and 3.8 c ask for — (3.5), (3.6), (3.7), (3.8), (3.10)–(3.12) — and the explicit, recurrence, differential, Mehler and moment statements of Exercises 3.8 and 3.9 hold as stated, with the misprint-free readings recorded below. Two weight-preserving natural bijections carry the combinatorial content: the <em>first-return</em> bijection Inj(A∪B, A∪B∪C) ≅ Inj(A, A∪C) × Inj(B, A∪B∪C) (Exercise 3.3 b), and the <em>predecessor</em> bijection from Laguerre configurations with j lists to pairs (B, g ∈ Inj(U∖B, U)) with |B| = j (Exercise 3.9 b). The plethysm convention of Definition 3.9 — only the inner species' weights are raised to the k-th power, the outer series' coefficients are not — is observable: raising the outer cycle counter as well breaks (3.7) b, c on 5-element sets. Exercise 3.8 c's formula is a polynomial identity even though ξ_j involves √(−j) for even j.</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked per assertion. Exercise statements are source-stated; every proof below is independent; every series identity is also confirmed by exhaustive enumeration (witness, 5087 checks, 0 failures; each check family was mutated once to confirm it can fail). Nothing here has had a second reader.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> R = K[[t₁, t₂, …]] or a polynomial ring over an integral domain K ⊆ ℂ; (A, w) an R-weighted set, |A|_w its inventory; F_w an R-weighted species (bll-2013 Definitions 3.2–3.6); Z_{F_w} its weighted cycle index, F_w(x) and F̃_w(x) its labelled and type series (Definition 3.8); Fix F[σ] the F-structures fixed by σ; σ_j the number of j-cycles of σ; a^{⟨n⟩} = a(a+1)…(a+n−1); φ Euler's function; ν_k(a) = (1/k)Σ_{d|k} φ(d)a^{k/d} and ω_k(a) = kν_k(a); S_w permutations weighted a^{cyc}; Par_w set partitions weighted t^{blocks}; End_v endofunctions weighted s^{rec}a^{cyc} (rec = recurrent points, cyc = connected components = cycles); Inv_w involutions weighted t^{fix}(−1)^{2-cycles}; H_n(t) = |Inv[n]|_w; Lag^{(α)} = E(C_{α+1})·E(L⁺_{(−y)}) (the source writes x for y), L_n^{(α)}(y) = |Lag^{(α)}[n]|_w, which is n! times the classical Laguerre polynomial; Inj(A, A∪B) injections A → A∪B weighted λ^{cyc}.</p>
+<p><strong>Hypotheses.</strong> finite or summable weighted sets (Exercise 3.1); G_v(0) = 0 for substitution (Proposition 3.11 e, e′); weights that are monomials in formal variables with coefficient ±1 when an Adams operation is applied termwise (Remark 3.10); for Exercise 3.8 g and 3.9 e the functionals ν and Ψ are defined on polynomials by their moments, so no analytic hypothesis is needed.</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9), §3.1 pp. 75–83: Example 3.1, Definitions 3.2–3.4 (p. 76), Proposition 3.5 and Definition 3.6 (p. 77), Example 3.7 and Definition 3.8 (p. 78), Table 3.1, Definition 3.9, Remark 3.10 (p. 79), Proposition 3.11 and Examples 3.12, 3.13 with (3.5), (3.6) (p. 80), Examples 3.14, 3.15 with (3.7), (3.8) (p. 81), Example 3.16 with (3.10)–(3.12) (p. 83); Exercises 3.1 (pp. 94–95), 3.2–3.5 (pp. 95–96), 3.6 (p. 96), 3.8 (pp. 97–99), 3.9 (pp. 99–100). Read in text extracted from the pinned PDF; printed page = the running header. <a href="../literature/#bll-1998"><code>bll-1998</code></a> was not read (no free copy); Proposition 3.11 e′ is proved by the source only by reference to [22] Ch. 4, not read here.</p>
+<p><strong>Dependencies.</strong> <a href="../species-powers/">species-powers</a> (ψ_k, the necklace identity, Exercises 3.7, 3.10–3.12 of the same section); <a href="../series-invariant-hierarchy/">series-invariant-hierarchy</a> (unweighted Z, type series). Evidence: <a href="https://github.com/spin-arb/species-calculus/blob/f4b6bf51c0b34e75651ec1d5c97973a299bd887e/research/enrichment-and-transport/weighted-species-exercises/witness.py">witness</a> with <a href="https://github.com/spin-arb/species-calculus/blob/f4b6bf51c0b34e75651ec1d5c97973a299bd887e/research/enrichment-and-transport/weighted-species-exercises/poly.py">poly.py</a>, <a href="https://github.com/spin-arb/species-calculus/blob/f4b6bf51c0b34e75651ec1d5c97973a299bd887e/research/enrichment-and-transport/weighted-species-exercises/log.md">log</a>, <a href="https://github.com/spin-arb/species-calculus/blob/f4b6bf51c0b34e75651ec1d5c97973a299bd887e/research/enrichment-and-transport/weighted-species-exercises/findings.tsv">findings</a>.</p>
+<p><strong>Record type.</strong> law (series identities of weighted species, two explicit natural bijections, a convention made observable, combinatorial models of two orthogonal families)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/f4b6bf51c0b34e75651ec1d5c97973a299bd887e/library/laws/weighted-species-exercises.md">library/laws/weighted-species-exercises.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-summability-exercises-31-32">1. Summability (Exercises 3.1, 3.2)<a class="headerlink" href="#1-summability-exercises-31-32" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated (Ex. 3.1, pp. 94–95):</em> (A, w) is summable when every W_μ = {a : [μ]w(a) ≠ 0} is finite; |A|_w is then defined coefficientwise.</p>
+<p><strong>Proposition 1.1 (independently proved).</strong> (a) Restriction to S ⊆ A is summable, since W_μ(S) ⊆ W_μ(A). (b) If f : (A, w) → (B, v) is a weight-preserving bijection, W_μ(B) = f(W_μ(A)), so (B, v) is summable and the defining finite sums agree term by term. (c) W_μ(A + B) = W_μ(A) ⊔ W_μ(B) gives the sum. For the product, [μ](w(a)v(b)) = Σ_{μ₁μ₂ = μ} [μ₁]w(a)·[μ₂]v(b); a monomial has finitely many divisors, so (a, b) ∈ W_μ(A×B) forces a ∈ W_{μ₁}(A), b ∈ W_{μ₂}(B) for one of finitely many pairs: W_μ(A×B) is finite and rearranging these finite sums gives |A×B| = |A|·|B| (Proposition 3.5, (3.2)). ∎</p>
+<p><strong>Proposition 1.2 (independently proved; finite evidence in witness §1).</strong> (a) w(a) = t₁t₂²…t_a^a are pairwise distinct monomials, so each W_μ has at most one element: summable, with inventory Σ_{a≥1} Π_{i≤a} t_i^i. (b) v(n) = t^{τ(n)} is <strong>not</strong> summable: W_{t²} is the set of primes, infinite. (c) Trees on [n], n ≥ 1, weighted Π t_i^{n_i} (n_i = vertices of degree i) are summable: for n ≥ 2 every degree is ≥ 1, so the weight's total degree is n; the one-vertex tree has weight 1 and is the only element of W_1. The inventory is the generating function of labelled trees by degree profile; by the Prüfer code a profile (n₁, n₂, …) occurs in exactly</p>
+<p>n!/Π_i n_i! · (n−2)!/Π_i ((i−1)!)^{n_i}</p>
+<p>trees on [n] (n ≥ 2), so |A|_w = 1 + Σ_{n≥2} Σ_{Σn_i = n, Σ i n_i = 2n−2} (that number)·Π t_i^{n_i}. <em>(Computational evidence: every profile for n ≤ 7.)</em></p>
+<h2 id="2-partial-injections-and-the-first-return-bijection-exercise-33">2. Partial injections and the first-return bijection (Exercise 3.3)<a class="headerlink" href="#2-partial-injections-and-the-first-return-bijection-exercise-33" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated (Ex. 3.3, p. 95):</em> |Inj(A, A∪B)|_w = (λ+b)^{⟨a⟩} for w = λ^{cyc}; an isomorphism of weighted sets Inj(A∪B, A∪B∪C) ≅ Inj(A, A∪C) × Inj(B, A∪B∪C) is asked for.</p>
+<p><strong>Proposition 2.1 (independently proved).</strong> For f ∈ Inj(A, A∪B) the functional digraph is a disjoint union of cycles inside A and of b paths, one ending at each point of B (each b ∈ B has in-degree ≤ 1 and out-degree 0). Fix z ∈ A. If f(z) = z, removing the 1-cycle leaves f′ ∈ Inj(A∖{z}, (A∖{z}) ∪ B) and costs λ. Otherwise bypass z: f′(x) = f(z) if f(x) = z, f′(x) = f(x) else; f′ is injective, has the same cycles, and f is recovered from (f′, p = f(z)) by inserting z in front of p, where p ranges over the a − 1 + b points of (A∖{z}) ∪ B. Hence I(a, b) = (λ + a − 1 + b)·I(a − 1, b), giving (λ+b)^{⟨a⟩}. ∎ <em>(Computational evidence: a ≤ 4, b ≤ 3.)</em></p>
+<p><strong>Theorem 2.2 (first-return bijection; independently proved).</strong> Let f : A∪B → A∪B∪C be injective. Define</p>
+<ul>
+<li>f_A(x) = the first element of f(x), f²(x), … lying in A ∪ C (x ∈ A);</li>
+<li>f_B = f restricted to B.</li>
+</ul>
+<p>Then (f_A, f_B) ∈ Inj(A, A∪C) × Inj(B, A∪B∪C), cyc(f) = cyc(f_A) + cyc(f_B), and f ↦ (f_A, f_B) is a bijection, natural in (A, B, C) under bijections preserving the three blocks.</p>
+<p><em>Proof.</em> The orbit of x ∈ A cannot stay in B forever: B is finite and f is injective, so a B-only tail would be a cycle inside B not containing f(x)'s predecessor x. It stops at C (outside the domain) or returns to A; so f_A is defined, and it is injective because the B-segments between consecutive A∪C points of distinct orbits are disjoint. Cycles of f meeting A are exactly the cycles of the first-return map f_A; cycles of f inside B are those of f_B; this is the weight identity. <em>Inverse:</em> given (f_A, f_B), put f = f_B on B and, for x ∈ A, let f(x) be the start of the maximal backward f_B-chain ending at f_A(x) (walk back through f_B⁻¹ while the predecessor exists in B; this terminates because f_A(x) ∉ B and f_B is injective). The point reached has no f_B-preimage, so f is injective, and its first-return data are (f_A, f_B). Both constructions only use membership in A, B, C and the maps themselves, hence commute with relabelling. ∎ <em>(Computational evidence: left and right inverse, weight and equivariance on nine size triples with a + b ≤ 5, c ≤ 2.)</em></p>
+<p><strong>Corollary 2.3.</strong> (λ + c)^{⟨a+b⟩} = (λ + c)^{⟨a⟩}·(λ + a + c)^{⟨b⟩} — the identity corresponding to Theorem 2.2 by Proposition 2.1.</p>
+<h2 id="3-proposition-311-for-weighted-species-exercise-34">3. Proposition 3.11 for weighted species (Exercise 3.4)<a class="headerlink" href="#3-proposition-311-for-weighted-species-exercise-34" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated (Prop. 3.11, p. 80; proof of e′ deferred by the source to [22] Ch. 4).</em></p>
+<p><strong>Proposition 3.1 (independently proved for a′–d′, f′).</strong> For σ ∈ S_U, Fix(F+G)[σ] = Fix F[σ] ⊔ Fix G[σ]; a σ-fixed (F·G)-structure (f, g) on (U₁, U₂) has σ(U_i) = U_i and f, g fixed by the restrictions, so |Fix(F·G)[σ]|_w = Σ_{U₁⊔U₂ σ-stable} |Fix F[σ|U₁]|·|Fix G[σ|U₂]|, whose cycle-index form is the product Z_F Z_G (cycles of σ are distributed between U₁ and U₂); F′ on U is F on U + {∗} with σ extended by fixing ∗, which multiplies by x₁ and differentiates; (F×G) fixes pairs, which multiplies fixed-point inventories cycle type by cycle type; F_w□G evaluates F_w on the set G[U] along G[σ], so Fix(F_w□G)[σ] = Fix F_w[G[σ]] exactly as unweighted. In every case the weight of a composite structure is the product of Table 3.1 and the inventories multiply by Proposition 1.1 c. The unprimed forms follow by x₁ = x, x_{i≥2} = 0. ∎ <em>(Computational evidence: a′, b′ (two pairs), c′ (two species), d′ on ≤ 4 points; f′ not checked.)</em></p>
+<p><strong>Proposition 3.2 (independently proved; Exercise 3.4 b).</strong> Definition 3.9 is well defined when G_v(0) = 0: every monomial of (Z_{G_v})_k = Z_{G_{v^k}}(x_k, x_{2k}, …) has x-degree ≥ k, so each x-monomial of Z_{F_w}((Z_{G_v})₁, (Z_{G_v})₂, …) receives contributions from finitely many terms of Z_{F_w} and finitely many products, and the summability of each piece (Proposition 1.1) makes the coefficient a finite sum of summable inventories.</p>
+<p><strong>Observation 3.3 (computational evidence; the convention matters).</strong> In Z_{F_w}∘Z_{G_v} only G's weights are raised to the k-th power. Applied to End_v = S_w∘A_s this gives (3.7) c with exponents ν_k(a) (outer weight a <em>not</em> raised) and factors s^k (inner weight raised). Replacing ν_k(a) by ν_k(a^k) — raising the outer counter too — makes (3.7) b and c fail on 5 points, while the true convention passes; the outer weights already sit in Z_{F_w}'s coefficients.</p>
+<h2 id="4-cycle-counters-block-counters-endofunctions-exercises-35-36">4. Cycle counters, block counters, endofunctions (Exercises 3.5, 3.6)<a class="headerlink" href="#4-cycle-counters-block-counters-endofunctions-exercises-35-36" title="Permanent link">&para;</a></h2>
+<p><strong>Theorem 4.1 (independently proved; computational evidence for n ≤ 6).</strong> For S_w ≅ E(C_a) (Example 3.12):
+(a) S_w(x) = (1−x)^{−a}; (b) S̃_w(x) = Π_k (1−ax^k)^{−1} = Π_k (1−x^k)^{−ν_k(a)}; (c) Z_{S_w} = Π_k (1−x_k)^{−ν_k(a)}; and |S[n]|_w = a^{⟨n⟩}, |Fix S[σ]|_w = Π_j Π_{i=0}^{σ_j−1}(ω_j(a) + i·j).</p>
+<p><em>Proof.</em> Z_{C_a} = a Σ_d (φ(d)/d) log 1/(1−x_d), and with Z_E = exp Σ x_k/k Definition 3.9 gives log Z_{S_w} = Σ_k (a^k/k) Σ_d (φ(d)/d) log 1/(1−x_{kd}); grouping m = kd yields Σ_m ν_m(a) log 1/(1−x_m), i.e. (c); x_k ↦ x^k gives the second form of (b), and the first form counts conjugacy classes (partitions, a per part). (a) is x₁ = x. For the fixed points: τ commutes with σ iff it permutes the j-cycles of σ among themselves (for each j) compatibly with rotation. Over an orbit c₁ → c₂ → … → c_r of r j-cycles, τ is fixed by r − 1 matchings c_i → c_{i+1} (j choices each) and by τ^r|c₁ = ρ^m, a power of the rotation ρ of c₁; the τ-cycles on the orbit's rj points are then gcd(m, j) in number, and Σ_{m mod j} a^{gcd(m,j)} = Σ_{d|j} φ(d)a^{j/d} = ω_j(a). So an orbit of length r has inventory j^{r−1}ω_j(a), and summing over permutations of the σ_j cycles (inserting the i-th cycle either as a new orbit, ω_j(a), or after one of the i cycles already placed with one of j matchings, i·j) gives Π_{i=0}^{σ_j−1}(ω_j(a) + i·j). ∎</p>
+<p><strong>Theorem 4.2 (independently proved; evidence n ≤ 6).</strong> Par_w = E(E⁺_t) has Par_w(x) = exp t(eˣ−1), P̃ar_w = Π_k(1−tx^k)^{−1} = Π_k(1−x^k)^{−ν_k(t)}, Z_{Par_w} = exp Σ_k (t^k/k)(exp(Σ_m x_{km}/m) − 1) ((3.6)); hence Σ_{n,k} S(n,k)t^k xⁿ/n! = exp t(eˣ−1) (Ex. 3.5 d). Proof as in 4.1 with Z_{E⁺_t} = t(Z_E − 1).</p>
+<p><strong>Theorem 4.3 (independently proved; evidence n ≤ 5 for Z, n ≤ 6 for (3.8)).</strong> For End_v = S_w∘A_s: End_v(x) = (1−sA(x))^{−a}, Ẽnd_v = Π_k (1−s^kÃ(x^k))^{−ν_k(a)}, Z_{End_v} = Π_k (1−s^k Z_A(x_k, x_{2k}, …))^{−ν_k(a)} ((3.7)), and</p>
+<p>|End[n]|_v = Σ_{k=1}^n (k/n)·C(n,k)·n^{n−k}·s^k·a^{⟨k⟩}  ((3.8)).</p>
+<p><em>Proof.</em> (3.7) is Theorem 4.1 with x_k ↦ s^k Z_A(x_k, x_{2k}, …) (Observation 3.3). For (3.8): an endofunction with k recurrent points is a permutation of them (weight a^{cyc}, inventory a^{⟨k⟩}) together with a rooted forest on [n] whose k roots are those points (weight s^k); rooted forests with a given k-set of roots number k·n^{n−k−1}, so forests with k roots number C(n,k)k n^{n−k−1} = (k/n)C(n,k)n^{n−k}, the hint's value. ∎ (The reading of the source's (3.8), whose typesetting is damaged in the extracted text, is fixed by its own s = a = 1 specialisation on p. 81 and confirmed by enumeration.)</p>
+<h2 id="5-hermite-polynomials-as-involutions-exercise-38">5. Hermite polynomials as involutions (Exercise 3.8)<a class="headerlink" href="#5-hermite-polynomials-as-involutions-exercise-38" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated (Example 3.16, p. 83; Ex. 3.8, pp. 97–99).</em> Inv_w = E(X_t + (C₂)_{−1}).</p>
+<p><strong>Theorem 5.1 (independently proved; evidence n ≤ 7 for a–c, n ≤ 11 for d–e).</strong>
+(a) H_n(t) = Σ_k n!/(k!(n−2k)!)·(−1/2)^k t^{n−2k}: choose k disjoint pairs (n!/(k!(n−2k)!2^k) ways), each of weight −1.
+(b) H̄_n(t) := 2^{n/2}H_n(t√2) = Σ_k (−1)^k 2^{n−2k} n!/(k!(n−2k)!) t^{n−2k} is a polynomial with Σ H̄_n xⁿ/n! = exp(2tx − x²): substitute x ↦ √2·x, t ↦ √2·t in (3.10).
+(c) (3.10), (3.12) hold, and for σ of type (σ₁, σ₂, …)</p>
+<p>|Fix Inv[σ]|_w = Π_j Σ_k σ_j!/(k!(σ_j−2k)!)·((−1)^j j/2)^k·(t^j + [j even](−1)^{j/2})^{σ_j−2k}.</p>
+<p>An involution commuting with σ permutes the j-cycles of σ by an involution; a j-cycle it fixes carries either the identity (j fixed points, t^j) or, for j even, the half-turn (j/2 transpositions, (−1)^{j/2}); a swapped pair of j-cycles can be matched in j ways, giving j transpositions, weight (−1)^j. Writing c_j = (−1)^{j−1}j and ξ_j = (t^j + [j even](−1)^{j/2})/√c_j, this is Π_j c_j^{σ_j/2} H_{σ_j}(ξ_j), the source's formula: c^{n/2}H_n(u/√c) = Σ_k n!/(k!(n−2k)!)(−c/2)^k u^{n−2k} is a polynomial in u and c, so the square roots (imaginary for even j) cancel identically. The source attributes this to Chapter 5 of [60] (not read).
+(d) H_n′ = nH_{n−1} (differentiating in t marks a fixed point; removing it leaves an involution on n−1 relabelled points), and then H_n″ − tH_n′ + nH_n = n[(n−1)H_{n−2} − tH_{n−1} + H_n] = 0 by (e).
+(e) H_{n+1} = tH_n − nH_{n−1}: the new point is fixed (t·H_n) or paired with one of n points (−1·n·H_{n−1}). ∎</p>
+<p><strong>Theorem 5.2 (Mehler's formula, Ex. 3.8 f; independently proved; series checked to degree 10, components enumerated for n ≤ 6).</strong> Superpose two involutions φ₁, φ₂ on U, red and blue: every vertex has at most one edge of each colour, so the connected components are alternating cycles of even length 2k (k ≥ 1; for k = 1 a red and a blue edge on the same pair) and alternating paths. Weights: −1 per edge, t₁ for a vertex with no red edge, t₂ for one with no blue edge. Cycles: (2k−1)! labelled alternating 2k-cycles of weight 1, EGF Σ_k x^{2k}/(2k) = ½ log 1/(1−x²). Paths on m vertices: m odd gives ends of opposite missing colours (t₁t₂, m! labelled coloured paths, including the isolated vertex), EGF t₁t₂x/(1−x²); m even gives equal missing colours (t₁² or t₂², m!/2 each, sign −1), EGF −(t₁²+t₂²)x²/(2(1−x²)). The exponential formula gives</p>
+<p>Σ_n H_n(t₁)H_n(t₂) xⁿ/n! = (1−x²)^{−1/2} exp[(t₁t₂x − (t₁²+t₂²)x²/2)/(1−x²)]. ∎</p>
+<p><strong>Theorem 5.3 (linearisation; independently proved; evidence for n, m ≤ 8 and ten multicardinals).</strong> With ν(t^{2m}) = (2m−1)!!, ν(t^{odd}) = 0: (i) ν(tⁿ) = |I(n)| (fixed-point-free involutions); (iv) ν(H_{n₁}…H_{n_k}) = |I(n₁, …, n_k)| (involutions with no fixed point and no pair inside one colour class); (ii), (iii) are the cases k = 1, 2 (|I(n)| = 0 for one colour, n ≥ 1; two colour classes admit only perfect matchings between them, n! when n = m). <em>Proof.</em> Expand each H_{n_j} as an involution on U_j with fixed points marked t and pairs weighted −1. Since ν(t^m) counts perfect matchings of m points, ν replaces the t-marked points by a perfect matching M of them. The data are then a perfect matching E = P ∪ M of U with P ⊆ mono(E), the monochromatic edges of E, and sign (−1)^{|P|}. For fixed E, Σ_{P ⊆ mono(E)}(−1)^{|P|} = [mono(E) = ∅], leaving exactly I(n₁, …, n_k), each with sign +1. ∎</p>
+<h2 id="6-laguerre-configurations-exercise-39">6. Laguerre configurations (Exercise 3.9)<a class="headerlink" href="#6-laguerre-configurations-exercise-39" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated (Ex. 3.9, pp. 99–100); attributed by the source to Foata and Strehl [113] (not read).</em></p>
+<p><strong>Theorem 6.1 (independently proved; evidence n ≤ 5 for a–b, n ≤ 9 for c–d).</strong>
+(a) |Lag^{(α)}[n]|_w = n[uⁿ](1−u)^{−(α+1)}exp(−yu/(1−u)), the defining series: E(C_{α+1}) has series (1−u)^{−(α+1)}, E(L⁺_{(−y)}) has exp(−y·u/(1−u)).
+(b) A Laguerre configuration is an injective partial endofunction f of [n]: cycles weigh α+1, maximal paths (the lists) weigh −y, and the number of lists equals the number of points outside the domain. <em>Predecessor bijection:</em> let B be the set of list heads (points with no f-preimage), j = |B|, and g = f⁻¹ on [n]∖B. Then g ∈ Inj([n]∖B, [n]), cyc(g) = cyc(f), and f ↦ (B, g) is a bijection onto pairs with |B| = j; Proposition 2.1 with λ = α+1 and b = j gives</p>
+<p>L_n^{(α)}(y) = Σ_{j} C(n, j)·(α+1+j)^{⟨n−j⟩}·(−y)^j,</p>
+<p>the source's formula with k = n − j.
+(c) L_{n+1} = (α + 2n + 1 − y)L_n − n(n+α)L_{n−1}.
+(d) y L_n″ + (α+1−y)L_n′ + nL_n = 0; y L_n′ = nL_n − n(n+α)L_{n−1}; L_n^{(α)′} = −n L_{n−1}^{(α+1)}.
+∎ for (a), (b). (c) and (d) are <em>computational evidence</em> only: confirmed as polynomial identities in α and y for n ≤ 9 (they also follow from (b) by coefficient comparison); the combinatorial proofs the source asks for are <strong>not</strong> given here (open).</p>
+<p><strong>Theorem 6.2 (moments and linearisation; evidence n, m ≤ 5 and ten multicardinals).</strong> With Ψ(yⁿ) = (α+1)^{⟨n⟩}: (i) Ψ(yⁿ) = Σ_{σ∈S_n}(α+1)^{cyc σ} (Theorem 4.1 b i with a = α+1); (ii) Ψ(L_n) = 0 for n &gt; 0; (iii) Ψ(L_nL_m) = δ_{nm} n!(α+1)^{⟨n⟩}; (iv) Ψ(L_{n₁}…L_{n_m}) = Σ over permutations σ of U = U₁+…+U_m with σ(U_j) ∩ U_j = ∅ of (−1)^{|U|}(α+1)^{cyc σ}. <em>(Independently proved; computational evidence as stated.)</em></p>
+<p><em>Proof of (iv).</em> Expand each L_{n_j} as Laguerre configurations on U_j; the product has weight (α+1)^{#config cycles}(−y)^{#lists}. By (i), Ψ replaces y^{#lists} by a sum over permutations π of the lists weighted (α+1)^{cyc π}; gluing each list's tail to the head of its π-image turns the data into one permutation σ of U, every cycle of which is either a configuration cycle (inside one U_j) or a cyclic concatenation of lists, each list a monochromatic run. Conversely, for a fixed σ the data are a choice, on each cycle, of a set C of <em>cut</em> edges u → σ(u) such that the runs between cuts are monochromatic (C must contain every bichromatic edge D of the cycle, and C = ∅ means "configuration cycle", allowed only when the cycle is monochromatic); every cycle weighs α+1 either way, with sign (−1)^{|C|}. For a cycle with D ≠ ∅ and monochromatic edges S, Σ_{D ⊆ C ⊆ D∪S}(−1)^{|C|} = (−1)^{|D|}[S = ∅]; for a monochromatic cycle (D = ∅) the uncut term 1 cancels Σ_{∅≠C⊆S}(−1)^{|C|} = −1. So only the σ with no monochromatic edge survive, each with weight (α+1)^{cyc σ}(−1)^{|U|}. (ii) and (iii) are m = 1, 2: one colour class admits no such σ, and two force σ to alternate, so n = m and σ = (f, g) with cyc σ = cyc(g∘f), giving n!(α+1)^{⟨n⟩}. ∎</p>
+<h2 id="7-unknown--open">7. Unknown / open<a class="headerlink" href="#7-unknown--open" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Combinatorial proofs of Exercise 3.9 c and d (only polynomial and finite verification here); Exercise 3.8 f's "appropriate combinatorial model" is supplied in Theorem 5.2 and Exercise 3.9 e in Theorem 6.2.</li>
+<li>Proposition 3.11 f′ is argued, not computationally checked; e′ is used (from the source and [22], not read) and confirmed only on the instances (3.5)–(3.7), (3.12).</li>
+<li>Exercise 3.4 b's summability claim is argued (Proposition 3.2) without exhibiting an infinite-variable example.</li>
+<li>Exercises 3.7 and 3.10–3.12 are in <a href="../species-powers/">species-powers</a>; the subset-counter exercise and the multisort section that follow are held by peer investigations (two-sort species) and are not covered here.</li>
+<li>The corresponding material of <a href="../literature/#bll-1998"><code>bll-1998</code></a> (its §2.3 on weighted species, by the 2013 text's description) was not consulted.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../species-powers/">Species powers F^(α): weighting components, Adams operations and their limits</a> — declared dependency; cited in the argument</li>
+<li><a href="../series-invariant-hierarchy/">The three series as invariants of isomorphism (bll-2013 §1.2): a strict hierarchy</a> — declared dependency</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/f4b6bf51c0b34e75651ec1d5c97973a299bd887e/research/enrichment-and-transport/weighted-species-exercises/witness.py"><code>research/enrichment-and-transport/weighted-species-exercises/witness.py</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/f4b6bf51c0b34e75651ec1d5c97973a299bd887e/research/enrichment-and-transport/weighted-species-exercises/poly.py"><code>research/enrichment-and-transport/weighted-species-exercises/poly.py</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/f4b6bf51c0b34e75651ec1d5c97973a299bd887e/research/enrichment-and-transport/weighted-species-exercises/log.md"><code>research/enrichment-and-transport/weighted-species-exercises/log.md</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/f4b6bf51c0b34e75651ec1d5c97973a299bd887e/research/enrichment-and-transport/weighted-species-exercises/findings.tsv"><code>research/enrichment-and-transport/weighted-species-exercises/findings.tsv</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>
