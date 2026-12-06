@@ -18,3 +18,7 @@ Investigation `species-foundations--bll2013-ch1-denominator`. Append-only.
 - A first-draft sentence in the record claimed Par ≄ S was only visible at n = 3 through transposition counts; wrong in detail (the generating series already differ: 5 ≠ 6); corrected before commit.
 
 **Open.** Denominators for the other 13 rows of surface.tsv; Ch. 1 Examples 1.1–1.19; Ex. 1.20–1.22 (contact of order n and index-series limits) are untouched and are the most substantial remaining Chapter 1 mathematics.
+
+## 2026-12-06 — integration note
+
+The first PR body lacked the `Claim:` first line the PR lineage check requires; a body edit did not re-trigger the pull_request run, so this note is a real commit that does.
