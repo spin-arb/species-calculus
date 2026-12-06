@@ -27,3 +27,5 @@ Investigation `construction-discovery--newton-strahler`. Append-only. Draws on l
 **Outcome.** Record library/laws/newton-iteration-strahler.md: spine decomposition A ≅ N(B) + L(X·R′(B))·Q(B) for hereditary B, with monotonicity; Newton iterates = Strahler classes, plain iterates = height classes, Strahler decomposition of A; exact contact orders j(2^k − 1) and k·i, the general bound 2n + j; the partially linearised quadratic scheme on cycle-index and type series, and that it is not full Newton; the two-sort version with exact contact 2^k(m₁ + c) − c − 1; failure conditions. findings.tsv (7 rows).
 
 **Budget.** Within the frozen bound: one session, one PR. Open items recorded as `unknown`.
+
+**Witness run.** `python3 witness.py` after both corrections: 179 checks, 0 failures (§2: 96, §3: 40, §4: 24, §5: 11, §6: 5, §7: 2, §8: 1), about 2.5 minutes.

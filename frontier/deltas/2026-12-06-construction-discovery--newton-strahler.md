@@ -1,7 +1,7 @@
 claim: construction-discovery--newton-strahler
 by: claude-code
 outcome: done
-evidence: library/laws/newton-iteration-strahler.md; research/construction-discovery/newton-strahler/ (log.md, findings.tsv, witness.py); bll-2013 pp. 22–23, 39, 44, 46, 89, 105, 108–109
+evidence: library/laws/newton-iteration-strahler.md; research/construction-discovery/newton-strahler/ (log.md, findings.tsv, witness.py: 179 finite checks, 0 failures); bll-2013 pp. 22–23, 39, 44, 46, 89, 105, 108–109
 
 **What was asked:** self-chosen. Give combinatorial Newton iteration for A = X·R(A) and Y = H(X, Y) a structural meaning, identify its iterates, find exact contact orders and find where it fails.
 **What I found:** for every hereditary subspecies B of A, A ≅ N(B) + L(X·R′(B))·Q(B) by an explicit natural spine decomposition: follow the unique child outside B; the inverse refills one-hole contexts. Here N(B) = B + L(X·R′(B))·(X·R(B) − B) is a genuine hereditary subspecies. Newton iterates from 0 are exactly the trees of Horton–Strahler number ≤ k; plain iterates are the height classes. Contact orders are exact: j(2^k − 1) against k·i, where j and i are the least arities ≥ 2 and ≥ 1 of R. For any hereditary B, contact n gives contact 2n + j. The two-sort case behaves the same, with contact 2^k(m₁ + c) − c − 1. The induced scheme on series linearises only in x₁; it is not full Newton on the cycle-index equation; four steps give unlabelled rooted trees exactly to n = 30. Heredity is necessary: N(A₃) for rooted trees has cycle-index coefficient −1/8 at x₁³x₂².
