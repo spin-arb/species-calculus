@@ -2,9 +2,9 @@ name: Mathematical website
 on:
   push:
     branches: [master]
-    paths: ['website/**', 'zensical.toml', '.github/workflows/website.yml']
+    paths: ['website/**', 'zensical.toml', 'library/**', 'research/**', 'sources/registry.tsv', '.github/workflows/website.yml']
   pull_request:
-    paths: ['website/**', 'zensical.toml', '.github/workflows/website.yml']
+    paths: ['website/**', 'zensical.toml', 'library/**', 'research/**', 'sources/registry.tsv', '.github/workflows/website.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -16,13 +16,16 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0  # evidence and library links are pinned to the commit that last changed each file
       - uses: astral-sh/setup-uv@v8.1.0
         with:
           cache-dependency-glob: zensical.toml
-      - run: uv run --no-project -p 3.13 --with zensical==0.0.71 zensical build --clean --strict
+      - run: python3 website/build.py
       - run: python3 website/tests/check_site.py
-      - run: uv run --no-project --with playwright==1.56.0 playwright install --with-deps chromium
-      - run: uv run --no-project --with playwright==1.56.0 python website/tests/look.py
+      - run: python3 website/tests/test_inclusion.py
+      - run: uv run --no-project -p 3.13 --with playwright==1.56.0 playwright install --with-deps chromium
+      - run: uv run --no-project -p 3.13 --with playwright==1.56.0 python website/tests/look.py
         env:
           CHROMIUM: bundled
       - uses: actions/upload-artifact@v4

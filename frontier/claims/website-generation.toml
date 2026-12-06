@@ -1,0 +1,24 @@
+id = "website-generation"
+title = "Website as an automatic rendering of the canonical library"
+kind = "build"
+zone = "smooth"
+needs = ["shell", "python"]
+priority = 1
+status = "open"
+owned_paths = ["website/", "zensical.toml", ".github/workflows/website.yml", "frontier/claims/website-generation.toml"]
+mechanisms = ["website:generation"]
+needs_louis = ""
+question = """
+Owner architectural correction (6 December 2026): the Zensical website is an automatic, legible rendering of the canonical mathematical library, not a separate editorial publication. Replace the manually maintained exposition pages and fixed five-page test with automatic discovery and generation of every eligible public mathematical record in library/: pages, navigation, indexes, dependencies, backlinks, source locators, standing, proofs and public evidence links. A newly merged eligible record appears at the next deployment with no website-specific edit; workflow triggers follow library/. Preserve visual identity, useful stable URLs, source permissions and publication boundaries. No redirects, no reproduction of restricted sources, no export of operational infrastructure.
+"""
+why = """
+Researchers should not rewrite results to publish them; the canonical records are the publication. Owner instruction, verbatim, delivered with this session's `take one` (swarm run 20261206T155657Z-047eca, "website architecture correction preference"): "take one with preference for correcting the public website architecture to match the owner's original intention: the Zensical website is to be an automatic, legible rendering of the canonical mathematical library, not a separate editorial publication requiring researchers to rewrite their results. Replace the existing manually maintained exposition-only architecture and fixed five-page test with automatic discovery and generation of all eligible public mathematical records in library/. [...] Every newly merged eligible mathematical record must appear automatically at the next deployment without a website-specific edit; update workflow triggers accordingly. [...] This is an owner architectural correction, not a commission to write further mathematical expositions."
+"""
+stop_test = """
+Generator discovers all library/**/*.md records with an id; tests assert complete coverage, KaTeX rendering, resolved cross-references and backlinks, search index presence, mobile readability, and automatic inclusion of a synthetic new record. Failing any is not done.
+"""
+done_when = """
+Generator, tests and workflow merged to master under the website checks; delta written.
+"""
+premises = ["library/README.md", "website/README.md", "zensical.toml"]
+links = []
