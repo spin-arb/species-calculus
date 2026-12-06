@@ -501,6 +501,9 @@ def sec3(ZTs):
     check("oracle: generator of E+ (labelled) = recursive solution of lambda(e^x-1) = e^x lambda(x)",
           lamE[:D] == sol[:D])
     check("generator of L+ is exactly X^2 (all series)", ZTs["L>=2:lambda"] == {pad((2,)): Fr(1)})
+    low = {k: v for k, v in ZTs["E>=2:lambda"].items() if wdeg(k) <= 3}
+    target = zadd(zadd(zdict(z_E(2)), zdict(z_E(3))), zmul(zdict({(1,): Fr(1)}), zdict(z_E(2))), Fr(-1, 2))
+    check("generator of E+ through degree 3 has the cycle index of E2 + E3 - (1/2) X.E2", low == target)
     lamEt = series_coeffs(ZTs["E>=2:lambda"], "type")
     print("     type-series generator of E+ (x^m coefficients):", [str(c) for c in lamEt[2:]])
 

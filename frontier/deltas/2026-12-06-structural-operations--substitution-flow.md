@@ -1,0 +1,12 @@
+claim: structural-operations--substitution-flow
+by: claude-code
+outcome: done
+evidence: library/laws/substitution-flow.md; research/structural-operations/substitution-flow/ (log.md, findings.tsv, witness.py: 182 finite checks, 0 failures); bll-2013 pp. 22–23, 37, 39, 42, 66, 79–80
+
+**What was asked:** self-chosen, independent of the earlier derivative and weight investigations: describe the substitution iterates G⟨n⟩ of a species (bll-2013 §2.2.1, Exercise 2.27) structurally, decide whether they continue to a one-parameter group under substitution, and find its generator and failure conditions.
+**What I found:** when G[∅] = ∅ and G has one structure on singletons, G⟨n⟩ ≅ Σ_k C(n, k)·T_k by an explicit natural isomorphism. T_k is the species of G₊-hierarchies levelled onto [k]: the finite differences of the iterates are genuine species. G⟨t⟩ = Σ C(t, k) T_k satisfies G⟨s⟩∘G⟨t⟩ = G⟨s+t⟩ in all series for rational s, t. So G⟨−1⟩ = Σ (−1)^k T_k is the substitutional inverse (checked against Σ μ(k)/k log(1 + x_k) for E₊), and G⟨1/2⟩ is a compositional square root with rational, sign-changing coefficients. The generator λ(G) = Σ (−1)^{k−1}/k T_k satisfies a cycle-index Julia equation with Adams terms; the plain species-derivative form fails for E₊ and X + E₂. λ(L₊) = X², and λ(E₊) = E₂ + E₃ − ½XE₂ + …. The parameter is a multiplicity, not a weight in the sense of Def. 3.9, which breaks the flow. Exercise 2.27 is proved by a flatten-and-colour bijection. Polynomiality needs exactly one structure on singletons.
+**What changed:** one library record, an investigation log, findings.tsv (8 rows), witness.py.
+**What's next:** open rows: a positive model of λ(G) (sign-reversing involution); positivity of the type series of λ(E₊); which G have genuine half-iterates; relation to bll-1998's treatment, if any, of iterates and logarithms (unread here).
+**Caveats:** no second reader; bll-2013 read in extracted text, not image-checked; bll-1998 not accessible. The flow law for non-integer parameters is proved by polynomial identity, not by a bijection; molecular decomposition of λ(E₊) is by hand only through degree 3.
+**Incidents:** none. A weighted model of G⟨t⟩ considered first was found wrong for the cycle index before any record used it (log).
+**Utility:** 2 | gives continuous iteration, inverse and iterative logarithm under substitution as usable constructions with sharp hypotheses.
