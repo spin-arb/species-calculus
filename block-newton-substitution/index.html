@@ -1,0 +1,1549 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Let $\vec{Y} = \vec{H}(X, \vec{Y})$ be a well-founded multisort implicit species system: $\vec{H}(0, \vec{0}) = \vec{0}$ and $J0$ is nilpotent ($J0^m = 0$, possibly $J0 \neq 0$). By nonnegativity of species, every principal submatrix $(J0){PP}$ inherits nilpotence. For any block $P \subseteq …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/block-newton-substitution/">
+      
+      
+      
+        <link rel="prev" href="../records/">
+      
+      
+        <link rel="next" href="../differentiation-and-forgetting/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#0-scope-and-relation-to-scalar-and-simultaneous-multisort-newton-records" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        0. Scope and relation to scalar and simultaneous multisort Newton records
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-well-founded-multisort-vech-trees-and-nilpotent-origin-jacobian" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Well-founded multisort <span class="arithmatex">\(\vec{H}\)</span>-trees and nilpotent origin Jacobian
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-block-newton-steps-and-the-natural-block-spine-decomposition" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Block Newton steps and the natural block-spine decomposition
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-ordered-block-partitions-and-mathcalp-strahler-complexity" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Ordered block partitions and <span class="arithmatex">\(\mathcal{P}\)</span>-Strahler complexity
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-scc-block-dominance-and-the-quadratic-vs-linear-dichotomy" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. SCC-block dominance and the quadratic-vs-linear dichotomy
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-edge-contraction-monotonicity-substitution-dominance-and-strahler-neutral-crowns" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Edge-contraction monotonicity, substitution dominance and Strahler-neutral crowns
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Edge-contraction monotonicity, substitution dominance and Strahler-neutral crowns">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#four-sharp-substitution-regimes-and-contact-stalling" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Four sharp substitution regimes and contact stalling
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-sharp-failure-of-componentwise-heredity-a-closed-form-degree-4-burnside-ring-counterexample" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Sharp failure of componentwise heredity: a closed-form degree-4 Burnside-ring counterexample
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-open-items" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Open items
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#0-scope-and-relation-to-scalar-and-simultaneous-multisort-newton-records" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        0. Scope and relation to scalar and simultaneous multisort Newton records
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-well-founded-multisort-vech-trees-and-nilpotent-origin-jacobian" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Well-founded multisort <span class="arithmatex">\(\vec{H}\)</span>-trees and nilpotent origin Jacobian
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-block-newton-steps-and-the-natural-block-spine-decomposition" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Block Newton steps and the natural block-spine decomposition
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-ordered-block-partitions-and-mathcalp-strahler-complexity" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Ordered block partitions and <span class="arithmatex">\(\mathcal{P}\)</span>-Strahler complexity
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-scc-block-dominance-and-the-quadratic-vs-linear-dichotomy" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. SCC-block dominance and the quadratic-vs-linear dichotomy
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-edge-contraction-monotonicity-substitution-dominance-and-strahler-neutral-crowns" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Edge-contraction monotonicity, substitution dominance and Strahler-neutral crowns
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Edge-contraction monotonicity, substitution dominance and Strahler-neutral crowns">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#four-sharp-substitution-regimes-and-contact-stalling" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Four sharp substitution regimes and contact stalling
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-sharp-failure-of-componentwise-heredity-a-closed-form-degree-4-burnside-ring-counterexample" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Sharp failure of componentwise heredity: a closed-form degree-4 Burnside-ring counterexample
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-open-items" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Open items
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>block-newton-substitution</code></div>
+
+<h1 id="block-newton-iteration-ordered-strahler-filtrations-and-substitution-dominance-for-implicit-species-systems">Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems<a class="headerlink" href="#block-newton-iteration-ordered-strahler-filtrations-and-substitution-dominance-for-implicit-species-systems" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>Let <span class="arithmatex">\(\vec{Y} = \vec{H}(X, \vec{Y})\)</span> be a well-founded multisort implicit species system: <span class="arithmatex">\(\vec{H}(0, \vec{0}) = \vec{0}\)</span> and <span class="arithmatex">\(J_0\)</span> is nilpotent (<span class="arithmatex">\(J_0^m = 0\)</span>, possibly <span class="arithmatex">\(J_0 \neq 0\)</span>). By nonnegativity of species, every principal submatrix <span class="arithmatex">\((J_0)_{PP}\)</span> inherits nilpotence. For any block <span class="arithmatex">\(P \subseteq \{1, \dots, m\}\)</span> and any jointly hereditary <span class="arithmatex">\(\vec{B} \subseteq \vec{A}\)</span>, the block Newton step <span class="arithmatex">\(N_P(\vec{B})\)</span> is realised as a genuine jointly hereditary subspecies of <span class="arithmatex">\(\vec{A}\)</span> by an explicit natural <em>block-spine decomposition</em> <span class="arithmatex">\(\vec{D}_P \cong (I - J_{PP}(\vec{B}))^{-1}(\vec{\Delta}_P(\vec{B}) + \vec{Q}_P(\vec{B}))\)</span>, preserving monotonicity. For any ordered partition <span class="arithmatex">\(\mathcal{P} = (P_1, \dots, P_r)\)</span>, the <span class="arithmatex">\(k\)</span>-th sweep <span class="arithmatex">\(N_{\mathcal{P}}^k(\vec{0})\)</span> is exactly the subspecies <span class="arithmatex">\(\{t \in \vec{A} : \mathrm{st}_{\mathcal{P}}(t) \le k\}\)</span> for a closed-form recursive tree complexity <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}\)</span>, unifying simultaneous Newton (<span class="arithmatex">\(r = 1\)</span>), coordinate Gauss–Seidel Newton (<span class="arithmatex">\(|P_a| = 1\)</span>) and topological SCC-block Newton. This yields a sharp convergence dichotomy: if <span class="arithmatex">\(\mathcal{P}\)</span> keeps every strongly connected component (SCC) of <span class="arithmatex">\(G_{\text{act}}\)</span> inside a single block, then <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(t) \le \mathrm{st}_{\text{sim}}(t) + d\)</span> (where <span class="arithmatex">\(d = 0\)</span> in topological SCC order, giving species-level dominance <span class="arithmatex">\(N_{\text{sim}}^k(\vec{0}) \subseteq N_{\text{SCC}}^k(\vec{0})\)</span> and exponential contact <span class="arithmatex">\(\ge 2^{k-d}\)</span>); if <span class="arithmatex">\(\mathcal{P}\)</span> splits any directed cycle of <span class="arithmatex">\(G_{\text{act}}\)</span>, some sort on that cycle drops to linear contact <span class="arithmatex">\(\mathrm{ord}(A_{s_0} - N_{\mathcal{P}}^k(\vec{0})_{s_0}) = O(k)\)</span>. Under subsystem elimination (<span class="arithmatex">\(\vec{V} = \vec{\Phi}(X, \vec{U})\)</span> substituted into <span class="arithmatex">\(\vec{U} = \vec{F}(X, \vec{U}, \vec{V})\)</span>), edge-contraction monotonicity <span class="arithmatex">\(\mathrm{st}(T/e) \le \mathrm{st}(T)\)</span> implies natural <em>substitution dominance</em> <span class="arithmatex">\(N_{\text{sys}}^k(\vec{0})_U \subseteq N_{\text{elim}}^k(\vec{0})\)</span> for all <span class="arithmatex">\(k \ge 0\)</span>. Exact invariance holds via Schur-complement intertwining for homogeneous linear <span class="arithmatex">\(\vec{G}\)</span>, fails for affine linear <span class="arithmatex">\(\vec{G}\)</span> with <span class="arithmatex">\(V\)</span>-leaves (<span class="arithmatex">\(U = X + U\cdot V, V = X\)</span>), holds even for nonlinear <span class="arithmatex">\(\vec{G}\)</span> whenever every <span class="arithmatex">\(V\)</span>-crown is <em>Strahler-neutral</em> (<span class="arithmatex">\(U = X + X\cdot V, V = E_2(U)\)</span>), and fails with <span class="arithmatex">\(m - 1\)</span> consecutive stalled simultaneous Newton steps on a nonlinear <span class="arithmatex">\(m\)</span>-cycle. Finally, <em>joint</em> (cross-sort) heredity is strictly necessary: on <span class="arithmatex">\(Y_1 = X + E_2(Y_2), Y_2 = X + E_2(Y_1)\)</span>, the componentwise hereditary subspecies <span class="arithmatex">\((X + E_2(X), 0)\)</span> yields a closed-form virtual Newton step with degree-4 part <span class="arithmatex">\(X^4/(S_2 \wr S_2) - X^4/(S_2 \times S_2)\)</span> (<span class="arithmatex">\(-3\)</span> labelled structures, cycle-index coefficient <span class="arithmatex">\(-1/8\)</span> at <span class="arithmatex">\(x_1^4\)</span>, yet unlabelled type count <span class="arithmatex">\(0\)</span>).</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked on each assertion. Nothing here has had a second reader.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> <span class="arithmatex">\(\vec{Y} = (Y_1, \dots, Y_m)\)</span> a vector of <span class="arithmatex">\(m \ge 1\)</span> species sorts and <span class="arithmatex">\(X\)</span> an input sort; <span class="arithmatex">\(\vec{H}(X, \vec{Y}) = (H_1, \dots, H_m)\)</span> a vector of genuine <span class="arithmatex">\((1+m)\)</span>-sort species; <span class="arithmatex">\(J(\vec{B}) = (\partial H_i / \partial Y_j (X, \vec{B}))_{1 \le i,j \le m}\)</span> its Jacobian matrix of one-hole contexts and <span class="arithmatex">\(J_0 = J(\vec{0})|_{X=0}\)</span> the origin Jacobian; <span class="arithmatex">\(\vec{A} = (A_1, \dots, A_m)\)</span> the species vector of finite <span class="arithmatex">\(\vec{H}\)</span>-trees (§1); <span class="arithmatex">\(\vec{B} \subseteq \vec{A}\)</span> a <em>jointly hereditary</em> subspecies vector, <span class="arithmatex">\(\vec{D} = \vec{A} - \vec{B}\)</span> its complement and <span class="arithmatex">\(\vec{\Delta}(\vec{B}) = \vec{H}(X, \vec{B}) - \vec{B}\)</span>; for a block <span class="arithmatex">\(P \subseteq \{1, \dots, m\}\)</span>, <span class="arithmatex">\(J_{PP}(\vec{B})\)</span> the principal submatrix, <span class="arithmatex">\((I - J_{PP}(\vec{B}))^{-1} = \sum_{r \ge 0} J_{PP}(\vec{B})^r\)</span> its matrix Kleene star and <span class="arithmatex">\(N_P(\vec{B})\)</span> the block Newton step (§2); for an ordered partition <span class="arithmatex">\(\mathcal{P} = (P_1, \dots, P_r)\)</span> of <span class="arithmatex">\(\{1, \dots, m\}\)</span> with block map <span class="arithmatex">\(\beta : \{1, \dots, m\} \to \{1, \dots, r\}\)</span>, <span class="arithmatex">\(N_{\mathcal{P}} = N_{P_r} \circ \dots \circ N_{P_1}\)</span> one <span class="arithmatex">\(\mathcal{P}\)</span>-sweep and <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(t)\)</span> the <span class="arithmatex">\(\mathcal{P}\)</span>-Strahler number (§3); <span class="arithmatex">\(G_{\text{act}}\)</span> the active dependency graph on productive sorts <span class="arithmatex">\(V_{\text{prod}} = \{i : A_i \neq 0\}\)</span> (§4); <span class="arithmatex">\(\mathrm{ord}\,U\)</span> the least <span class="arithmatex">\(X\)</span>-degree with <span class="arithmatex">\(U_n \neq 0\)</span> (<span class="arithmatex">\(\infty\)</span> for <span class="arithmatex">\(U = 0\)</span>); <span class="arithmatex">\(X^n/H\)</span> the molecular species of <span class="arithmatex">\(S_n\)</span>-cosets as in <a href="../molecular-algebra/">molecular-algebra</a>.</p>
+<p><strong>Hypotheses.</strong> species of finite structures; <span class="arithmatex">\(\vec{H}(0, \vec{0}) = \vec{0}\)</span> and <span class="arithmatex">\(J_0\)</span> nilpotent (§1); subspecies are subfunctors closed under relabelling transport.</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 <code>8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9</code>), via the located citations in <a href="../newton-iteration-strahler/">newton-iteration-strahler</a> and <a href="../newton-iteration-virtual-species/">newton-iteration-virtual-species</a>: contact of order <span class="arithmatex">\(n\)</span> (Definitions 1.20–1.21, pp. 22–23), derivative rules (Remark 2.29, p. 46), multisort partial derivatives (§3.2, p. 89). <a href="../literature/#bll-1998"><code>bll-1998</code></a> (CUP 1998; §3.2 Implicit Species Theorem p. 191, §3.3 Quadratic Iterative Methods p. 222) and H. Décoste, G. Labelle, P. Leroux, <em>Une approche combinatoire pour l'itération de Newton–Raphson</em>, Adv. Appl. Math. 3(4) (1982), 407–416 (<a href="../literature/#bll-2013"><code>bll-2013</code></a> [73]) are not read here; their exact statements are <code>unknown</code>. Classical precedents located via bibliographic metadata (not used as proof; every theorem below is independently proved): C. Pivoteau, B. Salvy, M. Soria, <em>Algorithms for Combinatorial Structures: Well-Founded Systems and Newton Iterations</em>, J. Combin. Theory Ser. A 119(8) (2012), 1711–1773 (arXiv:1109.2688) for well-founded multisort systems with size-0 structures and simultaneous combinatorial Newton iteration; J. Esparza, S. Kiefer, M. Luttenberger, <em>Newtonian Program Analysis</em>, J. ACM 57(6) (2010) and J. Esparza, M. Luttenberger, M. Schlund, <em>A Brief History of Strahler Numbers</em> (2014) for simultaneous Newton iteration on polynomial systems over <span class="arithmatex">\(\omega\)</span>-continuous semirings and tree dimension / Strahler number.</p>
+<p><strong>Dependencies.</strong> <a href="../newton-iteration-strahler/">newton-iteration-strahler</a> (scalar spine decomposition, Strahler identification, open question on nilpotent-Jacobian systems); <a href="../newton-iteration-virtual-species/">newton-iteration-virtual-species</a> (scalar Burnside-ring Newton iteration); <a href="../molecular-algebra/">molecular-algebra</a> and <a href="https://github.com/spin-arb/species-calculus/blob/bfbc55e5ebd15db67decbc398b5ba12da46082e2/research/computational-realisation/molecular-newton/molalg.py">molalg.py</a> (exact Burnside-ring arithmetic extended here to matrices with nilpotent <span class="arithmatex">\(J_0\)</span>). Executable checks in <a href="https://github.com/spin-arb/species-calculus/blob/a5a8c53240764ba4603c85856dc07cb65d386da1/research/structural-identities/block-newton-substitution/witness.py">witness.py</a> (401 checks, 0 failures).</p>
+<p><strong>Record type.</strong> law (a block-partition natural isomorphism realising partial/block Newton steps; an exact ordered-block Strahler identification; a dominance and quadratic-vs-linear convergence dichotomy; edge-contraction monotonicity, substitution dominance and a sharp crown-neutrality criterion; and an exact Burnside-ring realisation with sharp failure conditions)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/a5a8c53240764ba4603c85856dc07cb65d386da1/library/laws/block-newton-substitution.md">library/laws/block-newton-substitution.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="0-scope-and-relation-to-scalar-and-simultaneous-multisort-newton-records">0. Scope and relation to scalar and simultaneous multisort Newton records<a class="headerlink" href="#0-scope-and-relation-to-scalar-and-simultaneous-multisort-newton-records" title="Permanent link">&para;</a></h2>
+<p><em>Observation.</em> The scalar (<span class="arithmatex">\(m = 1\)</span>) spine decomposition and Strahler identification are proved in <a href="../newton-iteration-virtual-species/">newton-iteration-virtual-species</a> (Theorem 1, Corollary 2) and <a href="../newton-iteration-strahler/">newton-iteration-strahler</a> (Theorems 1–2, §6). Simultaneous Newton iteration for well-founded multisort systems is classically treated in Pivoteau–Salvy–Soria (2012) (combinatorial systems) and Esparza–Kiefer–Luttenberger (2010) (<span class="arithmatex">\(\omega\)</span>-continuous semirings, tree dimension = Strahler number); while this investigation was in progress, <a href="../noncommutative-newton-strahler/">noncommutative-newton-strahler</a> (PR #17, master <code>c26ac08</code>) integrated simultaneous noncommutative-weighted multisort Newton iteration (including a tropical Bellman–Ford contact law and a degree-7 ordered per-sort-heredity counterexample), and <code>construction-discovery--multisort-newton-strahler</code> remained live concurrently. This record does <strong>not</strong> claim the simultaneous (<span class="arithmatex">\(r = 1\)</span>) multisort Newton–Strahler correspondence itself as novel; rather, simultaneous Newton appears here as the <span class="arithmatex">\(r = 1\)</span> boundary case of the general <strong>ordered block-partition</strong> theory (<span class="arithmatex">\(N_{\mathcal{P}}\)</span>, <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}\)</span>), <strong>SCC dominance and convergence dichotomy</strong>, <strong>substitution/elimination dominance and Strahler-neutral crowns</strong>, and <strong>exact Burnside-ring matrix realisation with symmetric degree-4 cross-sort non-heredity counterexample</strong> (exposing type-series vs Burnside-ring cancellation).</p>
+<h2 id="1-well-founded-multisort-vech-trees-and-nilpotent-origin-jacobian">1. Well-founded multisort <span class="arithmatex">\(\vec{H}\)</span>-trees and nilpotent origin Jacobian<a class="headerlink" href="#1-well-founded-multisort-vech-trees-and-nilpotent-origin-jacobian" title="Permanent link">&para;</a></h2>
+<p><em>Independently stated and proved (well-foundedness with nilpotent <span class="arithmatex">\(J_0\)</span> is a classical condition in the implicit species theorem; here proved directly for explicit <span class="arithmatex">\(\vec{H}\)</span>-trees).</em></p>
+<p>Let <span class="arithmatex">\(\vec{H}(X, \vec{Y}) = (H_1, \dots, H_m)\)</span> be a vector of genuine <span class="arithmatex">\((1+m)\)</span>-sort species of finite structures satisfying:</p>
+<ol>
+<li><span class="arithmatex">\(\vec{H}(0, \vec{0}) = \vec{0}\)</span> (every <span class="arithmatex">\(H_i\)</span>-structure has at least one <span class="arithmatex">\(X\)</span>-point or at least one <span class="arithmatex">\(Y\)</span>-point), and</li>
+<li>the origin Jacobian <span class="arithmatex">\(J_0 = \big(\frac{\partial H_i}{\partial Y_j}(0, \vec{0})\big)_{1 \le i,j \le m}\)</span> is <strong>nilpotent</strong>: <span class="arithmatex">\(J_0^m = 0\)</span>.</li>
+</ol>
+<p>An <strong><span class="arithmatex">\(\vec{H}\)</span>-tree</strong> of root sort <span class="arithmatex">\(i\)</span> on a finite set <span class="arithmatex">\(U\)</span> is a finite rooted tree whose nodes carry sorts in <span class="arithmatex">\(\{1, \dots, m\}\)</span> (the root having sort <span class="arithmatex">\(i\)</span>), where each node <span class="arithmatex">\(v\)</span> of sort <span class="arithmatex">\(s\)</span> carries an <span class="arithmatex">\(H_s\)</span>-structure on a subset <span class="arithmatex">\(U_v \subseteq U\)</span> of <span class="arithmatex">\(X\)</span>-points and its set of children (sorted by their root sorts), such that the subsets <span class="arithmatex">\(\{U_v\}\)</span> partition <span class="arithmatex">\(U\)</span> (some <span class="arithmatex">\(U_v\)</span> may be empty). Transport along a bijection <span class="arithmatex">\(\sigma : U \to V\)</span> relabels the <span class="arithmatex">\(X\)</span>-points at every node and acts functorially on each node's <span class="arithmatex">\(H_s\)</span>-structure. Write <span class="arithmatex">\(\vec{A} = (A_1, \dots, A_m)\)</span> for the species vector of finite <span class="arithmatex">\(\vec{H}\)</span>-trees.</p>
+<p><strong>Proposition 1 (finiteness, <span class="arithmatex">\(\vec{A}(0) = \vec{0}\)</span>, and uniqueness).</strong> <em>Independently proved.</em></p>
+<ol>
+<li>Every finite <span class="arithmatex">\(\vec{H}\)</span>-tree on <span class="arithmatex">\(U\)</span> has at most <span class="arithmatex">\(m(2|U| - 1)\)</span> nodes (none when <span class="arithmatex">\(U = \emptyset\)</span>). Hence <span class="arithmatex">\(A_i[\emptyset] = \emptyset\)</span> and <span class="arithmatex">\(A_i[U]\)</span> is finite for every finite <span class="arithmatex">\(U\)</span>.</li>
+<li>Unfolding the root node gives a natural isomorphism <span class="arithmatex">\(\vec{A} \cong \vec{H}(X, \vec{A})\)</span>, and <span class="arithmatex">\(\vec{A}\)</span> is the unique species vector solving <span class="arithmatex">\(\vec{Y} \cong \vec{H}(X, \vec{Y})\)</span> with <span class="arithmatex">\(\vec{Y}(0) = \vec{0}\)</span>.</li>
+</ol>
+<p><em>Proof.</em> Partition the nodes of an <span class="arithmatex">\(\vec{H}\)</span>-tree <span class="arithmatex">\(t\)</span> on <span class="arithmatex">\(U\)</span> (<span class="arithmatex">\(|U| = n\)</span>) into four disjoint types: leaves (0 children; each has <span class="arithmatex">\(|U_v| \ge 1\)</span> since <span class="arithmatex">\(\vec{H}(0, \vec{0}) = \vec{0}\)</span>), labelled unary nodes (1 child and <span class="arithmatex">\(|U_v| \ge 1\)</span>), branching nodes (<span class="arithmatex">\(\ge 2\)</span> children), and unlabelled unary nodes (<span class="arithmatex">\(J_0\)</span>-nodes: 1 child and <span class="arithmatex">\(|U_v| = 0\)</span>). If <span class="arithmatex">\(n = 0\)</span>, <span class="arithmatex">\(t\)</span> cannot have a leaf, impossible for a finite nonempty tree; hence <span class="arithmatex">\(A_i[\emptyset] = \emptyset\)</span>. For <span class="arithmatex">\(n \ge 1\)</span>: leaves plus labelled unary nodes total at most <span class="arithmatex">\(n\)</span>; branching nodes total at most <span class="arithmatex">\((\text{\# leaves}) - 1 \le n - 1\)</span>; so non-<span class="arithmatex">\(J_0\)</span> nodes total at most <span class="arithmatex">\(2n - 1\)</span>. Because <span class="arithmatex">\(J_0\)</span> has nonnegative entries (cardinalities of unlabelled unary <span class="arithmatex">\(H\)</span>-structures), <span class="arithmatex">\(J_0^m = 0\)</span> iff its directed graph has no directed cycles; hence any maximal chain of consecutive <span class="arithmatex">\(J_0\)</span>-nodes has length at most <span class="arithmatex">\(m - 1\)</span> and sits directly above a unique non-<span class="arithmatex">\(J_0\)</span> node. Thus <span class="arithmatex">\(t\)</span> has at most <span class="arithmatex">\(m(2n - 1)\)</span> nodes, and every node has at most <span class="arithmatex">\(n\)</span> children (every child subtree contains at least one leaf, hence at least one <span class="arithmatex">\(X\)</span>-point). Since each <span class="arithmatex">\(H_s\)</span> has finite structure sets, <span class="arithmatex">\(A_i[U]\)</span> is finite. For uniqueness, on <span class="arithmatex">\(|U| = n \ge 1\)</span>, every term of <span class="arithmatex">\(\vec{H}(X, \vec{Y})[U]\)</span> other than <span class="arithmatex">\(J_0 \cdot \vec{Y}[U]\)</span> depends only on <span class="arithmatex">\(\vec{Y}[V]\)</span> with <span class="arithmatex">\(|V| &lt; n\)</span> (either the root consumes an <span class="arithmatex">\(X\)</span>-point, or it has <span class="arithmatex">\(\ge 2\)</span> nonempty children since <span class="arithmatex">\(\vec{Y}(0) = \vec{0}\)</span>). Thus <span class="arithmatex">\(\vec{Y}_n \cong J_0 \cdot \vec{Y}_n + \vec{R}_n(\vec{Y}_{&lt;n})\)</span>, and iterating <span class="arithmatex">\(m\)</span> times with <span class="arithmatex">\(J_0^m = 0\)</span> yields <span class="arithmatex">\(\vec{Y}_n \cong (\sum_{r=0}^{m-1} J_0^r)\vec{R}_n(\vec{Y}_{&lt;n})\)</span> uniquely up to natural isomorphism by induction on <span class="arithmatex">\(n\)</span>. <span class="arithmatex">\(\blacksquare\)</span></p>
+<p><strong>Lemma 2 (hereditary nilpotence of principal blocks).</strong> <em>Independently proved.</em> For every nonempty block <span class="arithmatex">\(P \subseteq \{1, \dots, m\}\)</span>, the principal submatrix <span class="arithmatex">\((J_0)_{PP}\)</span> is nilpotent (<span class="arithmatex">\(((J_0)_{PP})^{|P|} = 0\)</span>). Consequently, for any species vector <span class="arithmatex">\(\vec{B}\)</span> with <span class="arithmatex">\(\vec{B}(0) = \vec{0}\)</span>, the matrix Kleene star
+$<span class="arithmatex">\((I - J_{PP}(\vec{B}))^{-1} := \sum_{r \ge 0} J_{PP}(\vec{B})^r\)</span>$
+is well-defined as a matrix of genuine species of finite structures: on an <span class="arithmatex">\(X\)</span>-set of size <span class="arithmatex">\(n\)</span>, every walk in <span class="arithmatex">\(J_{PP}(\vec{B})\)</span> has length at most <span class="arithmatex">\(|P|(n + 1) - 1\)</span>.</p>
+<p><em>Proof.</em> Because the entries of <span class="arithmatex">\(J_0\)</span> are nonnegative integers (species cardinalities on empty <span class="arithmatex">\(X\)</span>-support), <span class="arithmatex">\(J_0\)</span> is nilpotent iff its support digraph is acyclic. The support digraph of <span class="arithmatex">\((J_0)_{PP}\)</span> is an induced subgraph of an acyclic digraph, hence acyclic, so <span class="arithmatex">\(((J_0)_{PP})^{|P|} = 0\)</span>. Any walk in <span class="arithmatex">\(J_{PP}(\vec{B})\)</span> of total <span class="arithmatex">\(X\)</span>-size <span class="arithmatex">\(n\)</span> can take at most <span class="arithmatex">\(|P| - 1\)</span> consecutive <span class="arithmatex">\(J_0\)</span>-steps between positive-size steps, giving length at most <span class="arithmatex">\((|P| - 1) + n|P| = |P|(n+1) - 1\)</span>. (Note that positivity of species is essential: for arbitrary signed matrices, a principal submatrix of a nilpotent matrix need not be nilpotent, e.g. <span class="arithmatex">\(\begin{pmatrix} 1 &amp; -1 \\ 1 &amp; -1 \end{pmatrix}\)</span>.) <span class="arithmatex">\(\blacksquare\)</span></p>
+<p><em>Computational evidence</em> (<code>witness.py</code> §1): <span class="arithmatex">\((I - J)(I - J)^{-1} = I = (I - J)^{-1}(I - J)\)</span> and block Schur complements verified in exact Burnside rings up to degree 6 for <span class="arithmatex">\(2\times 2\)</span> (<span class="arithmatex">\(J_0 \neq 0, J_0^2 = 0\)</span>) and <span class="arithmatex">\(3\times 3\)</span> (<span class="arithmatex">\(J_0^2 \neq 0, J_0^3 = 0\)</span>) matrices; non-nilpotent diagonal and 2-cycle <span class="arithmatex">\(J_0\)</span> are rejected (8 checks, 0 failures).</p>
+<h2 id="2-block-newton-steps-and-the-natural-block-spine-decomposition">2. Block Newton steps and the natural block-spine decomposition<a class="headerlink" href="#2-block-newton-steps-and-the-natural-block-spine-decomposition" title="Permanent link">&para;</a></h2>
+<p>A subspecies vector <span class="arithmatex">\(\vec{B} = (B_1, \dots, B_m) \subseteq \vec{A}\)</span> is <strong>jointly hereditary</strong> (subtree-closed across all sorts) if for every <span class="arithmatex">\(i\)</span>, every <span class="arithmatex">\(t \in B_i\)</span>, and every child <span class="arithmatex">\(c\)</span> of <span class="arithmatex">\(t\)</span> of sort <span class="arithmatex">\(j\)</span>, we have <span class="arithmatex">\(c \in B_j\)</span>. Then <span class="arithmatex">\(\vec{B} \subseteq \vec{H}(X, \vec{B}) \subseteq \vec{A}\)</span>, so <span class="arithmatex">\(\vec{\Delta}(\vec{B}) := \vec{H}(X, \vec{B}) \setminus \vec{B}\)</span> is a genuine subspecies of <span class="arithmatex">\(\vec{D} := \vec{A} \setminus \vec{B}\)</span>.</p>
+<p>For any block <span class="arithmatex">\(P \subseteq \{1, \dots, m\}\)</span>, define the <strong>block Newton step</strong> <span class="arithmatex">\(N_P(\vec{B})\)</span> by updating the sorts in <span class="arithmatex">\(P\)</span> simultaneously while holding <span class="arithmatex">\(P^c = \{1, \dots, m\} \setminus P\)</span> fixed:
+$<span class="arithmatex">\(N_P(\vec{B})_P := \vec{B}_P + (I - J_{PP}(\vec{B}))^{-1} \cdot (\vec{H}_P(X, \vec{B}) - \vec{B}_P), \qquad N_P(\vec{B})_{P^c} := \vec{B}_{P^c}.\)</span>$</p>
+<p><strong>Theorem 1 (block-spine decomposition, joint heredity, and monotonicity).</strong> <em>Independently proved.</em> Let <span class="arithmatex">\(\vec{B} \subseteq \vec{A}\)</span> be jointly hereditary and <span class="arithmatex">\(P \subseteq \{1, \dots, m\}\)</span>. For each <span class="arithmatex">\(i \in P\)</span>, let <span class="arithmatex">\(Q_{P, i}(\vec{B}) \subseteq D_i\)</span> be the subspecies of <span class="arithmatex">\(A_i\)</span>-trees that either (a) have at least one child outside <span class="arithmatex">\(\vec{B}\)</span> of sort in <span class="arithmatex">\(P^c\)</span>, or (b) have at least two children outside <span class="arithmatex">\(\vec{B}\)</span> of sorts in <span class="arithmatex">\(P\)</span>. Then:</p>
+<ol>
+<li>
+<p>There is an explicit natural isomorphism of species vectors on <span class="arithmatex">\(P\)</span>:
+    $<span class="arithmatex">\(\vec{D}_P \;\cong\; (I - J_{PP}(\vec{B}))^{-1} \cdot \big(\vec{\Delta}_P(\vec{B}) + \vec{Q}_P(\vec{B})\big),\)</span>$
+    and hence <span class="arithmatex">\(\vec{A}_P \cong N_P(\vec{B})_P + (I - J_{PP}(\vec{B}))^{-1} \cdot \vec{Q}_P(\vec{B})\)</span>.</p>
+</li>
+<li>
+<p>Under this isomorphism, <span class="arithmatex">\(N_P(\vec{B})\)</span> is realised as the genuine subspecies of <span class="arithmatex">\(\vec{A}\)</span> given by <span class="arithmatex">\(N_P(\vec{B})_j = B_j\)</span> for <span class="arithmatex">\(j \in P^c\)</span>, and for <span class="arithmatex">\(i \in P\)</span>,
+    $<span class="arithmatex">\(N_P(\vec{B})_i = \big\{t \in A_i : E_{\vec{B}}(t) := \{v \text{ node of } t : t_v \notin \vec{B}\} \text{ is a (possibly empty) chain of } P\text{-nodes from the root}\big\}.\)</span>$</p>
+</li>
+<li>
+<p><span class="arithmatex">\(N_P(\vec{B})\)</span> is jointly hereditary and satisfies <span class="arithmatex">\(\vec{B} \subseteq N_P(\vec{B}) \subseteq \vec{A}\)</span>.</p>
+</li>
+<li><strong>Monotonicity:</strong> if <span class="arithmatex">\(\vec{B} \subseteq \vec{B}' \subseteq \vec{A}\)</span> are both jointly hereditary, then <span class="arithmatex">\(N_P(\vec{B}) \subseteq N_P(\vec{B}')\)</span>.</li>
+</ol>
+<p><em>Proof.</em></p>
+<ul>
+<li><strong>Forward map.</strong> Take <span class="arithmatex">\(t \in D_i\)</span> (<span class="arithmatex">\(i \in P\)</span>). Set <span class="arithmatex">\(t_0 = t\)</span> (sort <span class="arithmatex">\(s_0 = i \in P\)</span>). While <span class="arithmatex">\(t_\ell\)</span> has zero children outside <span class="arithmatex">\(\vec{B}\)</span> in <span class="arithmatex">\(P^c\)</span> and <em>exactly one</em> child outside <span class="arithmatex">\(\vec{B}\)</span> in <span class="arithmatex">\(P\)</span>, let <span class="arithmatex">\(t_{\ell+1}\)</span> be that unique child (sort <span class="arithmatex">\(s_{\ell+1} \in P\)</span>), and let <span class="arithmatex">\(c_\ell \in (\partial H_{s_\ell}/\partial Y_{s_{\ell+1}})(X, \vec{B})\)</span> be the node <span class="arithmatex">\(t_\ell\)</span> with <span class="arithmatex">\(t_{\ell+1}\)</span> replaced by a hole (all other children of <span class="arithmatex">\(t_\ell\)</span> lie in <span class="arithmatex">\(\vec{B}\)</span>). Because <span class="arithmatex">\(t\)</span> is finite, the descent stops at some <span class="arithmatex">\(t_k\)</span> (<span class="arithmatex">\(k \ge 0\)</span>, sort <span class="arithmatex">\(s_k \in P\)</span>) which either has 0 children outside <span class="arithmatex">\(\vec{B}\)</span> (so <span class="arithmatex">\(t_k \in \Delta_{s_k}(\vec{B})\)</span>) or satisfies (a) or (b) (so <span class="arithmatex">\(t_k \in Q_{P, s_k}(\vec{B})\)</span>). Send <span class="arithmatex">\(t\)</span> to the typed walk <span class="arithmatex">\((c_0, \dots, c_{k-1})\)</span> of length <span class="arithmatex">\(k\)</span> in <span class="arithmatex">\(J_{PP}(\vec{B})\)</span> together with <span class="arithmatex">\(t_k\)</span>; their <span class="arithmatex">\(X\)</span>-label sets partition <span class="arithmatex">\(U\)</span>.</li>
+<li><strong>Inverse map.</strong> Given a typed walk <span class="arithmatex">\((c_0, \dots, c_{k-1})\)</span> from <span class="arithmatex">\(s_0 = i\)</span> to <span class="arithmatex">\(s_k = j\)</span> in <span class="arithmatex">\(J_{PP}(\vec{B})\)</span> and a terminal tree <span class="arithmatex">\(t_k \in \Delta_j(\vec{B}) + Q_{P, j}(\vec{B})\)</span> on disjoint <span class="arithmatex">\(X\)</span>-label sets partitioning <span class="arithmatex">\(U\)</span>, recursively graft <span class="arithmatex">\(t_{\ell+1}\)</span> into the hole of <span class="arithmatex">\(c_\ell\)</span> to form <span class="arithmatex">\(t_\ell\)</span> (<span class="arithmatex">\(\ell = k-1, \dots, 0\)</span>). Each <span class="arithmatex">\(t_\ell\)</span> lies in <span class="arithmatex">\(D_{s_\ell}\)</span>: <span class="arithmatex">\(t_k \in D_{s_k}\)</span>, and if <span class="arithmatex">\(t_\ell \in B_{s_\ell}\)</span> then its child <span class="arithmatex">\(t_{\ell+1}\)</span> would lie in <span class="arithmatex">\(B_{s_{\ell+1}}\)</span> by joint heredity of <span class="arithmatex">\(\vec{B}\)</span>. Since every side-child of <span class="arithmatex">\(c_\ell\)</span> lies in <span class="arithmatex">\(\vec{B}\)</span>, <span class="arithmatex">\(t_\ell\)</span> has zero <span class="arithmatex">\(P^c\)</span>-children outside <span class="arithmatex">\(\vec{B}\)</span> and a unique <span class="arithmatex">\(P\)</span>-child outside <span class="arithmatex">\(\vec{B}\)</span>, namely <span class="arithmatex">\(t_{\ell+1}\)</span>.</li>
+<li><strong>Inverse verification.</strong> Applying forward to the grafted <span class="arithmatex">\(t_0\)</span> retraces <span class="arithmatex">\(t_0, \dots, t_k\)</span> and recovers <span class="arithmatex">\(((c_0, \dots, c_{k-1}), t_k)\)</span>. Conversely, grafting the output of forward rebuilds <span class="arithmatex">\(t\)</span>.</li>
+<li><strong>Naturality.</strong> Relabelling transport <span class="arithmatex">\(\sigma\)</span> preserves sorts, children, membership in <span class="arithmatex">\(\vec{B}\)</span> and <span class="arithmatex">\(\vec{D}\)</span> (subspecies), and commutes with creating and refilling holes; hence both maps commute with <span class="arithmatex">\(\sigma\)</span>.</li>
+<li><strong>Characterisation of <span class="arithmatex">\(N_P(\vec{B})\)</span>.</strong> By joint heredity, <span class="arithmatex">\(E_{\vec{B}}(t)\)</span> is closed under ancestors in <span class="arithmatex">\(t\)</span>. A tree <span class="arithmatex">\(t \in D_i\)</span> (<span class="arithmatex">\(i \in P\)</span>) maps into <span class="arithmatex">\((I - J_{PP}(\vec{B}))^{-1}\vec{\Delta}_P(\vec{B})\)</span> iff its <span class="arithmatex">\(P\)</span>-spine ends at <span class="arithmatex">\(t_k \in \Delta_{s_k}(\vec{B})\)</span>, which has all children in <span class="arithmatex">\(\vec{B}\)</span>; then every node outside <span class="arithmatex">\(\{t_0, \dots, t_k\}\)</span> belongs to a subtree in <span class="arithmatex">\(\vec{B}\)</span>, so <span class="arithmatex">\(E_{\vec{B}}(t) = \{t_0, \dots, t_k\}\)</span>, a chain of <span class="arithmatex">\(P\)</span>-nodes from the root. Conversely, if <span class="arithmatex">\(E_{\vec{B}}(t)\)</span> is a nonempty chain of <span class="arithmatex">\(P\)</span>-nodes from the root, the forward map follows it to its leaf node, which has no children outside <span class="arithmatex">\(\vec{B}\)</span> and thus lies in <span class="arithmatex">\(\Delta_P(\vec{B})\)</span>.</li>
+<li><strong>Joint heredity and monotonicity.</strong> For <span class="arithmatex">\(t \in N_P(\vec{B})_i\)</span> and any child <span class="arithmatex">\(c\)</span> of <span class="arithmatex">\(t\)</span> (sort <span class="arithmatex">\(j\)</span>): if <span class="arithmatex">\(t \in B_i\)</span> then <span class="arithmatex">\(c \in B_j \subseteq N_P(\vec{B})_j\)</span>; if <span class="arithmatex">\(t \in N_P(\vec{B})_i \setminus B_i\)</span> (so <span class="arithmatex">\(i \in P\)</span>), either <span class="arithmatex">\(c \in B_j\)</span> or <span class="arithmatex">\(c = t_1\)</span> (sort <span class="arithmatex">\(j \in P\)</span>), whose <span class="arithmatex">\(E_{\vec{B}}(c) = E_{\vec{B}}(t) \setminus \{\text{root}\}\)</span> is still a chain of <span class="arithmatex">\(P\)</span>-nodes from its root, so <span class="arithmatex">\(c \in N_P(\vec{B})_j\)</span>. For monotonicity, <span class="arithmatex">\(\vec{B} \subseteq \vec{B}'\)</span> implies <span class="arithmatex">\(E_{\vec{B}'}(t) \subseteq E_{\vec{B}}(t)\)</span>; an ancestor-closed subset of a chain of <span class="arithmatex">\(P\)</span>-nodes is either empty or a prefix chain of <span class="arithmatex">\(P\)</span>-nodes, so <span class="arithmatex">\(N_P(\vec{B}) \subseteq N_P(\vec{B}')\)</span>.</li>
+<li><strong>Boundary cases.</strong> <span class="arithmatex">\(P = \emptyset\)</span>: <span class="arithmatex">\(N_\emptyset(\vec{B}) = \vec{B}\)</span>. <span class="arithmatex">\(P = \{1, \dots, m\}\)</span>: simultaneous multisort Newton <span class="arithmatex">\(N_{\text{sim}}\)</span> (here condition (a) is vacuous and <span class="arithmatex">\(Q\)</span> is trees with <span class="arithmatex">\(\ge 2\)</span> children outside <span class="arithmatex">\(\vec{B}\)</span>). <span class="arithmatex">\(\vec{B} = \vec{A}\)</span>: <span class="arithmatex">\(\vec{D} = \vec{0}\)</span> and <span class="arithmatex">\(N_P(\vec{A}) = \vec{A}\)</span>. <span class="arithmatex">\(\vec{B} = \vec{0}\)</span>: <span class="arithmatex">\(N_P(\vec{0})_i\)</span> (<span class="arithmatex">\(i \in P\)</span>) is the species of unary chains of <span class="arithmatex">\(P\)</span>-nodes (mixing <span class="arithmatex">\(J_0\)</span> and positive-size steps) ending at a <span class="arithmatex">\(P\)</span>-leaf. <span class="arithmatex">\(\blacksquare\)</span></li>
+</ul>
+<p><em>Computational evidence</em> (<code>witness.py</code> §2): explicit <code>forward_block_spine</code> and <code>inverse_block_spine</code> verified bijective, <span class="arithmatex">\(S_n\)</span>-equivariant on generators, jointly hereditary, monotone, and equal to the Burnside-ring formula <span class="arithmatex">\(\vec{B}_P + (I - J_{PP}(\vec{B}))^{-1}\vec{\Delta}_P(\vec{B})\)</span> on three systems — <strong>N1</strong> (<span class="arithmatex">\(Y_0 = X + Y_1 + E_2(Y_0), Y_1 = X\cdot E(Y_0)\)</span> with <span class="arithmatex">\(J_0 \neq 0\)</span>), <strong>N2</strong> (3-sort <span class="arithmatex">\(J_0^2 \neq 0, J_0^3 = 0\)</span>), and <strong>C1</strong> (2-SCC cascade) — across all labelled trees up to <span class="arithmatex">\(n = 5\)</span>, multiple blocks <span class="arithmatex">\(P\)</span>, and hereditary starts <span class="arithmatex">\(\vec{0}, \vec{S}_{\le 1}, \vec{C}_{\le 2}\)</span> (188 checks, 0 failures).</p>
+<h2 id="3-ordered-block-partitions-and-mathcalp-strahler-complexity">3. Ordered block partitions and <span class="arithmatex">\(\mathcal{P}\)</span>-Strahler complexity<a class="headerlink" href="#3-ordered-block-partitions-and-mathcalp-strahler-complexity" title="Permanent link">&para;</a></h2>
+<p>Let <span class="arithmatex">\(\mathcal{P} = (P_1, \dots, P_r)\)</span> be any ordered partition of <span class="arithmatex">\(\{1, \dots, m\}\)</span> into nonempty disjoint blocks, with block index <span class="arithmatex">\(\beta(i) = a\)</span> for <span class="arithmatex">\(i \in P_a\)</span>. Define one <strong><span class="arithmatex">\(\mathcal{P}\)</span>-Newton sweep</strong> on jointly hereditary <span class="arithmatex">\(\vec{B}\)</span> by sequential composition:
+$<span class="arithmatex">\(N_{\mathcal{P}} := N_{P_r} \circ \dots \circ N_{P_2} \circ N_{P_1}.\)</span>$
+By Theorem 1, <span class="arithmatex">\(N_{\mathcal{P}}\)</span> is a genuine, monotone, joint-heredity-preserving species operator.</p>
+<p>Define the <strong><span class="arithmatex">\(\mathcal{P}\)</span>-Strahler number</strong> <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(t) \in \mathbb{Z}_{\ge 1}\)</span> recursively on any <span class="arithmatex">\(\vec{H}\)</span>-tree <span class="arithmatex">\(t\)</span> of root sort <span class="arithmatex">\(i\)</span> (with <span class="arithmatex">\(a = \beta(i)\)</span>): if <span class="arithmatex">\(t\)</span> is a leaf, <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(t) = 1\)</span>; otherwise set
+$<span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(t) := \max\!\Big(1, \; M_&lt;(t), \; M_&gt;(t), \; M_=(t)\Big),\)</span>$
+where:</p>
+<ul>
+<li><span class="arithmatex">\(M_&lt;(t) = \max\big(\{0\} \cup \{\mathrm{st}_{\mathcal{P}}(c) : c \text{ child of } t,\; \beta(s(c)) &lt; a\}\big)\)</span> (children in blocks already updated earlier in the sweep),</li>
+<li><span class="arithmatex">\(M_&gt;(t) = \max\big(\{0\} \cup \{\mathrm{st}_{\mathcal{P}}(c) + 1 : c \text{ child of } t,\; \beta(s(c)) &gt; a\}\big)\)</span> (children in blocks updated later in the sweep incur a <span class="arithmatex">\(+1\)</span> lag),</li>
+<li><span class="arithmatex">\(M_=(t)\)</span> applies the ordinary Strahler combine rule to the children of <span class="arithmatex">\(t\)</span> in the <em>same</em> block <span class="arithmatex">\(P_a\)</span> alone (<span class="arithmatex">\(0\)</span> if none; <span class="arithmatex">\(m\)</span> if a unique <span class="arithmatex">\(P_a\)</span>-child attains <span class="arithmatex">\(m = \max_{c \in P_a} \mathrm{st}_{\mathcal{P}}(c)\)</span>; <span class="arithmatex">\(m + 1\)</span> if at least two <span class="arithmatex">\(P_a\)</span>-children attain <span class="arithmatex">\(m\)</span>).</li>
+</ul>
+<p>Clearly <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}\)</span> is transport-invariant and jointly hereditary (<span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(c) \le \mathrm{st}_{\mathcal{P}}(t)\)</span> in all three cases). Let <span class="arithmatex">\(\vec{S}^{\mathcal{P}}_{\le k} \subseteq \vec{A}\)</span> be the subspecies vector <span class="arithmatex">\(\{t \in \vec{A} : \mathrm{st}_{\mathcal{P}}(t) \le k\}\)</span> (with <span class="arithmatex">\(\vec{S}^{\mathcal{P}}_{\le 0} = \vec{0}\)</span>).</p>
+<p><strong>Theorem 2 (ordered-block Strahler identification).</strong> <em>Independently proved.</em> For every ordered partition <span class="arithmatex">\(\mathcal{P} = (P_1, \dots, P_r)\)</span> and every <span class="arithmatex">\(k \ge 0\)</span>,
+$<span class="arithmatex">\(N_{\mathcal{P}}^k(\vec{0}) \;=\; \vec{S}^{\mathcal{P}}_{\le k}\)</span>$
+as subspecies of <span class="arithmatex">\(\vec{A}\)</span>.</p>
+<p><em>Proof.</em> Write <span class="arithmatex">\(\vec{B}^{(k)} = N_{\mathcal{P}}^k(\vec{0})\)</span>, and within sweep <span class="arithmatex">\(k \ge 1\)</span> let <span class="arithmatex">\(\vec{B}^{(k, 0)} = \vec{B}^{(k-1)}\)</span>, <span class="arithmatex">\(\vec{B}^{(k, a)} = N_{P_a}(\vec{B}^{(k, a-1)})\)</span> (<span class="arithmatex">\(1 \le a \le r\)</span>), so <span class="arithmatex">\(\vec{B}^{(k, r)} = \vec{B}^{(k)}\)</span>. When <span class="arithmatex">\(N_{P_a}\)</span> acts on <span class="arithmatex">\(\vec{B}^{(k, a-1)}\)</span>, sorts with <span class="arithmatex">\(\beta(j) &lt; a\)</span> hold <span class="arithmatex">\(B^{(k)}_j\)</span> while sorts with <span class="arithmatex">\(\beta(j) \ge a\)</span> hold <span class="arithmatex">\(B^{(k-1)}_j\)</span>. We prove <span class="arithmatex">\(B^{(k)}_i = S^{\mathcal{P}}_{\le k, i}\)</span> for all <span class="arithmatex">\(i \in P_a\)</span> by lexicographic induction on <span class="arithmatex">\((k, a)\)</span> (base <span class="arithmatex">\(k = 0\)</span>: <span class="arithmatex">\(\vec{0} = \vec{S}^{\mathcal{P}}_{\le 0}\)</span>).</p>
+<p>Fix <span class="arithmatex">\(i \in P_a\)</span> and <span class="arithmatex">\(t \in A_i\)</span>; set <span class="arithmatex">\(E(t) := E_{\vec{B}^{(k, a-1)}}(t)\)</span>. By Theorem 1(2), <span class="arithmatex">\(t \in B^{(k)}_i\)</span> iff <span class="arithmatex">\(E(t)\)</span> is a (possibly empty) chain of <span class="arithmatex">\(P_a\)</span>-nodes from the root.</p>
+<ul>
+<li>(<span class="arithmatex">\(\Rightarrow\)</span>) Suppose <span class="arithmatex">\(E(t)\)</span> is a chain of <span class="arithmatex">\(P_a\)</span>-nodes from the root; we show <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(t) \le k\)</span> by structural induction on <span class="arithmatex">\(t\)</span>. If <span class="arithmatex">\(E(t) = \emptyset\)</span>, then <span class="arithmatex">\(t \in B^{(k-1)}_i\)</span>, so <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(t) \le k - 1 \le k\)</span> by outer induction. Otherwise the root of <span class="arithmatex">\(t\)</span> is in <span class="arithmatex">\(E(t)\)</span>. Every child <span class="arithmatex">\(c\)</span> with <span class="arithmatex">\(\beta(s(c)) &lt; a\)</span> cannot be in <span class="arithmatex">\(E(t)\)</span>, so <span class="arithmatex">\(c \in B^{(k)}_{s(c)}\)</span> and <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(c) \le k\)</span> (<span class="arithmatex">\(M_&lt; \le k\)</span>). Every child <span class="arithmatex">\(c\)</span> with <span class="arithmatex">\(\beta(s(c)) &gt; a\)</span> cannot be in <span class="arithmatex">\(E(t)\)</span>, so <span class="arithmatex">\(c \in B^{(k-1)}_{s(c)}\)</span> and <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(c) \le k - 1\)</span> (<span class="arithmatex">\(M_&gt; \le k\)</span>). Among <span class="arithmatex">\(P_a\)</span>-children, at most one child <span class="arithmatex">\(c^*\)</span> lies in <span class="arithmatex">\(E(t)\)</span>; every other <span class="arithmatex">\(P_a\)</span>-child lies in <span class="arithmatex">\(B^{(k-1)}\)</span> (<span class="arithmatex">\(\mathrm{st}_{\mathcal{P}} \le k - 1\)</span>), and <span class="arithmatex">\(E(c^*) = E(t) \setminus \{\text{root}\}\)</span> gives <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(c^*) \le k\)</span> by structural induction. Thus at most one <span class="arithmatex">\(P_a\)</span>-child reaches <span class="arithmatex">\(k\)</span> (<span class="arithmatex">\(M_= \le k\)</span>), so <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(t) \le k\)</span>.</li>
+<li>(<span class="arithmatex">\(\Leftarrow\)</span>) Suppose <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(t) \le k\)</span>; we show <span class="arithmatex">\(E(t)\)</span> is a chain of <span class="arithmatex">\(P_a\)</span>-nodes from the root by structural induction on <span class="arithmatex">\(t\)</span>. If <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(t) \le k - 1\)</span>, then <span class="arithmatex">\(t \in B^{(k-1)}_i\)</span>, so <span class="arithmatex">\(E(t) = \emptyset\)</span>. Otherwise <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(t) = k\)</span>, so the root lies in <span class="arithmatex">\(E(t)\)</span> (sort <span class="arithmatex">\(i \in P_a\)</span>). Since <span class="arithmatex">\(M_&lt; \le k\)</span>, every child <span class="arithmatex">\(c\)</span> with <span class="arithmatex">\(\beta(s(c)) &lt; a\)</span> has <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(c) \le k\)</span>, hence <span class="arithmatex">\(c \in B^{(k)}_{s(c)}\)</span> and <span class="arithmatex">\(E(c) = \emptyset\)</span>. Since <span class="arithmatex">\(M_&gt; \le k\)</span>, every child <span class="arithmatex">\(c\)</span> with <span class="arithmatex">\(\beta(s(c)) &gt; a\)</span> has <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(c) \le k - 1\)</span>, hence <span class="arithmatex">\(c \in B^{(k-1)}_{s(c)}\)</span> and <span class="arithmatex">\(E(c) = \emptyset\)</span>. Since <span class="arithmatex">\(M_= \le k\)</span>, at most one <span class="arithmatex">\(P_a\)</span>-child <span class="arithmatex">\(c^*\)</span> has <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(c^*) = k\)</span> (two would force <span class="arithmatex">\(M_= \ge k + 1\)</span>), while all other <span class="arithmatex">\(P_a\)</span>-children lie in <span class="arithmatex">\(B^{(k-1)}\)</span>; by structural induction <span class="arithmatex">\(E(c^*)\)</span> is a chain of <span class="arithmatex">\(P_a\)</span>-nodes from its root, so <span class="arithmatex">\(E(t) = \{\text{root}\} \cup E(c^*)\)</span> is one as well. <span class="arithmatex">\(\blacksquare\)</span></li>
+</ul>
+<p>Three classical iteration schemes are unified as special cases:</p>
+<ol>
+<li><strong>Simultaneous Newton</strong> <span class="arithmatex">\(N_{\text{sim}}\)</span>: <span class="arithmatex">\(\mathcal{P} = (\{1, \dots, m\})\)</span> (<span class="arithmatex">\(r = 1\)</span>). Both <span class="arithmatex">\(M_&lt;\)</span> and <span class="arithmatex">\(M_&gt;\)</span> vanish; <span class="arithmatex">\(\mathrm{st}_{\text{sim}}(t)\)</span> is the ordinary sort-blind Horton–Strahler number.</li>
+<li><strong>Coordinate Gauss–Seidel Newton</strong> <span class="arithmatex">\(N_\sigma\)</span>: <span class="arithmatex">\(\mathcal{P} = (\{\sigma(1)\}, \dots, \{\sigma(m)\})\)</span> (<span class="arithmatex">\(|P_a| = 1\)</span>). Each block solves monochromatic spines <span class="arithmatex">\(L(\partial H_i/\partial Y_i)\)</span> only.</li>
+<li><strong>Topological SCC-block Gauss–Seidel Newton</strong> <span class="arithmatex">\(N_{\text{SCC}}\)</span>: <span class="arithmatex">\(\mathcal{P} = (C_1, \dots, C_r)\)</span> where <span class="arithmatex">\(C_1, \dots, C_r\)</span> are the strongly connected components of <span class="arithmatex">\(G_{\text{act}}\)</span> in bottom-up topological order (<span class="arithmatex">\(i \to j\)</span> in <span class="arithmatex">\(G_{\text{act}}\)</span> implies <span class="arithmatex">\(\beta(j) \le \beta(i)\)</span>). Here <span class="arithmatex">\(M_&gt;\)</span> vanishes identically!</li>
+</ol>
+<p><em>Computational evidence</em> (<code>witness.py</code> §3): exact Burnside-ring equality <span class="arithmatex">\(N_{\mathcal{P}}^k(\vec{0}) = \vec{S}^{\mathcal{P}}_{\le k}\)</span> verified against brute-force labelled tree orbits for <span class="arithmatex">\(k = 1, \dots, 4\)</span> on systems <strong>N1</strong>, <strong>N2</strong>, <strong>C1</strong> (<span class="arithmatex">\(n \le 5\)</span>) and <strong>A1</strong> (<span class="arithmatex">\(n \le 6\)</span>) across 12 ordered partitions including simultaneous, topological SCC, reverse SCC, and coordinate Gauss–Seidel (108 checks, 0 failures).</p>
+<h2 id="4-scc-block-dominance-and-the-quadratic-vs-linear-dichotomy">4. SCC-block dominance and the quadratic-vs-linear dichotomy<a class="headerlink" href="#4-scc-block-dominance-and-the-quadratic-vs-linear-dichotomy" title="Permanent link">&para;</a></h2>
+<p>Let <span class="arithmatex">\(V_{\text{prod}} = \{i \in \{1, \dots, m\} : A_i \neq 0\}\)</span> be the set of <strong>productive sorts</strong>. Define the <strong>active dependency graph</strong> <span class="arithmatex">\(G_{\text{act}}\)</span> on <span class="arithmatex">\(V_{\text{prod}}\)</span> with a directed edge <span class="arithmatex">\(i \to j\)</span> whenever <span class="arithmatex">\((\partial H_i/\partial Y_j)(X, \vec{A}) \neq 0\)</span> (equivalently, some tree in <span class="arithmatex">\(\vec{A}\)</span> contains an <span class="arithmatex">\(i\)</span>-node with a <span class="arithmatex">\(j\)</span>-child).</p>
+<p><strong>Theorem 3 (block comparison and SCC-block dominance).</strong> <em>Independently proved.</em> Suppose every strongly connected component (SCC) of <span class="arithmatex">\(G_{\text{act}}\)</span> is contained in a single block of <span class="arithmatex">\(\mathcal{P}\)</span>. Let <span class="arithmatex">\(d \le r - 1\)</span> be the maximum number of upward block-steps (<span class="arithmatex">\(\beta(s(c)) &gt; \beta(s(p))\)</span>) along any root-to-leaf path in any <span class="arithmatex">\(\vec{H}\)</span>-tree (so <span class="arithmatex">\(d = 0\)</span> whenever <span class="arithmatex">\(\mathcal{P}\)</span> is in bottom-up topological order of the SCC DAG). Then for every <span class="arithmatex">\(t \in \vec{A}\)</span> and every <span class="arithmatex">\(k \ge d\)</span>:
+$<span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(t) \;\le\; \mathrm{st}_{\text{sim}}(t) + d, \qquad \text{hence} \qquad N_{\text{sim}}^{k - d}(\vec{0}) \;\subseteq\; N_{\mathcal{P}}^k(\vec{0}).\)</span>$
+In particular, for topological SCC-block Newton (<span class="arithmatex">\(d = 0\)</span>):
+$<span class="arithmatex">\(\mathrm{st}_{\text{SCC}}(t) \;\le\; \mathrm{st}_{\text{sim}}(t) \quad \text{and} \quad N_{\text{sim}}^k(\vec{0}) \;\subseteq\; N_{\text{SCC}}^k(\vec{0}) \quad \forall\, k \ge 0.\)</span>$</p>
+<p><em>Proof.</em> Let <span class="arithmatex">\(d(t)\)</span> be the maximum number of upward block-steps on any root-to-leaf path in <span class="arithmatex">\(t\)</span>. Since no directed cycle of <span class="arithmatex">\(G_{\text{act}}\)</span> crosses blocks, a root-to-leaf path visits each SCC at most once and thus has <span class="arithmatex">\(d(t) \le d \le r - 1\)</span>. We prove <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(t) \le \mathrm{st}_{\text{sim}}(t) + d(t)\)</span> by structural induction on <span class="arithmatex">\(t\)</span>. For a leaf, <span class="arithmatex">\(1 = 1 + 0\)</span>. For an internal node <span class="arithmatex">\(t\)</span> in block <span class="arithmatex">\(a\)</span>:</p>
+<ul>
+<li>If <span class="arithmatex">\(\beta(s(c)) &lt; a\)</span>: <span class="arithmatex">\(d(c) \le d(t)\)</span>, so <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(c) \le \mathrm{st}_{\text{sim}}(c) + d(c) \le \mathrm{st}_{\text{sim}}(t) + d(t)\)</span>.</li>
+<li>If <span class="arithmatex">\(\beta(s(c)) &gt; a\)</span>: the edge <span class="arithmatex">\((t, c)\)</span> is an upward block-step, so <span class="arithmatex">\(d(c) + 1 \le d(t)\)</span>, giving <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(c) + 1 \le \mathrm{st}_{\text{sim}}(c) + d(c) + 1 \le \mathrm{st}_{\text{sim}}(t) + d(t)\)</span>.</li>
+<li>For <span class="arithmatex">\(P_a\)</span>-children: if <span class="arithmatex">\(M_=(t)\)</span> exceeded <span class="arithmatex">\(\mathrm{st}_{\text{sim}}(t) + d(t)\)</span>, then <span class="arithmatex">\(t\)</span> would have at least two <span class="arithmatex">\(P_a\)</span>-children <span class="arithmatex">\(c_1, c_2\)</span> with <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(c_\ell) \ge \mathrm{st}_{\text{sim}}(t) + d(t)\)</span>. By induction, <span class="arithmatex">\(\mathrm{st}_{\text{sim}}(c_\ell) + d(t) \ge \mathrm{st}_{\text{sim}}(c_\ell) + d(c_\ell) \ge \mathrm{st}_{\mathcal{P}}(c_\ell) \ge \mathrm{st}_{\text{sim}}(t) + d(t)\)</span>, so <span class="arithmatex">\(\mathrm{st}_{\text{sim}}(c_\ell) \ge \mathrm{st}_{\text{sim}}(t)\)</span> for both <span class="arithmatex">\(\ell = 1, 2\)</span> — contradicting <span class="arithmatex">\(\mathrm{st}_{\text{sim}}(t) \ge \min(\mathrm{st}_{\text{sim}}(c_1), \mathrm{st}_{\text{sim}}(c_2)) + 1\)</span>!</li>
+</ul>
+<p>Hence <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(t) \le \mathrm{st}_{\text{sim}}(t) + d(t) \le \mathrm{st}_{\text{sim}}(t) + d\)</span>. Theorem 2 yields <span class="arithmatex">\(N_{\text{sim}}^{k-d}(\vec{0}) \subseteq N_{\mathcal{P}}^k(\vec{0})\)</span>. <span class="arithmatex">\(\blacksquare\)</span></p>
+<p><em>Consequences and subtlety.</em></p>
+<ul>
+<li>On any <strong>acyclic</strong> system (all SCCs of size 1, e.g. <span class="arithmatex">\(Y_0 = E_2(Y_1), Y_1 = E_2(Y_2), Y_2 = X + X^2\)</span>), <span class="arithmatex">\(N_{\text{SCC}}(\vec{0}) = \vec{A}\)</span> in <strong>1 sweep</strong>, whereas <span class="arithmatex">\(N_{\text{sim}}\)</span> requires <span class="arithmatex">\(m\)</span> steps.</li>
+<li>On a <strong>reducible recursive cascade</strong> such as <strong>C1</strong> (<span class="arithmatex">\(Y_0 = X + E_2(Y_0) + E_2(Y_1), Y_1 = X \cdot E(Y_1)\)</span>), <span class="arithmatex">\(N_{\text{SCC}}^k(\vec{0})_0\)</span> strictly contains <span class="arithmatex">\(N_{\text{sim}}^k(\vec{0})_0\)</span>. Note a subtle non-identity: <span class="arithmatex">\(\mathrm{st}_{\text{SCC}}(t)\)</span> is <strong>not</strong> simply <span class="arithmatex">\(\max_\tau \mathrm{st}(\tau)\)</span> over maximal single-SCC connected components <span class="arithmatex">\(\tau\)</span> of <span class="arithmatex">\(t\)</span>. In <strong>C1</strong>, a <span class="arithmatex">\(Y_0\)</span>-root with two <span class="arithmatex">\(Y_0\)</span>-children each carrying an <span class="arithmatex">\(E_2(Y_1)\)</span>-pair containing a <span class="arithmatex">\(Y_1\)</span>-subtree of Strahler <span class="arithmatex">\(2\)</span> (total size 8) has every single-SCC component of ordinary Strahler number <span class="arithmatex">\(\le 2\)</span>, yet <span class="arithmatex">\(\mathrm{st}_{\text{SCC}}(t) = 3\)</span>, because both <span class="arithmatex">\(Y_0\)</span>-children remain outside <span class="arithmatex">\(B^{(1)}_0\)</span> during sweep 2 and trigger a same-block tie at the root.</li>
+</ul>
+<p><strong>Theorem 4 (sharp quadratic-vs-linear convergence dichotomy).</strong> <em>Independently proved.</em> For every well-founded system <span class="arithmatex">\(\vec{Y} = \vec{H}(X, \vec{Y})\)</span> and every ordered partition <span class="arithmatex">\(\mathcal{P}\)</span>:</p>
+<ol>
+<li>
+<p><em>(No active cycle split <span class="arithmatex">\(\implies\)</span> exponential / quadratic contact.)</em> If every SCC of <span class="arithmatex">\(G_{\text{act}}\)</span> lies inside a single block of <span class="arithmatex">\(\mathcal{P}\)</span>, then for every <span class="arithmatex">\(i \in V_{\text{prod}}\)</span> and every <span class="arithmatex">\(k \ge d\)</span>,
+    $<span class="arithmatex">\(\mathrm{ord}\big(A_i - N_{\mathcal{P}}^k(\vec{0})_i\big) \;\ge\; 2^{k - d}.\)</span>$</p>
+</li>
+<li>
+<p><em>(An active cycle split <span class="arithmatex">\(\implies\)</span> linear <span class="arithmatex">\(O(k)\)</span> contact.)</em> If <span class="arithmatex">\(\mathcal{P}\)</span> splits at least one directed cycle <span class="arithmatex">\(s_0 \to s_1 \to \dots \to s_L = s_0\)</span> of <span class="arithmatex">\(G_{\text{act}}\)</span> (visiting <span class="arithmatex">\(\ge 2\)</span> blocks), then there exist constants <span class="arithmatex">\(w_0, W, u \ge 1\)</span> such that for every <span class="arithmatex">\(k \ge 0\)</span>,
+    $<span class="arithmatex">\(\mathrm{ord}\big(A_{s_0} - N_{\mathcal{P}}^k(\vec{0})_{s_0}\big) \;\le\; w_0 + \left\lceil \frac{k}{u} \right\rceil W \;=\; O(k).\)</span>$</p>
+</li>
+</ol>
+<p><em>Proof.</em></p>
+<ol>
+<li>Any tree <span class="arithmatex">\(t\)</span> with <span class="arithmatex">\(\mathrm{st}_{\text{sim}}(t) \ge j + 1\)</span> has at least <span class="arithmatex">\(2^j\)</span> leaves (induction on <span class="arithmatex">\(j\)</span>: base <span class="arithmatex">\(j = 0\)</span> has <span class="arithmatex">\(\ge 1\)</span> leaf; step <span class="arithmatex">\(j \to j + 1\)</span> finds a node with two disjoint subtrees of <span class="arithmatex">\(\mathrm{st}_{\text{sim}} \ge j\)</span>, hence <span class="arithmatex">\(\ge 2^j + 2^j = 2^{j+1}\)</span> leaves). Since every leaf carries at least one <span class="arithmatex">\(X\)</span>-point (<span class="arithmatex">\(\vec{H}(0, \vec{0}) = \vec{0}\)</span>), <span class="arithmatex">\(|t|_X \ge 2^j\)</span>. Thus <span class="arithmatex">\(\mathrm{ord}(A_i - N_{\text{sim}}^j(\vec{0})_i) \ge 2^j\)</span>, and Theorem 3 gives <span class="arithmatex">\(\mathrm{ord}(A_i - N_{\mathcal{P}}^k(\vec{0})_i) \ge 2^{k - d}\)</span>.</li>
+<li>Because <span class="arithmatex">\(\beta(s_0), \dots, \beta(s_L) = \beta(s_0)\)</span> is non-constant and periodic, it has <span class="arithmatex">\(u \ge 1\)</span> strictly upward steps <span class="arithmatex">\(\beta(s_{t+1}) &gt; \beta(s_t)\)</span>. For each edge <span class="arithmatex">\(s_t \to s_{t+1}\)</span> in <span class="arithmatex">\(G_{\text{act}}\)</span>, choose a witness context <span class="arithmatex">\(c_t \in (\partial H_{s_t}/\partial Y_{s_{t+1}})(X, \vec{A})\)</span> of finite <span class="arithmatex">\(X\)</span>-size <span class="arithmatex">\(w_t \ge 0\)</span>, and let <span class="arithmatex">\(W = \sum_{t=0}^{L-1} w_t\)</span>. Crucially, <span class="arithmatex">\(W \ge 1\)</span>: if every <span class="arithmatex">\(w_t = 0\)</span>, every <span class="arithmatex">\(c_t\)</span> would be an unlabelled unary <span class="arithmatex">\(J_0\)</span>-edge, forming a directed cycle in <span class="arithmatex">\(J_0\)</span> contradicting nilpotence. Pick any <span class="arithmatex">\(b_0 \in A_{s_0}\)</span> of size <span class="arithmatex">\(w_0 \ge 1\)</span>. Wrapping <span class="arithmatex">\(b_0\)</span> inside <span class="arithmatex">\(r\)</span> copies of <span class="arithmatex">\((c_0, \dots, c_{L-1})\)</span> produces a tree <span class="arithmatex">\(T_r \in A_{s_0}\)</span> of <span class="arithmatex">\(X\)</span>-size <span class="arithmatex">\(w_0 + r W\)</span>. Along each cycle wrap, each upward block-step increments <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}\)</span> by at least <span class="arithmatex">\(+1\)</span> and no step decreases it (heredity), so <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(T_r) \ge 1 + r u\)</span>. Taking <span class="arithmatex">\(r = \lceil k/u \rceil\)</span> gives <span class="arithmatex">\(T_r \in A_{s_0} \setminus N_{\mathcal{P}}^k(\vec{0})_{s_0}\)</span> by Theorem 2, proving the <span class="arithmatex">\(O(k)\)</span> bound. <span class="arithmatex">\(\blacksquare\)</span></li>
+</ol>
+<p><em>Sharp examples and computational evidence</em> (<code>witness.py</code> §4, 50 checks, 0 failures):</p>
+<ul>
+<li><strong>C1</strong> cascade: <span class="arithmatex">\(N_{\text{SCC}}^k(\vec{0})_0 \supsetneq N_{\text{sim}}^k(\vec{0})_0\)</span> in Burnside rings (<span class="arithmatex">\(n \le 6\)</span>); <span class="arithmatex">\(\mathrm{st}_{\text{SCC}} \le \mathrm{st}_{\text{sim}}\)</span> and <span class="arithmatex">\(\mathrm{st}_{\text{rev}} \le \mathrm{st}_{\text{sim}} + 1\)</span> on all trees (<span class="arithmatex">\(n \le 5\)</span>); explicit size-8 tree verifying <span class="arithmatex">\(\mathrm{st}_{\text{SCC}} = 3 &gt; 2\)</span>.</li>
+<li><strong>Acyclic 3-sort cascade</strong> (<span class="arithmatex">\(Y_0 = E_2(Y_1), Y_1 = E_2(Y_2), Y_2 = X + X^2\)</span>): <span class="arithmatex">\(N_{\text{SCC}}\)</span> solves in 1 sweep; <span class="arithmatex">\(N_{\text{sim}}\)</span> takes 3 steps (<span class="arithmatex">\(n \le 6\)</span>).</li>
+<li><strong>Linear cross-coupled system with nilpotent <span class="arithmatex">\(J_0\)</span> (L1):</strong> <span class="arithmatex">\(Y_0 = X + Y_1, Y_1 = X \cdot Y_0\)</span>. <span class="arithmatex">\(N_{\text{sim}}\)</span> solves in <strong>1 step</strong>, whereas coordinate Gauss–Seidel <span class="arithmatex">\(N_{(0,1)}^k(\vec{0})\)</span> has exact missing size <span class="arithmatex">\(k + 1\)</span> (contact <span class="arithmatex">\(k\)</span>), verified in Burnside rings (<span class="arithmatex">\(n \le 7\)</span>) and exact power series (<span class="arithmatex">\(k \le 20\)</span>).</li>
+<li><strong>Nonlinear alternating 2-cycle (A1):</strong> <span class="arithmatex">\(Y_0 = X + E_2(Y_1), Y_1 = E_2(Y_0)\)</span>. Coordinate Gauss–Seidel <span class="arithmatex">\(N_{(0,1)}\)</span> <strong>beats</strong> <span class="arithmatex">\(N_{\text{sim}}\)</span> on sweep 1 (<span class="arithmatex">\(Y_1^{(1)} = E_2(X)\)</span> vs <span class="arithmatex">\(0\)</span>), yet loses quadratic convergence: its exact missing size on <span class="arithmatex">\(Y_0\)</span> is <span class="arithmatex">\(3k + 1\)</span> (linear: <span class="arithmatex">\(4, 7, 10, 13, 16, 19, 22, 25, 28\)</span> for <span class="arithmatex">\(k = 1, \dots, 9\)</span>), against <span class="arithmatex">\(N_{\text{sim}}\)</span>'s exponential sequence <span class="arithmatex">\(4, 4, 10, 16, 34, 64, 130, \dots\)</span> (verified to degree 150).</li>
+</ul>
+<h2 id="5-edge-contraction-monotonicity-substitution-dominance-and-strahler-neutral-crowns">5. Edge-contraction monotonicity, substitution dominance and Strahler-neutral crowns<a class="headerlink" href="#5-edge-contraction-monotonicity-substitution-dominance-and-strahler-neutral-crowns" title="Permanent link">&para;</a></h2>
+<p>Partition the sorts into <strong>kept sorts</strong> <span class="arithmatex">\(\vec{U}\)</span> and <strong>eliminated sorts</strong> <span class="arithmatex">\(\vec{V}\)</span>:
+$<span class="arithmatex">\(\vec{U} = \vec{F}(X, \vec{U}, \vec{V}), \qquad \vec{V} = \vec{G}(X, \vec{U}, \vec{V}).\)</span>$
+By Lemma 2, <span class="arithmatex">\((J_0)_{VV}\)</span> is nilpotent, so the <span class="arithmatex">\(\vec{V}\)</span>-subsystem (treating <span class="arithmatex">\(\vec{U}\)</span> as additional input sorts alongside <span class="arithmatex">\(X\)</span>) has a unique well-founded solution <span class="arithmatex">\(\vec{V} = \vec{\Phi}(X, \vec{U})\)</span> (species of finite <span class="arithmatex">\(\vec{G}\)</span>-trees whose leaves are either true <span class="arithmatex">\(V\)</span>-leaves or <span class="arithmatex">\(\vec{U}\)</span>-exits). Substituting <span class="arithmatex">\(\vec{\Phi}\)</span> into <span class="arithmatex">\(\vec{F}\)</span> gives the <strong>eliminated system</strong>
+$<span class="arithmatex">\(\vec{U} = \widetilde{\vec{F}}(X, \vec{U}) := \vec{F}\big(X, \vec{U}, \vec{\Phi}(X, \vec{U})\big),\)</span>$
+which is again well-founded (its origin Jacobian is the Schur complement <span class="arithmatex">\((J_0)_{UU} + (J_0)_{UV}(I - (J_0)_{VV})^{-1}(J_0)_{VU}\)</span>, still nilpotent since any directed cycle in it lifts to a directed cycle in <span class="arithmatex">\(J_0\)</span>). Contracting every edge of a <span class="arithmatex">\(\vec{U}\)</span>-rooted <span class="arithmatex">\(\vec{H}\)</span>-tree whose child has sort in <span class="arithmatex">\(V\)</span> defines a canonical natural isomorphism <span class="arithmatex">\(\pi : \vec{A}_U^{\text{sys}} \xrightarrow{\sim} \vec{A}_U^{\text{elim}}\)</span> (inverse: expand each <span class="arithmatex">\(\widetilde{F}\)</span>-node's <span class="arithmatex">\(\vec{\Phi}\)</span>-decorations back into <span class="arithmatex">\(V\)</span>-subtrees; natural since contraction acts only on tree topology and preserves <span class="arithmatex">\(X\)</span>-labels).</p>
+<p><strong>Lemma 3 (edge-contraction monotonicity of Strahler number).</strong> <em>Independently proved.</em> For every finite rooted tree <span class="arithmatex">\(T\)</span> and every edge <span class="arithmatex">\(e = (p, c)\)</span> of <span class="arithmatex">\(T\)</span> (with <span class="arithmatex">\(c\)</span> a child of <span class="arithmatex">\(p\)</span>), the contracted tree <span class="arithmatex">\(T / e\)</span> satisfies <span class="arithmatex">\(\mathrm{st}(T / e) \le \mathrm{st}(T)\)</span>.</p>
+<p><em>Proof.</em> Only <span class="arithmatex">\(p\)</span> and its ancestors can change value. Let <span class="arithmatex">\(M_p\)</span> be the multiset of <span class="arithmatex">\(\mathrm{st}_T\)</span>-values of children of <span class="arithmatex">\(p\)</span>, <span class="arithmatex">\(a = \mathrm{st}_T(c) \in M_p\)</span>, and <span class="arithmatex">\(M_c\)</span> the multiset of <span class="arithmatex">\(\mathrm{st}_T\)</span>-values of children of <span class="arithmatex">\(c\)</span>. In <span class="arithmatex">\(T / e\)</span>, the children of <span class="arithmatex">\(p\)</span> have value multiset <span class="arithmatex">\(M' = (M_p \setminus \{a\}) \uplus M_c\)</span>. By definition of <span class="arithmatex">\(\mathrm{st}_T(c) = a\)</span>, every element of <span class="arithmatex">\(M_c\)</span> is <span class="arithmatex">\(\le a\)</span> and <span class="arithmatex">\(a\)</span> occurs <em>at most once</em> in <span class="arithmatex">\(M_c\)</span> (once if <span class="arithmatex">\(c\)</span> inherited <span class="arithmatex">\(a\)</span> from a unique child; zero times if <span class="arithmatex">\(c\)</span> formed <span class="arithmatex">\(a\)</span> from <span class="arithmatex">\(\ge 2\)</span> children of value <span class="arithmatex">\(a - 1\)</span>, or if <span class="arithmatex">\(c\)</span> was a leaf). Replacing one copy of <span class="arithmatex">\(a\)</span> in <span class="arithmatex">\(M_p\)</span> by <span class="arithmatex">\(M_c\)</span> can therefore neither create a value <span class="arithmatex">\(&gt; \max(M_p)\)</span> nor increase the multiplicity of <span class="arithmatex">\(\max(M_p)\)</span>. Hence <span class="arithmatex">\(\mathrm{st}_{T/e}(p) \le \mathrm{st}_T(p)\)</span>, and monotonicity of the Strahler combine rule propagates the inequality to every ancestor of <span class="arithmatex">\(p\)</span>. <span class="arithmatex">\(\blacksquare\)</span></p>
+<p><strong>Theorem 5 (substitution dominance and exact invariance criteria).</strong> <em>Independently proved.</em></p>
+<ol>
+<li>
+<p><em>(Substitution dominance.)</em> For every tree <span class="arithmatex">\(t \in \vec{A}_U^{\text{sys}}\)</span> and every <span class="arithmatex">\(k \ge 0\)</span>,
+    $<span class="arithmatex">\(\mathrm{st}_{\text{elim}}(\pi(t)) \;\le\; \mathrm{st}_{\text{sys}}(t), \qquad \text{hence} \qquad N_{\text{sys}}^k(\vec{0})_U \;\subseteq\; N_{\text{elim}}^k(\vec{0})\)</span>$
+    naturally via <span class="arithmatex">\(\pi\)</span>. Eliminating sorts <em>never degrades</em> simultaneous combinatorial Newton iteration at the species level.</p>
+</li>
+<li>
+<p><em>(Homogeneous linear elimination: exact Schur-complement intertwining.)</em> Suppose <span class="arithmatex">\(\vec{G}(X, \vec{U}, \vec{V}) = A_{VU}(X)\vec{U} + A_{VV}(X)\vec{V}\)</span> is <strong>homogeneous linear</strong> in <span class="arithmatex">\((\vec{U}, \vec{V})\)</span> (no <span class="arithmatex">\(V\)</span>-leaves and <span class="arithmatex">\(\partial^2_{U,V}\vec{G} = 0\)</span>), so <span class="arithmatex">\(\vec{\Phi}(X, \vec{U}) = (I - A_{VV}(X))^{-1}A_{VU}(X)\vec{U}\)</span>. Then for <em>every</em> jointly hereditary <span class="arithmatex">\(\vec{B}_U \subseteq \vec{A}_U\)</span>, setting <span class="arithmatex">\(\vec{B}_V = \vec{\Phi}(X, \vec{B}_U)\)</span> gives <span class="arithmatex">\(\vec{\Delta}_V = \vec{0}\)</span> and, by the block Schur complement <span class="arithmatex">\((I - J)^{-1}_{UU} = (I - \partial_U \widetilde{F})^{-1}\)</span> and <span class="arithmatex">\((I - J)^{-1}_{VU} = \vec{\Phi} \circ (I - \partial_U \widetilde{F})^{-1}\)</span>,
+    $<span class="arithmatex">\(N_{\text{sys}}\big(\vec{B}_U, \vec{\Phi}(\vec{B}_U)\big) \;\cong\; \Big(N_{\text{elim}}(\vec{B}_U),\; \vec{\Phi}\big(N_{\text{elim}}(\vec{B}_U)\big)\Big).\)</span>$
+    Starting from <span class="arithmatex">\(\vec{0} = (\vec{0}, \vec{\Phi}(\vec{0}))\)</span>, <span class="arithmatex">\(N_{\text{sys}}^k(\vec{0})_U \cong N_{\text{elim}}^k(\vec{0})\)</span> for all <span class="arithmatex">\(k \ge 0\)</span>.</p>
+</li>
+<li>
+<p><em>(Sharp crown-neutrality characterisation.)</em> At each <span class="arithmatex">\(U\)</span>-node <span class="arithmatex">\(u\)</span> of a tree <span class="arithmatex">\(t \in \vec{A}_U^{\text{sys}}\)</span>, let <span class="arithmatex">\(K_u\)</span> be its <strong><span class="arithmatex">\(V\)</span>-crown</strong>: the rooted subtree consisting of <span class="arithmatex">\(u\)</span> and all <span class="arithmatex">\(V\)</span>-nodes reachable below <span class="arithmatex">\(u\)</span> without passing through another <span class="arithmatex">\(U\)</span>-node, whose leaves partition into <span class="arithmatex">\(d \ge 0\)</span> <em><span class="arithmatex">\(U\)</span>-exits</em> <span class="arithmatex">\(u_1, \dots, u_d\)</span> (the children of <span class="arithmatex">\(u\)</span> in <span class="arithmatex">\(\pi(t)\)</span>) and zero or more <em>internal <span class="arithmatex">\(V\)</span>-leaves</em> (of value <span class="arithmatex">\(1\)</span>). Then <span class="arithmatex">\(\mathrm{st}(K_u; s_1, \dots, s_d) = \mathrm{st}_{\text{flat}}(s_1, \dots, s_d)\)</span> holds for <strong>all</strong> <span class="arithmatex">\(s_1, \dots, s_d \ge 1\)</span> <strong>if and only if</strong> <span class="arithmatex">\(K_u\)</span> is <em>Strahler-neutral</em>:</p>
+<ul>
+<li>(<span class="arithmatex">\(d = 0\)</span>) <span class="arithmatex">\(K_u\)</span> is a single unary path (<span class="arithmatex">\(\mathrm{st}(K_u) = 1\)</span>);</li>
+<li>(<span class="arithmatex">\(d = 1\)</span>) <span class="arithmatex">\(K_u\)</span> is a single unary path from <span class="arithmatex">\(u\)</span> to <span class="arithmatex">\(u_1\)</span> (no internal <span class="arithmatex">\(V\)</span>-leaves);</li>
+<li>(<span class="arithmatex">\(d \ge 2\)</span>) all <span class="arithmatex">\(d\)</span> exits branch off at a single vertex <span class="arithmatex">\(v^*\)</span> (the induced tree spanning <span class="arithmatex">\(u\)</span> and <span class="arithmatex">\(\{u_1, \dots, u_d\}\)</span> is a subdivided star centred at <span class="arithmatex">\(v^*\)</span>), no internal <span class="arithmatex">\(V\)</span>-leaf attaches strictly below <span class="arithmatex">\(v^*\)</span>, and every maximal pure-<span class="arithmatex">\(V\)</span> subtree attached at or above <span class="arithmatex">\(v^*\)</span> has Strahler number <span class="arithmatex">\(1\)</span>.
+Whenever every reachable <span class="arithmatex">\(V\)</span>-crown is Strahler-neutral, <span class="arithmatex">\(\mathrm{st}_{\text{elim}}(\pi(t)) = \mathrm{st}_{\text{sys}}(t)\)</span> for all <span class="arithmatex">\(t\)</span> and <span class="arithmatex">\(N_{\text{sys}}^k(\vec{0})_U \cong N_{\text{elim}}^k(\vec{0})\)</span> for all <span class="arithmatex">\(k \ge 0\)</span>.</li>
+</ul>
+</li>
+</ol>
+<p><em>Proof.</em>
+(1) <span class="arithmatex">\(\pi(t)\)</span> is obtained from <span class="arithmatex">\(t\)</span> by finitely many edge contractions; apply Lemma 3 inductively and Theorem 2 (<span class="arithmatex">\(r = 1\)</span>).
+(2) For <span class="arithmatex">\(\vec{B}_V = \vec{\Phi}(\vec{B}_U)\)</span>, <span class="arithmatex">\(\vec{\Delta}_V = A_{VU}\vec{B}_U + A_{VV}\vec{\Phi}(\vec{B}_U) - \vec{\Phi}(\vec{B}_U) = \vec{0}\)</span> and <span class="arithmatex">\(\vec{\Delta}_U = \widetilde{F}(X, \vec{B}_U) - \vec{B}_U\)</span>. By the chain rule, <span class="arithmatex">\(\partial_U \widetilde{F}(X, \vec{B}_U) = J_{UU} + J_{UV}(I - A_{VV})^{-1}A_{VU}\)</span>, which is the Schur complement in <span class="arithmatex">\(I - J\)</span>, so <span class="arithmatex">\((I - J)^{-1}_{UU} = (I - \partial_U \widetilde{F})^{-1}\)</span> and <span class="arithmatex">\((I - J)^{-1}_{VU} = (I - A_{VV})^{-1}A_{VU}(I - \partial_U \widetilde{F})^{-1}\)</span>; multiplying by <span class="arithmatex">\((\vec{\Delta}_U, \vec{0})^T\)</span> yields the intertwining identity.
+(3) (<span class="arithmatex">\(\Leftarrow\)</span>) For <span class="arithmatex">\(d = 0\)</span>, <span class="arithmatex">\(\mathrm{st}(K_u) = 1 = \mathrm{st}_{\text{flat}}(\emptyset)\)</span>. For <span class="arithmatex">\(d = 1\)</span>, unary nodes pass <span class="arithmatex">\(s_1\)</span> unchanged. For <span class="arithmatex">\(d \ge 2\)</span>, the paths from <span class="arithmatex">\(v^*\)</span> to each <span class="arithmatex">\(u_i\)</span> are pure unary so <span class="arithmatex">\(v^*\)</span> receives <span class="arithmatex">\(s_1, \dots, s_d\)</span> plus possibly pure-<span class="arithmatex">\(V\)</span> side-branches of value <span class="arithmatex">\(1\)</span>; since <span class="arithmatex">\(d \ge 2\)</span>, <span class="arithmatex">\(\mathrm{st}_{\text{flat}}(s_1, \dots, s_d) \ge 2\)</span>, and adding extra <span class="arithmatex">\(1\)</span>'s at <span class="arithmatex">\(v^*\)</span> or at nodes strictly above <span class="arithmatex">\(v^*\)</span> changes neither the maximum (<span class="arithmatex">\(\ge 2\)</span>) nor its multiplicity (when <span class="arithmatex">\(\max = 1\)</span> at <span class="arithmatex">\(v^*\)</span>, <span class="arithmatex">\(\ge 2\)</span> exits already equal <span class="arithmatex">\(1\)</span>).
+(<span class="arithmatex">\(\Rightarrow\)</span>) Suppose <span class="arithmatex">\(K_u\)</span> violates neutrality:</p>
+<ul>
+<li><span class="arithmatex">\(d = 0\)</span> and not unary <span class="arithmatex">\(\implies \mathrm{st}(K_u) \ge 2 &gt; 1\)</span>.</li>
+<li><span class="arithmatex">\(d = 1\)</span> and some internal <span class="arithmatex">\(V\)</span>-leaf exists <span class="arithmatex">\(\implies\)</span> setting <span class="arithmatex">\(s_1 = 1\)</span> gives <span class="arithmatex">\(\ge 2\)</span> leaves, so <span class="arithmatex">\(\mathrm{st}(K_u; 1) \ge 2 &gt; 1 = \mathrm{st}_{\text{flat}}(1)\)</span>.</li>
+<li><span class="arithmatex">\(d \ge 2\)</span> and some pure-<span class="arithmatex">\(V\)</span> subtree attached at/above <span class="arithmatex">\(v^*\)</span> has <span class="arithmatex">\(\mathrm{st} \ge 2\)</span>: pick <span class="arithmatex">\(s_1 = \dots = s_d = 1\)</span> (if that pure-<span class="arithmatex">\(V\)</span> subtree has <span class="arithmatex">\(\mathrm{st} = q \ge 2\)</span>, set <span class="arithmatex">\(s_1 = q - 1, s_2 = q - 1\)</span> and others <span class="arithmatex">\(1\)</span>, giving <span class="arithmatex">\(\mathrm{st}(v^*) = q\)</span>, which ties with the pure-<span class="arithmatex">\(V\)</span> subtree to yield <span class="arithmatex">\(\mathrm{st}(K_u) \ge q + 1 &gt; q = \mathrm{st}_{\text{flat}}\)</span>).</li>
+<li><span class="arithmatex">\(d \ge 2\)</span> and an internal <span class="arithmatex">\(V\)</span>-leaf attaches strictly below <span class="arithmatex">\(v^*\)</span> on the branch to <span class="arithmatex">\(u_1\)</span>: set <span class="arithmatex">\(s_1 = 1, s_2 = 2\)</span> and others <span class="arithmatex">\(1\)</span>; the junction below <span class="arithmatex">\(v^*\)</span> produces <span class="arithmatex">\(\ge 2\)</span>, tying with <span class="arithmatex">\(s_2 = 2\)</span> at <span class="arithmatex">\(v^*\)</span> to give <span class="arithmatex">\(\mathrm{st}(K_u) \ge 3 &gt; 2 = \mathrm{st}_{\text{flat}}(1, 2, 1, \dots)\)</span>.</li>
+<li><span class="arithmatex">\(d \ge 2\)</span> and two exits branch at a node <span class="arithmatex">\(v_2\)</span> strictly below another branching node <span class="arithmatex">\(v_1\)</span> (with another exit <span class="arithmatex">\(u^*\)</span> under <span class="arithmatex">\(v_1\)</span> outside <span class="arithmatex">\(v_2\)</span>): set all exits under <span class="arithmatex">\(v_2\)</span> to <span class="arithmatex">\(s\)</span>, <span class="arithmatex">\(u^*\)</span> to <span class="arithmatex">\(s + 1\)</span>, and all others to <span class="arithmatex">\(1\)</span> (with <span class="arithmatex">\(s\)</span> exceeding every pure-<span class="arithmatex">\(V\)</span> subtree value); then <span class="arithmatex">\(\mathrm{st}(v_2) \ge s + 1\)</span> ties with <span class="arithmatex">\(u^*\)</span> at <span class="arithmatex">\(v_1\)</span> to give <span class="arithmatex">\(\mathrm{st}(K_u) \ge s + 2 &gt; s + 1 = \mathrm{st}_{\text{flat}}\)</span>. <span class="arithmatex">\(\blacksquare\)</span></li>
+</ul>
+<h3 id="four-sharp-substitution-regimes-and-contact-stalling">Four sharp substitution regimes and contact stalling<a class="headerlink" href="#four-sharp-substitution-regimes-and-contact-stalling" title="Permanent link">&para;</a></h3>
+<p><em>Independently proved and verified in Burnside rings and exact power series (<code>witness.py</code> §5, 35 checks, 0 failures):</em></p>
+<ol>
+<li><strong>Homogeneous linear elimination (exact intertwining):</strong> <span class="arithmatex">\(U = X + E_2(U) + X\cdot V, \; V = U + X\cdot V\)</span> (with nilpotent <span class="arithmatex">\(J_0\)</span> edge <span class="arithmatex">\(V \to U\)</span>) vs <span class="arithmatex">\(U = X + E_2(U) + X\cdot L(X)\cdot U\)</span>. Exact Burnside-ring equality <span class="arithmatex">\(N_{\text{sys}}^k(0,0)_U = N_{\text{elim}}^k(0)\)</span> and <span class="arithmatex">\(B_V^{(k)} = L(X) \cdot B_U^{(k)}\)</span> for <span class="arithmatex">\(k = 1, 2, 3\)</span> (<span class="arithmatex">\(n \le 7\)</span>).</li>
+<li><strong>Affine linear elimination with <span class="arithmatex">\(V\)</span>-leaves (invariance FAILS!):</strong> <span class="arithmatex">\(U = X + U\cdot V, \; V = X\)</span> vs <span class="arithmatex">\(U = X + X\cdot U\)</span>. Although <span class="arithmatex">\(G = X\)</span> is linear (constant), the crown <span class="arithmatex">\(U(U, V(X))\)</span> has <span class="arithmatex">\(d = 1\)</span> and an internal <span class="arithmatex">\(V\)</span>-leaf, violating neutrality: <span class="arithmatex">\(N_{\text{elim}}^1(0) = X\cdot L(X) = A_U\)</span> in <strong>1 step</strong>, whereas <span class="arithmatex">\(N_{\text{sys}}^1(0, 0)_U = X \subsetneq A_U\)</span> requires <strong>2 steps</strong>. (SCC-block Newton <span class="arithmatex">\(N_{\text{SCC}}\)</span> updates <span class="arithmatex">\(V\)</span> first and recovers <span class="arithmatex">\(A_U\)</span> in 1 sweep!)</li>
+<li><strong>Nonlinear elimination with Strahler-neutral crowns (invariance HOLDS despite <span class="arithmatex">\(\partial^2 G \neq 0\)</span>!):</strong> <span class="arithmatex">\(U = X + X\cdot V, \; V = E_2(U)\)</span> vs <span class="arithmatex">\(U = X + X\cdot E_2(U)\)</span>. Every <span class="arithmatex">\(V\)</span>-crown is a subdivided 2-star with centre <span class="arithmatex">\(v^* = V\)</span> and no internal <span class="arithmatex">\(V\)</span>-leaves, hence Strahler-neutral; <span class="arithmatex">\(N_{\text{sys}}^k(0,0)_U = N_{\text{elim}}^k(0)\)</span> identically in Burnside rings for <span class="arithmatex">\(k = 1, 2, 3\)</span> (<span class="arithmatex">\(n \le 7\)</span>).</li>
+<li>
+<p><strong>Nonlinear nested branching (strict dominance &amp; <span class="arithmatex">\(m - 1\)</span> consecutive stalled steps!):</strong></p>
+<ul>
+<li>On the 2-cycle <strong>A1</strong> (<span class="arithmatex">\(U = X + E_2(V), \; V = E_2(U)\)</span> vs <span class="arithmatex">\(U = X + E_2(E_2(U))\)</span>):</li>
+<li><span class="arithmatex">\(N_{\text{elim}}^k(0)\)</span> has exact missing size <span class="arithmatex">\(3 \cdot 2^k - 2 = 4, 10, 22, 46, 94, \dots\)</span> (<span class="arithmatex">\(k \ge 1\)</span>), never stalling.</li>
+<li>
+<p><span class="arithmatex">\(N_{\text{sys}}^k(0,0)_U\)</span> <strong>stalls at <span class="arithmatex">\(k = 2\)</span></strong> (<span class="arithmatex">\(Y_0^{(1)} = Y_0^{(2)} = X\)</span>, missing degree 4 twice; the degree-4 discrepancy is the single molecular species <span class="arithmatex">\(X^4/(S_2 \wr S_2)\)</span> of stabiliser order <span class="arithmatex">\(|D_4| = 8\)</span>), and follows the alternating exact missing-size sequence <span class="arithmatex">\(4, 4, 10, 16, 34, 64, 130, \dots\)</span> (<span class="arithmatex">\(2^k + 2\)</span> for odd <span class="arithmatex">\(k\)</span>, <span class="arithmatex">\(2^k\)</span> for even <span class="arithmatex">\(k \ge 2\)</span>).</p>
+</li>
+<li>
+<p><strong>General <span class="arithmatex">\(m\)</span>-cycle stalling</strong> (<em>independently proved</em>): for <span class="arithmatex">\(Y_0 = X + E_2(Y_1), \; Y_1 = E_2(Y_2), \dots, Y_{m-1} = E_2(Y_0)\)</span>, the minimal tree of sort <span class="arithmatex">\(Y_{m-r}\)</span> has Strahler number <span class="arithmatex">\(r + 1\)</span> (<span class="arithmatex">\(r = 1, \dots, m - 1\)</span>), and the minimal non-leaf tree of sort <span class="arithmatex">\(Y_0\)</span> is the complete binary tree of height <span class="arithmatex">\(m\)</span> with <span class="arithmatex">\(2^m\)</span> leaves and Strahler number <span class="arithmatex">\(m + 1\)</span>. Hence <span class="arithmatex">\(N_{\text{sys}}^k(\vec{0})_0 = X\)</span> for all <span class="arithmatex">\(k = 1, 2, \dots, m\)</span>: sort <span class="arithmatex">\(Y_0\)</span> <strong>stalls for <span class="arithmatex">\(m - 1\)</span> consecutive Newton steps</strong> (whereas the eliminated scalar equation <span class="arithmatex">\(Y_0 = X + E_2^{\circ m}(Y_0)\)</span> strictly advances at every step!). Verified for <span class="arithmatex">\(m = 3, 4\)</span> to degree 40.</p>
+</li>
+</ul>
+</li>
+</ol>
+<p><em>Exhaustive combinatorial checks</em> (<code>witness.py</code> §5a–b): edge-contraction monotonicity verified on all <span class="arithmatex">\(2143+\)</span> <code>(tree, edge)</code> pairs for unlabelled rooted trees up to <span class="arithmatex">\(9\)</span> vertices; the Strahler-neutral crown theorem verified against all value assignments <span class="arithmatex">\(s_i \in \{1, 2, 3\}\)</span> on all <span class="arithmatex">\(902\)</span> rooted crowns up to <span class="arithmatex">\(7\)</span> nodes (0 mismatches).</p>
+<h2 id="6-sharp-failure-of-componentwise-heredity-a-closed-form-degree-4-burnside-ring-counterexample">6. Sharp failure of componentwise heredity: a closed-form degree-4 Burnside-ring counterexample<a class="headerlink" href="#6-sharp-failure-of-componentwise-heredity-a-closed-form-degree-4-burnside-ring-counterexample" title="Permanent link">&para;</a></h2>
+<p>In a 1-sort equation, heredity (subtree-closure) cannot be dropped: <code>newton-iteration-strahler</code> §7 gives a degree-7 cycle-index counterexample (<span class="arithmatex">\(B = A_3\)</span>, coefficient <span class="arithmatex">\(-1/8\)</span> at <span class="arithmatex">\(x_1^3 x_2^2\)</span>). In a multisort system, a new structural hypothesis enters: <strong>joint (cross-sort) heredity</strong> is strictly stronger than <strong>componentwise (same-sort) heredity</strong> (each <span class="arithmatex">\(B_i\)</span> closed under sort-<span class="arithmatex">\(i\)</span> subtrees).</p>
+<p><strong>Proposition 2 (componentwise heredity does not suffice).</strong> <em>Independently proved.</em> Consider the 2-sort system of alternating commutative binary trees
+$<span class="arithmatex">\(Y_0 = X + E_2(Y_1), \qquad Y_1 = X + E_2(Y_0),\)</span>$
+and the subspecies vector <span class="arithmatex">\(\vec{B} = (B_0, B_1) = (X + E_2(X), \; 0) \subseteq (A_0, A_1)\)</span> (where <span class="arithmatex">\(E_2(X) \subseteq A_0\)</span> consists of a <span class="arithmatex">\(Y_0\)</span>-root with two <span class="arithmatex">\(Y_1\)</span>-leaf children). Then:</p>
+<ol>
+<li><span class="arithmatex">\(\vec{B}\)</span> is <strong>componentwise hereditary</strong>: trees in <span class="arithmatex">\(B_0\)</span> have no proper <span class="arithmatex">\(Y_0\)</span>-subtrees at all, and <span class="arithmatex">\(B_1 = 0\)</span> has no trees, so each <span class="arithmatex">\(B_i\)</span> is vacuously closed under sort-<span class="arithmatex">\(i\)</span> subtrees. It fails only cross-sort heredity (the <span class="arithmatex">\(E_2(X)\)</span>-tree in <span class="arithmatex">\(B_0\)</span> has <span class="arithmatex">\(Y_1\)</span>-leaf children outside <span class="arithmatex">\(B_1 = 0\)</span>).</li>
+<li>
+<p>The simultaneous Newton step <span class="arithmatex">\(N_{\text{sim}}(\vec{B})\)</span> evaluates in <strong>exact closed form</strong> (finite polynomial in the Burnside ring) to:
+    $<span class="arithmatex">\(N_{\text{sim}}(\vec{B})_0 = X, \qquad N_{\text{sim}}(\vec{B})_1 = X + E_2(X) + \Big(E_2(E_2(X)) - E_2(X)^2\Big).\)</span>$</p>
+</li>
+<li>
+<p>Its degree-4 component is the <strong>genuinely virtual</strong> Burnside-ring difference
+    $<span class="arithmatex">\(X^4/(S_2 \wr S_2) \;-\; X^4/(S_2 \times S_2),\)</span>$
+    which has:</p>
+<ul>
+<li><strong>labelled exponential generating series coefficient</strong> <span class="arithmatex">\(4!/8 - 4!/4 = 3 - 6 = \mathbf{-3} &lt; 0\)</span> at <span class="arithmatex">\(x^4/4!\)</span> (already negative at the labelled level!),</li>
+<li><strong>cycle index</strong> <span class="arithmatex">\(-\frac{1}{8} x_1^4 - \frac{1}{4} x_1^2 x_2 + \frac{1}{8} x_2^2 + \frac{1}{4} x_4\)</span>,</li>
+<li><strong>unlabelled type generating series</strong> <span class="arithmatex">\(\widetilde{N}_1(x) = x + x^2 + 0 \cdot x^4\)</span> (<strong>completely nonnegative!</strong>).</li>
+</ul>
+</li>
+</ol>
+<p><em>Proof.</em> We have <span class="arithmatex">\(H_0(X, B_0, B_1) = X + E_2(0) = X\)</span>, so <span class="arithmatex">\(\Delta_0 = -E_2(X)\)</span>; <span class="arithmatex">\(H_1(X, B_0, B_1) = X + E_2(X + E_2(X)) = X + E_2(X) + X \cdot E_2(X) + E_2(E_2(X)) = \Delta_1\)</span>; and <span class="arithmatex">\(J(B_0, B_1) = \begin{pmatrix} 0 &amp; 0 \\ X + E_2(X) &amp; 0 \end{pmatrix}\)</span> is strictly lower-triangular, so <span class="arithmatex">\((I - J)^{-1} = \begin{pmatrix} 1 &amp; 0 \\ X + E_2(X) &amp; 1 \end{pmatrix}\)</span>. Multiplying <span class="arithmatex">\((I - J)^{-1}(\Delta_0, \Delta_1)^T\)</span> gives <span class="arithmatex">\(N_0 = B_0 + \Delta_0 = X\)</span> and
+$<span class="arithmatex">\(N_1 = (X + E_2(X))(-E_2(X)) + X + E_2(X) + X \cdot E_2(X) + E_2(E_2(X)) = X + E_2(X) + E_2(E_2(X)) - E_2(X)^2.\)</span>$
+Since <span class="arithmatex">\(E_2(E_2(X)) \cong X^4/(S_2 \wr S_2)\)</span> (<span class="arithmatex">\(|D_4| = 8\)</span>, cycle index <span class="arithmatex">\(\frac{1}{8}(x_1^4 + 2x_1^2 x_2 + 3x_2^2 + 2x_4)\)</span>) and <span class="arithmatex">\(E_2(X)^2 \cong X^4/(S_2 \times S_2)\)</span> (<span class="arithmatex">\(|S_2 \times S_2| = 4\)</span>, cycle index <span class="arithmatex">\(\frac{1}{4}(x_1^4 + 2x_1^2 x_2 + x_2^2)\)</span>), subtracting yields the stated Burnside-ring, labelled, cycle-index, and type-series values (in the type series, <span class="arithmatex">\(+1\)</span> orbit minus <span class="arithmatex">\(1\)</span> orbit cancels to <span class="arithmatex">\(0\)</span>). <span class="arithmatex">\(\blacksquare\)</span></p>
+<p><em>Structural significance.</em> This counterexample establishes two independent facts simultaneously: (i) joint cross-sort heredity cannot be weakened to componentwise heredity in Theorem 1 (independently complementing the degree-7 ordered binary-tree counterexample integrated concurrently in <a href="../noncommutative-newton-strahler/">noncommutative-newton-strahler</a> §6.2); and (ii) nonnegativity of the unlabelled type series <span class="arithmatex">\(\widetilde{N}(x)\)</span> does <strong>not</strong> certify genuineness of a virtual species Newton step, because two distinct subgroup classes (<span class="arithmatex">\(S_2 \wr S_2\)</span> and its index-2 subgroup <span class="arithmatex">\(S_2 \times S_2\)</span>) contribute <span class="arithmatex">\(+1\)</span> and <span class="arithmatex">\(-1\)</span> orbits that cancel in total type count while remaining nonzero and negative in the Burnside ring, cycle index, and labelled EGF.</p>
+<p><em>Computational evidence</em> (<code>witness.py</code> §6, 12 checks, 0 failures): verified in exact Burnside rings (<code>molalg.V</code>), cycle indices, labelled counts, and type series.</p>
+<h2 id="7-open-items">7. Open items<a class="headerlink" href="#7-open-items" title="Permanent link">&para;</a></h2>
+<ul>
+<li><code>unknown</code>: whether <a href="../literature/#bll-1998"><code>bll-1998</code></a> §3.3 (p. 222) or Décoste–Labelle–Leroux (1982) treat block-partition / Gauss–Seidel Newton iteration or substitution monotonicity at species level (neither text was read here).</li>
+<li><code>unknown</code>: tightest general bound on the maximum number of consecutive stalled steps under simultaneous Newton in terms of strongly connected component diameter and branching arities, and a block-partition analogue of the tropical Bellman–Ford contact law established for simultaneous Newton in <a href="../noncommutative-newton-strahler/">noncommutative-newton-strahler</a> §5.</li>
+<li><code>unknown</code>: lifting ordered-block Newton <span class="arithmatex">\(N_{\mathcal{P}}\)</span> and substitution dominance to the two-sided <span class="arithmatex">\(M_d(R \otimes R^{\mathrm{op}})\)</span> noncommutative framework of <a href="../noncommutative-newton-strahler/">noncommutative-newton-strahler</a> (where simultaneous <span class="arithmatex">\(r = 1\)</span> is now proved).</li>
+<li><code>unknown</code>: whether Jacobi (simultaneous diagonal) Newton <span class="arithmatex">\(N_{\text{diag}}(\vec{B})_i = B_i + L(J_{ii}(\vec{B}))(H_i(X, \vec{B}) - B_i)\)</span> admits a clean joint-heredity proof and exact tree parameter comparable to <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}\)</span>.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../molecular-algebra/">Exact molecular algebra of virtual species, and the dissymmetry isomorphism</a> — declared dependency; cited in the record's fields</li>
+<li><a href="../newton-iteration-strahler/">Newton iteration and the Strahler filtration: arity-exact contact, series schemes and the limits of heredity</a> — declared dependency; cited in the record's fields; cited in the argument</li>
+<li><a href="../newton-iteration-virtual-species/">Newton iteration for implicit species: Strahler classes and exact contact</a> — declared dependency; cited in the record's fields; cited in the argument</li>
+<li><a href="../noncommutative-newton-strahler/">Noncommutative and valuation-graded multisort Newton–Strahler iteration</a> — cited in the argument</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/bfbc55e5ebd15db67decbc398b5ba12da46082e2/research/computational-realisation/molecular-newton/molalg.py"><code>research/computational-realisation/molecular-newton/molalg.py</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/a5a8c53240764ba4603c85856dc07cb65d386da1/research/structural-identities/block-newton-substitution/witness.py"><code>research/structural-identities/block-newton-substitution/witness.py</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>
