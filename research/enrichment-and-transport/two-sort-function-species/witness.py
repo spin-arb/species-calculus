@@ -1045,5 +1045,26 @@ g1 = solve_graphdeg(1)
 check(sorted(g1) == [(0, 1), (1, 1)], "graph-degree reading, k=1: only T + X.T, polynomial in X")
 check(any(key[0] >= 3 and key[1] == 1 for key in solve_graphdeg(2)), "graph-degree reading, k=2: chains exist")
 
+
+
+# Ex 3.27 c under the incident-edge reading: root has 2..k children, non-root internal vertices 1..k-1 children
+def solve_graphdeg_c(kk):
+    Nn = solve(1, kk - 1) if kk >= 2 else {(0, 1): Q(1)}
+    Ne = {key: v / (factorial(key[0]) * factorial(key[1])) for key, v in Nn.items()}
+    acc = {}
+    for j in range(2, kk + 1):
+        for key, v in egf_pow(Ne, j).items():
+            acc[key] = acc.get(key, 0) + v / factorial(j)
+    R = {(0, 1): Q(1)}
+    for (i, jj), v in acc.items():
+        if i + 1 <= NB:
+            R[(i + 1, jj)] = R.get((i + 1, jj), 0) + v
+    return {key: v * factorial(key[0]) * factorial(key[1]) for key, v in R.items() if v}
+
+
+for kk in range(2, 5):
+    gc = solve_graphdeg_c(kk)
+    check(all(gc.get((n, 2), 0) > 0 for n in range(1, NB + 1)), f"incident-edge reading, 3.27 c fails for k={kk}: two leaves, every n")
+
 print(f"{NCHK[0]} checks, {len(FAIL)} failures")
 sys.exit(1 if FAIL else 0)

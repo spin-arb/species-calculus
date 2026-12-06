@@ -47,3 +47,11 @@ Decision (delegated, mine): #27 integrates first as the primary record. #29 is r
 ## 2026-12-06 — rebase onto master e13de87
 
 #27 (two-sort-species) and #28 (weighted-species-exercises, Ex. 3.1–3.6, 3.8, 3.9) merged. Surface row ch3 rewritten from master's version: 30 of 35 units treated (12 + 8 + 9 + Ex. 3.27); open: Ex. 3.13, 3.19–3.22.
+
+## 2026-12-06 — second overlap (#30) and the final cut
+
+When I tried to merge #29 at 4a17464, it was refused for conflicts: #30 (`multisort-species`, a third peer) had merged at 3c00545. #30 covers Proposition 0, the general proof of (3.15 a) and Ex. 3.27 under the number-of-children reading. It also checks the naturality of every isomorphism in #27. I read it after my own work. Two of its statements are not supported:
+- §4 says that under the undirected-degree reading "the bounds shift by one at the root and the conclusions stand". That is false. Part b fails at k = 1, and part c fails for every k ≥ 2: the root has two children, each heading a chain of one-child vertices. I added this to the witness (§10, k = 2, 3, 4, n ≤ 7) and it confirmed the failure; 5986 checks, 0 failures.
+- §6 says that two-sort-species §4 "shows" the cylindrical reading of 3.17 b to be necessary, and that the literal species "were not tried". Two-sort-species does not show it. My strict-reading counterexample does.
+
+Final cut of the record: the Y-freeness criterion (citing #30 §3 for (3.15 a)), the literal-reading counterexample for 3.17 b, the incident-edge counterexample for 3.27 (an objection to #30 §4), and the concordance table extended to #30. The duplicated material stays in first-derivation.md only. Treated units are unchanged by this PR beyond what #27, #28 and #30 already count. Its contribution is two settled readings, one correction and an independent agreement.
