@@ -23,17 +23,17 @@ $$
 
 Read as words, those two parts form a context $w\mapsto uwv$. Composition leads to a construction on any monoid. Forgetting the position of the hole leads to a different question: which operations survive a loss of information?
 
-These are the library’s first connected records:
+## The library
 
-- [One-hole word contexts](one-hole-word-contexts.md): a natural correspondence, a monoid of contexts, and the information retained by its action.
-- [Differentiation under forgetting](differentiation-and-forgetting.md): natural transformations, counting series and an obstruction to substitution.
+Every page below is generated from a canonical record in the library: {{ record_count }}, with their statements, standing, source locators, arguments, dependencies and evidence. A record merged into the library appears here at the next deployment. See all [records](records.md) with their statements, or how they draw on one another under [relations](relations.md).
 
+{{ catalogue }}
 <div class="standing" markdown>
-These pages present selected arguments from the existing library records. The records distinguish source-stated results from independent proofs and computational evidence; neither record currently reports second-reader scrutiny. “Independently proved” describes the argument’s provenance, not a claim of novelty or independent review.
+Each record marks the standing of its assertions: source-stated, independently proved, computational evidence, conjecture, provisional or unknown. “Independently proved” describes the argument’s provenance, not a claim of novelty or of independent review; a record says when a second reader has examined it.
 </div>
 
 ## A library that grows through mathematics
 
 The scope includes structural operations and their laws, recursive constructions, symmetry, associated series, weighting, multiple sorts and computational realisations. The foundational territory is the complete 1998 Bergeron–Labelle–Leroux monograph and their distinct 2013 introductory manuscript; see the [literature](literature.md).
 
-The organisation follows constructions and the relations discovered between them. New pages should arise from substantive mathematical records: a correspondence, a generalisation, a derivation or a precise obstruction. The links between arguments can grow without imposing a fixed taxonomy in advance.
+The organisation follows constructions and the relations discovered between them. Pages arise from substantive mathematical records: a correspondence, a generalisation, a derivation or a precise obstruction. The links between arguments can grow without imposing a fixed taxonomy in advance.
