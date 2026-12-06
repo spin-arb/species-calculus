@@ -11,3 +11,17 @@ Investigation `structural-operations--derivative-as-restriction`. Append-only. D
 **Accuracy and completeness rule.** As in the drawn-on investigation: every assertion carries a standing; *source-stated* only with a checked locator; *independently proved* only with the complete argument in the record, including empty and boundary cases, inverse verification and naturality for each isomorphism; *computational evidence* only for what `witness.py` checks, with its range printed. A finite check never upgrades a general claim; a contradicting check withdraws or corrects the statement, recorded here.
 
 **Budget.** One working session (about three hours) and one integrated PR. Open questions are recorded as `unknown` or `conjecture`.
+
+## Sources read
+
+- `bll-2013` (SHA-256 8367784c…445b9, fetched and verified 2026-12-06), extracted text: Definition 2.22 (p. 43), Example 2.24 (pp. 43–44), Remark 2.29 (p. 46), Definition 2.31 (p. 47, located only), Definition 2.35 (p. 51), Exercise 2.37 (p. 68). Molecular species do not appear in `bll-2013` (text search for molecular, stabiliser, transitive, quotient). `bll-1998` not accessible here.
+
+## 2026-12-06 — results against the frozen rule
+
+**Method.** Proved the Mackey-type decomposition by hand with explicit forward and inverse maps, then wrote `witness.py` (brute-force S_n-sets of cosets, all subgroup classes of S_n for n ≤ 5, two-generated enumeration cross-checked by class counts 1, 2, 4, 11, 19).
+
+**A refuted guess.** While writing the degree-4 integrability check I expected X·E₃ (the source's example) to be the only non-integrable molecular species of degree 4. The first run refuted this: six of eleven have no antiderivative. The check was corrected to the computed classification (five integrable, each with one antiderivative, matching the five transitive groups of degree 5), a further check added that no multiple of any of the six integrates, and the record states the computed result. No record statement had been written on the wrong guess.
+
+**Outcome.** Record library/laws/derivative-as-restriction.md: the explicit natural isomorphism (X^n/H)′ ≅ Σ_O X^{n−1}/K_O and its instances (conjecture of differentiation-and-forgetting §7 settled; L′ ≅ L·L in degree n is H = 1); higher derivatives; criterion for F′ ≅ G′ and the counterexample to sufficiency of ∂₁Z (sharp in degree 3); non-descent of the Cartesian product to Z_F(y, x², …); antiderivative existence theorem via transitive extensions, the degree ≤ 3 and degree-4 classification, a hand proof strengthening bll-2013 Remark 2.29 and completeness of Exercise 2.37's solutions. Witness: 29 checks, 0 failures.
+
+**Budget.** Within the frozen bound: one session, one PR. Open items recorded as `unknown`.
