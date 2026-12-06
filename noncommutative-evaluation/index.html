@@ -1,0 +1,1283 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="The classical weighted-species operations multiply weights over unordered blocks and so require commutativity (source-stated). Uniform ways of multiplying values along F-structures are exactly natural transformations F → L in all monoids, F → 1 + C modulo rotation, and the unique F → E in …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/noncommutative-evaluation/">
+      
+      
+      
+        <link rel="prev" href="../noncommutative-newton-strahler/">
+      
+      
+        <link rel="next" href="../species-differential-operators/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Noncommutative evaluation along species structures - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Noncommutative evaluation along species structures
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-where-the-classical-theory-uses-commutativity" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Where the classical theory uses commutativity
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-evaluations-are-natural-transformations-into-l-1--c-or-e" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Evaluations are natural transformations into L, 1 + C or E
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-which-species-admit-evaluations" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Which species admit evaluations
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-ordered-and-cyclic-substitution-and-their-chain-rules" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Ordered and cyclic substitution, and their chain rules
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-derivatives-of-forgetting-two-sided-cyclic-and-commutative-derivatives" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Derivatives of forgetting: two-sided, cyclic and commutative derivatives
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-open-from-here" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Open from here
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-where-the-classical-theory-uses-commutativity" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Where the classical theory uses commutativity
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-evaluations-are-natural-transformations-into-l-1--c-or-e" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Evaluations are natural transformations into L, 1 + C or E
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-which-species-admit-evaluations" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Which species admit evaluations
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-ordered-and-cyclic-substitution-and-their-chain-rules" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Ordered and cyclic substitution, and their chain rules
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-derivatives-of-forgetting-two-sided-cyclic-and-commutative-derivatives" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Derivatives of forgetting: two-sided, cyclic and commutative derivatives
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-open-from-here" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Open from here
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>noncommutative-evaluation</code></div>
+
+<h1 id="noncommutative-evaluation-along-species-structures">Noncommutative evaluation along species structures<a class="headerlink" href="#noncommutative-evaluation-along-species-structures" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>The classical weighted-species operations multiply weights over unordered blocks and so require commutativity (source-stated). Uniform ways of multiplying values along F-structures are exactly natural transformations F → L in all monoids, F → 1 + C modulo rotation, and the unique F → E in commutative monoids. F → L exists iff F is asymmetric; F → 1 + C iff every automorphism group of an F-structure is cyclic and acts freely; F′ is asymmetric iff every automorphism group acts freely. So C₄ carries trace values and X⁴/V₄ does not, although the companion record shows that no derivative type series, nor even the derivative, separates them. For ordered substitution the chain rule is two-sided: (L∘G)′ ≅ (L∘G)·G′·(L∘G), with the classical (L′∘G)·G′ failing at size 2. For cyclic substitution the derivative lifts trace values to word values: (C∘G)′ ≅ G′·(L∘G). The derivatives of the forgetful maps L → 1 + C and L → E are the cyclic derivative and the commutative derivative of words; refilling the hole inverts each, up to |w|, exactly on words, traces and monomials respectively.</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked on each assertion. Nothing here has had a second reader. Novelty is unknown throughout: §2 is a Yoneda argument whose operadic counterpart is plausibly folklore, and §5 recovers known identities of noncommutative calculus (leads below).</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> M a monoid; A a K-algebra, K ⊆ ℂ; U* the free monoid on U; m̂ : U* → M the morphism extending m : U → M. M/≈ is M modulo the equivalence relation generated by xy ≈ yx; A/[A, A] is A modulo the K-span of commutators; tr denotes either quotient map. L, C, E: linear orders, cyclic orders, sets; 1 the species with one structure on ∅ only, so (1 + C)[∅] is a single point (the empty cyclic word). X^n/H as in <a href="../differentiation-and-forgetting/">differentiation-and-forgetting</a>. An <em>evaluation</em> of a species F is defined in §2. For words: ∂_a w = {(u, v) : w = uav} (two-sided derivative, a multiset of contexts, as in <a href="../one-hole-word-contexts/">one-hole-word-contexts</a> §3); D_a w = Σ_{(u, v) ∈ ∂_a w} vu (cyclic derivative).</p>
+<p><strong>Hypotheses.</strong> species of finite structures; arbitrary monoids or K-algebras with K ⊆ ℂ for §2–§5; G(0) = 0 for substitution; x central in generating series; in §4 the outer species' own weights are taken central (as for unweighted C).</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c…445b9) Definition 3.2 (p. 76), Proposition 3.5 and Definition 3.6 (p. 77), Table 3.1 and Definition 3.9 (p. 79), Exercise 3.7 (pp. 96–97); <a href="../literature/#bll-1998"><code>bll-1998</code></a> eq. 1.4.28 (C′ = L, p. 49), eq. 1.4.37 (L′ = L², p. 50) and Remark 1.4.10 (p. 52), as checked in the companion records.</p>
+<p><strong>Dependencies.</strong> <a href="../one-hole-word-contexts/">one-hole-word-contexts</a> (contexts, ordered product rule, commutative shadow); <a href="../differentiation-and-forgetting/">differentiation-and-forgetting</a> (§2 functoriality of the derivative on natural transformations; §5 C₄ and X⁴/V₄); finite checks in <a href="https://github.com/spin-arb/species-calculus/blob/8c1dcd8dd8fb25b99da5b1dde5386d50cb854f9f/research/enrichment-and-transport/noncommutative-evaluation/witness.py">witness.py</a>, 15 291 checks.</p>
+<p><strong>Record type.</strong> law (a characterisation, with constructions, chain rules, inverses and counterexamples)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/8c1dcd8dd8fb25b99da5b1dde5386d50cb854f9f/library/laws/noncommutative-evaluation.md">library/laws/noncommutative-evaluation.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-where-the-classical-theory-uses-commutativity">1. Where the classical theory uses commutativity<a class="headerlink" href="#1-where-the-classical-theory-uses-commutativity" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated (<a href="../literature/#bll-2013"><code>bll-2013</code></a>, pp. 77 and 79 image-checked).</em> An R-weighted species takes weights in R, “a ring of formal power series or of polynomials over a ring K ⊆ ℂ” (Definition 3.6, p. 77), so R is commutative. Transport preserves weights, so isomorphic structures have equal weights (p. 77). Table 3.1 (p. 79) gives the weight of an F·G-structure (f, g) as w(f)v(g), of an F∘G-structure (π, f, (γ_p)_{p∈π}) as w(f) ∏_{p∈π} v(γ_p), and of an F′-structure as w(s); the text calls this a principle of multiplicativity. The cycle-index plethysm raises weights to the power k (Definition 3.9, p. 79).</p>
+<p><em>Located in extracted text, not image-checked.</em> Exercise 3.7 (p. 96) weights a word ij…k by the commutative monomial t_i t_j ⋯ t_k, calls words m and m′ conjugate if m = uv and m′ = vu, says this is an equivalence relation, and calls its classes circular words.</p>
+<p><em>Independently observed.</em> ∏_{p∈π} is a product over an unordered set of blocks; it is defined only when the factors commute. The product w(f)v(g) and the derivative w(s) need no commutativity. With weights in a monoid M the definition of an M-weighted species is unchanged (transport-invariant w_U : F[U] → M), and sum, product (weights multiplied in factor order), derivative and pointing are defined verbatim; only substitution needs more.</p>
+<h2 id="2-evaluations-are-natural-transformations-into-l-1--c-or-e">2. Evaluations are natural transformations into L, 1 + C or E<a class="headerlink" href="#2-evaluations-are-natural-transformations-into-l-1--c-or-e" title="Permanent link">&para;</a></h2>
+<p><strong>Definition.</strong> An <em>evaluation</em> of F in monoids assigns to every monoid M, finite set U, F-structure f on U and family m : U → M a value e(f, m) ∈ M, natural in M (h(e(f, m)) = e(f, h∘m) for monoid morphisms h) and in transport (e(F[σ]f, m) = e(f, m∘σ) for bijections σ : U → V and m : V → M). It is <em>multilinear</em> when, in the free monoid, e(f, ι_U) uses each letter of U exactly once (ι_U(u) = u). A <em>trace evaluation</em> is the same with values in M/≈ (a functor of M, since h(xy) = h(x)h(y) ≈ h(y)h(x)).</p>
+<p><strong>Theorem 2.1.</strong> <em>Independently proved.</em></p>
+<ol>
+<li>Evaluations of F correspond bijectively to natural transformations φ : F → W, where W[U] = U*, by φ(f) = e(f, ι_U) and e(f, m) = m̂(φ(f)). Multilinear evaluations correspond to natural transformations F → L.</li>
+<li>Multilinear trace evaluations correspond to natural transformations F → 1 + C.</li>
+<li>In commutative monoids every species has exactly one multilinear evaluation, ∏_{u∈U} m(u), corresponding to the unique F → E.</li>
+</ol>
+<p><em>Proof.</em> (1) m = m̂ ∘ ι_U, so naturality in M along m̂ gives e(f, m) = m̂(e(f, ι_U)): e is determined by φ, and conversely every family φ defines an M-natural e. For σ : U → V, naturality in transport gives φ_V(F[σ]f) = e(f, ι_V∘σ) = σ*(e(f, ι_U)) = σ*(φ_U(f)), with σ* : U* → V* induced by σ, by M-naturality along σ*; so φ is natural exactly when e is. Words using each letter of U once are the linear orders of U. (2) The same argument with M/≈: e(f, m) = tr(m̂)(ψ(f)), ψ(f) ∈ U*/≈. In a free monoid ≈ is conjugacy (Exercise 3.7: conjugacy is an equivalence relation, extracted text), and the conjugacy classes of words using each letter once are the cyclic orders of U for U ≠ ∅ and the single empty class for U = ∅: this is (1 + C)[U]. (3) In commutative monoids the free object is ℕ^U; its only element using each letter once is the product of all letters, the unique E-structure. ∎</p>
+<p><em>Reading.</em> The classical theory needs nothing from F because E is terminal; noncommutative values need F to supply an order (L) or a cyclic order (1 + C). The hierarchy of monoid quotients words → circular words → monomials is, by Yoneda, the hierarchy of species L → 1 + C → E. Product F·G is the asymmetric two-sort case: the two sorts are read first F, then G.</p>
+<h2 id="3-which-species-admit-evaluations">3. Which species admit evaluations<a class="headerlink" href="#3-which-species-admit-evaluations" title="Permanent link">&para;</a></h2>
+<p><strong>Lemma 3.1.</strong> <em>Independently proved.</em> For species F and Q, a natural transformation F → Q is the same as a choice, for one representative f of each isomorphism type, of a Q-structure on its underlying set fixed by Aut(f) ≤ Sym(U). Transport determines the rest; it is well defined because two transports σf = τf differ by τ⁻¹σ ∈ Aut(f), which fixes the chosen Q-structure; conversely naturality forces the image of f to be Aut(f)-fixed. Hence |Nat(X^n/H, Q)| = |Q[n]^H|.</p>
+<p><strong>Theorem 3.2.</strong> <em>Independently proved.</em></p>
+<ol>
+<li>F → L exists iff F is asymmetric (every Aut(f) trivial): the stabiliser of a linear order is trivial. Then F ≅ Σ_n a_n X^n, for each type a natural bijection X^n[U] → (the type) being β ↦ F[β](f), injective because Aut(f) = 1.</li>
+<li>F → 1 + C exists iff every Aut(f) is cyclic and acts freely (semiregularly) on U. The stabiliser of a cyclic order on n points is the rotation group ⟨r⟩ (for n ≤ 2 this is all of Sym(U)), cyclic and regular; its subgroups are cyclic and semiregular. Conversely if H = ⟨g⟩ is semiregular of order k, g has m = n/k cycles (a₁ … a_k)(b₁ … b_k)⋯; the cyclic order a₁ b₁ ⋯ a₂ b₂ ⋯ a_k b_k ⋯ is rotated m places by g, so H fixes it.</li>
+<li>F′ is asymmetric iff every Aut(f) acts freely. An F′-structure is f on U + {∗}; its automorphisms are the elements of Aut(f) fixing ∗; all of these are trivial for every f and every choice of point iff Aut(f) acts freely.</li>
+<li><em>Count.</em> If H is cyclic and semiregular of order k on n = km points, it fixes φ(k)(m − 1)! k^{m−1} cyclic orders (φ Euler's function). Such a c determines the generator g = r_c^m of H; given g and a point x, c is x, y₂, …, y_m, g(x), g(y₂), … with y₂, …, y_m representatives of the other m − 1 orbits in some order: (m − 1)! k^{m−1} choices, distinct c giving distinct data.</li>
+</ol>
+<p><strong>Consequences.</strong></p>
+<ul>
+<li>E_n, n ≥ 2, has no word evaluation; E₂ has exactly one trace evaluation (tr(ab) = tr(ba)); E_n, n ≥ 3, has none. C_n has trace evaluations (Aut = rotations) but no word evaluation for n ≥ 2.</li>
+<li>Differentiation upgrades: by functoriality (<a href="../differentiation-and-forgetting/">differentiation-and-forgetting</a> §2), F → 1 + C gives F′ → C′ ≅ L, so a trace-evaluable species has a word-evaluable derivative. The converse fails exactly at non-cyclic free actions.</li>
+<li><strong>Counterexample (sharp).</strong> C₄ and X⁴/V₄: both groups act regularly, so (C₄)′ ≅ (X⁴/V₄)′ ≅ X³ (companion record §5) and both derivatives have 3! word evaluations. C₄ has 2 trace evaluations (the two orientations); V₄ is not cyclic, so X⁴/V₄ has none. Noncommutative trace values separate a pair that every derivative type series, and the derivative itself, identify.</li>
+</ul>
+<p><em>Computational evidence.</em> For n ≤ 5 and all subgroups of S_n generated by at most two elements (1, 2, 6, 30, 156 subgroups): word evaluations exist iff H = 1, trace evaluations iff H is cyclic and semiregular, and the count formula holds; for n ≤ 4, (X^n/H)′ is asymmetric iff H is semiregular, computed from structures; each trace evaluation is constant on H-orbits (witness §1).</p>
+<h2 id="4-ordered-and-cyclic-substitution-and-their-chain-rules">4. Ordered and cyclic substitution, and their chain rules<a class="headerlink" href="#4-ordered-and-cyclic-substitution-and-their-chain-rules" title="Permanent link">&para;</a></h2>
+<p><strong>Ordered substitution.</strong> <em>Independently proved.</em> For (F, w) with φ : F → L and (G, v), G(0) = 0, give the F∘G-structure (π, f, (γ_p)) the weight w(f) · ∏ v(γ_p), the product taken along the order φ(f) of the blocks. This is transport-invariant because φ, w and v are. Up to weighted isomorphism it does not depend on φ: F ≅ Σ a_n X^n by Theorem 3.2(1); a natural transformation X^n → L is β ↦ β∘q for a fixed order q of [n] (Lemma 3.1), and (β, γ) ↦ (β∘q, γ) is a weight-preserving natural isomorphism to the case q = id, where X^n ∘ G ≅ G^n, the ordered product. Hence, with exponential series having coefficients in A and x central, (F ∘ G)(x) = Σ_n c_n G(x)^n, c_n the sum of the weights of the a_n types of size n, and (F·G)(x) = F(x)G(x) in this order.</p>
+<p><strong>Two-sided chain rule.</strong> <em>Independently proved.</em> By the ordered product rule (weight-preserving, since the isomorphism (F·G)′ ≅ F′·G + F·G′ keeps factor order), (G^n)′ ≅ Σ_{i+j=n−1} G^i · G′ · G^j. Hence</p>
+<p>(F ∘_φ G)′ ≅ Σ_n a_n Σ_{i+j=n−1} G^i · G′ · G^j, in particular (L∘G)′ ≅ (L∘G) · G′ · (L∘G),</p>
+<p>with series d/dx (1 − G)⁻¹ = (1 − G)⁻¹ G′ (1 − G)⁻¹. Structurally, φ′ : F′ → L′ ≅ L·L splits the blocks of an F′∘G-structure into those left and right of the hole, and the weight of an (F∘G)′-structure is w(f) · (left product) · v(γ_hole) · (right product): the G′ factor is inserted at the hole, as in the morphism chain rule of <a href="../one-hole-word-contexts/">one-hole-word-contexts</a> §5. The classical form (F′∘G)·G′ has the same underlying species and the same commutative shadow, but puts G′ last.</p>
+<ul>
+<li><strong>Counterexample.</strong> G = X_a + X_b + E₂ weighted c (series (a + b)x + cx²/2). On a 2-set, (L∘G)′ has inventory 3ac + 3ca + 3bc + 3cb (plus terms in a, b only), while (L∘G)²·G′ gives 4ac + 2ca + 4bc + 2cb. After abelianising they agree (witness §2).</li>
+</ul>
+<p><strong>Cyclic substitution and the lift.</strong> <em>Independently proved.</em> For χ : F → 1 + C, F's weights central and G(0) = 0, give (π, f, (γ_p)) the value tr(∏ v(γ_p)) ∈ M/≈, the product taken around χ(f) from any starting block; this is well defined because rotations are identified. For F = C, (C∘G)(x) = Σ_{k≥1} tr(G(x)^k)/k in A/[A, A]. The derivative lifts: χ′ : F′ → C′ ≅ L reads the blocks starting at the hole block, so an (F∘G)′-structure has a word value v(γ_hole) · (the other blocks in cyclic order), whose trace is the value of the filled structure. For F = C, (C∘G)′ ≅ G′ · (L∘G) as A-weighted species, an equality of words, not only of traces. (Lead, unchecked: Rota, Sagan and Stein give a chain rule for their cyclic derivative.)</p>
+<p><strong>Obstruction.</strong> <em>Independently proved.</em> There is no natural transformation C∘C → 1 + C: the C∘C-structure on {1, 2, 3, 4} with blocks {1, 2}, {3, 4} has an automorphism group of order 8, which fixes no cyclic order (stabilisers have order 4). A trace of traces is not a trace. By contrast C∘L₊ → C (concatenate the orders around the cycle) is natural and L∘L → L (concatenate in block order) is natural: ordered substitution composes, cyclic substitution only accepts ordered inner values.</p>
+<p><em>Computational evidence.</em> Inventories of L∘G and C∘G on [n], n ≤ 5, against the series; the derivatives (structures on [n] + {∗}) for n ≤ 4 against (L∘G)G′(L∘G) and G′(L∘G), with the hole split checked injective; the order-8 automorphism group; well-definedness and naturality of C∘L₊ → C on 108 structures, n ≤ 4 (witness §2, §3, §5).</p>
+<h2 id="5-derivatives-of-forgetting-two-sided-cyclic-and-commutative-derivatives">5. Derivatives of forgetting: two-sided, cyclic and commutative derivatives<a class="headerlink" href="#5-derivatives-of-forgetting-two-sided-cyclic-and-commutative-derivatives" title="Permanent link">&para;</a></h2>
+<p>Colour linear orders by letters (companion record §3) so that L-structures are words and L′ ≅ L·L sends an occurrence of a in w to its context (u, v) ∈ ∂_a w.</p>
+<ul>
+<li><em>Independently proved.</em> The closing map κ : L → 1 + C is natural; its derivative κ′ : L·L ≅ L′ → C′ ≅ L sends u∗v to the cycle through u∗v read from just after ∗, that is to vu. Hence D_a tr(w) = κ′(∂_a w) = Σ vu: <strong>the cyclic derivative of a trace is the derivative of closing a word into a cycle</strong>, and it is well defined on traces by functoriality. Likewise λ : L → E has λ′(u, v) = the underlying multiset of uv: the commutative derivative is the commutative shadow of the companion record §5.</li>
+<li><em>Independently proved (Euler; char 0).</em> Refilling inverts each passage: Σ_a Σ_{(u,v)∈∂_a w} uav = |w| w and Σ_a tr(a · D_a w) = |w| tr(w), since each term is w, respectively a rotation of w. So ∂ is injective on homogeneous elements of K⟨A⟩ of positive degree, and D is injective on their images in K⟨A⟩/[K⟨A⟩, K⟨A⟩] and vanishes on commutators: its kernel there is exactly the commutator span.</li>
+<li><strong>What each passage forgets.</strong> ∂ separates ab and ba; D identifies them (they are conjugate); the commutative derivative identifies aabb and abab, which are not conjugate and which D separates.</li>
+</ul>
+<p><em>Computational evidence.</em> For all words over {a, b} of length ≤ 5: D_a constant on rotation classes, both refilling identities; κ′(u, v) = vu and its naturality for |U| ≤ 4; the three kernel examples (witness §4).</p>
+<p><em>Leads, not admitted.</em> G.-C. Rota, B. Sagan and P. R. Stein, “A cyclic derivative in noncommutative algebra”, J. Algebra 64 (1980) 54–75; D. Voiculescu, “The analogues of entropy and of Fisher's information measure in free probability theory V”, Invent. Math. 132 (1998) 189–227 (free difference quotient); the associative and commutative operads, whose underlying species are L and E. Their exact relation to the statements here is unchecked.</p>
+<h2 id="6-open-from-here">6. Open from here<a class="headerlink" href="#6-open-from-here" title="Permanent link">&para;</a></h2>
+<ul>
+<li><em>Unknown.</em> Whether cyclic substitution F ∘_χ G is independent of χ up to weighted isomorphism in general; for H regular cyclic the normaliser of H permutes its generators transitively, which suggests yes there (not written out).</li>
+<li><em>Unknown.</em> Partially commutative values (free partially commutative monoids): which species, perhaps with heap-like orders, classify evaluations natural over monoids in which prescribed values commute; this interpolates between Theorem 2.1(1) and (3).</li>
+<li><em>Unknown.</em> A cycle index series for noncommutative weights: Definition 3.9 raises weights to powers k, and the fixed structures of σ on a substitution identify blocks cyclically, so trace values seem forced there; not worked out.</li>
+<li><em>Unknown.</em> Evaluations that use letters with repetition or omission (all of W, Theorem 2.1(1)) correspond to operations such as Cartesian product and functorial composition; not examined.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../differentiation-and-forgetting/">Differentiation under forgetting</a> — declared dependency; cited in the record's fields; cited in the argument</li>
+<li><a href="../one-hole-word-contexts/">One-hole word contexts and their composition</a> — declared dependency; cited in the record's fields; cited in the argument</li>
+</ul>
+<p><strong>Used by</strong></p>
+<ul>
+<li><a href="../noncommutative-newton-strahler/">Noncommutative and valuation-graded multisort Newton–Strahler iteration</a> — declared dependency; cited in the argument</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/8c1dcd8dd8fb25b99da5b1dde5386d50cb854f9f/research/enrichment-and-transport/noncommutative-evaluation/witness.py"><code>research/enrichment-and-transport/noncommutative-evaluation/witness.py</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>

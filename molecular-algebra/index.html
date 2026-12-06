@@ -1,0 +1,1186 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="A species concentrated in degree n is, up to isomorphism, a finite Sn-set, i.e. a nonnegative combination of the molecular species X^n/H, one per conjugacy class [H]; virtual species are integer combinations. Products, the Ek, sets E, lists L and their extension to virtual species (E(−F) = …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/molecular-algebra/">
+      
+      
+      
+        <link rel="prev" href="../one-hole-word-contexts/">
+      
+      
+        <link rel="next" href="../relations/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Exact molecular algebra of virtual species, and the dissymmetry isomorphism - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-the-constructions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. The constructions
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-dissymmetry-for-trees-at-species-level" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Dissymmetry for trees, at species level
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-open" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Open
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-the-constructions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. The constructions
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-dissymmetry-for-trees-at-species-level" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Dissymmetry for trees, at species level
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-open" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Open
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Realisation · <code>molecular-algebra</code></div>
+
+<h1 id="exact-molecular-algebra-of-virtual-species-and-the-dissymmetry-isomorphism">Exact molecular algebra of virtual species, and the dissymmetry isomorphism<a class="headerlink" href="#exact-molecular-algebra-of-virtual-species-and-the-dissymmetry-isomorphism" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>A species concentrated in degree n is, up to isomorphism, a finite S_n-set, i.e. a nonnegative combination of the molecular species X^n/H, one per conjugacy class [H]; virtual species are integer combinations. Products, the E_k, sets E, lists L and their extension to virtual species (E(−F) = E(F)^{-1}) are computed exactly on these combinations by group constructions alone — direct products for ·, wreath products for E_k, and a conjugacy test in S_n — with no enumeration of labelled structures. <code>molalg.py</code> realises this to degree 8. It reproduces the brute-force orbit/stabiliser decomposition of labelled rooted trees, plane trees and commutative parenthesizations; it is the instrument behind <a href="../newton-iteration-virtual-species/">newton-iteration-virtual-species</a>. Applied to dissymmetry it gives the molecular decomposition of trees through degree 8 from rooted trees alone, a = A + E₂(A) − A², genuine in every degree computed. The underlying isomorphism A + E₂(A) ≅ a + A² (source-stated) is realised by an explicit centre bijection, checked bijective and transport-compatible on all labelled trees with at most 7 vertices.</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked on each assertion. Nothing here has had a second reader.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> X^n/H for H ≤ S_n is the molecular species whose structures on U are the orbits fH of bijections f : [n] → U, transported by σ·(fH) = (σf)H (as in <a href="../derivative-as-restriction/">derivative-as-restriction</a>); [H] the S_n-conjugacy class. H × K ≤ S_{a+b} acts on [a] and on {a+1, …, a+b} separately; H ≀ S_k ≤ S_{kd} is generated by H acting on the first of k consecutive blocks of size d and the permutations of the blocks. a, A: trees and rooted trees; a^−, a^→: trees with a distinguished edge, respectively a distinguished oriented edge (arc).</p>
+<p><strong>Hypotheses.</strong> species of finite structures; F(0) = 0 for E(F), L(F); d ≥ 1 for E_k(X^d/H).</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9), read in extracted text, not image-checked: §0.1 Introduction p. 2 equation (1) and p. 3 (the identity A + E₂(A) = a + A², named the dissymmetry theorem for trees, and Otter's formula derived from it); §1.1.6 p. 13 (the functional equations used). Molecular and virtual species do not appear in <a href="../literature/#bll-2013"><code>bll-2013</code></a> (text search); they are treated in <a href="../literature/#bll-1998"><code>bll-1998</code></a>, not accessible to this participant (locators <code>unknown</code>). Bibliography entries [205] (Labelle and Yeh, Burnside rings) and [334] (Yeh, virtual species) of <a href="../literature/#bll-2013"><code>bll-2013</code></a> are leads only, not admitted and not read.</p>
+<p><strong>Dependencies.</strong> <a href="../derivative-as-restriction/">derivative-as-restriction</a> (notation, the S_n-set reading); code and checks in <a href="https://github.com/spin-arb/species-calculus/blob/bfbc55e5ebd15db67decbc398b5ba12da46082e2/research/computational-realisation/molecular-newton/molalg.py">molalg.py</a>, <a href="https://github.com/spin-arb/species-calculus/blob/bfbc55e5ebd15db67decbc398b5ba12da46082e2/research/computational-realisation/molecular-newton/brute.py">brute.py</a>, <a href="https://github.com/spin-arb/species-calculus/blob/bfbc55e5ebd15db67decbc398b5ba12da46082e2/research/computational-realisation/molecular-newton/witness.py">witness.py</a> (190 checks, 0 failures).</p>
+<p><strong>Record type.</strong> realisation (an executable reference construction, with the constructions it rests on) and a natural isomorphism (the centre construction for dissymmetry)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/bfbc55e5ebd15db67decbc398b5ba12da46082e2/library/realisations/molecular-algebra.md">library/realisations/molecular-algebra.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-the-constructions">1. The constructions<a class="headerlink" href="#1-the-constructions" title="Permanent link">&para;</a></h2>
+<p><strong>Molecular reading.</strong> <em>Independently proved, elementary.</em> The degree-n part of a species F is the S_n-set F[n]; it is the disjoint union of its orbits, and the orbit of s is isomorphic to S_n/Stab(s), whose species is X^n/Stab(s) (send fH to f·s₀ where s₀ has stabiliser H; this is the bijection S_n/H → orbit, transported naturally). Two such are isomorphic iff the stabilisers are conjugate. So F ≅ Σ_n Σ_{[H]} m_{[H]} X^n/H with unique multiplicities (the molecular decomposition); finite virtual combinations form the Burnside rings of the S_n.</p>
+<p><strong>Product.</strong> <em>Independently proved.</em> X^a/H · X^b/K ≅ X^{a+b}/(H × K). Forward: a product structure on U is a splitting U = U₁ + U₂ with fH on U₁ and gK on U₂; send it to (f ⊔ g)(H × K), where f ⊔ g : [a + b] → U is f on [a] and g shifted on the rest. Well defined (H × K changes f and g within their orbits). Inverse: (H × K) preserves [a], so a coset h(H × K) determines U₁ = h([a]) and the restrictions up to H and K. Naturality: transport composes on the left of f ⊔ g. Bilinearity extends the product to virtual species.</p>
+<p><strong>Sets of a molecular species.</strong> <em>Independently proved.</em> For d ≥ 1, E_k(X^d/H) ≅ X^{kd}/(H ≀ S_k). Forward: a set {f₁H, …, f_kH} of structures on disjoint subsets of U is sent to [f₁, …, f_k](H ≀ S_k), where [f₁, …, f_k] is f_i on the i-th block. Reordering the f_i is the block-permuting part, changing each f_i within f_iH is the base group, so the image is well defined; the blocks' images recover the set, so it is injective, and every coset arises. Naturality as before. d ≥ 1 is needed: E_k of a degree-0 species is not of this form.</p>
+<p><strong>Extension to virtual species.</strong> <em>Definition, with its consistency.</em> E_t(F) = Σ_k E_k(F) t^k satisfies E_t(F + G) = E_t(F)E_t(G) for species (a set of F+G-structures splits uniquely into its F- and its G-structures, block counts adding). Since E_t(F) = 1 + (terms of degree ≥ 1) is invertible, E_t(−F) := E_t(F)^{-1} gives the unique extension of this exponential law to virtual F with F(0) = 0, and E_k(F) is its t^k-coefficient. L(F) = Σ_j F^j. The ring identities used in the law (product rule, chain rule; <a href="../literature/#bll-2013"><code>bll-2013</code></a> Remark 2.29 p. 46) extend to virtual species by bilinearity.</p>
+<p><strong>Algorithm.</strong> <em>Realisation.</em> A virtual species truncated at degree N is a map from conjugacy-class identifiers to integers. A class is stored by generators and element set; its identity is decided by an invariant (degree, order, multiset of cycle types of elements, orbit sizes) and, within an invariant bucket, an exhaustive search for a conjugating permutation in S_n. Products and wreath products are cached by class pairs. Through degree 8 the computation of rooted trees, three Newton iterations and dissymmetry meets 111 subgroup classes and needs 151 conjugacy searches; <code>witness.py</code> runs in about 80 s. Feasibility beyond degree 9 needs a better conjugacy test (the search is over n! permutations); that is an engineering limit, not a mathematical one.</p>
+<p><strong>Validation.</strong> <em>Computational evidence</em> (<code>witness.py</code> §1, §3). The molecular A = X·E(A) (fixed-point iteration in the Burnside rings) equals, in each degree n ≤ 7, the orbit/stabiliser decomposition of the S_n-set of labelled rooted trees computed by brute force (<code>brute.py</code> shares only the conjugacy classifier); likewise P = X + E₂(P) for n ≤ 7 and A_L = X·L(A_L) for n ≤ 6. Labelled counts recovered from the molecular decomposition (Σ m_{[H]} n!/|H|) are n^{n−1} for n ≤ 8. Numbers of rooted tree types 1, 1, 2, 4, 9, 20, 48, 115 and of asymmetric types (coefficient of X^n/1) 1, 1, 1, 2, 3, 6, 12, 25 for n = 1, …, 8 agree with published integer sequences (a secondary sanity check only; such tables are not admitted sources).</p>
+<h2 id="2-dissymmetry-for-trees-at-species-level">2. Dissymmetry for trees, at species level<a class="headerlink" href="#2-dissymmetry-for-trees-at-species-level" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated.</em> A + E₂(A) = a + A², as a species isomorphism (<a href="../literature/#bll-2013"><code>bll-2013</code></a> §0.1 p. 3, attributed there to Leroux and Leroux–Miloudi; its proof is not given in <a href="../literature/#bll-2013"><code>bll-2013</code></a>).</p>
+<p><strong>The centre isomorphism.</strong> <em>Independently proved.</em> Identify A with vertex-rooted trees a^•, E₂(A) with edge-pointed trees a^− (cut the edge: an unordered pair of trees rooted at its ends; graft back), and A² with arc-pointed trees a^→ (cut the arc: an ordered pair). The theorem is then a natural bijection a^• + a^− ≅ a + a^→. The centre c(t) of a tree t is the vertex or edge left by repeatedly deleting all leaves; it is determined by the graph alone, so σ·c(t) = c(σ·t) for every relabelling σ. Define φ on a tree t with a distinguished vertex or edge p:</p>
+<ul>
+<li>p = c(t): φ(t, p) = t (in a).</li>
+<li>p a non-central edge: c(t) lies in one component of t − p; orient p toward it.</li>
+<li>p a vertex outside c(t): orient the edge joining p to its neighbour on the way to c(t) away from c(t), i.e. into p.</li>
+<li>p an end x of a central edge {x, y}: the arc x → y.</li>
+</ul>
+<p><em>Bijectivity.</em> Vertices outside c(t) correspond one-to-one with non-central edges (a vertex to its edge toward the centre; an edge to its endpoint farther from the centre). A non-central edge therefore receives exactly its two orientations, one from itself and one from its far endpoint; a central edge receives its two orientations from its two ends; the centre itself goes to t. Counting checks: V + E − 1 = 2E points for E + 1 = V. Inverse: an arc toward the centre comes from its edge, an arc away from the centre from its head, an arc on the central edge from its tail, and t from its centre. <em>Naturality</em>: every case is defined through c(t), adjacency and orientation, all preserved by relabelling.</p>
+<p><em>Computational evidence</em> (<code>witness.py</code> §5): for every n ≤ 7, φ is a bijection between the labelled structures (vertex- or edge-pointed trees on [n]) and trees plus arc-pointed trees on [n], and φ(g·s) = g·φ(s) for the two generators of S_n and every structure. The Burnside-ring identity (A + E₂(A))_n = a_n + (A²)_n holds for n ≤ 7 with a_n computed by brute force from labelled trees (Prüfer enumeration).</p>
+<p><strong>Trees from rooted trees.</strong> <em>Computational evidence.</em> a = A + E₂(A) − A², computed in the Burnside rings from the molecular A alone, is a genuine species in every degree ≤ 8 (as the isomorphism requires); its labelled counts are n^{n−2}, its type counts 1, 1, 1, 2, 3, 6, 11, 23 and its asymmetric types 1, 0, 0, 0, 0, 0, 1, 1 for n = 1, …, 8 (published sequences agree; secondary check only). Taking type series of the molecular identity recovers Otter's formula, which <a href="../literature/#bll-2013"><code>bll-2013</code></a> p. 3 states.</p>
+<h2 id="3-open">3. Open<a class="headerlink" href="#3-open" title="Permanent link">&para;</a></h2>
+<ul>
+<li><code>unknown</code>: a canonical form for subgroup classes that would make the realisation polynomial in the number of classes rather than factorial in n.</li>
+<li><code>unknown</code>: Burnside-ring (rather than series) versions of the dissymmetry theorems for other tree-like classes (block graphs, cacti, 2-connected decompositions) treated in <a href="../literature/#bll-1998"><code>bll-1998</code></a>; the realisation can test them once their species equations are recorded.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../newton-iteration-virtual-species/">Newton iteration for implicit species: Strahler classes and exact contact</a> — cited in the record's fields</li>
+<li><a href="../derivative-as-restriction/">The derivative as restriction</a> — declared dependency; cited in the record's fields</li>
+</ul>
+<p><strong>Used by</strong></p>
+<ul>
+<li><a href="../newton-iteration-virtual-species/">Newton iteration for implicit species: Strahler classes and exact contact</a> — declared dependency</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/bfbc55e5ebd15db67decbc398b5ba12da46082e2/research/computational-realisation/molecular-newton/molalg.py"><code>research/computational-realisation/molecular-newton/molalg.py</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/bfbc55e5ebd15db67decbc398b5ba12da46082e2/research/computational-realisation/molecular-newton/brute.py"><code>research/computational-realisation/molecular-newton/brute.py</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/bfbc55e5ebd15db67decbc398b5ba12da46082e2/research/computational-realisation/molecular-newton/witness.py"><code>research/computational-realisation/molecular-newton/witness.py</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>

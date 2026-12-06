@@ -1,0 +1,1310 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="If G[∅] = ∅ and G has exactly one structure on a one-element set, every iterate is a binomial combination of genuine species: G⟨n⟩ ≅ Σk C(n, k)·Tk by an explicit natural isomorphism, where Tk (towers of k levels, each level used) is the k-th finite difference of the iterates and is concentrated …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/substitution-flow/">
+      
+      
+      
+        <link rel="prev" href="../derivative-as-restriction/">
+      
+      
+        <link rel="next" href="../noncommutative-weights/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>The flow of substitution iterates - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              The flow of substitution iterates
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-iterates-are-levelled-hierarchies" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Iterates are levelled hierarchies
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-the-continuation-gt-and-the-flow-law" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. The continuation G⟨t⟩ and the flow law
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-the-generator" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. The generator
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-t-is-a-multiplicity-not-a-weight" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. t is a multiplicity, not a weight
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-exercise-227-bijectively" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Exercise 2.27 bijectively
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-failure-conditions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Failure conditions
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-open" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Open
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-iterates-are-levelled-hierarchies" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Iterates are levelled hierarchies
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-the-continuation-gt-and-the-flow-law" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. The continuation G⟨t⟩ and the flow law
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-the-generator" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. The generator
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-t-is-a-multiplicity-not-a-weight" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. t is a multiplicity, not a weight
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-exercise-227-bijectively" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Exercise 2.27 bijectively
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-failure-conditions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Failure conditions
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-open" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Open
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>substitution-flow</code></div>
+
+<h1 id="the-flow-of-substitution-iterates">The flow of substitution iterates<a class="headerlink" href="#the-flow-of-substitution-iterates" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>If G[∅] = ∅ and G has exactly one structure on a one-element set, every iterate is a binomial combination of genuine species: G⟨n⟩ ≅ Σ_k C(n, k)·T_k by an explicit natural isomorphism, where T_k (towers of k levels, each level used) is the k-th finite difference of the iterates and is concentrated in degrees ≥ k + 1. Replacing n by an indeterminate t gives a family G⟨t⟩ with Z_{G⟨s⟩}∘Z_{G⟨t⟩} = Z_{G⟨s+t⟩} for all rational s, t: G⟨−1⟩ = Σ_k (−1)^k T_k is the substitutional inverse of G, G⟨1/2⟩ a compositional square root, and λ(G) = Σ_{k≥1} (−1)^{k−1}/k·T_k the infinitesimal generator, satisfying ∂_t Z_{G⟨t⟩} = Z_λ∘Z_{G⟨t⟩} = Σ_c ∂_{x_c}Z_{G⟨t⟩}·(Z_λ)_c. The parameter t is a multiplicity, not a weight: reading it as a weight in the sense of <a href="../literature/#bll-2013"><code>bll-2013</code></a> Def. 3.9 breaks the flow law. Exercise 2.27 ((L₊)⟨n⟩ = X·L(nX)) follows by a flattening bijection, and λ(L₊) = X². Both hypotheses are necessary for polynomial dependence on n.</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked on each assertion. Nothing here has had a second reader.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> G⟨n⟩ the n-th iterate under substitution, G⟨0⟩ = X, G⟨n+1⟩ = G∘G⟨n⟩ (<a href="../literature/#bll-2013"><code>bll-2013</code></a> §2.2.1, p. 42). G₊ = G minus its degree ≤ 1 part. A <strong>G₊-hierarchy</strong> on U is a rooted tree whose leaves are the elements of U and each of whose internal nodes carries a G₊-structure on its set of children; the species of these is A = X + G₊(A). A <strong>levelling</strong> of a hierarchy is a map ℓ from its internal nodes to positive integers with ℓ(parent) &gt; ℓ(child). T_k is the species of hierarchies with a levelling <strong>onto</strong> [k] = {1, …, k}. C(t, k) = t(t − 1)⋯(t − k + 1)/k!. Z_F is the cycle index series; (f)_c = f(x_c, x_{2c}, …) its c-th Adams substitution (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Def. 2.16, p. 39).</p>
+<p><strong>Hypotheses.</strong> species of structures (finite sets and bijections); G[∅] = ∅ (needed for substitution, <a href="../literature/#bll-2013"><code>bll-2013</code></a> Def. 2.14, p. 37); |G[{u}]| = 1 for one-element sets (§1, §6).</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9): Def. 1.20 (p. 22), Def. 1.21 (p. 23), Def. 2.14 (p. 37), Thm 2.15 and Def. 2.16 (p. 39), §2.2.1 iterates and associativity of substitution (p. 42), Exercise 2.27 (p. 66), Def. 3.9 (p. 79), Prop. 3.11 (p. 80), read in extracted text, not image-checked. <a href="../literature/#bll-1998"><code>bll-1998</code></a>: not accessible to this participant; whether and where it treats iterates, their interpolation or the generator is <em>unknown</em>.</p>
+<p><strong>Dependencies.</strong> none in the library. Finite checks in <a href="https://github.com/spin-arb/species-calculus/blob/384d35d213f7746bf4c2bec8a1b98fd508cba4d3/research/structural-operations/substitution-flow/witness.py">witness.py</a> (182 checks, 0 failures); log in <a href="https://github.com/spin-arb/species-calculus/blob/384d35d213f7746bf4c2bec8a1b98fd508cba4d3/research/structural-operations/substitution-flow/log.md">log.md</a>.</p>
+<p><strong>Record type.</strong> law (a natural isomorphism, its polynomial continuation, a one-parameter group under substitution, its generator, and sharp failure conditions)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/384d35d213f7746bf4c2bec8a1b98fd508cba4d3/library/laws/substitution-flow.md">library/laws/substitution-flow.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-iterates-are-levelled-hierarchies">1. Iterates are levelled hierarchies<a class="headerlink" href="#1-iterates-are-levelled-hierarchies" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated.</em> For G[∅] = ∅ the iterates G⟨0⟩ = X, G⟨n+1⟩ = G∘G⟨n⟩ are defined and substitution is associative up to isomorphism (<a href="../literature/#bll-2013"><code>bll-2013</code></a> p. 42). A (G∘H)-structure on U is a partition π of U, a G-structure on the set of blocks and an H-structure on each block (Def. 2.14, p. 37).</p>
+<p><em>Independently proved.</em> If |G[{u}]| = 1 for every singleton, the unique structures on singletons form a summand isomorphic to X (transport between singletons is forced), so G ≅ X + G₊ with G₊ concentrated in degrees ≥ 2. This is the only use of the hypothesis.</p>
+<p><strong>Theorem 1.</strong> <em>Independently proved.</em> G⟨n⟩ is naturally isomorphic to the species of G₊-hierarchies with a levelling in [n]. Consequently G⟨n⟩ ≅ Σ_{k≥0} C(n, k)·T_k.</p>
+<ul>
+<li><strong>Forward</strong> φ_n, by induction on n. G⟨0⟩ = X: a single leaf, no internal node. For n ≥ 1, a G⟨n⟩-structure is a G-structure on the blocks of π with a G⟨n − 1⟩-structure on each block. If the G-structure lies in the X summand (so π = {U}), φ_n returns φ_{n−1} of the inner structure: nothing happens at level n. Otherwise it is a G₊-structure on |π| ≥ 2 blocks; φ_n creates a root at level n carrying that G₊-structure, whose children are the φ_{n−1}-images of the blocks.</li>
+<li><strong>Inverse</strong> ψ_n. A hierarchy levelled in [n] either has its root internal at level n, or not. In the first case its children are levelled in [n − 1] by strictness: return the G₊-structure on their ψ_{n−1}-images. In the second case (a leaf, or a root at level &lt; n) the whole hierarchy is levelled in [n − 1]: return the X-summand structure over its ψ_{n−1}-image. ψ_0 accepts only a single leaf.</li>
+<li><strong>Inverse checks.</strong> The two cases of ψ_n are exactly the two cases of φ_n (root at level n ⇔ the outermost G-structure is in G₊), and by induction φ_{n−1}, ψ_{n−1} are inverse on blocks.</li>
+<li><strong>Naturality.</strong> Neither map inspects labels: transport along σ : U → V acts only on the leaves, and both maps commute with relabelling leaves; the levels are untouched.</li>
+<li><strong>Binomial form.</strong> The image S of a levelling ℓ in [n] has some size k; composing ℓ with the order-preserving bijection S → [k] gives a T_k-structure, and conversely (S, T_k-structure) determines ℓ. S is not acted on by transport, so G⟨n⟩ ≅ Σ_{S⊆[n]} T_{|S|} ≅ Σ_k C(n, k)·T_k, naturally.</li>
+<li><strong>Boundaries.</strong> n = 0: only S = ∅, and T_0 = X (hierarchies without internal nodes are single leaves). A levelling onto [k] needs a chain of k internal nodes, each with ≥ 2 children, so T_k[U] = ∅ when |U| ≤ k. Hence the sum is finite in each degree, and T_1 = G₊ (one internal node, which must then be the only one, so the root has only leaf children).</li>
+</ul>
+<p><strong>Finite differences are genuine.</strong> <em>Independently proved, from Theorem 1.</em> Binomial inversion gives T_k ≅ Δ^k G⟨·⟩(0) = Σ_j (−1)^{k−j} C(k, j) G⟨j⟩ as virtual species: every finite difference of the sequence of iterates at 0 is an actual species, whose structures are towers of k levels in which every level contains a G₊-node.</p>
+<p><strong>Contact.</strong> <em>Independently proved.</em> Because T_k vanishes in degrees ≤ k, G⟨n⟩ has contact of order k (Def. 1.20, p. 22) with Σ_{j&lt;k} C(n, j) T_j, and in degree m the number of structures, of types and every cycle-index coefficient is a polynomial in n of degree ≤ m − 1.</p>
+<p><strong>Fixed points.</strong> <em>Independently proved.</em> σ fixes a levelled hierarchy iff it fixes the hierarchy H and ℓ is constant on the ⟨σ⟩-orbits of internal nodes. A tree automorphism preserves parenthood, so these orbits form a rooted tree P_H/⟨σ⟩ and fix G⟨n⟩[σ] = Σ_{σH=H} Ω°(P_H/⟨σ⟩, n), with Ω°(P, n) the number of strict levellings of the poset P in [n]. The labelled count is Σ_H Ω°(P_H, n); using Ω°(P_H, n) on σ-fixed hierarchies overcounts (for G = E₊, |U| = 4, n = 3, σ = (12)(34): 24 against 20).</p>
+<p><em>Computational evidence.</em> For G₊ ∈ {E_{≥2}, L_{≥2}, X², E₂}, |U| ≤ 5 (≤ 4 for L_{≥2}), n ≤ 3: φ is a bijection onto the pairs (S, T_k-structure), ψ inverts it, and both commute with all of S_{|U|}; T_k = ∅ for k ≥ |U|; the overcount example (witness §1, §4, §6).</p>
+<h2 id="2-the-continuation-gt-and-the-flow-law">2. The continuation G⟨t⟩ and the flow law<a class="headerlink" href="#2-the-continuation-gt-and-the-flow-law" title="Permanent link">&para;</a></h2>
+<p><strong>Definition.</strong> For t in a Q-algebra, G⟨t⟩ := Σ_k C(t, k)·T_k, a species with coefficients C(t, k), finite in each degree; its associated series are Σ_k C(t, k) times those of T_k. For t = n ∈ N this is G⟨n⟩ (Theorem 1).</p>
+<p><strong>Theorem 2.</strong> <em>Independently proved.</em> In the cycle index series, with coefficients in Q[s, t] fixed by every Adams substitution,</p>
+<p>Z_{G⟨s⟩} ∘ Z_{G⟨t⟩} = Z_{G⟨s+t⟩},</p>
+<p>and likewise for the generating and type series.</p>
+<p><em>Proof.</em> For s, t ∈ N, associativity gives G⟨s⟩∘G⟨t⟩ ≅ G⟨s+t⟩, so the cycle indices agree (Thm 2.15, p. 39). Fix a monomial of weighted degree m. On either side its coefficient is a polynomial in s and t: only T_k with k &lt; m contribute, and plethysm with Adams substitutions that fix s, t is polynomial in the coefficients. Two polynomials that agree on N × N are equal. The generating and type series are specialisations of the cycle index (Thm 2.15). ∎</p>
+<p><strong>Consequences.</strong> <em>Independently proved, from Theorem 2 with G⟨0⟩ = X and G⟨1⟩ = G.</em></p>
+<ul>
+<li><strong>Inverse.</strong> G⟨−1⟩ = Σ_k (−1)^k T_k satisfies Z_G∘Z_{G⟨−1⟩} = Z_{G⟨−1⟩}∘Z_G = x₁. This expresses the substitutional inverse of G as an alternating sum of genuine species whose positive and negative parts are towers with even and odd numbers of levels.</li>
+<li><strong>Roots.</strong> G⟨1/q⟩ is a q-th root of G under substitution. Its coefficients are rational. For G = E₊, |G⟨1/2⟩[m]| = 1, 1/2, 1/8, 0, 1/32, −7/128 for m = 1, …, 6 (<em>computational evidence</em>), so fractional iterates are virtual species with rational, sign-changing coefficients.</li>
+<li><strong>Uniqueness.</strong> <em>Independently proved.</em> G⟨t⟩ is the only family whose series coefficients are polynomial in t and that agrees with the iterates at t ∈ N.</li>
+</ul>
+<p><em>Computational evidence.</em> For all four G₊, through weighted degree 6: Z_{G⟨n⟩} by iterated plethysm of Z_G equals Σ_k C(n, k) Z_{T_k} for n ≤ 4. The finite differences of iterated plethysm equal the brute-force Z_{T_k} wherever brute force reaches (degree ≤ 5, ≤ 4 for L_{≥2}) and have positive coefficients. G⟨−1⟩ is a two-sided inverse. The flow law holds at (s, t) = (1/2, 1/2), (1/3, −2/5), (2, −3/2), (−1, −1). For G = E₊, G⟨−1⟩ agrees with the independently known Σ_k μ(k)/k·log(1 + x_k) (witness §2).</p>
+<h2 id="3-the-generator">3. The generator<a class="headerlink" href="#3-the-generator" title="Permanent link">&para;</a></h2>
+<p><strong>Definition.</strong> λ(G) := ∂_t G⟨t⟩|_{t=0} = Σ_{k≥1} ((−1)^{k−1}/k)·T_k, since ∂_t C(t, k)|_{t=0} = (−1)^{k−1}/k. It is a virtual species with rational coefficients, finite in each degree. Since T_1 = G₊ and T_k starts in degree k + 1, λ(G) has contact of order 2 with G₊.</p>
+<p><strong>Theorem 3 (forward and backward equations).</strong> <em>Independently proved.</em> With Λ = Z_{λ(G)},</p>
+<p>∂_t Z_{G⟨t⟩} = Λ ∘ Z_{G⟨t⟩} = Σ_{c≥1} (∂Z_{G⟨t⟩}/∂x_c) · (Λ)_c,</p>
+<p>and at t = 1 the cycle-index Julia equation Λ∘Z_G = Σ_c (∂Z_G/∂x_c)·(Λ)_c.</p>
+<p><em>Proof.</em> Differentiate Theorem 2 at s = 0 and at t = 0. Plethysm is linear in its outer argument, so ∂_s at s = 0 gives Λ∘Z_{G⟨t⟩}. Because the Adams substitutions fix t, (Z_{G⟨t⟩})_c = x_c + t(Λ)_c + O(t²), so ∂_t at t = 0 gives Σ_c ∂_{x_c}Z_{G⟨s⟩}·(Λ)_c. Both equal the derivative of Z_{G⟨u⟩} in u. ∎</p>
+<ul>
+<li><strong>Labelled form.</strong> <em>Independently proved.</em> Setting x₁ = x and x_c = 0 for c ≥ 2 kills (Λ)_c for c ≥ 2, leaving λ(G(x)) = G′(x)·λ(x) for the generating series.</li>
+<li><strong>Sharpness.</strong> <em>Computational evidence.</em> The single-term species form Λ∘Z_G = Z_{G′}·Λ fails in the cycle index for G₊ = E_{≥2} and G₊ = E₂. It holds for L_{≥2} and X², whose cycle indices involve only x₁. So in general the cycle-index generator is not a "vector field" in the species derivative alone: the Adams terms (Λ)_c, c ≥ 2, carry the symmetric part (witness §3).</li>
+<li><strong>Lists.</strong> <em>Independently proved</em> (with §5). λ(L₊) = X²: every T_k-structure is asymmetric, |T_k[m + 1]| = (m + 1)!·k!·S(m, k) (Stirling numbers of the second kind), and Σ_k (−1)^{k−1}/k·k!·S(m, k) = ∂_t t^m|_{t=0} = δ_{m,1}, using t^m = Σ_k C(t, k) k! S(m, k). An asymmetric virtual species is determined by its generating series, so λ(L₊) = X² holds as virtual species, matching the flow x/(1 − tx).</li>
+<li><strong>Sets.</strong> <em>Independently proved</em> (by hand enumeration of T_k in degrees ≤ 3). λ(E₊) = E₂ + E₃ − ½·X·E₂ + (degree ≥ 4). In degree 3, T_1 = E₃ and T_2 = X·E₂ (a cherry at level 1 under a root at level 2). <em>Computational evidence:</em> this matches the cycle index, and through degree 6 the labelled generator is x²/2 − x³/12 + x⁴/48 − x⁵/180 + 11x⁶/8640. That generator agrees with an independent recursive solution of λ(eˣ − 1) = eˣ·λ(x). Its type series is x² + x³/2 + x⁴/6 + x⁵/4 + x⁶/30 (witness §3).</li>
+</ul>
+<h2 id="4-t-is-a-multiplicity-not-a-weight">4. t is a multiplicity, not a weight<a class="headerlink" href="#4-t-is-a-multiplicity-not-a-weight" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated.</em> In plethysm of weighted species, the weights of the inner species are raised to the c-th power in the c-th Adams term (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Def. 3.9, p. 79; Prop. 3.11 e′, p. 80).</p>
+<p><em>Independently proved.</em> The coefficients C(t, k) of G⟨t⟩ must be fixed by the Adams substitutions (Theorem 2 used this). Reading them as weights is wrong already at integer t, because a structure of weight 2 is not two structures under plethysm. E₂(X + X) has cycle index 2x₁² + x₂, but E₂ of X with weight 2 has 2x₁² + 2x₂: the weighted rule gives 2² = 4 to the pair of points swapped in a 2-cycle, where the genuine count is 2. So the natural home of the flow is species with coefficients in the binomial ring Q[t], where t behaves like the number of colours in nX (as in Exercise 2.27), not R-weighted species with t ∈ R.</p>
+<p><em>Computational evidence.</em> For G = X + E₂, the weighted-plethysm reading of G∘G⟨t⟩ differs from Z_{G⟨t+1⟩} at t = 2 and t = 3 (witness §4).</p>
+<h2 id="5-exercise-227-bijectively">5. Exercise 2.27 bijectively<a class="headerlink" href="#5-exercise-227-bijectively" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated.</em> For G = L₊ the iterates satisfy G⟨n⟩ = X·L(nX) (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Exercise 2.27, p. 66). The statement is the source's; the proof below is not.</p>
+<p><em>Independently proved.</em> An (L₊)⟨n⟩-structure is, by Theorem 1, an L_{≥2}-hierarchy levelled in [n]: nested lists. <strong>Flatten</strong> it to the linear order u₁ &lt; ⋯ &lt; u_m obtained by reading the leaves left to right. <strong>Colour</strong> each u_{i+1} by the level of the lowest internal node separating u_i from u_{i+1}, a value in [n]. The result is an X·L(nX)-structure: a first point, then a list of points coloured in [n].</p>
+<ul>
+<li><strong>Inverse.</strong> At the top level n, cut the sequence before every point of colour n. If there are no such points, level n is trivial (the X summand). Otherwise the pieces are the children of a level-n node. Recurse into each piece with levels &lt; n.</li>
+<li><strong>Inverse checks.</strong> Cut points at level j are exactly the separations whose lowest separating node has level j. Strictness makes the recursion within a piece see only colours &lt; j.</li>
+<li><strong>Naturality.</strong> Relabelling commutes with flattening and leaves colours unchanged.</li>
+<li><strong>Newton decomposition.</strong> T_k corresponds to colourings that use every colour of [k], giving the count in §3.</li>
+</ul>
+<p><em>Computational evidence.</em> The bijection, its inverse and naturality under all of S_m, for n ≤ 3 and m ≤ 4, with |X·L(nX)[m]| = m!·n^{m−1} (witness §5).</p>
+<h2 id="6-failure-conditions">6. Failure conditions<a class="headerlink" href="#6-failure-conditions" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>|G[{u}]| ≠ 1.</strong> <em>Independently proved.</em> If G has c ≠ 1 structures on a singleton, then |G⟨n⟩[1]| = cⁿ. For c ≥ 2 this is exponential. For c = 0 it is the sequence 1, 0, 0, …. Neither is a polynomial in n, so no polynomial continuation, finite-difference positivity or generator in the sense above exists. The hypothesis is necessary in degree 1 and sufficient in all degrees (Theorem 1).</li>
+<li><strong>G[∅] ≠ ∅.</strong> <em>Source-stated.</em> Substitution into G is undefined (Def. 2.14, p. 37), so no iterates exist.</li>
+<li><strong>Weights.</strong> See §4.</li>
+<li><strong>Generator as a species derivative.</strong> See §3, sharpness.</li>
+</ul>
+<p><em>Computational evidence.</em> For G = E₊, the n-th differences of |G⟨n⟩[m]| vanish in degree m − 1 for m ≤ 5. The values 1; 0, 1, 2; 0, 1, 5, 12; 0, 1, 15, 60, 154; 0, 1, 52, 358, 1304, 3455 (n = 0, …, m) are printed by witness §6.</p>
+<h2 id="7-open">7. Open<a class="headerlink" href="#7-open" title="Permanent link">&para;</a></h2>
+<ul>
+<li><em>Unknown.</em> Whether the type series of λ(E₊) has positive coefficients in all degrees (positive through degree 6 here).</li>
+<li><em>Unknown.</em> Whether λ(G) admits a positive combinatorial description, for example via a sign-reversing involution on Σ (−1)^{k−1}/k·T_k, beyond the asymmetric case.</li>
+<li><em>Unknown.</em> The relation of λ(G) to the logarithm and derivative of species in <a href="../literature/#bll-1998"><code>bll-1998</code></a>, which this participant could not read.</li>
+<li><em>Unknown.</em> Which G have a genuine species as half-iterate. <em>Independently proved:</em> the degree-2 part of G⟨1/2⟩ is ½ times that of G₊ (only T_1 reaches degree 2). So G⟨1/2⟩ is not genuine unless the degree-2 part of G₊ is twice a species. For E₊ and L₊ it is not genuine. For E₊ a coefficient is also negative in degree 6 (<em>computational evidence</em>).</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/384d35d213f7746bf4c2bec8a1b98fd508cba4d3/research/structural-operations/substitution-flow/witness.py"><code>research/structural-operations/substitution-flow/witness.py</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/384d35d213f7746bf4c2bec8a1b98fd508cba4d3/research/structural-operations/substitution-flow/log.md"><code>research/structural-operations/substitution-flow/log.md</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>

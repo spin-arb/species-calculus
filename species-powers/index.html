@@ -1,0 +1,1293 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="The power F^(α) of bll-2013 Exercise 3.10 is the weighted species E(Xα)∘F^c = E((F^c)α), by the identity on structures; through ψk and the necklace identity Σ{k|n} kλk(α) = α^n this proves every series formula of Exercises 3.10 a–c, e and 3.12 b. Exercise 3.12 a is misprinted: λ2(−1) = 1, not 0, …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/species-powers/">
+      
+      
+      
+        <link rel="prev" href="../species-differential-operators/">
+      
+      
+        <link rel="next" href="../cartesian-product/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Species powers F^(α): weighting components, Adams operations and their limits - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Species powers F^(α): weighting components, Adams operations and their limits
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-the-power-is-a-substitution-into-weighted-sets" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. The power is a substitution into weighted sets
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-exercise-312-a-is-misprinted" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Exercise 3.12 a is misprinted
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-line-elements-are-not-multiplicities" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Line elements are not multiplicities
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-f1f-complete-labelled-cancellation-without-natural-cancellation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. F^(−1)·F: complete labelled cancellation without natural cancellation
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-lyndon-words-over-a-product-alphabet" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Lyndon words over a product alphabet
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-weighted-substitution-needs-the-adams-tower" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Weighted substitution needs the Adams tower
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-open-from-here" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Open from here
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-the-power-is-a-substitution-into-weighted-sets" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. The power is a substitution into weighted sets
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-exercise-312-a-is-misprinted" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Exercise 3.12 a is misprinted
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-line-elements-are-not-multiplicities" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Line elements are not multiplicities
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-f1f-complete-labelled-cancellation-without-natural-cancellation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. F^(−1)·F: complete labelled cancellation without natural cancellation
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-lyndon-words-over-a-product-alphabet" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Lyndon words over a product alphabet
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-weighted-substitution-needs-the-adams-tower" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Weighted substitution needs the Adams tower
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-open-from-here" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Open from here
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>species-powers</code></div>
+
+<h1 id="species-powers-f-weighting-components-adams-operations-and-their-limits">Species powers F^(α): weighting components, Adams operations and their limits<a class="headerlink" href="#species-powers-f-weighting-components-adams-operations-and-their-limits" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>The power F^(α) of bll-2013 Exercise 3.10 is the weighted species E(X_α)∘F^c = E((F^c)_α), by the identity on structures; through ψ_k and the necklace identity Σ_{k|n} kλ_k(α) = α^n this proves every series formula of Exercises 3.10 a–c, e and 3.12 b. Exercise 3.12 a is misprinted: λ_2(−1) = 1, not 0, and 3.12 b ii needs that value. The exponent α is a <em>line element</em> (ψ_k α = α^k), not a multiplicity: F^(α)·F^(β) and F^(α+β), and likewise F^(m) and F^m, have equal labelled series but different types and cycle indices for every unweighted F ≠ 1, the first difference being −αβ·t_d (respectively +C(m,2)·t_d) in degree 2d, where d is the least degree of a connected structure and t_d the number of its types. F^(−1)·F has cycle index ψ₂Z_F and labelled series 1: the labelled structures cancel completely, moving the least component type of odd multiplicity between the factors cancels naturally everything except the pairs whose components come in even multiplicities (so odd degrees cancel completely), and no natural bijection cancels that residue. The cycle index of the inner species does not determine a weighted substitution (X_{α+β} against X_α + X_β; X₂ against 2X). Lyndon words over A × B decompose bijectively into the pairs counted by λ_n(αβ) = Σ_{dk=n} λ_d(α^k)λ_k(β).</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked on each assertion. Nothing here has had a second reader.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> F = F_w an R-weighted species with F ≅ E(F^c) (F^c its connected part, F^c[∅] = ∅), c(s) the number of connected components of s; F^(α) the same species with weights w^(α)(s) = w(s)·α^{c(s)}; G_α the species G with every weight multiplied by α; X_α the singleton species of weight α; λ_n(α) = (1/n)Σ_{d|n} μ(n/d)α^d; ψ_k the Adams operation of bll-2013 Definition 3.9, ψ_k Z_{G_v} := Z_{G_{v^k}}(x_k, x_{2k}, x_{3k}, …) (each structure's weight raised to the k-th power, each index multiplied by k); Fix F[σ] the F-structures fixed by σ and |·|_w their inventory; z_σ = Π_k k^{σ_k}σ_k!.</p>
+<p><strong>Hypotheses.</strong> species of structures with finite or summable weighted sets (bll-2013 Definitions 3.2, 3.6); weights in a ring R on whose weight variables ψ_k acts by raising to the k-th power (bll-2013 Definition 3.9, Remark 3.10); F[∅] a single structure of weight 1 (true for F = E(F^c)); "unweighted" means all weights 1. α, β are formal variables; a numerical value (α = −1, α = m) is substituted only after ψ_k has acted, which is what raising the structure weight α^{c(s)} to the k-th power does.</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9): Definitions 3.2–3.6 (pp. 76–77), Definition 3.8 (p. 78), Table 3.1, Definition 3.9 and Remark 3.10 (p. 79), Proposition 3.11 and Example 3.12 (p. 80), Exercise 3.7 (pp. 96–97), Exercises 3.10 (pp. 100–101), 3.11 (p. 101), 3.12 (p. 102), read in extracted text; p. 102 also read as a page image (PDF leaf 106). <a href="../literature/#bll-1998"><code>bll-1998</code></a> was not read.</p>
+<p><strong>Dependencies.</strong> none among the library records; the operations used (sum, product, substitution, weighted cycle index) are those of bll-2013 §3.1. Evidence: <a href="https://github.com/spin-arb/species-calculus/blob/5e00b997547f1ef70ec582ee92823c86def828d6/research/enrichment-and-transport/species-powers/witness.py">witness</a> (99 finite checks), <a href="https://github.com/spin-arb/species-calculus/blob/5e00b997547f1ef70ec582ee92823c86def828d6/research/enrichment-and-transport/species-powers/log.md">log</a>.</p>
+<p><strong>Record type.</strong> law (a natural isomorphism, series identities with independent proofs, a corrected source statement, sharp defects and an obstruction to cancellation)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/5e00b997547f1ef70ec582ee92823c86def828d6/library/laws/species-powers.md">library/laws/species-powers.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-the-power-is-a-substitution-into-weighted-sets">1. The power is a substitution into weighted sets<a class="headerlink" href="#1-the-power-is-a-substitution-into-weighted-sets" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated (bll-2013 Exercise 3.10 c, p. 100):</em> for F_w = E(F^c_w) and a formal variable α, F_{w^(α)} gives each structure s the weight w(s)·α^{c(s)}; the exercise asks for F_{w^(α)}(x) = F_w(x)^α, F̃_{w^(α)}(x) = Π_{k≥1} F̃_{w^k}(x^k)^{λ_k(α)} and Z_{F_{w^(α)}} = Π_{k≥1} Z_{F_{w^k}}(x_k, x_{2k}, …)^{λ_k(α)}.</p>
+<p><strong>Proposition 1 (independently proved).</strong> The identity on structures is a natural isomorphism of weighted species</p>
+<p>F^(α) ≅ E((F^c)_α) ≅ E(X_α)∘F^c.</p>
+<p><em>Proof.</em> Let θ_U : F[U] → Σ_{π partition of U} Π_{B∈π} F^c[B] be the natural bijection expressing F ≅ E(F^c) (each structure is the assembly of its components); it is weight-preserving for the multiplicative weights of Table 3.1 (p. 79), w(s) = Π_B w(s_B). In E((F^c)_α) the same assembly weighs Π_B α·w(s_B) = α^{|π|}w(s) = α^{c(s)}w(s), and in E(X_α)∘F^c the E(X_α)-structure on the set of blocks contributes α^{|π|}, the rest as before. So θ_U preserves weights in both cases. Transport is the transport of F in all three, so naturality is that of θ, and θ_U is bijective with inverse "assemble the components". Empty set: one structure (the empty assembly), weight α⁰ = 1 on all sides. ∎</p>
+<p><strong>Corollary 2 (independently proved from Proposition 3.11 e′, which is source-stated with its proof deferred by the source to [22], Ch. 4, not read here).</strong> Z_{E(X_α)} = Σ_n α^n Z_{E_n} = exp(Σ_k α^k x_k / k), so</p>
+<p>Z_{F^(α)} = exp(Σ_{k≥1} (α^k / k) ψ_k Z_{F^c}),  in particular  Z_F = exp(Σ_k (1/k) ψ_k Z_{F^c})  (α = 1; Exercise 3.10 a iii).</p>
+<p>The formula is the definition of plethysm (Definition 3.9) applied to E(X_α)∘F^c: the coefficients α^k of Z_{E(X_α)} are coefficients of the outer series and are not raised further.</p>
+<p><strong>Theorem 3 (independently proved).</strong> The three formulas of Exercise 3.10 c hold, and so do Exercise 3.10 b ii–iii and 3.10 e.</p>
+<p><em>Proof.</em> ψ_k is a continuous ring endomorphism of the series ring (it raises structure weights, which are multiplied in products, and multiplies indices), it fixes rational constants, and ψ_jψ_k = ψ_{jk}. Hence ψ_k commutes with exp and log. (a) <em>Exercise 3.10 b iii.</em> Apply Σ_m (μ(m)/m)ψ_m to log Z_F = Σ_k (1/k)ψ_k Z_{F^c}: the right side becomes Σ_n (1/n)ψ_n Z_{F^c}·Σ_{m|n} μ(m) = Z_{F^c}. (b) <em>Exercise 3.10 c iii.</em> With λ_k(α) an ordinary coefficient,</p>
+<p>Π_k (ψ_k Z_F)^{λ_k(α)} = exp(Σ_k λ_k(α) ψ_k log Z_F) = exp(Σ_k λ_k(α) Σ_j (1/j) ψ_{kj} Z_{F^c}) = exp(Σ_n (ψ_n Z_{F^c}/n)·Σ_{k|n} kλ_k(α)),</p>
+<p>and Σ_{k|n} kλ_k(α) = α^n is Möbius inversion of nλ_n(α) = Σ_{d|n} μ(n/d)α^d. By Corollary 2 this is Z_{F^(α)}. (c) <em>c ii and c i.</em> Specialise x_i ↦ x^i (Definition 3.8 b) and x₁ ↦ x, x_i ↦ 0 for i ≥ 2: ψ_k Z_F then becomes F̃_{w^k}(x^k), respectively the constant 1 for k ≥ 2, leaving F(x)^{λ₁(α)} = F(x)^α. (d) <em>Exercise 3.10 e.</em> (F_{w^(α)})^(β) weighs s by w(s)α^{c(s)}β^{c(s)}, so it is F_{w^(αβ)}, by the identity map. Applying (b) to F_{w^(α)}, whose k-th Adams twist has weights w^k α^{kc}, gives e iii and, by specialisation, e i–ii. (e) <em>b ii</em>: specialise (a). ∎</p>
+<p><em>Computational evidence.</em> Direct fixed-point inventories against both sides of Corollary 2, Theorem 3 (b) and (a), and the labelled series, for E, S, Par, simple graphs, involutions (degrees ≤ 5) and endofunctions (≤ 4) (witness §1).</p>
+<p>The weighted permutations S_w of Example 3.12 (p. 80) are S^(α) = E(C_α); there the source writes the type series with ν_k(α) = (1/k)Σ_{d|k} φ(d)α^{k/d}. Theorem 3 with Z_S = Π_k (1 − x_k)^{−1} gives Π_k Π_j (1 − x_{jk})^{−λ_k(α)} = Π_n (1 − x_n)^{−Σ_{k|n} λ_k(α)}, which is (3.5 c) exactly when ν_n = Σ_{d|n} λ_d, the identity asked in Exercise 3.11 a (<em>independently proved</em> in this direction: both sides are (1/n)Σ_{d|n} φ(d)α^{n/d} after Σ_{k|n} Σ_{e|k} μ(k/e)α^e/k is regrouped by e, using Σ_{m | n/e} μ(m)/m = φ(n/e)/(n/e)).</p>
+<h2 id="2-exercise-312-a-is-misprinted">2. Exercise 3.12 a is misprinted<a class="headerlink" href="#2-exercise-312-a-is-misprinted" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated (bll-2013 Exercise 3.12 a, p. 102; read as a page image):</em> λ_n(−1) = −1 for n = 1 and 0 otherwise, with the hint that −λ_n(−1) is multiplicative.</p>
+<p><strong>Proposition 4 (independently proved).</strong> λ₁(−1) = −1, λ₂(−1) = 1 and λ_n(−1) = 0 for every n ≥ 3. The printed statement fails exactly at n = 2; the hint remains true.</p>
+<p><em>Proof.</em> Write n = 2^e m with m odd and use (−1)^d = 1 − 2[d odd]. Σ_{d|n} μ(n/d) = [n = 1], and the odd divisors d of n are the divisors of m, for which μ(n/d) = μ(2^e)μ(m/d) (coprime factors), so Σ_{d|n, d odd} μ(n/d) = μ(2^e)[m = 1]. Hence nλ_n(−1) = [n = 1] − 2μ(2^e)[m = 1]: −1 for n = 1, 2 for n = 2, 0 for n = 2^e with e ≥ 2 and 0 for every n with an odd factor m &gt; 1. The function n ↦ −λ_n(−1), with values 1, −1, 0, 0, …, is multiplicative: it vanishes off {1, 2}, and f(2)f(m) = 0 = f(2m) for odd m &gt; 1. ∎</p>
+<p>Exercise 3.12 b ii–iii as printed, F̃_{w^(−1)}(x) = F̃_{w²}(x²)/F̃_w(x) and Z_{F^(−1)} = Z_{F_{w²}}(x₂, x₄, …)/Z_{F_w}, are Theorem 3 with these corrected values (the factor k = 2 is the numerator); with the printed values the numerator would be 1. <em>Computational evidence:</em> the values for n ≤ 40, multiplicativity on coprime pairs with product ≤ 40, and 3.12 b iii for the six species of §1 (witness §2).</p>
+<h2 id="3-line-elements-are-not-multiplicities">3. Line elements are not multiplicities<a class="headerlink" href="#3-line-elements-are-not-multiplicities" title="Permanent link">&para;</a></h2>
+<p><strong>Proposition 5 (independently proved).</strong> For unweighted F with F^c ≠ 0, let d be the least degree with F^c[d] ≠ ∅ and t_d the number of isomorphism types of F^c-structures on d points.</p>
+<p>(a) F^(α)·F^(β) ≅ E((F^c)_α + (F^c)_β): structures are F-structures u with a colouring κ of their components by {α, β}, weighted w(u)α^{#κ⁻¹(α)}β^{#κ⁻¹(β)}. Forgetting κ is a natural surjection onto F^(α+β) whose fibres have inventory (α + β)^{c(u)}·w(u) = w^(α+β)(u). Hence the labelled series agree (Exercise 3.10 d, first part).</p>
+<p>(b) For σ ∈ S_U, |Fix (F^(α)F^(β))[σ]| = Σ_{u ∈ Fix F[σ]} w(u)·Π_{O} (α^{|O|} + β^{|O|}), the product over the σ-orbits O on the components of u, while |Fix F^(α+β)[σ]| = Σ_u w(u)·Π_O (α + β)^{|O|}. They agree for σ = id, and differ whenever some fixed u has a component orbit of size ≥ 2.</p>
+<p>(c) The type series satisfy log(F̃^(α)F̃^(β)/F̃^(α+β)) = Σ_{k≥2} ((α^k + β^k − (α + β)^k)/k)·F̃^c(x^k), whose lowest term is −αβ·t_d·x^{2d}. So F̃^(α)F̃^(β) − F̃^(α+β) = −αβ·t_d·x^{2d} + (higher terms): the two weighted species are never isomorphic when F ≠ 1, and the defect first appears in degree 2d.</p>
+<p>(d) For an integer m ≥ 1, F^m ≅ E(m·F^c) (components coloured by m colours, each of weight 1), while F^(m) = E((F^c)_m). Their labelled series are both F(x)^m; their type series differ first in degree 2d, by +C(m, 2)·t_d (log-ratio Σ_{k≥2} ((m^k − m)/k)F̃^c(x^k)).</p>
+<p><em>Proof.</em> (a) As in Proposition 1, a pair (s, t) of F-structures on complementary sets is an assembly of components each labelled by the factor it came from; this is natural and bijective. The fibre over u is the 2^{c(u)} colourings, of total weight w(u)(α + β)^{c(u)}. (b) σ fixes (u, κ) iff it fixes u and κ is constant on σ-orbits of components; a constant orbit O contributes α^{|O|} or β^{|O|} times the weights of its components. (c) By Corollary 2 both type series are exp of Σ_k (coefficient_k/k)F̃^c(x^k) with coefficients α^k + β^k, respectively (α + β)^k, because ψ_k specialises to F̃^c(x^k) for unweighted F^c. The k = 1 terms cancel; the k = 2 term is −αβ F̃^c(x²), of lowest degree 2d with coefficient −αβt_d; terms with k ≥ 3 start in degree 3d &gt; 2d. Exponentiating, the ratio is 1 − αβt_d x^{2d} + …, and F̃^(α+β) has constant term 1. (d) Identical, with E(m·F^c) having coefficients m in place of α^k + β^k. ∎</p>
+<p>The cycle-index content of Exercise 3.10 d (Z_{F^(α+β)} ≠ Z_{F^(α)}Z_{F^(β)}) is (b) with an explicit defect; it is <em>source-stated</em> that λ_n(α + β) ≠ λ_n(α) + λ_n(β) for n ≥ 2 is the reason (hint, p. 101), and (c) makes the first failure exact. Smallest witness: F = E in degree 2, types α² + αβ + β² against (α + β)². For perfect matchings E(E₂), d = 2 and the first defect is in degree 4. <em>Computational evidence:</em> (a)–(c) for the six species of §1 and for E(E₂), the latter through degree 5; (b) also by enumerating pairs (S, s, t) directly for E (degrees ≤ 5), S and Par (≤ 4); (d) for m = 2 (witness §3, §8).</p>
+<h2 id="4-f1f-complete-labelled-cancellation-without-natural-cancellation">4. F^(−1)·F: complete labelled cancellation without natural cancellation<a class="headerlink" href="#4-f1f-complete-labelled-cancellation-without-natural-cancellation" title="Permanent link">&para;</a></h2>
+<p><strong>Theorem 6 (independently proved).</strong> Let F = E(F^c) be unweighted with F^c ≠ 0, and d, t_d as in §3. Write F^(−1)·F = P − N, where P and N are the genuine species of pairs (s, t) of F-structures on complementary sets with c(s) even, respectively odd (transport preserves c(s), so both are species).</p>
+<p>(a) |Fix (P − N)[σ]| = Σ 2^{#orbits(u)} over the u ∈ Fix F[σ] all of whose σ-orbits of components have even size; in particular Z_{F^(−1)·F} = ψ₂Z_F = Z_F(x₂, x₄, x₆, …), which re-proves Exercise 3.12 b iii without the values of λ_n(−1).</p>
+<p>(b) (F^(−1)·F)(x) = 1: |P[n]| = |N[n]| for all n ≥ 1 (Exercise 3.12 b i).</p>
+<p>(c) <em>Natural cancellation.</em> Fix once and for all a total order on the isomorphism types of F^c-structures. For a pair (s, t) with union u, if some type occurs an odd number of times among the components of u, move every component of the least such type to the other factor. This flip ι is a natural involution and reverses the sign. Its fixed points form the residue R = R⁺ − R⁻: the pairs whose union has every component type with even multiplicity. Hence P − N and R⁺ − R⁻ differ by naturally isomorphic species, Z_{R⁺} − Z_{R⁻} = ψ₂Z_F, and R is empty in odd degrees, so P_n ≅ N_n naturally for every odd n.</p>
+<p>(d) <em>No further natural cancellation.</em> For every n with F[n] ≠ ∅ there is no natural (S_{2n}-equivariant) bijection R⁺[2n] → R⁻[2n], nor P[2n] → N[2n]. In particular no natural sign-reversing involution accounts for (b) in degree 2d, although the labelled counts cancel completely there.</p>
+<p><em>Proof.</em> (a) By Proposition 5 (a)–(b) with β = 1 and α = −1 substituted after ψ_k has acted, a σ-fixed u contributes Π_O ((−1)^{|O|} + 1), which is 2^{#orbits} if every orbit is even and 0 otherwise. For the cycle index: E(X_{−1} + X) has Z = exp(Σ_k ((−1)^k + 1)x_k/k) = exp(Σ_j x_{2j}/j) = ψ₂Z_E, and F^(−1)·F ≅ E(X_{−1} + X)∘F^c by Proposition 5 (a); since ψ₂ fixes the rational coefficients of Z_E and ψ₂(ψ_k Z_{F^c}) = ψ_{2k}Z_{F^c}, (ψ₂Z_E)∘Z_{F^c} = ψ₂(Z_E∘Z_{F^c}) = ψ₂Z_F. (b) Set x₁ = x, x_i = 0 (i ≥ 2): ψ₂Z_F becomes its constant term 1. (c) Transport along σ maps components to components of the same type and does not change u's type multiplicities, so the least odd type class is carried to the least odd type class of the transported pair: ι commutes with transport. ι does not change u, hence chooses the same class again, so ι∘ι = id. It moves an odd number of components, changing (−1)^{c(s)}. Its fixed points are by definition R. A natural involution exchanging the signed parts outside R is a natural isomorphism between them, so their cycle indices cancel and Z_{R⁺} − Z_{R⁻} = Z_P − Z_N = ψ₂Z_F by (a). If n = Σ_τ m_τ|τ| (m_τ the multiplicity, |τ| the size of type τ) is odd, some m_τ is odd, so R[n] = ∅. (d) A natural bijection in degree 2n would give equal cycle indices, i.e. a zero degree-2n part of ψ₂Z_F; that part is ψ₂Z_{F_n}, nonzero when F[n] ≠ ∅ (its identity coefficient is |F[n]|/n!), and ψ₂ is injective. ∎</p>
+<p>For F = E in degree 2, P = {(∅, [2]), ([2], ∅)} is fixed pointwise by the transposition and N = {({1}, {2}), ({2}, {1})} is swapped by it, so no S₂-equivariant bijection exists (witness §4b); here R is everything, both components being singletons. The simpler exchange (s, t) ↦ (t, s) is also natural, and reverses the sign exactly when u has an odd number of components; ι refines it. No genuine species has cycle index ψ₂Z_F either: its labelled counts would all vanish in degrees ≥ 1, which forces the empty species. On types: isomorphic components of an assembly are exchanged by its automorphisms, so the types of pairs with a given doubled union u are fixed by the number i_τ ∈ {0, …, m_τ} of s-components of each type τ, with signed count Π_τ Σ_{i=0}^{m_τ} (−1)^i = 1. The signed type series of R is therefore F̃(x²): the unlabelled residue is F-types on half the points (<em>independently proved</em>, consistent with specialising (c)).</p>
+<p><em>Computational evidence.</em> (a), (b) and the degree-2 term for the six species of §1 (witness §4); ι natural on generators of S_n, involutive, sign-reversing, residue exactly the even-multiplicity pairs, empty in odd degrees (degrees ≤ 5, graphs and endofunctions ≤ 4), and Z_{R⁺} − Z_{R⁻} = ψ₂Z_F (degrees ≤ 4) (witness §9).</p>
+<p><em>Exercise 3.12 c (source-stated: Z_{S_(−1)} = (1 − x₁)(1 − x₃)(1 − x₅)⋯; independently derived from 3.12 b iii with Z_S = Π_k (1 − x_k)^{−1}).</em> Since S-structures fixed by σ are the permutations commuting with σ, comparing coefficients gives, for every σ ∈ S_n,</p>
+<p>Σ_{π ∈ C(σ)} (−1)^{cyc(π)} = (−1)^{cyc(σ)}·Π(cycle lengths of σ) if the cycle lengths of σ are odd and pairwise distinct, and 0 otherwise.</p>
+<p><em>Computational evidence:</em> for every σ ∈ S_n, n ≤ 7 (witness §5). Specialising, S̃_(−1)(x) = Π_{k odd}(1 − x^k): the signed count of partitions of n by number of parts is (−1)^n times the number of partitions of n into distinct odd parts.</p>
+<h2 id="5-lyndon-words-over-a-product-alphabet">5. Lyndon words over a product alphabet<a class="headerlink" href="#5-lyndon-words-over-a-product-alphabet" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated (bll-2013 Exercise 3.10 e, f, p. 101):</em> (3.16) λ_n(αβ) = Σ_{dk=n} λ_d(α^k)λ_k(β); for α = |A|, λ_n(α) is the number of Lyndon words of length n over A, and (3.16) is to be interpreted on Lyndon words.</p>
+<p><strong>Proposition 7 (independently proved).</strong> For finite alphabets A, B there is a bijection between Lyndon words of length n over A × B and pairs (r, b), where r is a Lyndon word over B of length k | n and b is a Lyndon word of length n/k over the alphabet A^k (ordered lexicographically).</p>
+<p><em>Construction.</em> Lyndon words of length n are the representatives of primitive necklaces (aperiodic rotation classes). Given a primitive necklace of pairs, its B-projection is a necklace of length n with primitive root of length k; let r be the Lyndon representative of that root. Rotate the word so that its B-projection is r^{n/k}: the rotations doing so differ by multiples of k. Cut the A-projection into n/k blocks of length k, read as letters of A^k; the block word is defined up to rotation, and b is the Lyndon representative of its class. <em>Inverse.</em> From (r, b) form the word whose position (i − 1)k + j carries (b_i[j], r[j]) and take the Lyndon representative of its necklace. <em>Verification.</em> The built word is primitive: a rotation fixing it fixes the B-part r^{n/k}, so it is a multiple of k because r is primitive, and then it rotates the block word, so it is trivial because b is primitive. Forward after inverse recovers r as the Lyndon root of the B-projection and b as the class of the blocks; inverse after forward rebuilds a rotation of the original word. The block word is primitive because a block rotation fixing it would fix the whole word. ∎ Counting both sides gives (3.16) for α = |A|, β = |B|, hence as a polynomial identity. <em>Computational evidence:</em> the map is injective onto pairs with the right count for (|A|, |B|) ∈ {(2, 2), (2, 3), (3, 2)} and n ≤ 6 (≤ 5 for six letters); (3.16) as polynomials for n ≤ 12; the necklace identity for n ≤ 24 (witness §6).</p>
+<h2 id="6-weighted-substitution-needs-the-adams-tower">6. Weighted substitution needs the Adams tower<a class="headerlink" href="#6-weighted-substitution-needs-the-adams-tower" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated (Definition 3.9, p. 79):</em> in Z_{F_w}∘Z_{G_v} the k-th argument is Z_{G_{v^k}}(x_k, x_{2k}, …), the weight of each structure raised to the k-th power. <em>Remark 3.10 (p. 79):</em> when the weights are monomials, this is g(α^k, β^k, …; x_k, x_{2k}, …).</p>
+<p><strong>Proposition 8 (independently proved).</strong> The series Z_{G_v} does not determine Z_{F∘G_v}, nor even its type series; Proposition 3.11 e′ is a statement about the family (Z_{G_{v^k}})_{k≥1}. Remark 3.10's rule is valid for monomial weights with coefficient 1, and can fail otherwise.</p>
+<p><em>Witnesses.</em> (i) X_{α+β} (one structure of weight α + β) and X_α + X_β both have cycle index (α + β)x₁. Then E(X_{α+β}) has one type in degree 2, of weight (α + β)², while E(X_α + X_β) has three, of total weight α² + αβ + β². (ii) X₂ (one structure of weight 2) and 2X both have cycle index 2x₁; E(X₂) has type inventory 2^n in degree n and E(2X) has n + 1. In both pairs the labelled series agree. Applying Remark 3.10's rule to the series 2x₁ would give ψ_k = 2x_k, correct for 2X and wrong for X₂ (where Definition 3.9 gives 2^k x_k). <em>Computational evidence:</em> witness §7 (degrees ≤ 5).</p>
+<p>The same distinction underlies §3: F^(α) = E(X_α)∘F^c substitutes a <em>line</em> (ψ_k α = α^k), F^α = E(α·F^c) for an integer α a <em>multiplicity</em> (ψ_k α = α); and the substitution α = −1 in Theorem 3 is legitimate because it is made after ψ_k, as Definition 3.9 prescribes for the weight (−1)^{c(s)}.</p>
+<h2 id="7-open-from-here">7. Open from here<a class="headerlink" href="#7-open-from-here" title="Permanent link">&para;</a></h2>
+<ul>
+<li><em>Unknown.</em> A molecular (Burnside-ring) description of R⁺ − R⁻ in each even degree, and whether it depends on the chosen order of types (its cycle index does not); whether a different natural partial cancellation can leave a smaller residue than ι.</li>
+<li><em>Not examined.</em> Exercise 3.7 b–g (coloured cycles, asymmetric coloured permutations, the inventory (1 − p₂x²)/(1 − p₁x)), Exercise 3.11 b (cyclotomic identities) beyond the polynomial identities above, Exercise 3.12 d, and weighted F with weights whose squared type inventory can vanish, where §3 (c)'s first defect may move to a higher degree.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/5e00b997547f1ef70ec582ee92823c86def828d6/research/enrichment-and-transport/species-powers/witness.py"><code>research/enrichment-and-transport/species-powers/witness.py</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/5e00b997547f1ef70ec582ee92823c86def828d6/research/enrichment-and-transport/species-powers/log.md"><code>research/enrichment-and-transport/species-powers/log.md</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>

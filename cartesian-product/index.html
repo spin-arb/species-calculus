@@ -1,0 +1,1311 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="In degree n the Cartesian product is the product of Sn-sets, and every law about it reduces to permutation-group arithmetic. (1) Decomposition. (X^n/H) × (X^n/K) ≅ Σ{HgK ∈ H\Sn/K} X^n/(H ∩ gKg⁻¹), by explicit natural maps; Exercise 2.46 a–c, L × L ≅ S × L and a contingency-table formula for …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/cartesian-product/">
+      
+      
+      
+        <link rel="prev" href="../species-powers/">
+      
+      
+        <link rel="next" href="../derivative-as-restriction/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>The Cartesian product as a product of Sn-sets - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              The Cartesian product as a product of Sn-sets
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-source-anchors-and-the-reduction-to-sn-sets" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Source anchors and the reduction to S_n-sets
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-molecular-decomposition-of-a-cartesian-product" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Molecular decomposition of a Cartesian product
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-marks-the-complete-multiplicative-invariant" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Marks: the complete multiplicative invariant
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-cancellation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Cancellation
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-interaction-laws-exercise-244-b" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Interaction laws (Exercise 2.44 b)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-reading" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Reading
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-open-from-here" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Open from here
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-source-anchors-and-the-reduction-to-sn-sets" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Source anchors and the reduction to S_n-sets
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-molecular-decomposition-of-a-cartesian-product" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Molecular decomposition of a Cartesian product
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-marks-the-complete-multiplicative-invariant" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Marks: the complete multiplicative invariant
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-cancellation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Cancellation
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-interaction-laws-exercise-244-b" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Interaction laws (Exercise 2.44 b)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-reading" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Reading
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-open-from-here" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Open from here
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>cartesian-product</code></div>
+
+<h1 id="the-cartesian-product-as-a-product-of-s_n-sets">The Cartesian product as a product of S_n-sets<a class="headerlink" href="#the-cartesian-product-as-a-product-of-s_n-sets" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>In degree n the Cartesian product is the product of S_n-sets, and every law about it reduces to permutation-group arithmetic. (1) <strong>Decomposition.</strong> (X^n/H) × (X^n/K) ≅ Σ_{HgK ∈ H\S_n/K} X^n/(H ∩ gKg⁻¹), by explicit natural maps; Exercise 2.46 a–c, L × L ≅ S × L and a contingency-table formula for products of products of sets (Exercise 2.47 a is its 2 × 2 case) are instances. (2) <strong>Marks.</strong> φ_K(F × G) = φ_K(F) φ_K(G), and the marks at all subgroups determine F; the cycle index is the restriction of the marks to cyclic subgroups, which is why it is multiplicative for × (Proposition 2.38 c) and why it forgets from degree 3 on. (3) <strong>Cancellation.</strong> F × G ≅ F × H iff, for every n and every s ∈ F[n], G[n] ≅ H[n] as Stab(s)-sets. So F × G is cancellable in G exactly when every F[n] contains a structure fixed by all of S_n: S, E, ℘ and the graphs cancel, L, C and the trees do not; L × G remembers only the numbers |G[n]|. When cancellation fails, the obstruction is always at least a factor 2 (a parity lemma), and a gap of exactly 2 occurs in every degree 2 ≤ n ≤ 5. (4) <strong>Interaction laws (Exercise 2.44 b).</strong> (F × G)′ = F′ × G′, with no one-sided rule; F × (X·H) ≅ X·(F′ × H); F × (G·H) ≅ (F × G)·(F × H) for all G, H iff F is multiplicative, F(X + Y) ≅ F(X)·F(Y); (F × G)·H and (F × G)∘H embed naturally in (F·H) × (G·H) and (F∘H) × (G∘H), with isomorphism for all F, G iff H ∈ {0, 1}, respectively H ∈ {0, X}.</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked on each assertion. Nothing here has had a second reader.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> In degree n a species F is the finite S_n-set F[n] (<a href="../derivative-as-restriction/">derivative-as-restriction</a> §1, "Every species"). X^n/H for H ≤ S_n is the species of cosets fH of bijections f : [n] → U, transported by σ·fH = (σf)H. For K ≤ S_n, the <strong>mark</strong> φ_K(F) = |F[n]^K| is the number of F-structures on [n] fixed by every element of K; Stab(s) the stabiliser of s ∈ F[n]; Res_K the restriction of an S_n-set to K. H\S_n/K the set of double cosets HgK. T_b = Σ_n b^n E_n (b^n structures on each n-set, all fixed by transport). For a two-sort species, F(X + Y)[U, V] = F[U + V].</p>
+<p><strong>Hypotheses.</strong> species of structures (finite sets and bijections, F[U] finite); H(0) = 0 where substitution F∘H is formed.</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9), read in extracted text (not image-checked): Definition 2.35 (p. 51); Proposition 2.38 (p. 52); Example 2.39 (pp. 52–53); neutral element E, the canonical decomposition and distributed pointing (pp. 53–54); the remark L × L = S × L with failure of simplification (p. 54); Exercise 2.23 (p. 65, Oct = C(L₊) and Oct + C = C(2X)); Exercises 2.44 (pp. 69–70), 2.45, 2.46, 2.47 (p. 70). <a href="../literature/#bll-1998"><code>bll-1998</code></a> was not consulted.</p>
+<p><strong>Dependencies.</strong> <a href="../derivative-as-restriction/">derivative-as-restriction</a> (§1 orbit decomposition F ≅ Σ X^n/Stab(s), derivative as restriction to S_{n−1}, D(H); §2 the pair A, B with Z_A = Z_B; §3 non-descent of × to Z_F(y, x², …)); finite checks in <a href="https://github.com/spin-arb/species-calculus/blob/2dd279df64d983563aa63f1680f484f6eec29b4d/research/structural-operations/cartesian-product/witness.py">witness.py</a> (33 937 checks, 0 failures; ranges stated per section).</p>
+<p><strong>Record type.</strong> law (a decomposition theorem with explicit natural isomorphisms, a complete invariant, a cancellation theorem, interaction laws with sharp failure conditions)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/2dd279df64d983563aa63f1680f484f6eec29b4d/library/laws/cartesian-product.md">library/laws/cartesian-product.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-source-anchors-and-the-reduction-to-sn-sets">1. Source anchors and the reduction to S_n-sets<a class="headerlink" href="#1-source-anchors-and-the-reduction-to-sn-sets" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated.</em> An (F × G)-structure on U is a pair (f, g) ∈ F[U] × G[U], transported componentwise (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Def. 2.35, p. 51). |(F × G)[n]| = |F[n]|·|G[n]| and Z_{F×G} is the coefficientwise (Hadamard) product of cycle indices (Prop. 2.38, p. 52, proof left as exercise). E is neutral, E_n × F = F_n, pointing distributes to either factor, (F × G)• = F• × G = F × G•, so F• = F × (X·E), and the simplification law fails: L × L = S × L although L ≠ S (pp. 53–54). Exercise 2.44 (pp. 69–70) asks for associativity, commutativity, the neutral element, distributivity over + and the pointing law (a), the comparisons (b) i–iv below, and the series compatibility (c).</p>
+<p><em>Independently proved (standard).</em> A natural isomorphism α : F → G gives S_n-equivariant bijections α_[n] : F[n] → G[n]. Conversely an equivariant bijection β : F[n] → G[n] extends uniquely to the n-sets by α_U = G[f] β F[f]⁻¹ for any bijection f : [n] → U; independence of f is exactly equivariance, and naturality follows. So F ≅ G iff F[n] ≅ G[n] as S_n-sets for all n, and (F × G)[n] is the product S_n-set with the diagonal action. Exercise 2.44 a i–iv are then the associativity, commutativity, unit (E[n] is a point) and distributivity of products of sets, each by the identity map of underlying pairs.</p>
+<h2 id="2-molecular-decomposition-of-a-cartesian-product">2. Molecular decomposition of a Cartesian product<a class="headerlink" href="#2-molecular-decomposition-of-a-cartesian-product" title="Permanent link">&para;</a></h2>
+<p><strong>Theorem 2.1.</strong> <em>Independently proved.</em> For H, K ≤ S_n, with a representative g_D chosen in each double coset D ∈ H\S_n/K and L_D = H ∩ g_D K g_D⁻¹,</p>
+<p>(X^n/H) × (X^n/K) ≅ Σ_{D ∈ H\S_n/K} X^n/L_D.</p>
+<ul>
+<li><strong>Invariant.</strong> For a structure (fH, f′K) on U, the double coset H f⁻¹f′ K is well defined (replacing f by fh and f′ by f′k gives h⁻¹ f⁻¹ f′ k) and unchanged by transport (σf)⁻¹(σf′) = f⁻¹f′.</li>
+<li><strong>Forward.</strong> If the invariant is D, write f⁻¹f′ = h g_D k. The members r of fH with r⁻¹f′ ∈ g_D K are r = f h·l with l ∈ L_D: r and r l (l ∈ H) both qualify iff l⁻¹ g_D K = g_D K, that is l ∈ g_D K g_D⁻¹. Put Φ(fH, f′K) = (D, r L_D).</li>
+<li><strong>Inverse.</strong> Ψ(D, r L_D) = (rH, r g_D K), independent of the representative r because L_D ⊆ H and L_D g_D K = g_D K.</li>
+<li><strong>Inverse checks.</strong> ΨΦ: rH = fH, and r g_D K = f′K because r⁻¹f′ ∈ g_D K. ΦΨ: the invariant of (rH, r g_D K) is H g_D K = D, and r is itself a qualifying member.</li>
+<li><strong>Naturality.</strong> Transport multiplies every bijection on the left by σ, which preserves the invariant and the condition r⁻¹f′ ∈ g_D K and sends r L_D to σr L_D.</li>
+<li><strong>Boundary.</strong> n = 0: S₀ is trivial and 1 × 1 = 1. Changing the representative g_D to h g_D k conjugates L_D inside S_n, and X^n/L ≅ X^n/γLγ⁻¹ (<a href="../derivative-as-restriction/">derivative-as-restriction</a> §1, "Choices"), so the decomposition depends only on the classes [H], [K].</li>
+</ul>
+<p><em>Editorial remark.</em> This is the product formula for transitive G-sets (Mackey's formula), standard group theory and not an admitted source; the proof above is self-contained.</p>
+<p><em>Computational evidence.</em> For n ≤ 4, every pair of subgroup classes: the orbit decomposition of the product by enumeration equals the double-coset formula, and Φ, Ψ are mutually inverse and commute with every permutation (witness §1a–b). For n ≤ 5, every pair of the 19 classes of S₅: the formula agrees with the marks of §3 (§1c).</p>
+<p><strong>Instances.</strong> <em>Independently proved, from Theorem 2.1, except where marked.</em></p>
+<ul>
+<li><strong>Free factor.</strong> K = 1: (X^n/H) × X^n ≅ (n!/|H|)·X^n. Hence X³ × C₃ = 2X³ (Ex. 2.46 b).</li>
+<li><strong>Normal factor.</strong> C₃ = X³/A₃ with A₃ normal: A₃\S₃/A₃ = S₃/A₃ has two elements, each with intersection A₃, so C₃ × C₃ = 2C₃ (Ex. 2.46 a).</li>
+<li><strong>X·E₂ = X³/⟨(2 3)⟩.</strong> Two double cosets, of sizes 2 and 4, with intersections ⟨(2 3)⟩ and 1: (X·E₂) × (X·E₂) = X·E₂ + X³ (Ex. 2.46 c).</li>
+<li><strong>Linear orders.</strong> L × L ≅ S × L in each degree by (ℓ₁, ℓ₂) ↦ (ℓ₂ℓ₁⁻¹, ℓ₁) with inverse (σ, ℓ) ↦ (ℓ, σℓ), reading a linear order on U as a bijection [n] → U and S with conjugation transport; transport by τ sends ℓ₂ℓ₁⁻¹ to τℓ₂ℓ₁⁻¹τ⁻¹, so the map is natural. Both sides are n!·X^n (§4 explains why). The isomorphism is source-stated (p. 54; Ex. 2.45 asks for it); the explicit map is independent. <em>Computational evidence:</em> inverse and natural for n ≤ 5 (witness §3a).</li>
+<li><strong>Products of products of sets.</strong> For compositions λ = (λ₁, …, λ_r) and μ = (μ₁, …, μ_s) of n, (E_{λ₁}···E_{λ_r}) × (E_{μ₁}···E_{μ_s}) ≅ Σ_A Π_{i,j} E_{a_ij}, summed over the r × s matrices A of non-negative integers with row sums λ and column sums μ. Proof: E_{λ₁}···E_{λ_r} in degree n is X^n/S_λ for the Young subgroup S_λ (a structure is an ordered splitting into blocks of sizes λ_i); the double cosets S_λ\S_n/S_μ correspond to the matrices a_ij = |B_i ∩ B′_j| of intersection sizes, and the intersection subgroup is the Young subgroup of the cells. Directly: superimposing two ordered splittings is the same as an ordered splitting into the cells B_i ∩ B′_j, empty cells allowed. Since ℘[m] = E_m·E, the case r = s = 2 is Exercise 2.47 a, ℘[m] × ℘[k] = Σ_j E_{m−j}·E_j·E_{k−j}·E, indexed by the intersection size j. <em>Computational evidence:</em> all pairs of compositions, n ≤ 5 (witness §3d).</li>
+<li><strong>Cycles with distinguished points.</strong> C × ℘ ≅ C(2X) ≅ Oct + C. A subset of U is a 2-colouring, so C × ℘ ≅ C(2X) by the identity of underlying data. Cutting a cycle just before each distinguished point turns a nonempty set of distinguished points into a cycle of nonempty lists, each starting at a distinguished point, and leaves the empty set as a plain cycle; the inverse concatenates the lists around the cycle and distinguishes their first elements. Since Oct = C(L₊) (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Ex. 2.23 a, p. 65), this proves Ex. 2.46 d and, through C(2X), Ex. 2.23 c. <em>Computational evidence:</em> the cutting map is a bijection commuting with a transposition and an n-cycle (hence with S_n), n ≤ 6 (witness §3c).</li>
+</ul>
+<h2 id="3-marks-the-complete-multiplicative-invariant">3. Marks: the complete multiplicative invariant<a class="headerlink" href="#3-marks-the-complete-multiplicative-invariant" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Multiplicativity.</strong> <em>Independently proved.</em> A pair is fixed by K iff both components are: φ_K(F × G) = φ_K(F)·φ_K(G). Also φ_K(F + G) = φ_K(F) + φ_K(G), φ_K is constant on conjugacy classes, and φ_K(X^n/H) = |{gH : g⁻¹Kg ⊆ H}|.</li>
+<li><strong>Completeness (Burnside's theorem).</strong> <em>Independently proved; standard.</em> For any finite group Q, a finite Q-set A is determined up to isomorphism by the numbers φ_K(A), K ≤ Q. Let n_L(A) be the number of orbits with stabiliser class [L]. Then φ_K(A) = Σ_{[L]} n_L(A) φ_K(Q/L), with φ_K(Q/L) ≠ 0 only if K is conjugate into L, and φ_L(Q/L) = |N_Q(L) : L| &gt; 0. Ordering classes by decreasing order, the system is triangular with nonzero diagonal and the n_L are recovered top-down. With Q = S_n: F_n ≅ G_n iff φ_K(F) = φ_K(G) for all K ≤ S_n. <em>Computational evidence:</em> the table φ_K(X^n/H) is nonzero exactly when K is conjugate into H, with nonzero diagonal, for n ≤ 5 (witness §1c).</li>
+<li><strong>The cycle index is the cyclic part of the marks.</strong> <em>Independently proved.</em> fix F[σ] = φ_{⟨σ⟩}(F), so Z_F records exactly the marks at cyclic subgroups. Multiplicativity of marks therefore gives Z_{F×G} = Z_F × Z_G (Proposition 2.38 c), and, specialising, the generating and type series statements (a), (b): Exercise 2.44 c. Every subgroup of S_n is cyclic exactly when n ≤ 2 (S₃ itself is not), so the cycle index is a complete invariant in degrees ≤ 2 and not in degree 3: the pair A = X³ + 2E₃, B = 2X·E₂ + C₃ of <a href="../derivative-as-restriction/">derivative-as-restriction</a> §2 has Z_A = Z_B; its marks agree at 1, ⟨(1 2)⟩, A₃ and differ at S₃ (2 against 0). <em>Computational evidence:</em> the cyclic/non-cyclic classification for n ≤ 4 (witness §1d).</li>
+</ul>
+<h2 id="4-cancellation">4. Cancellation<a class="headerlink" href="#4-cancellation" title="Permanent link">&para;</a></h2>
+<p><strong>Theorem 4.1.</strong> <em>Independently proved.</em> F × G ≅ F × H iff for every n and every s ∈ F[n], Res_{Stab(s)} G[n] ≅ Res_{Stab(s)} H[n].</p>
+<ul>
+<li><strong>Explicit sufficiency (induction from the stabiliser).</strong> For Q ≤ S_n and any species G there is a natural isomorphism (X^n/Q) × G ≅ I_Q(G), where an I_Q(G)-structure on U is an orbit of pairs (f, t), f : [n] → U a bijection, t ∈ G[n], under (f, t)·q = (fq, G[q⁻¹]t), transported by σ·[f, t] = [σf, t]. Forward: (fQ, g) ↦ [f, G[f⁻¹]g], well defined since (fq, G[q⁻¹f⁻¹]g) is the q-translate. Inverse: [f, t] ↦ (fQ, G[f]t), well defined since G[fq]G[q⁻¹]t = G[f]t. The two composites are identities by inspection, and both maps commute with left multiplication by σ. If β : G[n] → H[n] is a Q-equivariant bijection, [f, t] ↦ [f, βt] is well defined (β G[q⁻¹] = H[q⁻¹] β) and natural, with inverse from β⁻¹. Decomposing F_n into orbits F_n ≅ Σ X^n/Stab(s) and applying this orbit by orbit gives F × G ≅ F × H in degree n.</li>
+<li><strong>Necessity.</strong> If F × G ≅ F × H then φ_K(F)φ_K(G) = φ_K(F)φ_K(H) for every K. For K ≤ Stab(s), φ_K(F) ≥ 1, so φ_K(G) = φ_K(H) for all subgroups K of Stab(s); by Burnside's theorem for Q = Stab(s), Res_Q G[n] ≅ Res_Q H[n].</li>
+<li><strong>Boundary.</strong> If F[n] = ∅ the condition is empty: F × G and F × H agree in degree n whatever G_n, H_n are.</li>
+</ul>
+<p><em>Computational evidence.</em> Both sides decided independently (product by orbit enumeration; restriction by orbit enumeration over Stab(s)) for n ≤ 4, F transitive, G and H sums of at most two transitive species (witness §2a).</p>
+<p><strong>Corollaries.</strong> <em>Independently proved, from Theorem 4.1.</em></p>
+<ul>
+<li><strong>Free species remember counts only.</strong> If every F-structure has trivial stabiliser (F = Σ a_n X^n, as for L), F × G ≅ Σ_n a_n |G[n]| X^n. So L × G ≅ Σ_n |G[n]|·X^n, and L × G ≅ L × H iff |G[n]| = |H[n]| for all n. This is why L × L ≅ S × L: both are n!·X^n.</li>
+<li><strong>Cancellable factors.</strong> F × G ≅ F × H implies G ≅ H for all G, H iff every F[n] (n ≥ 0) contains a structure fixed by all of S_n. (⇐: take s with Stab(s) = S_n. ⇒: if F[n] = ∅ take G = E_n, H = 0. Otherwise all stabilisers are proper. The mark table is invertible over Q, so some N·δ_{S_n} (marks N at S_n, 0 elsewhere) is the mark vector of an integral combination Σ c_H X^n/H; let G_n, H_n be its positive and negative parts. Then G_n ≇ H_n, their marks agree at every proper subgroup, and F × G ≅ F × H by Theorem 4.1, since every Stab(s) is proper and the marks of G_n, H_n agree on its subgroups.) Hence S cancels (the identity permutation is fixed under conjugation), as do E, ℘, set partitions (the one-block partition), simple graphs (the empty graph); L (n ≥ 2), C (n ≥ 3) and trees (n ≥ 3, since a tree fixed by all of S_n would be the complete graph) do not.</li>
+<li><strong>The gap is at least 2.</strong> <em>Independently proved.</em> For n ≥ 2 and any S_n-set A, φ_{A_n}(A) ≡ φ_{S_n}(A) (mod 2): an A_n-fixed point not fixed by S_n has S_n-orbit of size 2, both of whose points are A_n-fixed. So if marks of G_n and H_n agree at every proper subgroup, in particular at A_n, then φ_{S_n}(G) − φ_{S_n}(H) is even: no pair of species differs by a single symmetric structure. <em>Computational evidence:</em> the least N with N·δ_{S_n} the mark vector of an integral combination is N = 2 for n = 2, 3, 4, 5 (witness §2b). For n = 2 the pair is 2E₂ and X² (marks (2, 2), (2, 0)): X² × 2E₂ ≅ 2X² ≅ X² × X². For n = 3 the computed pair is exactly G = X³ + 2E₃, H = 2X·E₂ + C₃, the pair of <a href="../derivative-as-restriction/">derivative-as-restriction</a> §2 with equal cycle index; so F × (X³ + 2E₃) ≅ F × (2X·E₂ + C₃) for every F concentrated in degree 3 without an S₃-invariant structure. <em>Conjecture:</em> N = 2 for every n ≥ 2.</li>
+<li><strong>Series cancellation is strictly weaker.</strong> <em>Independently proved.</em> By §3, Z_F × Z_G = Z_F × Z_H implies Z_G = Z_H exactly when fix F[σ] ≠ 0 for every σ. F = X·E₂ + C₃ has fix 5, 1, 2 on the identity, a transposition and a 3-cycle, so it cancels at the level of cycle indices, but has no S₃-invariant structure; with A, B as above, F × A ≅ F × B, while A ≇ B.</li>
+<li><strong>Idempotents.</strong> <em>Independently proved.</em> A genuine species with F × F ≅ F has |F[n]|² = |F[n]|, so each F_n is 0 or E_n: F = Σ_{n ∈ S} E_n for a set S of degrees.</li>
+</ul>
+<h2 id="5-interaction-laws-exercise-244-b">5. Interaction laws (Exercise 2.44 b)<a class="headerlink" href="#5-interaction-laws-exercise-244-b" title="Permanent link">&para;</a></h2>
+<p><strong>(i) Derivative.</strong> <em>Independently proved.</em> (F × G)′[U] = F[U + {∗}] × G[U + {∗}] = (F′ × G′)[U], with the same transport: (F × G)′ = F′ × G′ by the identity map. Neither one-sided form holds: (X × X)′ = X′ = 1, while X′ × X = 1 × X = 0 (1 and X live in different degrees). In the language of <a href="../derivative-as-restriction/">derivative-as-restriction</a>, restriction to S_{n−1} is compatible with products of S_n-sets.</p>
+<p><strong>(ii) Product.</strong> <em>Independently proved.</em></p>
+<ul>
+<li><strong>One factor a singleton.</strong> F × (X·H) ≅ X·(F′ × H). An (F × X·H)-structure on U is (s, u, h) with s ∈ F[U], u ∈ U, h ∈ H[U ∖ {u}]; relabelling u as ∗ turns s into F[τ_u](s) ∈ F[(U ∖ {u}) + {∗}] = F′[U ∖ {u}], where τ_u fixes U ∖ {u} and sends u to ∗; the inverse relabels back. Transport commutes with relabelling. With H = E this is the source's F• = X·F′ read through F• = F × (X·E). <em>Computational evidence:</em> the product against the induced set Ind_{S_{n−1}}(Res F ⊗ H), F and H transitive, n ≤ 4 (witness §4d).</li>
+<li><strong>General form.</strong> (G·H)[U] is a choice of splitting U = U₁ + U₂ with structures on the parts, and an F-structure on U is an F(X + Y)-structure on (U₁, U₂). So F × (G·H) is the diagonal (Y := X, keeping the splitting) of the two-sort Cartesian product F(X + Y) × G(X)H(Y).</li>
+<li><strong>Theorem 5.1.</strong> F × (G·H) ≅ (F × G)·(F × H) for all G, H iff F is <strong>multiplicative</strong>: F(X + Y) ≅ F(X)·F(Y) as two-sort species, that is, for all k + m = n, Res_{S_k×S_m} F[n] ≅ F[k] ⊠ F[m]. <em>Sufficiency:</em> in degree n both sides are sums over k of sets induced from Y_k = S_k × S_m, namely Ind_{Y_k}(Res F[n] ⊗ (G[k] ⊠ H[m])) and Ind_{Y_k}((F[k] ⊠ F[m]) ⊗ (G[k] ⊠ H[m])) (projection formula, as in the explicit sufficiency of §4); a Y_k-isomorphism Res F[n] ≅ F[k] ⊠ F[m] induces the isomorphism. <em>Necessity:</em> fix k, m and L ≤ Y_k, and test with G = X^k/A, H = X^m/B. The mark at L of an induced set Ind_Y(M) is Σ φ_{g⁻¹Lg}(M) over the cosets gY fixed by L. On the left M = Res F[n] ⊗ (S_k/A ⊠ S_m/B), and φ_{g⁻¹Lg}(Res F[n]) = φ_L(F[n]) for every g, so the left mark is φ_L(F[n])·Σ_g a(π₁L^g) b(π₂L^g), with a, b the marks of S_k/A, S_m/B and π₁, π₂ the projections; the right mark is Σ_g φ_{π₁L^g}(F[k]) φ_{π₂L^g}(F[m]) a(π₁L^g) b(π₂L^g). As A and B vary, the marks a, b of transitive sets span all functions on subgroup classes (the mark table is invertible), so for each pair of classes (C₁, C₂) occurring as (π₁L^g, π₂L^g), φ_L(F[n]) = φ_{C₁}(F[k]) φ_{C₂}(F[m]). The coset g = 1 gives φ_L(F[n]) = φ_{π₁L}(F[k]) φ_{π₂L}(F[m]) = φ_L(F[k] ⊠ F[m]) for every L ≤ Y_k, and Burnside's theorem for Y_k gives the restriction isomorphism.</li>
+<li><strong>Multiplicative species.</strong> <em>Independently proved.</em> They are closed under · and ×. Examples: E(cX) (c-colourings), T_b = Σ b^n E_n, their products and Cartesian products. Necessary conditions: |F[n]| = |F[1]|^n, F(0) = 1 unless F = 0, and F′ ≅ |F[1]|·F (restriction to S_{n−1} × S₁). L is not multiplicative (|L[2]| = 2 ≠ 1), so L × (G·H) ≇ (L × G)·(L × H) in general: L × X² = 2X² while (L × X)² = X².</li>
+<li><strong>Classification.</strong> <em>Computational evidence.</em> With |F[1]| = 2 there are exactly 3, 6, 3 multiplicative truncations through degrees 2, 3, 4 (exhaustive over all S_n-sets of size 2^n, witness §4c). Two are E(2X) and T₂. The third, 2X, 2X², X³ + C₃, 2X·C₃, cannot be continued: multiplicativity forces F₅′ ≅ 2F₄ = 4X·C₃, and no H ≤ S₅ has a derivative made only of copies of X·C₃ (<em>independently proved:</em> every point stabiliser of H would have order 3, so all H-orbits on [5] would have one size m with |H| = 3m, forcing m = 5 and a group of order 15, which would be cyclic of order 15 and is not in S₅; also checked over all subgroups of S₅). So every multiplicative species with |F[1]| = 2 agrees through degree 4 with E(2X) or T₂. T₂ × E(2X) is multiplicative (degree 2: 8E₂ + 4X²) and is not of the form T_b·E(aX), so the class is not exhausted by these products. <em>Unknown:</em> the classification of multiplicative species.</li>
+</ul>
+<p><strong>(iii) Right factor of a product.</strong> <em>Independently proved.</em> (F × G)·H embeds naturally in (F·H) × (G·H) by the diagonal (U₁, U₂, f, g, h) ↦ ((U₁, U₂, f, h), (U₁, U₂, g, h)), injective and natural. It is an isomorphism for all F, G iff H ≅ 0 or H ≅ 1. (⇐ clear. ⇒: with F = G = E, |(E·H)[n]| must equal its square, so it is 0 or 1 for each n; if H ≠ 0 let k be its least degree; if k ≥ 1 then |(E·H)[k + 1]| ≥ (k + 1)|H[k]| ≥ 2; so k = 0, |H[0]| = 1, and |(E·H)[n]| = 1 + Σ_{j≥1} C(n, j)|H[j]| forces H[j] = ∅ for j ≥ 1.)</p>
+<p><strong>(iv) Substitution.</strong> <em>Independently proved.</em> For H(0) = 0, (F × G)∘H embeds naturally in (F∘H) × (G∘H) by the diagonal on the partition and the H-structures on its blocks. It is an isomorphism for all F, G iff H ≅ 0 or H ≅ X. (⇐ clear. ⇒: with F = G = E, |E(H)[n]| ∈ {0, 1}. If |H[1]| ≥ 2 then |E(H)[1]| ≥ 2. If H₁ = X and some least j ≥ 2 has H[j] ≠ ∅, then E(H)[j] contains the partition into singletons and a one-block structure. If H₁ = 0 and k ≥ 2 is the least degree of H, E(H)[2k] contains at least C(2k, k)/2 ≥ 3 structures.) So substitution is a ×-homomorphism only for the trivial substitutions; for instance E(2X) × E(2X) = E(4X) ≠ E(2X).</p>
+<h2 id="6-reading">6. Reading<a class="headerlink" href="#6-reading" title="Permanent link">&para;</a></h2>
+<p>The Cartesian product is the one operation that acts degree by degree without changing the group: everything about it is a statement about products of S_n-sets, so the mark table (all subgroups) is to × what the cycle index (cyclic subgroups) is to the series. This explains three source facts at once: why Proposition 2.38 c holds (marks multiply), why simplification fails (marks of the cancelled factor vanish at S_n), and why the counterexample is L (all its marks off the identity vanish, so L × G sees only |G[n]|). Combined with <a href="../derivative-as-restriction/">derivative-as-restriction</a>, the derivative restricts the group and the Cartesian product multiplies sets over it, and the two commute.</p>
+<h2 id="7-open-from-here">7. Open from here<a class="headerlink" href="#7-open-from-here" title="Permanent link">&para;</a></h2>
+<ul>
+<li><em>Conjecture.</em> For every n ≥ 2 some pair of species in degree n has marks differing by exactly 2 at S_n and agreeing elsewhere (computed for n ≤ 5; the parity lemma gives ≥ 2).</li>
+<li><em>Unknown.</em> The classification of multiplicative species F(X + Y) ≅ F(X)F(Y), equivalently of the F for which F × (G·H) ≅ (F × G)·(F × H) for all G, H; whether all are generated by E(aX) and T_b under · and ×.</li>
+<li><em>Unknown.</em> A species-level comparison of F × (G·H) with Σ_i (A_i × G)(B_i × H) when F(X + Y) has a summand that is not a product, such as the alternating pattern in C₄(X + Y) (stabiliser the diagonal of S₂ × S₂); not examined.</li>
+<li><em>Unknown.</em> Interaction with functorial composition (Exercise 2.53 c–e), left to the investigation that holds that mechanism.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../derivative-as-restriction/">The derivative as restriction</a> — declared dependency; cited in the record's fields; cited in the argument</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/2dd279df64d983563aa63f1680f484f6eec29b4d/research/structural-operations/cartesian-product/witness.py"><code>research/structural-operations/cartesian-product/witness.py</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>

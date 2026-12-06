@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="A mathematical research library of structures, transformations and the information they preserve.">
+        <meta name="description" content="Removing the marked point of a linear order leaves a pair of linear orders (source-stated). Read as an operation on words, a pair (u, v) is the context w ↦ uwv; contexts compose by (u, v) ∗ (a, b) = (ua, bv), a monoid C(M) = M × M^op that acts on any monoid M, functorially in M. Occurrence …">
       
       
       
@@ -14,10 +14,10 @@
       
       
       
-        <link rel="prev" href="./..">
+        <link rel="prev" href="../noncommutative-weights/">
       
       
-        <link rel="next" href="../differentiation-and-forgetting/">
+        <link rel="next" href="../molecular-algebra/">
       
       
         
@@ -28,7 +28,7 @@
     
     
       
-        <title>Word contexts - Species calculus</title>
+        <title>One-hole word contexts and their composition - Species calculus</title>
       
     
     
@@ -114,7 +114,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Word contexts
+              One-hole word contexts and their composition
             
           </span>
         </div>
@@ -219,6 +219,485 @@
       
   
   
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
     
   
   
@@ -240,7 +719,7 @@
   <span class="md-ellipsis">
     
   
-  Word contexts
+  One-hole word contexts and their composition
 
     
   </span>
@@ -257,7 +736,7 @@
   <span class="md-ellipsis">
     
   
-  Word contexts
+  One-hole word contexts and their composition
 
     
   </span>
@@ -283,10 +762,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#splitting-at-the-distinguished-point" class="md-nav__link">
+  <a href="#1-source-anchor" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Splitting at the distinguished point
+        1. Source anchor
       </span>
     </span>
   </a>
@@ -294,10 +773,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#contexts-compose-on-any-monoid" class="md-nav__link">
+  <a href="#2-the-isomorphism-l--ll-explicitly" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Contexts compose on any monoid
+        2. The isomorphism L′ ≅ L·L, explicitly
       </span>
     </span>
   </a>
@@ -305,10 +784,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#occurrences-and-the-product-rule" class="md-nav__link">
+  <a href="#3-from-lists-to-words" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Occurrences and the product rule
+        3. From lists to words
       </span>
     </span>
   </a>
@@ -316,10 +795,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-does-the-action-forget" class="md-nav__link">
+  <a href="#4-the-context-monoid-and-its-action" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        What does the action forget?
+        4. The context monoid and its action
       </span>
     </span>
   </a>
@@ -327,10 +806,54 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#record-and-scope" class="md-nav__link">
+  <a href="#5-calculus-of-occurrence-contexts" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Record and scope
+        5. Calculus of occurrence contexts
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-when-do-two-contexts-act-identically" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. When do two contexts act identically?
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-transport-occurrences-in-a-shared-word-grammar" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Transport: occurrences in a shared word grammar
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-open-from-here" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        8. Open from here
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
       </span>
     </span>
   </a>
@@ -344,6 +867,96 @@
     </li>
   
 
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
     
       
       
@@ -352,14 +965,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+      <a href="../relations/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-  Differentiation & forgetting
+  Relations
 
     
   </span>
@@ -426,10 +1039,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#splitting-at-the-distinguished-point" class="md-nav__link">
+  <a href="#1-source-anchor" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Splitting at the distinguished point
+        1. Source anchor
       </span>
     </span>
   </a>
@@ -437,10 +1050,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#contexts-compose-on-any-monoid" class="md-nav__link">
+  <a href="#2-the-isomorphism-l--ll-explicitly" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Contexts compose on any monoid
+        2. The isomorphism L′ ≅ L·L, explicitly
       </span>
     </span>
   </a>
@@ -448,10 +1061,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#occurrences-and-the-product-rule" class="md-nav__link">
+  <a href="#3-from-lists-to-words" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Occurrences and the product rule
+        3. From lists to words
       </span>
     </span>
   </a>
@@ -459,10 +1072,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-does-the-action-forget" class="md-nav__link">
+  <a href="#4-the-context-monoid-and-its-action" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        What does the action forget?
+        4. The context monoid and its action
       </span>
     </span>
   </a>
@@ -470,10 +1083,54 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#record-and-scope" class="md-nav__link">
+  <a href="#5-calculus-of-occurrence-contexts" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Record and scope
+        5. Calculus of occurrence contexts
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-when-do-two-contexts-act-identically" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. When do two contexts act identically?
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-transport-occurrences-in-a-shared-word-grammar" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Transport: occurrences in a shared word grammar
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-open-from-here" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        8. Open from here
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
       </span>
     </span>
   </a>
@@ -497,47 +1154,102 @@
                   
 
 
-<h1 id="one-hole-word-contexts">One-hole word contexts<a class="headerlink" href="#one-hole-word-contexts" title="Permanent link">&para;</a></h1>
-<div class="standing">
-<p>Source-stated identity; independently proved constructions below. The underlying record has not had a second reader. No novelty claim is made.</p>
+<div class="eyebrow">Construction · <code>one-hole-word-contexts</code></div>
+
+<h1 id="one-hole-word-contexts-and-their-composition">One-hole word contexts and their composition<a class="headerlink" href="#one-hole-word-contexts-and-their-composition" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>Removing the marked point of a linear order leaves a pair of linear orders (source-stated). Read as an operation on words, a pair (u, v) is the context w ↦ uwv; contexts compose by (u, v) ∗ (a, b) = (ua, bv), a monoid C(M) = M × M^op that acts on any monoid M, functorially in M. Occurrence contexts obey an ordered product rule and a chain rule for word morphisms. Two contexts act identically exactly as described in §6: never for free monoids on at least two letters, whenever they have the same product in a commutative monoid, and up to a central element in a group. In a shared word grammar the context of an occurrence is the product, in C(A*), of the step contexts along its derivation path.</p>
 </div>
-<h2 id="splitting-at-the-distinguished-point">Splitting at the distinguished point<a class="headerlink" href="#splitting-at-the-distinguished-point" title="Permanent link">&para;</a></h2>
-<p>Let <span class="arithmatex">\(L[U]\)</span> be the set of linear orders on a finite set <span class="arithmatex">\(U\)</span>. Its derivative is <span class="arithmatex">\(L'[U]=L[U\sqcup\{*\}]\)</span>, where the new point is fixed by relabelling. The identity</p>
-<div class="arithmatex">\[
-L'\cong L\cdot L
-\]</div>
-<p>is source-stated in Bergeron–Labelle–Leroux (1998), equation 1.4.37, p. 50, and (2013), Example 2.27, p. 45. See the <a href="../literature/">bibliography</a>.</p>
-<p>An explicit correspondence cuts the order immediately before and after <span class="arithmatex">\(*\)</span>. The output is an order on each part of a disjoint decomposition of <span class="arithmatex">\(U\)</span>. Conversely, concatenate the two orders with <span class="arithmatex">\(*\)</span> between them. Cutting and concatenating are inverse, and relabelling commutes with both because it fixes <span class="arithmatex">\(*\)</span>. This proves naturality, not merely equality of cardinalities. Either part may be empty; on the empty set both sides have exactly one structure.</p>
-<h2 id="contexts-compose-on-any-monoid">Contexts compose on any monoid<a class="headerlink" href="#contexts-compose-on-any-monoid" title="Permanent link">&para;</a></h2>
-<p>Colour the ordered points by letters. A pair of words <span class="arithmatex">\((u,v)\)</span> then acts on a word <span class="arithmatex">\(w\)</span> by <span class="arithmatex">\(uwv\)</span>. This construction needs only associativity and a unit: for any monoid <span class="arithmatex">\(M\)</span>, define</p>
-<div class="arithmatex">\[
-C(M)=M\times M^{\mathrm{op}},\qquad
-(u,v)*(a,b)=(ua,bv).
-\]</div>
-<p>The unit is <span class="arithmatex">\((1,1)\)</span>. With <span class="arithmatex">\(\rho(u,v)(x)=uxv\)</span>,</p>
-<div class="arithmatex">\[
-\rho\bigl((u,v)*(a,b)\bigr)(x)
-=ua x bv=u(axb)v.
-\]</div>
-<p>Thus <span class="arithmatex">\(\rho\)</span> is a monoid homomorphism into the monoid of functions <span class="arithmatex">\(M\to M\)</span> under composition. The outer context is the left factor; right parts accumulate in reverse order. A monoid morphism <span class="arithmatex">\(h:M\to N\)</span> transports contexts by <span class="arithmatex">\((u,v)\mapsto(h(u),h(v))\)</span>, compatibly with their action.</p>
-<h2 id="occurrences-and-the-product-rule">Occurrences and the product rule<a class="headerlink" href="#occurrences-and-the-product-rule" title="Permanent link">&para;</a></h2>
-<p>For a letter <span class="arithmatex">\(a\)</span>, let <span class="arithmatex">\(\partial_a w\)</span> be the multiset of pairs obtained by removing each occurrence of <span class="arithmatex">\(a\)</span> in <span class="arithmatex">\(w\)</span>. Multiplicity matters. Splitting occurrences according to the factor in which they lie gives</p>
-<div class="arithmatex">\[
-\partial_a(pq)
-=(1,q)*\partial_a p+(p,1)*\partial_a q.
-\]</div>
-<p>Here <span class="arithmatex">\(+\)</span> is multiset union and a context acts on each term. An occurrence in <span class="arithmatex">\(p\)</span> with context <span class="arithmatex">\((u,v)\)</span> becomes <span class="arithmatex">\((u,vq)\)</span>; one in <span class="arithmatex">\(q\)</span> becomes <span class="arithmatex">\((pu,v)\)</span>. These two cases partition the occurrences, proving the rule.</p>
-<h2 id="what-does-the-action-forget">What does the action forget?<a class="headerlink" href="#what-does-the-action-forget" title="Permanent link">&para;</a></h2>
-<p>For a commutative monoid, <span class="arithmatex">\(uxv=uvx\)</span>. Two contexts act identically exactly when their products <span class="arithmatex">\(uv\)</span> agree: necessity follows by taking <span class="arithmatex">\(x=1\)</span>. The action forgets the hole position.</p>
-<p>For a free monoid on at least two letters the action is faithful. Suppose <span class="arithmatex">\(uxv=u'xv'\)</span> for every word <span class="arithmatex">\(x\)</span>. Taking the empty word gives <span class="arithmatex">\(uv=u'v'\)</span>. If <span class="arithmatex">\(|u|&lt;|u'|\)</span>, insert two different single letters: position <span class="arithmatex">\(|u|+1\)</span> changes on the left but lies inside the fixed prefix <span class="arithmatex">\(u'\)</span> on the right, a contradiction. The reverse inequality is equally impossible. Equal prefix lengths now give <span class="arithmatex">\(u=u'\)</span> and <span class="arithmatex">\(v=v'\)</span>.</p>
-<p>For a group <span class="arithmatex">\(G\)</span>, two contexts act identically precisely when</p>
-<div class="arithmatex">\[
-u'=uz,\qquad v'=z^{-1}v,\qquad z\in Z(G).
-\]</div>
-<p>Indeed, equality at <span class="arithmatex">\(1\)</span> forces the displayed relation for <span class="arithmatex">\(v'\)</span> with <span class="arithmatex">\(z=u^{-1}u'\)</span>; equality at every <span class="arithmatex">\(x\)</span> then says <span class="arithmatex">\(zx=xz\)</span>. Conversely, a central <span class="arithmatex">\(z\)</span> cancels across every <span class="arithmatex">\(x\)</span>.</p>
-<p>This distinction connects the construction to <a href="../differentiation-and-forgetting/">differentiation under forgetting</a>: an operation can require information that a simpler representation has discarded.</p>
-<h2 id="record-and-scope">Record and scope<a class="headerlink" href="#record-and-scope" title="Permanent link">&para;</a></h2>
-<p>This exposition selects arguments from <a href="https://github.com/spin-arb/species-calculus/blob/aaa4ab7/library/constructions/one-hole-word-contexts.md">the mathematical record, §§1–6</a>. That record also develops a chain rule for word morphisms and occurrence contexts in shared word grammars, and reports bounded computational checks. Such checks support the arguments but do not replace general proofs. The kernel of the context action on a general monoid remains open in the record.</p>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked on each assertion. Nothing here has had a second reader.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> L′ ≅ L·L; for a monoid M, C(M) = M × M^op with (u, v) ∗ (a, b) = (ua, bv); ρ(u, v)(x) = uxv; ∂_a w, the multiset of contexts of the occurrences of the letter a in the word w.</p>
+<p><strong>Hypotheses.</strong> finite sets and bijections for the species statements; arbitrary monoids for §4–§6; straight-line grammars (each rule N → Y Z refers only to letters or earlier rules) for §7.</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-1998"><code>bll-1998</code></a> Definition 1.4.5 (p. 47, eqs. 1.4.25–27), eq. 1.4.37 (p. 50, Figure 13), Remark 1.4.10 (p. 52, eq. 1.4.42); <a href="../literature/#bll-2013"><code>bll-2013</code></a> Definition 2.22 (p. 43), Example 2.27 (p. 45, Figure 2.18), Remark 2.29 (p. 46).</p>
+<p><strong>Dependencies.</strong> companion law <a href="../differentiation-and-forgetting/">differentiation-and-forgetting</a>; finite checks in <a href="https://github.com/spin-arb/species-calculus/blob/aaa4ab795624eb1c965611b7192f05c59d1feb72/research/structural-operations/list-contexts-and-forgetting/witness.py">witness.py</a>.</p>
+<p><strong>Record type.</strong> construction (with laws and an obstruction)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/aaa4ab795624eb1c965611b7192f05c59d1feb72/library/constructions/one-hole-word-contexts.md">library/constructions/one-hole-word-contexts.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-source-anchor">1. Source anchor<a class="headerlink" href="#1-source-anchor" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated.</em> An F′-structure on U is an F-structure on U + {∗}, for a point ∗ outside U, and transport along σ : U → V uses σ⁺, which extends σ by ∗ ↦ ∗ (<a href="../literature/#bll-1998"><code>bll-1998</code></a> Def. 1.4.5, pp. 47–48; <a href="../literature/#bll-2013"><code>bll-2013</code></a> Def. 2.22, p. 43). For the species L of linear orders, L′ = L² = L·L (<a href="../literature/#bll-1998"><code>bll-1998</code></a> eq. 1.4.37, p. 50; <a href="../literature/#bll-2013"><code>bll-2013</code></a> Example 2.27, p. 45). The sum, product and chain rules hold for species, the last when G(0) = 0 (<a href="../literature/#bll-1998"><code>bll-1998</code></a> Remark 1.4.10, p. 52; <a href="../literature/#bll-2013"><code>bll-2013</code></a> Remark 2.29, p. 46).</p>
+<h2 id="2-the-isomorphism-l--ll-explicitly">2. The isomorphism L′ ≅ L·L, explicitly<a class="headerlink" href="#2-the-isomorphism-l--ll-explicitly" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> A structure of L·L on U is a decomposition U = U₁ + U₂ with a linear order on each part.</p>
+<ul>
+<li><strong>Forward</strong> φ_U : L[U + {∗}] → (L·L)[U]. Write the order as u₁ … u_k ∗ v₁ … v_m and send it to ((u₁ … u_k), (v₁ … v_m)), with U₁ = {u_i} and U₂ = {v_j}.</li>
+<li><strong>Inverse</strong> ψ_U : ((u₁ … u_k), (v₁ … v_m)) ↦ u₁ … u_k ∗ v₁ … v_m.</li>
+<li><strong>Inverse checks.</strong> ψφ = id because ∗ occurs exactly once and the two halves are reassembled in place; φψ = id because the only ∗ in ψ(p) separates exactly the two given orders.</li>
+<li><strong>Naturality.</strong> For σ : U → V, L′[σ] relabels by σ⁺, which fixes ∗ and so preserves the position of ∗; hence φ_V(σ⁺·s) = (σ·left part, σ·right part) = (L·L)[σ](φ_U(s)).</li>
+<li><strong>Boundary cases.</strong> U = ∅: both sides have one structure (the order ∗; the pair of empty orders). A hole first or last gives an empty left or right part; both parts may be empty only when U = ∅.</li>
+<li><strong>Information.</strong> Nothing is lost: the pair records exactly the position of the hole. The label ∗ itself is not in U (<a href="../literature/#bll-1998"><code>bll-1998</code></a> Remark 1.4.6, p. 48).</li>
+</ul>
+<p><em>Computational evidence.</em> Bijectivity for |U| ≤ 5 and naturality under all of S_n for n ≤ 4 (witness §1).</p>
+<h2 id="3-from-lists-to-words">3. From lists to words<a class="headerlink" href="#3-from-lists-to-words" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> Colour each point of a linear order with a letter of a finite alphabet A; isomorphism classes of coloured orders are words. Removing one point coloured a leaves the coloured orders before and after it; the argument of §2 applies with colours carried along, and unlabelled it gives: the contexts of the occurrences of a in w form the multiset ∂_a w = {(w[1..i−1], w[i+1..n]) : w_i = a}, with |∂_a w| = |w|_a. In multisort form this is the partial derivative of L(Σ_a X_a) in the sort X_a; that formulation's <a href="../literature/#bll-1998"><code>bll-1998</code></a> locator (§2.4) is not checked here.</p>
+<h2 id="4-the-context-monoid-and-its-action">4. The context monoid and its action<a class="headerlink" href="#4-the-context-monoid-and-its-action" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> For any monoid M put C(M) = M × M^op, with (u, v) ∗ (a, b) = (ua, bv) and unit (1, 1). It is the direct product of the monoids M and M^op. Define ρ(u, v)(x) = uxv. Then</p>
+<p>ρ((u, v) ∗ (a, b))(x) = ua·x·bv = u(axb)v = ρ(u, v)(ρ(a, b)(x)),</p>
+<p>so ρ : C(M) → (M^M, ∘) is a monoid homomorphism: composing contexts is placing one inside the other's hole, outer context on the left. Left parts accumulate in the order of nesting, right parts in the reverse order; this reversal is the M^op factor.</p>
+<ul>
+<li><strong>Independence from lists.</strong> Nothing above uses freeness: the construction acts on words, matrices under multiplication, transformation monoids, or any associative structure with a unit.</li>
+<li><strong>Functoriality.</strong> A monoid morphism h : M → N induces C(h) = h × h^op : C(M) → C(N), a morphism, and h(ρ(p)(x)) = ρ(C(h)p)(h(x)): the action is natural in M.</li>
+<li><em>Editorial remark.</em> M × M^op is the monoid analogue of the enveloping algebra A ⊗ A^op through which A–A bimodules become left modules; ρ makes M a left C(M)-set.</li>
+</ul>
+<p><em>Computational evidence.</em> Associativity, unit and the homomorphism law for |A| = 2, |u|, |v| ≤ 2, |x| ≤ 2 (witness §2).</p>
+<h2 id="5-calculus-of-occurrence-contexts">5. Calculus of occurrence contexts<a class="headerlink" href="#5-calculus-of-occurrence-contexts" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> All sums are multiset unions; ∗ denotes the product of §4.</p>
+<ul>
+<li><strong>Ordered product rule.</strong> ∂_a(pq) = (1, q) ∗ ∂_a p + (p, 1) ∗ ∂_a q. An occurrence in pq lies in exactly one factor; an occurrence of p with context (u, v) has context (u, vq) = (1, q) ∗ (u, v) in pq, and one of q with context (u, v) has context (pu, v) = (p, 1) ∗ (u, v). This is the species rule (F·G)′ = F′·G + F·G′ with the order of the factors kept.</li>
+<li><strong>Chain rule for morphisms.</strong> For a morphism h : A* → B* and a letter b of B, ∂_b h(w) = Σ_{a ∈ A} Σ_{c ∈ ∂_a w} Σ_{d ∈ ∂_b h(a)} C(h)(c) ∗ d. An occurrence of b in h(w) = h(u)h(a)h(v) lies in exactly one block h(a), where a occurs in w with context (u, v) and b occurs in h(a) with context (s, t); its context is (h(u)s, t h(v)) = C(h)(u, v) ∗ (s, t). The decomposition is bijective. This mirrors (F∘G)′ = (F′∘G)·G′: the outer context, transported by h, is applied first. Erased letters (h(a) = ε) contribute nothing.</li>
+<li><strong>Commutative shadow.</strong> Map a context to the commutative monomial x^{ab(uv)} of its two parts together. Then Σ_{(u,v) ∈ ∂_a w} x^{ab(uv)} = ∂/∂x_a x^{ab(w)}: there are |w|_a occurrences and each removes one a. The classical derivative is the contexts seen through the multiplication map (u, v) ↦ uv, which forgets where the hole was.</li>
+</ul>
+<p><em>Computational evidence.</em> Product rule for |p|, |q| ≤ 3; chain rule in 300 random cases; commutative shadow for |w| ≤ 5 (witness §4).</p>
+<h2 id="6-when-do-two-contexts-act-identically">6. When do two contexts act identically?<a class="headerlink" href="#6-when-do-two-contexts-act-identically" title="Permanent link">&para;</a></h2>
+<p>The kernel of ρ is the congruence p ≡ q ⇔ ρ(p) = ρ(q). The pair (u, v) always records where the hole is; the induced operation keeps that only when M separates it.</p>
+<ul>
+<li><strong>Free monoids on at least two letters: faithful.</strong> <em>Independently proved.</em> Suppose uxv = u′xv′ for all x. With x = ε, uv = u′v′, so |u| + |v| = |u′| + |v′|. Suppose |u| &lt; |u′| and take letters a ≠ b. Position |u| + 1 of uav is a and of ubv is b, yet in u′av′ and u′bv′ that position lies inside u′ and carries the same letter: a contradiction. The case |u| &gt; |u′| is symmetric. So |u| = |u′|, and uv = u′v′ gives u = u′, v = v′.</li>
+<li><strong>Commutative monoids, including the one-letter free monoid: the hole is forgotten.</strong> <em>Independently proved.</em> ρ(u, v)(x) = uvx, so ρ(u, v) = ρ(u′, v′) iff uv = u′v′ (take x = 1). ρ factors through multiplication C(M) → M. Over a one-letter alphabet, contexts with the same total length act identically, whatever the hole position.</li>
+<li><strong>Groups: up to a central element.</strong> <em>Independently proved.</em> In a group G, ρ(u, v) = ρ(u′, v′) iff u′ = uz and v′ = z⁻¹v for some z in the centre Z(G). If so, uz·x·z⁻¹v = uxv. Conversely x = 1 gives uv = u′v′; put z = u⁻¹u′, so v′ = z⁻¹v, and uxv = uzxz⁻¹v for all x forces zx = xz. Each class has |Z(G)| elements, and ρ is faithful iff Z(G) is trivial.</li>
+<li><strong>General monoids:</strong> no closed description is claimed; <em>unknown</em>.</li>
+</ul>
+<p><em>Computational evidence.</em> Faithfulness for |A| ∈ {2, 3}, |u| + |v| ≤ 4; the one-letter classes for |u|, |v| ≤ 4 on |x| ≤ 5; class sizes |Z(G)| for S₃, D₄ and ℤ/4 (witness §3).</p>
+<p><em>Reading.</em> A representation that only ever fills holes may store ρ(p), in a commutative monoid just the product uv. One that must split a context, re-plug at an internal position or compare hole positions must keep the pair, or at least what ρ forgets.</p>
+<h2 id="7-transport-occurrences-in-a-shared-word-grammar">7. Transport: occurrences in a shared word grammar<a class="headerlink" href="#7-transport-occurrences-in-a-shared-word-grammar" title="Permanent link">&para;</a></h2>
+<p>A straight-line grammar has rules N → Y Z, where Y and Z are letters or earlier nonterminals; val(N) is the word N derives. A rule (a node of the rule DAG) can occur many times in the derivation tree of the start symbol: an <em>occurrence</em> is a path from the start, not a node.</p>
+<ul>
+<li><strong>Occurrence contexts are path products.</strong> <em>Independently proved.</em> Let start = N₀, N₁, …, N_d be a path, each N_{i+1} a child of N_i → Y_i Z_i. Its step context is c_{i+1} = (ε, val Z_i) if N_{i+1} is the left child and (val Y_i, ε) if it is the right child. Then val(N_i) = ρ(c_{i+1})(val N_{i+1}) at the position of this occurrence, so by §4 val(start) = ρ(c₁ ∗ ⋯ ∗ c_d)(val N_d): the occurrence's context is c₁ ∗ ⋯ ∗ c_d. Its left part concatenates the left siblings from the start downwards; its right part concatenates the right siblings from the bottom upwards.</li>
+<li><strong>Contexts without expansion.</strong> Consequently a context of an occurrence at depth d is represented by at most d nonterminal references on each side, the lengths |val Y_i| fixing its position, without expanding any word.</li>
+<li><strong>Occurrence-sensitive replacement.</strong> <em>Independently proved.</em> Replacing that one occurrence by a word or symbol X′ yields ρ(c₁ ∗ ⋯ ∗ c_d)(X′), which d new rules realise by path copying (N′_i → Y_i N′_{i+1} or N′_{i+1} Z_i, with N′_d = X′), sharing every sibling. Changing the rule of N_d instead changes every occurrence at once: a rule-level replacement fills every hole of a multi-hole context, an occurrence-level one fills one term of ∂.</li>
+<li><strong>Grammar derivative.</strong> The contexts of all occurrences of N form ∂_N val(start), one path product per start-to-N path; their number is the number of such paths, counted on the rule DAG.</li>
+</ul>
+<p><em>Computational evidence.</em> Path products against expanded words for 200 random grammars of up to seven rules (witness §5).</p>
+<h2 id="8-open-from-here">8. Open from here<a class="headerlink" href="#8-open-from-here" title="Permanent link">&para;</a></h2>
+<ul>
+<li><em>Unknown.</em> Whether occurrence replacement in a shared grammar can in general use fewer than d new rules, and what lower bound applies.</li>
+<li><em>Unknown.</em> Deciding ρ(p) = ρ(q), or equality of contexts, directly on grammar-compressed representations; and splitting a context at an internal position without expansion.</li>
+<li><em>Unknown.</em> The kernel of ρ for general monoids, for instance free partially commutative monoids, which interpolate between the faithful and the commutative cases.</li>
+<li><em>Lead, not admitted.</em> Dissection of data structures (C. McBride) refines one-hole contexts into two sorts, left and right of the hole, during traversal; how it relates to C(M) and to the two-sort derivative is open. The two-sided derivative of a word polynomial, splitting a monomial at each occurrence of a variable into a left and a right part, appears in non-commutative algebra as a difference quotient into A ⊗ A^op; the relationship has not been checked here.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../differentiation-and-forgetting/">Differentiation under forgetting</a> — declared dependency</li>
+</ul>
+<p><strong>Used by</strong></p>
+<ul>
+<li><a href="../differentiation-and-forgetting/">Differentiation under forgetting</a> — declared dependency</li>
+<li><a href="../noncommutative-newton-strahler/">Noncommutative and valuation-graded multisort Newton–Strahler iteration</a> — declared dependency; cited in the record's fields; cited in the argument</li>
+<li><a href="../noncommutative-evaluation/">Noncommutative evaluation along species structures</a> — declared dependency; cited in the record's fields; cited in the argument</li>
+<li><a href="../derivative-as-restriction/">The derivative as restriction</a> — declared dependency; cited in the argument</li>
+<li><a href="../noncommutative-weights/">Weights that do not commute</a> — declared dependency; cited in the record's fields; cited in the argument</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/aaa4ab795624eb1c965611b7192f05c59d1feb72/research/structural-operations/list-contexts-and-forgetting/witness.py"><code>research/structural-operations/list-contexts-and-forgetting/witness.py</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
 
 
 
@@ -546,6 +1258,9 @@ u'=uz,\qquad v'=z^{-1}v,\qquad z\in Z(G).
 
 
 
+
+  
+  
 
 
 

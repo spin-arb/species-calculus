@@ -1,0 +1,1348 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Functorial composition is restriction: (F□G)n is the S{gn}-set F{gn} restricted along ρn. From this reading: (1) X^m/K□G decomposes over the double cosets Pn∖Sm/K by an explicit natural isomorphism; the derivative is the case G = E^• + E, so the Mackey decomposition of derivative-as-restriction …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/functorial-composition-as-restriction/">
+      
+      
+      
+        <link rel="prev" href="../differentiation-and-forgetting/">
+      
+      
+        <link rel="next" href="../functorial-composition/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Functorial composition as restriction - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Functorial composition as restriction
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-functorial-composition-is-restriction" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Functorial composition is restriction
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-molecular-decomposition-by-double-cosets" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Molecular decomposition by double cosets
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-laws-with-the-other-operations" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Laws with the other operations
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-right-cancellation-and-the-units-of-" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Right cancellation and the units of □
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-when-g--h" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. When ℘□G ≅ ℘□H
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6--does-not-descend-to-zfy-x²-x³-" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. □ does not descend to Z_F(y, x², x³, …)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-checks-of-the-source-formulas" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Checks of the source formulas
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-open" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        8. Open
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-functorial-composition-is-restriction" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Functorial composition is restriction
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-molecular-decomposition-by-double-cosets" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Molecular decomposition by double cosets
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-laws-with-the-other-operations" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Laws with the other operations
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-right-cancellation-and-the-units-of-" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Right cancellation and the units of □
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-when-g--h" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. When ℘□G ≅ ℘□H
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6--does-not-descend-to-zfy-x²-x³-" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. □ does not descend to Z_F(y, x², x³, …)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-checks-of-the-source-formulas" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Checks of the source formulas
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-open" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        8. Open
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>functorial-composition-as-restriction</code></div>
+
+<h1 id="functorial-composition-as-restriction">Functorial composition as restriction<a class="headerlink" href="#functorial-composition-as-restriction" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>Functorial composition is restriction: (F□G)_n is the S_{g_n}-set F_{g_n} restricted along ρ_n. From this reading: (1) X^m/K□G decomposes over the double cosets P_n∖S_m/K by an explicit natural isomorphism; the derivative is the case G = E^• + E, so the Mackey decomposition of <code>derivative-as-restriction</code> is an instance. (2) F′ = F□(E^• + E), hence (F□G)′ = F□G′ and F′□G = F□(G + E); F^•□G = (F□G)×G; F^{×k} = (Σ_j S(k, j)X^j·E)□F; E^k□(G + H) = (E^k□G)×(E^k□H). (3) F ↦ F□G is injective on isomorphism classes iff every m ≥ 0 is the size g_n of some G[n] on which S_n acts as the full symmetric group; exactly four species do this, and they are the invertible elements for □, a Klein four-group generated by a degree-0/1 swap and the outer automorphism of S_6 (realised by Sylvester's synthematic totals). Graphs do not: vertex relabellings permute the edges of K_4 evenly, so ℘^[2] cannot tell an orientation from two inert points. (4) ℘□G ≅ ℘□H as species iff Z_G = Z_H, and likewise for E^k (k ≥ 2); the species with this property form a class closed under +, × and right □, to which single E_k need not belong. (5) □ does not descend to Z_F(y, x², x³, …) in either argument.</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked on each assertion. Nothing here has had a second reader.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> F□G is functorial composition, (F□G)[U] = F[G[U]]. For a species G and n ≥ 0, g_n = |G[n]| and ρ_n : S_n → Sym(G[n]) is the action π ↦ G[π]; after a reference bijection β : [g_n] → G[n] it is a homomorphism S_n → S_{g_n}, π ↦ β⁻¹G[π]β, with image P_n. F_m is the degree-m part of F, an S_m-set. X^m/K (K ≤ S_m) is the molecular species of cosets fK of bijections f : [m] → U, transported by σ·fK = (σf)K, as in <a href="../derivative-as-restriction/">derivative-as-restriction</a>. E^• = X·E (pointed sets), E^k (functions to a k-element set: k-colourings), ℘ = E² (subsets), ℘^[2] (2-subsets), E_k (k-sets), O = Σ_{m≥2} X^m/A_m (orientations: the two classes of linear orders modulo even permutations). Res_ρ restricts an S_m-set along ρ. The mark of an S-set A at a subgroup L is |A^L|, the number of points fixed by all of L.</p>
+<p><strong>Hypotheses.</strong> species of structures (finite sets and bijections, F[U] finite). No hypothesis on G[∅].</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9), read in extracted text, not image-checked: Definition 2.40 (p. 55), Example 2.41 (pp. 55–56), Proposition 2.42 (pp. 56–57), Definition 2.43 and Proposition 2.44 (p. 57), Example 2.45 (p. 57), Proposition 2.46 and Example 2.47 (p. 58), Lemma 2.48 (p. 59), Exercises 2.48–2.52 (p. 71), 2.53 and 2.55 (p. 72), Definition 2.22 (p. 43), Definition 2.35 (p. 51). <a href="../literature/#bll-1998"><code>bll-1998</code></a> is not accessible to this participant; none of its locators is cited.</p>
+<p><strong>Dependencies.</strong> <a href="../derivative-as-restriction/">derivative-as-restriction</a> §1 (orbit decomposition of a species into molecular parts; the Mackey decomposition of the derivative), §2 (the pair A = X³ + 2E₃, B = 2X·E₂ + C₃ with Z_A = Z_B), §3 (C₄ and X⁴/V₄ agree on Z(y, x², …)) and its §6 open row on descent of □; finite checks in <a href="https://github.com/spin-arb/species-calculus/blob/8a14ef6b5b570f932a9cb65a4b909961b404f499/research/structural-operations/functorial-composition-as-restriction/witness.py">witness.py</a> (36 checks, 0 failures).</p>
+<p><strong>Record type.</strong> law (with an operator reading, a natural decomposition, a cancellation theorem, a classification of units, a detection theorem and obstructions)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/8a14ef6b5b570f932a9cb65a4b909961b404f499/library/laws/functorial-composition-as-restriction.md">library/laws/functorial-composition-as-restriction.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-functorial-composition-is-restriction">1. Functorial composition is restriction<a class="headerlink" href="#1-functorial-composition-is-restriction" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated.</em> (F□G)[U] = F[G[U]] with transport F[G[σ]]; |(F□G)[n]| = |F[g_n]|; □ is associative, not commutative, with E^• as two-sided neutral element (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Def. 2.40 and the following remarks, pp. 55–56; the neutral element is Exercise 2.53b, p. 72). Its cycle index is Z_F□Z_G, computed by evaluating fix F at the cycle type of G[σ], which Proposition 2.42 recovers from Z_G by Möbius inversion (pp. 56–57).</p>
+<p><em>Independently proved.</em> On U = [n], (F□G)[n] = F[G[n]], and π ∈ S_n acts by F[ρ_n(π)]. After a reference bijection β this is the S_{g_n}-set F_{g_n} restricted along the homomorphism ρ_n. Operations that act only on the underlying set, such as the derivative, are therefore functorial compositions on the right, and their laws follow from associativity:</p>
+<ul>
+<li><strong>Derivative.</strong> (E^• + E)[U] = U + {U}, a copy of U with one extra point that every bijection fixes. So F□(E^• + E)[U] = F[U + {∗}] with transport along σ + id: this is F′ (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Def. 2.22, p. 43), literally, and F^{(k)} = F□(E^• + kE).</li>
+<li><strong>Two sorts.</strong> For a two-sort species G(X, Y), F□G(X, Y) is a two-sort species, and (F□G)(X + Y) = F□(G(X + Y)) for the same reason.</li>
+</ul>
+<p>The restriction reading is the source's fixed-point formula fix (F□G)[σ] = fix F[G[σ]] (p. 56) lifted from counts to S_n-sets.</p>
+<h2 id="2-molecular-decomposition-by-double-cosets">2. Molecular decomposition by double cosets<a class="headerlink" href="#2-molecular-decomposition-by-double-cosets" title="Permanent link">&para;</a></h2>
+<p><strong>Theorem.</strong> <em>Independently proved.</em> Let K ≤ S_m, n ≥ 0 with g_n = m, β : [m] → G[n] a reference bijection, ρ(π) = β⁻¹G[π]β and P = ρ(S_n). For each double coset D ∈ P∖S_m/K choose a representative x_D and put L_D = ρ⁻¹(x_D K x_D⁻¹) ≤ S_n. Then</p>
+<p>(X^m/K □ G)_n ≅ Σ_{D ∈ P∖S_m/K} X^n/L_D,</p>
+<p>naturally in U. In degrees n with g_n ≠ m both sides are empty.</p>
+<ul>
+<li><strong>Invariant.</strong> A structure on U (|U| = n) is fK with f : [m] → G[U]. For any bijection g : [n] → U, y = (G[g]β)⁻¹f ∈ S_m. Replacing g by gπ replaces y by ρ(π)⁻¹y; replacing f by fk replaces y by yk. So the double coset D(fK) = PyK is well defined.</li>
+<li><strong>Forward</strong> φ_U(fK) = (D, gL_D), where D = D(fK) and g is chosen with (G[g]β)⁻¹f ∈ x_D K. Such g exists: y = ρ(π)x_D k for some π, k, and gπ works. The admissible g form exactly one coset gL_D: if g is admissible, gπ is admissible iff ρ(π)⁻¹x_D K = x_D K iff π ∈ L_D.</li>
+<li><strong>Inverse</strong> ψ_U(D, gL_D) = (G[g]β x_D)K. Well defined: for π ∈ L_D, G[gπ]βx_D = G[g]βρ(π)x_D = G[g]βx_D·(x_D⁻¹ρ(π)x_D), and x_D⁻¹ρ(π)x_D ∈ K.</li>
+<li><strong>Inverse checks.</strong> ψφ(fK): admissibility of g says f ∈ G[g]βx_D K, so ψφ(fK) = fK. φψ(D, gL_D): f = G[g]βx_D gives y = x_D, so the double coset is D and g is admissible; φψ = id.</li>
+<li><strong>Naturality.</strong> For τ : U → V, (G[τg]β)⁻¹(G[τ]f) = (G[g]β)⁻¹f, so τg is admissible for G[τ]f whenever g is for f, and φ_V(G[τ]·fK) = (D, τgL_D), the transport of φ_U(fK).</li>
+<li><strong>Choices.</strong> Another reference bijection β′ = βγ (γ ∈ S_m) conjugates P and moves double cosets by γ; another representative x′ = p x_D k (p = ρ(π) ∈ P, k ∈ K) gives L′ = π⁻¹L_Dπ, and X^n/L ≅ X^n/π⁻¹Lπ by gL ↦ (gπ)(π⁻¹Lπ). So the decomposition depends only on [K] and the isomorphism class of G_n.</li>
+<li><strong>Every F.</strong> Each S_m-orbit of F_m is some X^m/K (<code>derivative-as-restriction</code> §1, "Every species"), so the theorem decomposes (F□G)_n orbit by orbit.</li>
+</ul>
+<p><em>Editorial remark.</em> This is Mackey's formula for restricting a transitive permutation representation along a homomorphism; Mackey's formula is standard group theory, not an admitted source.</p>
+<p><strong>Instances.</strong> <em>Independently proved, from the theorem.</em></p>
+<ul>
+<li><strong>Neutral element.</strong> G = E^•: ρ is the identity, one double coset, L = K: X^m/K□E^• = X^m/K.</li>
+<li><strong>The derivative.</strong> G = E^• + E in degree n has m = n + 1 and P = S_n, the stabiliser of the extra point. Double cosets S_n∖S_{n+1}/K correspond to K-orbits on [n + 1] (S_{n+1}/S_n ≅ [n + 1]), and L_D is a point stabiliser transported to S_n: this is exactly the theorem of <code>derivative-as-restriction</code> §1.</li>
+<li><strong>Inflation.</strong> If ρ is surjective, P = S_m, there is one double coset and (X^m/K□G)_n = X^n/ρ⁻¹(K). Example: S_4 acts on the three splittings of [4] into two pairs through S_4 → S_3 with kernel V₄; for G with G_4 = E₂∘E₂, X³/K□G = X⁴/ρ⁻¹(K) in degree 4, a molecular species whose stabiliser contains V₄.</li>
+<li><strong>Orientations.</strong> O_m□G in degree n (m = g_n ≥ 2) is 2E_n if P ⊆ A_m and O_n otherwise. Here directly: S_n acts on the two orientations through sign∘ρ; if it is trivial the two points are fixed, and if not, sign∘ρ is a surjection S_n → {±1}, which for n ≥ 2 is the sign (the abelianisation of S_n is of order 2), giving X^n/A_n.</li>
+<li><strong>Graphs.</strong> sign(℘^[2][σ]) = sign(σ)^{n−2}: the transposition (a b) fixes {a, b} and every pair avoiding both, and swaps {a, c} with {b, c} for each of the n − 2 other points c; signs multiply. So vertex relabellings permute edges evenly iff n is even, and O□℘^[2] is 2E in even degrees n ≥ 4, O in odd degrees n ≥ 3 and 0 in degrees n ≤ 2. <em>Computational evidence:</em> the sign law for every σ ∈ S_n, n ≤ 7 (witness §4).</li>
+</ul>
+<p><em>Computational evidence.</em> Orbit counts and stabiliser classes of X^m/K□G against the double-coset prediction, and isomorphism of the S_n-sets by marks, for 296 pairs (K, G): every K ≤ S_m for m ≤ 5 and six K ≤ S_6, with G among E^•, E^• + E (n = 3, 4), ℘^[2], ℘, E^•×E^•, E₂∘E₂, orientations and 2X²; for G = E^• + E also the double-coset count against the K-orbits on [n + 1] (witness §2).</p>
+<h2 id="3-laws-with-the-other-operations">3. Laws with the other operations<a class="headerlink" href="#3-laws-with-the-other-operations" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved, from §1 and associativity, unless marked.</em> The equalities below are equalities of species (same sets, same transports) unless an isomorphism is described.</p>
+<ul>
+<li><strong>Derivative on the right.</strong> (F□G)′ = F□G□(E^• + E) = F□G′. Higher: (F□G)^{(k)} = F□G^{(k)}. Directly: (F□G)′[U] = F[G[U + {∗}]] = F[G′[U]], transported along F[G[σ + id]] = F[G′[σ]]. On cycle indices (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Prop. 2.44c, p. 57, with Z_{G′} = ∂Z_G/∂x₁): Z_F□(∂Z_G/∂x₁) = ∂(Z_F□Z_G)/∂x₁.</li>
+<li><strong>Derivative on the left.</strong> F′□G = F□(E^• + E)□G = F□(G + E□G) = F□(G + E), using that □ distributes over + in the left argument ((F + H)□G = F□G + H□G, immediate from F + H being a disjoint union on each set) and E□G = E (E[V] has one structure for every V). An F′□G-structure is an F-structure on the G-structures plus one inert point.</li>
+<li><strong>Antiderivatives transfer.</strong> If H′ = G then (F□H)′ = F□G: left composition preserves integrability in the sense of <code>derivative-as-restriction</code> §4.</li>
+<li><strong>Pointing.</strong> F^• = F × E^• (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Def. 2.35, p. 51, for ×) and (F × H)□G = (F□G) × (H□G) (source-stated as Exercise 2.53c, p. 72; immediate since (F × H)[V] = F[V] × H[V]) give F^•□G = (F□G) × G: a structure on the G-structures with one G-structure marked. Pointing does not pass to the right argument: (E□E^•)^• has n structures on [n] and E□(E^•)^• has one.</li>
+<li><strong>Cartesian powers.</strong> F^{×k} ≅ (Σ_{j=1}^{k} S(k, j) X^j·E)□F, S(k, j) the Stirling numbers of the second kind; k = 2 is <a href="../literature/#bll-2013"><code>bll-2013</code></a> Exercise 2.53e (p. 72). Forward: a k-tuple (s₁, …, s_k) in V = F[U] goes to the summand indexed by its kernel partition π of [k] (i ~ i′ iff s_i = s_{i′}), with the X^j-part the distinct values listed in order of first occurrence and the E-part V minus those values. Inverse: from (π, (v₁, …, v_j), rest), set s_i = v_b where b is the rank of i's block by least element. Both maps commute with applying a bijection of V entrywise, which preserves the kernel partition. <em>Computational evidence:</em> the fixed-point identity f^k = Σ_j S(k, j) f(f − 1)⋯(f − j + 1), k ≤ 4, f ≤ 6 (witness §3).</li>
+<li><strong>Colourings of a sum.</strong> E^k□(G + H) ≅ (E^k□G) × (E^k□H): a function G[U] + H[U] → [k] is a pair of functions, naturally.</li>
+<li><strong>Not distributive in the right argument over ×.</strong> E₂□(E^•×E^•) = 0, since |U × U| = 2 never happens, while (E₂□E^•) × (E₂□E^•) = E₂ × E₂ ≠ 0. This is an example for <a href="../literature/#bll-2013"><code>bll-2013</code></a> Exercise 2.53d (p. 72).</li>
+</ul>
+<p><em>Computational evidence.</em> (F□G)′ = F□G′ as S_{n−1}-sets in 24 cases, n ≤ 4; the cycle-index identity through Definition 2.43 and Proposition 2.42 for F = ℘, E^• and G = ℘^[2] (n ≤ 5), E^•×E^• (n ≤ 3); F′□G = F□(G + E) and F^•□G = (F□G) × G as equal S_n-sets in 44 cases, n ≤ 3; colourings of a sum for k = 2, 3, n ≤ 3 (witness §3).</p>
+<h2 id="4-right-cancellation-and-the-units-of-">4. Right cancellation and the units of □<a class="headerlink" href="#4-right-cancellation-and-the-units-of-" title="Permanent link">&para;</a></h2>
+<p><strong>Theorem.</strong> <em>Independently proved.</em> For a species G the following are equivalent:</p>
+<ol>
+<li>F□G ≅ H□G implies F ≅ H, for all species F, H;</li>
+<li>for every m ≥ 0 there is n with g_n = m and ρ_n surjective onto Sym(G[n]);</li>
+<li>G is one of four species: G_n ≅ E^•_n for n ≥ 2 and n ≠ 6; G_6 ≅ E^•_6 or G_6 ≅ T_6; and (G_0, G_1) = (0, X) or (1, 0).</li>
+</ol>
+<p>Here T_6 is the transitive 6-point S_6-set whose point stabiliser is a transitive subgroup isomorphic to S_5; it is E^•_6 twisted by an outer automorphism of S_6. A natural model: T[U], for |U| = 6, is the set of Sylvester's synthematic totals of U, the partitions of the 15 pairs of U into 5 perfect matchings; there are 6. <em>Computational evidence:</em> the totals form one orbit of 6, a transposition fixes none, the action is faithful and its permutation character equals that of S_6 on the cosets of the S_5 acting on its six Sylow 5-subgroups (witness §4).</p>
+<ul>
+<li><strong>2 ⇒ 1.</strong> If ρ_n : S_n → S_m is surjective, restriction along it is injective on isomorphism classes: the mark of Res_ρ A at ρ⁻¹(L) is the mark of A at ρ(ρ⁻¹(L)) = L, so every mark of A is visible, and finite S-sets are determined by their marks (Burnside's theorem, standard). Every degree m of F is read off this way.</li>
+<li><strong>1 ⇒ 2.</strong> Suppose m is not hit surjectively. Every image P_n with g_n = m is then a proper subgroup of S_m (for m ≤ 1, there is no such n at all). The mark homomorphism of the Burnside ring of S_m is injective with a triangular matrix, so over ℚ there is an element with mark 1 at S_m and 0 at every other subgroup class; clearing denominators gives c &gt; 0 and finite S_m-sets X, Y with marks of X − Y equal to c at S_m and 0 elsewhere. X ≇ Y. For each n with g_n = m and each K ≤ S_n, the mark of Res_{ρ_n} X at K is the mark of X at ρ_n(K) ≤ P_n, a proper subgroup, so it equals that of Y; hence X□G ≅ Y□G for the species X, Y concentrated in degree m. For m ∈ {0, 1} this is F = E_m, H = 0.</li>
+<li><strong>2 ⇔ 3.</strong> Normal subgroups of S_n are 1, A_n and S_n, and also V₄ when n = 4 (standard; checked for n ≤ 6). A surjection S_n → S_m therefore has m = n (kernel 1, for n ≥ 2), m = 2 (kernel A_n, n ≥ 2), m ≤ 1, or (n, m) = (4, 3). For m ≥ 4 the only source is n = m, so g_m = m and S_m acts faithfully on G[m], through an automorphism of S_m; automorphisms of S_m are inner for m ≠ 6 (standard), so G_m ≅ E^•_m, while for m = 6 the outer class gives T_6. Then m = 3 cannot come from n = 4 (g_4 = 4), so G_3 ≅ E^•_3; m = 2 cannot come from n ≥ 3, so G_2 is the regular S_2-set X² = E^•_2; m = 1 and m = 0 must come from n ∈ {0, 1}, so {g_0, g_1} = {0, 1}. Conversely these four satisfy 2.</li>
+</ul>
+<p><strong>Corollary (units).</strong> <em>Independently proved.</em> Up to isomorphism the invertible species for □ are exactly these four, and they form a Klein four-group. If G□H ≅ E^•, then G satisfies 1 (F□G ≅ F′□G gives F ≅ F□G□H ≅ F′), so units are among the four. Write W for (G_0, G_1) = (1, 0) with E^• elsewhere and T for E^• with degree 6 replaced by T_6. F□W exchanges the degree-0 and degree-1 parts of F; F□T twists the degree-6 part by the outer automorphism. W□W = E^• (W[W[∅]] = W_1 = ∅, W[W[1]] = W_0 = 1), T□T ≅ E^• (the square of an outer automorphism is inner), and T□W = W□T is the fourth. <em>Computational evidence:</em> T□T ≅ E^• in degree 6; the twist exchanges the classes 2 ↔ 2³, 3 ↔ 3², 6 ↔ 3·2·1 (witness §4).</p>
+<p><strong>Graphs are not faithful.</strong> <em>Independently proved, from §2.</em> ℘^[2] hits m = 0, 1, 3 surjectively, m = 2 never, and m = 6, 10 only non-surjectively (n = 4, 5). Smallest witness at m = 6: by the graphs instance of §2, the image of S_4 on the six edges of K_4 lies in A_6, so (2E_6)□℘^[2] ≅ (X⁶/A₆)□℘^[2] ≅ 2E_4 although 2E_6 ≇ X⁶/A₆. <em>Computational evidence:</em> this pair; a transitive pair of index 20, E₃·E₃ (ordered splittings into two triples) against its twist (E₃·E₃)□T, which ℘^[2] also cannot separate in degree 4 although a transposition fixes 8 of one and 0 of the other (witness §4; found by a search over the 56 subgroup classes of S_6, kept in the log). The orientation pair has the least possible total size, 2, since all one-point S_6-sets are isomorphic.</p>
+<h2 id="5-when-g--h">5. When ℘□G ≅ ℘□H<a class="headerlink" href="#5-when-g--h" title="Permanent link">&para;</a></h2>
+<p><strong>Theorem.</strong> <em>Independently proved.</em> ℘□G ≅ ℘□H as species iff Z_G = Z_H. The same holds for E^k□ with k ≥ 2.</p>
+<ul>
+<li>For K ≤ S_n acting on A = G[n], the K-fixed subsets of A are the unions of K-orbits, so the mark of ℘(A) at K is 2^{|A/K|}. Hence ℘□G ≅ ℘□H iff every subgroup of every S_n has as many orbits on G[n] as on H[n] (Burnside's theorem on marks).</li>
+<li><strong>⇐.</strong> |A/K| = (1/|K|) Σ_{κ∈K} fix G[κ] depends only on fix G, which Z_G records.</li>
+<li><strong>⇒.</strong> Use cyclic K = ⟨σ⟩ of order N: |A/K| is the number of cycles of G[σ], and Burnside's lemma gives it as (1/N)Σ_{d | N} φ(N/d) fix G[σ^d] (this is <a href="../literature/#bll-2013"><code>bll-2013</code></a> Exercise 2.50a, p. 71, applied to β = G[σ]; for j with gcd(j, N) = d, G[σ^j] is a power of G[σ^d] generating the same cyclic group, so has the same fixed points). The term d = 1 has coefficient φ(N) ≠ 0 and the others involve σ^d of smaller order, so by induction on N the cycle counts determine fix G[σ] for every σ, hence Z_G.</li>
+<li>E^k with k ≥ 2 has mark k^{|A/K|}; the same argument applies. E = E¹ and E⁰ = 1 do not detect anything beyond g_n.</li>
+</ul>
+<p><strong>Witness.</strong> <em>Computational evidence.</em> A = X³ + 2E₃ and B = 2X·E₂ + C₃ (<code>derivative-as-restriction</code> §2) have Z_A = Z_B and A ≇ B; ℘□A ≅ ℘□B (256 points) and E³□A ≅ E³□B (6561 points) as S_3-sets, while E_k□A ≇ E_k□B for k = 1, 3, 5, 7 (witness §5). So ℘ = Σ_k E_k detects Z-equivalence only as a whole. No isomorphism ℘□A ≅ ℘□B can come from a bijection A ≅ B, since there is none.</p>
+<p><strong>A detecting class.</strong> <em>Independently proved.</em> Call F <em>Z-detecting</em> if Z_G = Z_H implies F□G ≅ F□H. Then: (i) Z-detecting species are closed under + and × (marks add and multiply: (F × F′)□G = (F□G) × (F′□G)); (ii) F□K is Z-detecting for every species K when F is, since Z_{K□G} = Z_{K□H} by <a href="../literature/#bll-2013"><code>bll-2013</code></a> Proposition 2.44c (p. 57); (iii) a sufficient condition: for each m, the mark of F_m at L ≤ S_m depends only on the abstract group L together with the permutation character of [m] restricted to L. (Proof of (iii): the mark of (F□G)_n at K ≤ S_n is the mark of F_m at ρ(K) ≅ K/ker, and ker = {κ : χ_G(κ) = m} with the induced character χ_G|_K; if χ_G = χ_H these data agree, giving an isomorphism ρ_G(K) ≅ ρ_H(K) carrying one character to the other.) ℘ and E^k satisfy (iii). So graphs, ℘□℘^[2], are Z-detecting: graphs on the G-structures and on the H-structures agree whenever Z_G = Z_H, while single E_k need not be: E₁ = E^•, E₃, E₅ and E₇ separate A from B (E₂ happens not to).</p>
+<h2 id="6--does-not-descend-to-zfy-x²-x³-">6. □ does not descend to Z_F(y, x², x³, …)<a class="headerlink" href="#6--does-not-descend-to-zfy-x²-x³-" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> The invariant Z_F(y, x², x³, …) records, for each n and j, the sum of fix F[σ] over σ ∈ S_n with j fixed points. C₄ and X⁴/V₄ agree on it (<code>derivative-as-restriction</code> §3). Neither argument of □ respects it:</p>
+<ul>
+<li><strong>Left.</strong> G = 2X² (two regular S_2-orbits, four points; the swap acts as a double transposition). In degree 2 the swap contributes fix C₄[(12)(34)] = 2 against fix (X⁴/V₄)[(12)(34)] = 6, so C₄□G and (X⁴/V₄)□G differ on the invariant.</li>
+<li><strong>Right.</strong> F = ℘ and G ∈ {C₄, X⁴/V₄} in degree 4: fix (℘□G)[σ] = 2^{cycles of G[σ]}, and G[σ] has fix G[σ] one-cycles, (fix G[σ²] − fix G[σ])/2 two-cycles and, for a 4-cycle σ, (6 − fix G[σ²])/4 four-cycles. Over the nine fixed-point-free σ ∈ S_4: for C₄, a double transposition gives 2 + 2 = 4 cycles and a 4-cycle 2 + 0 + 1 = 3, total 3·2⁴ + 6·2³ = 96; for X⁴/V₄, a double transposition fixes all 6 structures and a 4-cycle gives 0 + 3 + 0 = 3 cycles, total 3·2⁶ + 6·2³ = 240.</li>
+</ul>
+<p>This settles the open row of <code>derivative-as-restriction</code> §6 on functorial composition: the invariant that determines every derivative's type series is not a congruence for □, as it is not for substitution and Cartesian product. <em>Computational evidence:</em> both computations (witness §6).</p>
+<h2 id="7-checks-of-the-source-formulas">7. Checks of the source formulas<a class="headerlink" href="#7-checks-of-the-source-formulas" title="Permanent link">&para;</a></h2>
+<p><em>Computational evidence</em> (witness §1): Proposition 2.42 (k-cycles of G[σ] by Möbius inversion from fix G[σ^d]) for G = ℘^[2], E^•×E^• and every cycle type, n ≤ 7; formula (2.31), in the reading (1/2)Σ_{[i,j]=k}(i, j)σ_iσ_j + σ_{2k} − σ_k + ½(k mod 2)σ_k (the extracted text's layout leaves the placement of the factor ½ to be inferred; this reading agrees with the source's own derivation after Example 2.47 and with direct counts), n ≤ 9; (2.32) and (2.33) for m = 2, 3, n ≤ 6; Lemma 2.48 (2.35), (2.36), n ≤ 9, k ≤ 24; the unlabelled graph numbers 1, 1, 2, 4, 11, 34, 156, 1044, 12346, 274668 (<a href="../literature/#bll-2013"><code>bll-2013</code></a> p. 59) from the stated fix G[σ]; and fix D[σ] = 2^{Σ(i,j)σ_iσ_j} against direct orbit counts of binary relations for n ≤ 3 (1, 2, 10, 104), extended by formula to 3044, 291968, 96928992 for n = 4, 5, 6. No discrepancy with the source was found.</p>
+<h2 id="8-open">8. Open<a class="headerlink" href="#8-open" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Left cancellation.</strong> <em>Unknown.</em> Which F make G ↦ F□G injective? E^• and the units do; ℘ does not (§5). Whether a non-unit F can, is not decided here.</li>
+<li><strong>The Z-detecting class.</strong> <em>Unknown</em> whether condition (iii) of §5 is necessary, and whether every Z-detecting F lies in the closure of {E^k : k ≥ 2} ∪ {E} under +, × and right □.</li>
+<li><strong>Substitution against □.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> Exercise 2.55 (p. 72) relates F∘G to (F·E)□(G·E); its reading through §2 (substitution as restriction to wreath-product stabilisers) is not attempted here.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../derivative-as-restriction/">The derivative as restriction</a> — declared dependency; cited in the record's fields</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/8a14ef6b5b570f932a9cb65a4b909961b404f499/research/structural-operations/functorial-composition-as-restriction/witness.py"><code>research/structural-operations/functorial-composition-as-restriction/witness.py</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>

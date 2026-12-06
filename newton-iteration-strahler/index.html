@@ -1,0 +1,1375 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="(The spine decomposition and the Strahler identification were reached independently and concurrently with newton-iteration-virtual-species Theorem 1 and Corollary 2. They agree with it and are not new here; see §0.) For every hereditary subspecies B of the solution A of A = X·R(A) (children of …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/newton-iteration-strahler/">
+      
+      
+      
+        <link rel="prev" href="../functorial-composition/">
+      
+      
+        <link rel="next" href="../newton-iteration-virtual-species/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Newton iteration and the Strahler filtration: arity-exact contact, series schemes and the limits of heredity - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Newton iteration and the Strahler filtration: arity-exact contact, series schemes and the limits of heredity
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#0-relation-to-newton-iteration-virtual-species" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        0. Relation to <code>newton-iteration-virtual-species</code>
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-trees-strahler-number-and-height" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Trees, Strahler number and height
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-the-newton-step-and-the-spine-decomposition" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. The Newton step and the spine decomposition
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-newton-iterates-are-strahler-classes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Newton iterates are Strahler classes
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-exact-contact-orders" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Exact contact orders
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-a-quadratic-scheme-on-series" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. A quadratic scheme on series
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-two-sort-form-y--hx-y" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Two-sort form Y = H(X, Y)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-sharp-failure-conditions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Sharp failure conditions
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-open-items" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        8. Open items
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#0-relation-to-newton-iteration-virtual-species" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        0. Relation to <code>newton-iteration-virtual-species</code>
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-trees-strahler-number-and-height" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Trees, Strahler number and height
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-the-newton-step-and-the-spine-decomposition" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. The Newton step and the spine decomposition
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-newton-iterates-are-strahler-classes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Newton iterates are Strahler classes
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-exact-contact-orders" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Exact contact orders
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-a-quadratic-scheme-on-series" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. A quadratic scheme on series
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-two-sort-form-y--hx-y" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Two-sort form Y = H(X, Y)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-sharp-failure-conditions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Sharp failure conditions
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-open-items" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        8. Open items
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>newton-iteration-strahler</code></div>
+
+<h1 id="newton-iteration-and-the-strahler-filtration-arity-exact-contact-series-schemes-and-the-limits-of-heredity">Newton iteration and the Strahler filtration: arity-exact contact, series schemes and the limits of heredity<a class="headerlink" href="#newton-iteration-and-the-strahler-filtration-arity-exact-contact-series-schemes-and-the-limits-of-heredity" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>(The spine decomposition and the Strahler identification were reached independently and concurrently with <a href="../newton-iteration-virtual-species/">newton-iteration-virtual-species</a> Theorem 1 and Corollary 2. They agree with it and are not new here; see §0.) For every <em>hereditary</em> subspecies B of the solution A of A = X·R(A) (children of B-structures lie in B), the combinatorial Newton step N(B) = B + L(X·R′(B))·(X·R(B) − B) is a genuine hereditary subspecies of A, and A − N(B) ≅ L(X·R′(B))·Q(B) by an explicit natural <em>spine decomposition</em>, where Q(B) consists of the trees with at least two children outside B. Starting from 0, the Newton iterates are exactly the Strahler classes, N^k(0) = S_{≤k}, whereas the plain iterates (X·R)^k(0) are the height classes C_{≤k}. Consequently S_{≤k} has contact with A of order exactly j(2^k − 1) (for R of degree ≤ 1, S_{≤1} = A already), against exactly k·i for C_{≤k}; and for every hereditary B, B =_n A implies N(B) =_{2n+j} A. The same holds verbatim for Y = H(X, Y) with H(0, 0) = 0 and ∂H/∂Y(0, 0) = 0, with exact contact orders 2^k(m₁ + c) − c − 1. On cycle index series the step is a Newton iteration that linearises only in x₁; it is not ordinary Newton iteration for the cycle-index equation, and it gives a quadratically convergent scheme for unlabelled enumeration. Without heredity the step can be virtual: N(B) for B the rooted trees on three vertices has a negative cycle-index coefficient.</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked on each assertion. Nothing here has had a second reader.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> R a species with R[∅] ≠ ∅; A = A_R the species of R-enriched rooted trees, the solution of A = X·R(A) (§1); for an A-structure t, its <em>children</em> are the A-structures attached to the root; st(t) its Horton–Strahler number and ht(t) its height (§1); S_{≤k} ⊆ A the subspecies of trees with st ≤ k, C_{≤k} ⊆ A those with ht ≤ k; for a subspecies B ⊆ A, D = A − B its complement, Δ(B) = X·R(B) − B and N(B) = B + L(X·R′(B))·Δ(B) (§2); j = min{j ≥ 2 : R[j] ≠ ∅} and i = min{i ≥ 1 : R[i] ≠ ∅} (R[n] meaning R-structures on an n-set); F =_n G contact of order n (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Def. 1.20, p. 22).</p>
+<p><strong>Hypotheses.</strong> species of finite structures; R[∅] ≠ ∅ (otherwise A = 0); subspecies are subfunctors (B[U] ⊆ A[U], closed under transport).</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9), read in extracted text, not image-checked: contact of order n and limits, Definitions 1.20–1.21 (pp. 22–23); substitution and plethystic substitution, Theorem 2.15 and Definition 2.16 (p. 39); A = X·E(A) and (2.15) (p. 39); derivative and its cycle index, Proposition 2.25 (p. 44); chain, sum and product rules for the derivative (p. 46); multisort partial derivatives (§3.2, p. 89); generalised Taylor formula, Exercise 3.31 (pp. 108–109). <a href="../literature/#bll-1998"><code>bll-1998</code></a> chapter 3 (Lagrange inversion p. 164, implicit species theorem p. 191, quadratic iterative methods p. 222; located from its printed contents as recorded in docs/journal/2026-12-05-algebra-of-computational-structures.md) was <strong>not read</strong>: whether it states any result below, and in what form, is <em>unknown</em>. <a href="../literature/#bll-2013"><code>bll-2013</code></a> bibliography item [73] (Décoste, Labelle and Leroux, a combinatorial approach to Newton–Raphson iteration, Adv. Appl. Math. 1982) is located only as a reference; its content is <em>unknown</em> here.</p>
+<p><strong>Dependencies.</strong> <a href="../newton-iteration-virtual-species/">newton-iteration-virtual-species</a> (integrated concurrently as #10; see §0); compare <a href="../derivative-as-restriction/">derivative-as-restriction</a> for the derivative used in X·R′(B). Finite checks in <a href="https://github.com/spin-arb/species-calculus/blob/00a1a40f8a2cf6c0c76796e76866d9855b389b26/research/construction-discovery/newton-strahler/witness.py">witness.py</a>. (179 checks, 0 failures).</p>
+<p><strong>Record type.</strong> law (a natural decomposition, an identification of iterates, exact contact orders, a quadratic scheme on series and sharp failure conditions)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/00a1a40f8a2cf6c0c76796e76866d9855b389b26/library/laws/newton-iteration-strahler.md">library/laws/newton-iteration-strahler.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="0-relation-to-newton-iteration-virtual-species">0. Relation to <code>newton-iteration-virtual-species</code><a class="headerlink" href="#0-relation-to-newton-iteration-virtual-species" title="Permanent link">&para;</a></h2>
+<p><em>Observation.</em> While this investigation was in progress, another participant integrated <a href="../newton-iteration-virtual-species/">newton-iteration-virtual-species</a> (master bfbc55e, PR #10) under a different claim. That record's Theorem 1 (the Newton step on subtree-closed classes), Corollary 2 (Newton iterates are Strahler classes) and Theorem 3 (exact contact ord(A − N(C)) = 2m + ord ∂²_Y H(X, A)) coincide in content with Theorems 1, 2 and the general bound of §4 below. "Hereditary" here is "subtree-closed" there. The two derivations were made independently: this record's proofs and witness were written before that record was read. They agree, and that agreement is independent corroboration, though not a second reading under RULES. The contact constants also agree: in the two-sort form, ord ∂²_Y H(X, A) = min over H-structures with q ≥ 2 Y-points and p X-points of p + (q − 2)·ord A, which is the constant c of §6, and ord A = m₁. For H = X·R(Y) it is j − 1.</p>
+<p>This record does <strong>not</strong> restate those theorems as new. Its additional content is:</p>
+<ul>
+<li>the closed forms of contact in the arities of R: j(2^k − 1) for Newton and k·i for plain iteration, for every R; and 2^k(m₁ + c) − c − 1 in the two-sort case (§4, §6);</li>
+<li>monotonicity of N (§2);</li>
+<li>the partial-linearisation scheme on cycle-index and type series, and the fact that it is not full Newton on the cycle-index equation (§5);</li>
+<li>a subspecies of A that is <em>not</em> subtree-closed and whose Newton step is virtual (B = A₃, §7). This sharpens that record's §5, where the virtual examples start outside A: being a subspecies of A is not enough, and subtree-closure is the operative hypothesis.</li>
+</ul>
+<h2 id="1-trees-strahler-number-and-height">1. Trees, Strahler number and height<a class="headerlink" href="#1-trees-strahler-number-and-height" title="Permanent link">&para;</a></h2>
+<p><em>Independently stated (standard construction; the rooted-tree case A = X·E(A) is source-stated, <a href="../literature/#bll-2013"><code>bll-2013</code></a> p. 39).</em> Define A[U] by induction on |U|: an A-structure on U is a root u ∈ U, a partition π of U ∖ {u}, an R-structure on the set π, and an A-structure on each block of π (its <em>children</em>). Transport along σ : U → V acts on all four components. Unfolding one level is the identity A = X·R(A), so A solves the equation; the case R = E is the species of rooted trees.</p>
+<ul>
+<li>st(t) = 1 if t has no children; otherwise, with s the largest Strahler number among the children, st(t) = s if exactly one child attains s and s + 1 if at least two do.</li>
+<li>ht(t) = 1 + max ht(children) (a lone root has height 1).</li>
+<li>Both are invariant under transport, so S_{≤k} and C_{≤k} are subspecies. Both are hereditary: st and ht of a child never exceed those of its parent.</li>
+</ul>
+<h2 id="2-the-newton-step-and-the-spine-decomposition">2. The Newton step and the spine decomposition<a class="headerlink" href="#2-the-newton-step-and-the-spine-decomposition" title="Permanent link">&para;</a></h2>
+<p>Let B ⊆ A be hereditary and D = A − B. Then X·R(B) ⊆ A is the subspecies of trees all of whose children lie in B, B ⊆ X·R(B) by heredity, and Δ(B) = X·R(B) − B is a genuine subspecies of D (the trees outside B all of whose children lie in B). An X·R′(B)-structure on a set W is a root w ∈ W with an R-structure on the blocks of a partition of W ∖ {w} together with one marked extra block ∗ (the hole), each genuine block carrying a B-structure (<a href="../literature/#bll-2013"><code>bll-2013</code></a> derivative, p. 43).</p>
+<p><strong>Theorem 1 (spine decomposition).</strong> <em>Independently proved.</em> For hereditary B,</p>
+<p>D ≅ L(X·R′(B))·(Δ(B) + Q(B)),   hence   A ≅ N(B) + L(X·R′(B))·Q(B),</p>
+<p>where Q(B) ⊆ D is the subspecies of trees with at least two children in D, and N(B) = B + L(X·R′(B))·Δ(B) is realised as a hereditary subspecies of A containing B.</p>
+<ul>
+<li><strong>Forward.</strong> For t ∈ D put t₀ = t; while t_i has exactly one child in D, let t_{i+1} be that child. The sequence stops at some t_m with zero children in D (then t_m ∈ Δ(B)) or with at least two (then t_m ∈ Q(B)); it stops because sizes decrease. Each t_i (i &lt; m) with the child t_{i+1} replaced by the hole is an X·R′(B)-structure c_i on the labels of t_i not in t_{i+1}: its other children lie in B by the choice of t_{i+1}. The image of t is the list (c₀, …, c_{m−1}) followed by t_m. The label sets of c₀, …, c_{m−1}, t_m partition U, as an L(X·R′(B))·(Δ + Q)-structure requires.</li>
+<li><strong>Inverse.</strong> Given (c₀, …, c_{m−1}; s) with s ∈ Δ(B) + Q(B), put t_m = s and t_i = c_i with its hole filled by t_{i+1}. Each t_i lies in D: t_m does, and if t_i were in B its child t_{i+1} would be in B by heredity. So t_i has exactly one child in D, namely t_{i+1}, and the forward procedure applied to t₀ retraces t₀, …, t_m and returns (c₀, …, c_{m−1}; s). Conversely refilling the contexts produced by the forward map rebuilds t. The two maps are mutually inverse.</li>
+<li><strong>Naturality.</strong> Transport along σ maps children to children, preserves membership in B and D (they are subspecies), and commutes with removing and refilling a child; so it commutes with both maps.</li>
+<li><strong>N(B) is hereditary and contains B.</strong> A tree of type Δ at the end of its spine (or in B) has children in B, or, when m ≥ 1, exactly one child outside B, namely t₁, whose own spine is t₁, …, t_m and ends in Δ(B). So every child of an N(B)-structure lies in N(B).</li>
+<li><strong>Boundary.</strong> B = 0: D = A, Δ(0) = X·R(0) = X·R[∅] (single vertices), X·R′(0) is a vertex with one child (R-structures on a 1-set), and N(0) is the species of <em>unary chains</em>: paths whose last vertex is a leaf. B = A: D = 0 and both sides vanish.</li>
+</ul>
+<p><strong>Monotonicity.</strong> <em>Independently proved.</em> If B ⊆ B′ are hereditary then N(B) ⊆ N(B′). For t ∈ N(B) ∖ B′ follow the B′-spine: the non-B′ children of each t_i are among its non-B children, so the B′-spine follows the B-spine until it first meets a vertex t_{i+1} ∈ B′ (then t_i has no children outside B′ and ends in Δ(B′)) or reaches t_m, whose children lie in B ⊆ B′.</p>
+<p><em>Computational evidence.</em> Heredity, the spine maps as mutually inverse, equivariance under random relabellings, and the cycle-index identity Z_A = Z_{N(B)} + Z_{L(XR′(B))·Q(B)} with Z_{N(B)} computed from the formula, for B ∈ {0, S_{≤1}, S_{≤2}, C_{≤2}, A_{≤3}} and the eight choices of R in §5, on all labelled trees with at most 6 (R = E, L) or 7 vertices (witness §2).</p>
+<h2 id="3-newton-iterates-are-strahler-classes">3. Newton iterates are Strahler classes<a class="headerlink" href="#3-newton-iterates-are-strahler-classes" title="Permanent link">&para;</a></h2>
+<p><strong>Theorem 2.</strong> <em>Independently proved.</em> N(S_{≤k}) = S_{≤k+1} as subspecies of A, for every k ≥ 0 (S_{≤0} = 0). Hence the Newton iterates B₀ = 0, B_{k+1} = N(B_k) are B_k = S_{≤k}, and the Strahler decomposition</p>
+<p>A ≅ Σ_{k≥1} L(X·R′(S_{≤k−1}))·(X·R(S_{≤k−1}) − S_{≤k−1})</p>
+<p>holds, the k-th term being the trees of Strahler number exactly k.</p>
+<p><em>Proof.</em> Take B = S_{≤k}, so D is the trees with st ≥ k + 1. If t ∉ B has spine ending in Δ(B), then st(t_m) ≤ k + 1 (all children have st ≤ k), and going up, t_i has one child of st ≤ k + 1 and the others of st ≤ k, so st(t_i) ≤ k + 1. Conversely if st(t) = k + 1, no two children have st ≥ k + 1 (two children of st k + 1 would give st(t) = k + 2, and none has more), so t has at most one child in D; if it has one, that child has st = k + 1 and the argument repeats, so the spine never meets a vertex with two children in D and ends in Δ(B). Thus N(B) ∖ B is exactly the trees of Strahler number k + 1. ∎</p>
+<p>The plain iteration is the height filtration: (X·R)^k(0) = C_{≤k}, by induction, since X·R(C_{≤k}) is the trees whose children have height ≤ k. <em>Independently proved.</em></p>
+<p><em>Computational evidence.</em> The cycle index of the k-th Newton iterate, computed from the formula Z_{N(B)} = Z_B + (x₁·Z_R∘Z_B − Z_B)/(1 − x₁·(∂Z_R/∂x₁)∘Z_B) (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Theorem 2.15 and Proposition 2.25, pp. 39, 44; Z_{L∘F} = 1/(1 − Z_F)), equals the cycle index of S_{≤k} counted directly by fixed points, for k = 1, 2, 3; likewise the plain iterates and C_{≤k}; and at the level of structures the spine of t ∉ S_{≤k} ends in Δ exactly when st(t) = k + 1; for the eight R of §5 and all labelled trees up to 6 or 7 vertices (witness §3–§4).</p>
+<h2 id="4-exact-contact-orders">4. Exact contact orders<a class="headerlink" href="#4-exact-contact-orders" title="Permanent link">&para;</a></h2>
+<p><strong>Theorem 3.</strong> <em>Independently proved.</em> Let m_k be the least number of vertices of a tree with st ≥ k. Then m₁ = 1 and, when j exists, m_{k+1} = 2m_k + j − 1, so m_k = j·2^{k−1} − j + 1 and</p>
+<p>S_{≤k} =_n A exactly for n ≤ j(2^k − 1) (contact of order exactly j(2^k − 1)).</p>
+<p>If R is concentrated in degrees ≤ 1 (no j), every tree is a unary chain, S_{≤1} = A and Newton terminates after one step. For the plain iteration, with i = min{i ≥ 1 : R[i] ≠ ∅}, C_{≤k} has contact of order exactly k·i with A (infinite if R = R[∅]-concentrated, where A = X·R(0)).</p>
+<p><em>Proof.</em> A tree with st ≥ k + 1 contains, by descending along a child of maximal Strahler number while that child is unique, a vertex with at least two children of st ≥ k; that subtree has at least 1 + 2m_k + (a − 2) vertices where a ≥ j is its number of children (the other children have at least one vertex). Equality is attained by a root with j children, two of them minimal trees of Strahler number k and the rest single vertices (R[∅] ≠ ∅). So m_{k+1} = 2m_k + j − 1. Since S_{≤k}[U] ⊆ A[U] are finite, they are isomorphic exactly when equal, i.e. when |U| &lt; m_{k+1}; so the contact order is exactly m_{k+1} − 1 = j(2^k − 1). For height, the least tree of height k + 1 is a path whose vertices each carry the minimal i children, k·i + 1 vertices. ∎</p>
+<p>The Newton recursion on contact orders is c_{k+1} = 2c_k + j: it doubles, and the additive constant is the least branching arity. For R = E (rooted trees, j = 2) the iterates have contact orders 2, 6, 14, 30, …</p>
+<p><strong>General hereditary B.</strong> <em>Independently proved.</em> If B is hereditary and B =_n A (no structure of D has at most n vertices), then N(B) =_{2n+j} A: by Theorem 1 the structures of A − N(B) contain a Q(B)-structure, which has at least 1 + 2(n + 1) + (j − 2) vertices. This is sharper than the generic Newton estimate 2n + 2 whenever j &gt; 2, and Theorem 3 shows it is attained.</p>
+<p><em>Computational evidence.</em> On unlabelled series to degree 40, for R ∈ {E, L, 1 + E₂, 1 + X + E₂, 1 + E₃, 1 + X + E₃, 1 + E₂ + E₄, 1 + E₅, 1 + X} (j = 2, 2, 2, 2, 3, 3, 2, 5, none): the first five Newton iterates have contact exactly j(2^k − 1) and the plain iterates exactly k·i, where in range (witness §5). Unlabelled contact equals species contact here, because Strahler number and height are isomorphism invariants, so an extra structure of a given size changes the type count.</p>
+<h2 id="5-a-quadratic-scheme-on-series">5. A quadratic scheme on series<a class="headerlink" href="#5-a-quadratic-scheme-on-series" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved, from Theorem 2 and the series rules of <a href="../literature/#bll-2013"><code>bll-2013</code></a> Theorem 2.15 (p. 39) and Proposition 2.25 (p. 44).</em> With z_k = Z_{S_{≤k}},</p>
+<p>z_{k+1} = z_k + (x₁·(Z_R∘z_k) − z_k) / (1 − x₁·((∂Z_R/∂x₁)∘z_k)),</p>
+<p>and on type series (x_i := x^i), with Ã_k the type series of S_{≤k},</p>
+<p>Ã_{k+1}(x) = Ã_k + (x·Z_R(Ã_k(x), Ã_k(x²), …) − Ã_k) / (1 − x·(∂Z_R/∂x₁)(Ã_k(x), Ã_k(x²), …)).</p>
+<p>Each step is a genuine series of nonnegative integers counting Strahler-bounded unlabelled trees, correct to degree j(2^k − 1). For R = E four steps give the unlabelled rooted trees exactly up to 30 vertices and not at 31.</p>
+<p><strong>It is not ordinary Newton iteration on the cycle-index equation.</strong> <em>Independently proved.</em> The Fréchet derivative of Φ(z) = x₁·(Z_R∘z) − z at z in direction δ is x₁·Σ_{i≥1} ((∂Z_R/∂x_i)∘z)·δ(x_i, x_{2i}, …) − δ. The species step keeps only the i = 1 term. The omitted terms are no larger than the quadratic remainder: if δ has least degree n + 1 then δ(x_i, x_{2i}, …) has least degree i(n + 1) ≥ 2(n + 1) for i ≥ 2. This explains why the partial linearisation still converges quadratically. <em>Computational evidence.</em> For R = E, full Newton iteration on Φ and the species step already differ after the first step (witness §8).</p>
+<p><em>Remark.</em> The unlabelled scheme, and the identification of the iterates with Strahler classes, are useful because each iterate is the generating series of an explicit subspecies (bounded Strahler number). Full Newton iteration on Φ does not have this property. Whether the full iterates are cycle indices of any species is <em>unknown</em>.</p>
+<h2 id="6-two-sort-form-y--hx-y">6. Two-sort form Y = H(X, Y)<a class="headerlink" href="#6-two-sort-form-y--hx-y" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved, by the arguments of §§1–4 unchanged.</em> Let H(X, Y) be a two-sort species (<a href="../literature/#bll-2013"><code>bll-2013</code></a> §3.2, p. 89) with H(0, 0) = 0 and ∂H/∂Y(0, 0) = 0, i.e. no H-structure has empty support and none has no X-points and exactly one Y-point. The H-trees, where a vertex is an H-structure whose Y-points are its children and its X-points are labels, form the solution A. A vertex with no X-points has at least two children, so a tree has fewer unlabelled vertices than leaves and A[U] is finite. Define Strahler number by the same rule (leaves: vertices with no children). For hereditary B,</p>
+<p>A ≅ B + L(∂_Y H(X, B))·(H(X, B) − B) + L(∂_Y H(X, B))·Q(B),</p>
+<p>and the Newton iterates from 0 are again the Strahler classes. Contact is counted in X-points. With m₁ the least X-size of an H(X, 0)-structure and c = min over H-structures with q ≥ 2 Y-points and p X-points of p + (q − 2)m₁, the least X-size of a tree of Strahler number ≥ k is m_k = 2^{k−1}(m₁ + c) − c, so S_{≤k} has contact of order exactly m_{k+1} − 1 = 2^k(m₁ + c) − c − 1. One-sort H = X·R(Y) gives m₁ = 1, c = j − 1 and recovers Theorem 3. Binary trees counted by leaves (H = X + E₂(Y)) give m_k = 2^{k−1}, contact 2^k − 1.</p>
+<p>The two-sort trees of <a href="../literature/#bll-2013"><code>bll-2013</code></a> Exercise 3.18 (p. 105), with internal vertices and leaves of different sorts, are a source-stated instance of such H-trees; the weighted reading there is not used.</p>
+<p><em>Computational evidence.</em> For H ∈ {X + E₂(Y), X + E₂(Y) + E₃(Y), X + E₃(Y), X + X·E₂(Y), X² + X·E₂(Y) + E₃(Y)}, the least size of a structure of Strahler number k equals the formula for k ≤ 4 where in range, and Newton spine type coincides with Strahler number k + 1 for k = 1, 2, on all labelled structures up to 7–10 X-points (witness §6).</p>
+<h2 id="7-sharp-failure-conditions">7. Sharp failure conditions<a class="headerlink" href="#7-sharp-failure-conditions" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p><strong>Without heredity the step can leave the species.</strong> Let R = E and A_d the rooted trees on exactly d vertices, a subspecies of A that is not hereditary for d ≥ 2 (its leaves are lone vertices, not in A_d).</p>
+<ul>
+<li>d = 2: <em>independently proved.</em> X·R(A₂) = X·E(A₂) has no structure on two vertices, so Δ(A₂) = X·E(A₂) − A₂ is virtual (coefficient −1 at the degree-2 term) and Theorem 1 does not apply. <em>Computational evidence:</em> the virtual part cancels in N(A₂), whose cycle index has no negative coefficient to degree 8 (witness §7); whether N(A₂) is a species is <em>unknown</em>.</li>
+<li>d = 3: <em>computational evidence (exact rational arithmetic).</em> The cycle index of N(A₃) has coefficient −1/8 at x₁³x₂² (degree 7) (witness §7). The coefficient of x^λ in the cycle index of a species is (fixed points of a permutation of type λ)/z_λ ≥ 0, so N(A₃) is not the cycle index of any species: it is a virtual species. Heredity cannot be dropped from Theorem 1.</li>
+</ul>
+</li>
+<li>
+<p><strong>R[∅] = ∅.</strong> Then A = 0 and there is nothing to iterate. <em>Independently proved:</em> a tree would need a leaf.</p>
+</li>
+<li><strong>R concentrated in degrees ≤ 1.</strong> A = X·R₀·L(X·R₁) (R₀ = R[∅]-part, R₁ the degree-1 part) consists of unary chains; S_{≤1} = A and Newton terminates at the first step; there is no j and no doubling. <em>Independently proved.</em></li>
+<li><strong>Two-sort, ∂H/∂Y(0, 0) ≠ 0.</strong> The factor L(∂_Y H(X, B)) needs ∂_Y H(X, B) to vanish on ∅; for H = X + Y the equation Y = X + Y has no species solution (it would need A[U] ≅ A[U] + 1 for |U| = 1, impossible for finite sets). <em>Independently proved.</em></li>
+<li><strong>Contact is in structure count, not in "precision".</strong> Newton from a hereditary B with contact n reaches 2n + j, not 2n + 2 in general; where j = 2 the two agree.</li>
+</ul>
+<h2 id="8-open-items">8. Open items<a class="headerlink" href="#8-open-items" title="Permanent link">&para;</a></h2>
+<ul>
+<li><em>Unknown:</em> whether <a href="../literature/#bll-1998"><code>bll-1998</code></a> §3.3 (p. 222) or [73] state Theorems 1–2 or the Strahler identification; not read.</li>
+<li><em>Unknown:</em> a weighted refinement, A_s = Σ_k s^k (S_{≤k} − S_{≤k−1}), as an equation in s, and its relation to the Lagrange inversion of <a href="../literature/#bll-1998"><code>bll-1998</code></a> §3.1.</li>
+<li><em>Unknown:</em> Newton iteration for systems (multisort Y⃗ = H⃗(X, Y⃗)) with a Jacobian that is nilpotent but not zero at 0; the spine argument needs a vertex type with exactly one child of a given sort to be well-founded.</li>
+<li><em>Partial answer to</em> <code>newton-iteration-virtual-species</code> §6 (genuine starting points): being a subspecies of A does not suffice (§7, B = A₃); a characterisation remains <em>unknown</em>.</li>
+<li><em>Unknown:</em> whether full Newton iterates of the cycle-index equation (§5) are cycle indices of species.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../newton-iteration-virtual-species/">Newton iteration for implicit species: Strahler classes and exact contact</a> — declared dependency; cited in the record's fields; cited in the argument</li>
+<li><a href="../derivative-as-restriction/">The derivative as restriction</a> — declared dependency</li>
+</ul>
+<p><strong>Used by</strong></p>
+<ul>
+<li><a href="../noncommutative-newton-strahler/">Noncommutative and valuation-graded multisort Newton–Strahler iteration</a> — declared dependency; cited in the argument</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/00a1a40f8a2cf6c0c76796e76866d9855b389b26/research/construction-discovery/newton-strahler/witness.py"><code>research/construction-discovery/newton-strahler/witness.py</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>
