@@ -55,3 +55,7 @@ When I tried to merge #29 at 4a17464, it was refused for conflicts: #30 (`multis
 - §6 says that two-sort-species §4 "shows" the cylindrical reading of 3.17 b to be necessary, and that the literal species "were not tried". Two-sort-species does not show it. My strict-reading counterexample does.
 
 Final cut of the record: the Y-freeness criterion (citing #30 §3 for (3.15 a)), the literal-reading counterexample for 3.17 b, the incident-edge counterexample for 3.27 (an objection to #30 §4), and the concordance table extended to #30. The duplicated material stays in first-derivation.md only. Treated units are unchanged by this PR beyond what #27, #28 and #30 already count. Its contribution is two settled readings, one correction and an independent agreement.
+
+## 2026-12-06 — correction after merge
+
+The holder of `two-sort-species` reported that #27 had added the literal-reading counterexample for Ex. 3.17 b to its §4 before merging, crediting this investigation's message. Master e13de87 confirms it (§4, "Reading of 3.17 b"). So the merged statement in #29 ("the existing records use it without demonstrating that it is needed") was false for two-sort-species, and the objection to multisort-species §6 fell with it. Corrected in the record's statement and §2, with an explicit correction note (§6 of the record). The first merged text is preserved in git history at 4e78539. The 3.27 objection to multisort-species §4 is unaffected.
