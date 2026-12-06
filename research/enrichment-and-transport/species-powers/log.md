@@ -25,3 +25,13 @@ Investigation `enrichment-and-transport--species-powers`. Append-only. No drawn-
 **Refuted guess.** I expected the type series of F^(α)·F^(β) to exceed that of F^(α+β) by αβ in degree 2. The first run refuted the sign: the defect is −αβ (for E in degree 2, α² + αβ + β² − (α + β)²). The checks and the derivation were corrected to the computed sign before any record statement was written. A second failure was a truncation bug in the End exponential-series check (comparing a degree-5 term of a power against data truncated at 4); fixed by truncating after the power.
 
 After the corrections: 89 checks, 0 failures (run time about 30 s).
+
+## 2026-12-06 — results against the frozen rule
+
+**Strengthening found while writing.** The draft record left open whether P_n ≅ N_n naturally in odd degrees (P, N the positive and negative parts of F^(−1)·F) and noted only the exchange (s, t) ↦ (t, s). Writing the proof that every σ-fixed u in odd degree has an odd orbit of components suggested a direct construction: flip all components of the least isomorphism type with odd multiplicity. It is natural, involutive and sign-reversing, and its residue is the pairs with all component types of even multiplicity. Added as Theorem 6 (c) with witness §9 (10 further checks, all passing on the first run), replacing the exchange-only statement; the open item became a theorem.
+
+**Outcome.** Record library/laws/species-powers.md: F^(α) = E(X_α)∘F^c with Adams-operation proofs of Exercises 3.10 b, c, e and 3.12 b; the misprint in 3.12 a (λ₂(−1) = 1); exact first defects for F^(α)F^(β) vs F^(α+β) and F^(m) vs F^m; F^(−1)·F with Z = ψ₂Z_F, its natural cancellation down to doubled structures and the impossibility of cancelling the residue naturally; the centraliser identity behind 3.12 c; a Lyndon-word bijection for (3.16); the dependence of weighted substitution on the Adams tower. Witness: 99 checks, 0 failures.
+
+**Not done.** Exercise 3.7 b–g, 3.11 b and 3.12 d were not examined (recorded in §7). No second reader.
+
+**Budget.** Within the frozen bound: one session, one PR.

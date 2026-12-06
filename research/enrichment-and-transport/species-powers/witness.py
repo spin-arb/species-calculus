@@ -716,6 +716,102 @@ for sp in SPECIES:
     check(f"{name}: F^(2) and F.F have equal exponential series and type series differing first in degree 2 by +1, degrees <= {m}",
           Z2.specialise("exp") == ZFF.specialise("exp") and dif[0].iszero() and dif[1].iszero() and dif[2] == ONE)
 
+# ================================================================ §9 the natural cancellation of F^(-1).F
+print("§9 flip the least component type of odd multiplicity: natural, involutive, sign-reversing; residue")
+
+
+def comp_type(sp, s, comp):
+    """Isomorphism type of the connected substructure of s on comp (a canonical hashable)."""
+    name = sp[0]
+    m = len(comp)
+    if name in ("E", "S", "Par", "Inv", "Match"):
+        return m  # connected structures of each size are all isomorphic for these species
+    cl = sorted(comp)
+    best = None
+    for p in permutations(range(m)):
+        lab = {cl[i]: p[i] for i in range(m)}
+        if name == "G":
+            enc = tuple(sorted(tuple(sorted((lab[i], lab[j]))) for (i, j) in s if i in lab and j in lab))
+        elif name == "End":
+            enc = tuple(lab[s[cl[p.index(k)]]] for k in range(m))
+        if best is None or enc < best:
+            best = enc
+    return (m, best)
+
+
+def flip(sp, u, comps, kappa):
+    """kappa: frozenset of components coloured s (the F^(-1) factor). Returns flipped kappa or None."""
+    types = {}
+    for c in comps:
+        types.setdefault(comp_type(sp, u, c), []).append(c)
+    odd = sorted(t for t, cs in types.items() if len(cs) % 2 == 1)
+    if not odd:
+        return None
+    cls = frozenset(types[odd[0]])
+    return kappa ^ cls
+
+
+ok_nat = ok_inv = ok_sign = ok_res = ok_odd = True
+for sp in SPECIES:
+    name, structs, act = sp
+    m = min(MAXN[name], 4 if name in ("G", "End") else 5)
+    tz = {}
+    for n in range(m + 1):
+        gens = [tuple(range(n))] if n < 2 else [tuple([1, 0] + list(range(2, n))), tuple(list(range(1, n)) + [0])]
+        res_count = 0
+        for u, comps in structs(n):
+            for r in range(len(comps) + 1):
+                for K in combinations(comps, r):
+                    kappa = frozenset(K)
+                    f = flip(sp, u, comps, kappa)
+                    if f is None:
+                        res_count += 1
+                        types = {}
+                        for c in comps:
+                            types[comp_type(sp, u, c)] = types.get(comp_type(sp, u, c), 0) + 1
+                        if any(v % 2 for v in types.values()):
+                            ok_res = False
+                        continue
+                    if flip(sp, u, comps, f) != kappa:
+                        ok_inv = False
+                    if (len(f) - len(kappa)) % 2 == 0:
+                        ok_sign = False
+                    for g in gens:
+                        gu = act(g, u)
+                        gcomps = [frozenset(g[i] for i in c) for c in comps]
+                        gk = frozenset(frozenset(g[i] for i in c) for c in kappa)
+                        gf = frozenset(frozenset(g[i] for i in c) for c in f)
+                        if flip(sp, gu, gcomps, gk) != gf:
+                            ok_nat = False
+        if n % 2 == 1 and res_count:
+            ok_odd = False
+check("flip commutes with transport along generators of S_n (all six species, degrees <= 5; G, End <= 4)", ok_nat)
+check("flip is an involution and changes the number of s-components by an odd number", ok_inv and ok_sign)
+check("unflipped pairs are exactly those whose component types all have even multiplicity", ok_res)
+check("no residue in odd degrees (so P_n = N_n naturally for odd n)", ok_odd)
+
+# signed cycle index of the residue equals psi_2 Z_F
+for sp in SPECIES:
+    name, structs, act = sp
+    m = min(MAXN[name], 4)
+    t = {}
+    for n in range(m + 1):
+        resid = []
+        for u, comps in structs(n):
+            for r in range(len(comps) + 1):
+                for K in combinations(comps, r):
+                    if flip(sp, u, comps, frozenset(K)) is None:
+                        resid.append((u, frozenset(K), (-1) ** r))
+        for sg in perms(n):
+            tot = 0
+            for (u, kappa, sgn) in resid:
+                if act(sg, u) == u and frozenset(frozenset(sg[i] for i in c) for c in kappa) == kappa:
+                    tot += sgn
+            key = ctype(sg)
+            t[key] = t.get(key, Poly()) + Poly.const(Fraction(tot, factorial(n)))
+    ZF = cycle_index(sp, lambda s, c, n: ONE, m)
+    check(f"{name}: signed cycle index of the residue = psi_2 Z_F, degrees <= {m}", Z(t) == truncate(ZF.adams(2), m))
+
 print()
 print(f"{len(FAILS)} failure(s)")
 raise SystemExit(1 if FAILS else 0)
