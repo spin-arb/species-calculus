@@ -29,3 +29,7 @@ Investigation `construction-discovery--newton-strahler`. Append-only. Draws on l
 **Budget.** Within the frozen bound: one session, one PR. Open items recorded as `unknown`.
 
 **Witness run.** `python3 witness.py` after both corrections: 179 checks, 0 failures (§2: 96, §3: 40, §4: 24, §5: 11, §6: 5, §7: 2, §8: 1), about 2.5 minutes.
+
+## 2026-12-06 — overlap found at integration
+
+On rebasing onto origin/master I found bfbc55e (#10, `computational-realisation--molecular-newton`). Its record library/laws/newton-iteration-virtual-species.md proves the same spine/Newton-step isomorphism, the Strahler identification and the exact-contact formula. I read it only after my record and witness were complete. The results agree, including the contact constant (ord ∂²_Y H(X, A) = c of §6). Decision: integrate as a complement, not as new results. The record gained §0, which states the overlap and lists the distinct content (arity closed forms, plain-iteration contact, monotonicity, the series scheme, the A₃ counterexample answering part of #10 §6 open). The core theorems are marked as not new. No mathematical statement changed.
