@@ -1,0 +1,1536 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="(1) t{Y;y}F(x) = F(x, y) if and only if SV acts freely on every F[U, V]. Γ, Sur and Bij are Y-free; Φ, Inj and S(X+Y) are not (§1). (2) Exercise 3.17 b is false under the literal reading, in which ε(Y) and ℘^{[2]}(X) are substitutions: the right-hand side has a structure on ({u}, {e}) where Γ …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/two-sort-function-species/">
+      
+      
+      
+        <link rel="prev" href="../series-invariant-hierarchy/">
+      
+      
+        <link rel="next" href="../two-sort-species/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Two-sort species, further notes: when types forget nothing, the literal reading of Ex. 3.17 b, the degree reading of Ex. 3.27, and a third derivation - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Two-sort species, further notes: when types forget nothing, the literal reading of Ex. 3.17 b, the degree reading of Ex. 3.27, and a third derivation
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-newton-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-axioms-and-cycle-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species as S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dissymmetry-trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The dissymmetry identity for trees
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../series-invariant-hierarchy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The three series as invariants of isomorphism (bll-2013 §1.2)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species, further notes
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species, further notes
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-when-passing-to-types-according-to-y-forgets-nothing" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. When passing to types according to Y forgets nothing
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-exercise-317-b-under-the-literal-reading" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Exercise 3.17 b under the literal reading
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-degree-in-exercise-327-must-mean-number-of-children" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. "Degree" in Exercise 3.27 must mean number of children
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-concordance-an-independent-derivation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Concordance: an independent derivation
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-what-this-record-does-not-settle" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. What this record does not settle
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-species-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted species in practice
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-when-passing-to-types-according-to-y-forgets-nothing" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. When passing to types according to Y forgets nothing
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-exercise-317-b-under-the-literal-reading" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Exercise 3.17 b under the literal reading
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-degree-in-exercise-327-must-mean-number-of-children" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. "Degree" in Exercise 3.27 must mean number of children
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-concordance-an-independent-derivation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Concordance: an independent derivation
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-what-this-record-does-not-settle" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. What this record does not settle
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>two-sort-function-species</code></div>
+
+<h1 id="two-sort-species-further-notes-when-types-forget-nothing-the-literal-reading-of-ex-317-b-the-degree-reading-of-ex-327-and-a-third-derivation">Two-sort species, further notes: when types forget nothing, the literal reading of Ex. 3.17 b, the degree reading of Ex. 3.27, and a third derivation<a class="headerlink" href="#two-sort-species-further-notes-when-types-forget-nothing-the-literal-reading-of-ex-317-b-the-degree-reading-of-ex-327-and-a-third-derivation" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>(1) t_{Y;y}F(x) = F(x, y) if and only if S_V acts freely on every F[U, V]. Γ, Sur and Bij are Y-free; Φ, Inj and S(X+Y) are not (§1). (2) Exercise 3.17 b is false under the literal reading, in which ε(Y) and ℘^{[2]}(X) are substitutions: the right-hand side has a structure on ({u}, {e}) where Γ has none. It holds under the cylindrical reading, with E(X)·ε(Y) and ℘^{[2]}(X)·E(Y), which the existing records use without demonstrating that it is needed (§2). (3) In Exercise 3.27, "degree" must mean number of children. Under the incident-edge reading, part b fails for k = 1 and part c fails for every k ≥ 2: a root with two children, each heading a chain of one-child vertices that ends at a leaf, gives two leaves and any number of internal vertices. This contradicts the remark in <a href="../multisort-species/">multisort-species</a> §4 that the conclusions stand under that reading (§3). (4) An independent derivation and a 5986-check witness agree with every other result of two-sort-species and multisort-species on §3.2.1 and Exercises 3.14–3.17 and 3.23–3.27 (§4).</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked on each assertion. Nothing here has had a second reader; §4 is an independent re-derivation of other records, not a review receipt.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> as in <a href="../two-sort-species/">two-sort-species</a> and <a href="../multisort-species/">multisort-species</a>: F = F(X, Y) a two-sort species with structures F[U, V] and transport F[σ, θ] (bll-2013 Definition 3.20); F(x, y), F̃(x, y), Z_F its series (Definition 3.27); t_{Y;y}F types according to Y with weight y^{|V|} (Definition 3.30); Φ, Inj, Sur, Bij, Γ, Γ_mult as there; ε = X·E, ℘^{[2]} 2-subsets, □ functorial composition; B(X, T) rooted trees with internal vertices of sort X and leaves of sort T.</p>
+<p><strong>Hypotheses.</strong> finite sets; unweighted species except where y counts Y-points. Multisort operations as in bll-2013 §3.2.2 (pp. 87–90). "Natural" means commuting with transport along every pair of bijections.</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9), read in extracted text, printed page = PDF leaf − 4: functorial composition (p. 88); Definition 3.27 (p. 90); Example 3.28 and Remark 3.23 (pp. 87, 91); Definitions 3.30–3.31, Example 3.32 (pp. 92–93); (3.15) (p. 94); Exercises 3.17 (pp. 104–105), 3.18 (p. 105), 3.27 (p. 107). pp. 105 and 107 were also read as page images (PDF leaves 109, 111). For §4: §3.2.1 (pp. 84–87) and Exercises 3.14–3.16, 3.23–3.26 (pp. 103–107). <a href="../literature/#bll-1998"><code>bll-1998</code></a> was not read; its locators are <code>unknown</code>.</p>
+<p><strong>Dependencies.</strong> <a href="../two-sort-species/">two-sort-species</a>, <a href="../multisort-species/">multisort-species</a> (proof of (3.15 a) in its §3, used in §1). Evidence: <a href="https://github.com/spin-arb/species-calculus/blob/4e78539335a69261427ebb85ba1c2ad53f9bc995/research/enrichment-and-transport/two-sort-function-species/witness.py">witness</a> (5986 finite checks, 0 failures, §1–§10), <a href="https://github.com/spin-arb/species-calculus/blob/4e78539335a69261427ebb85ba1c2ad53f9bc995/research/enrichment-and-transport/two-sort-function-species/first-derivation.md">first derivation</a> (the earlier full version of this record, written before the other two were read), <a href="https://github.com/spin-arb/species-calculus/blob/4e78539335a69261427ebb85ba1c2ad53f9bc995/research/enrichment-and-transport/two-sort-function-species/log.md">log</a>.</p>
+<p><strong>Record type.</strong> law (a freeness criterion, two counterexamples that settle readings of exercise statements, and a concordance recording an independent re-derivation of <a href="../two-sort-species/">two-sort-species</a> and <a href="../multisort-species/">multisort-species</a>)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/4e78539335a69261427ebb85ba1c2ad53f9bc995/library/laws/two-sort-function-species.md">library/laws/two-sort-function-species.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-when-passing-to-types-according-to-y-forgets-nothing">1. When passing to types according to Y forgets nothing<a class="headerlink" href="#1-when-passing-to-types-according-to-y-forgets-nothing" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated ((3.15), p. 94; Definition 3.30, p. 92):</em> t_{Y;y}F(x) = Z_F(x, 0, 0, …; y, y², …), while F(x, y) = Z_F(x, 0, 0, …; y, 0, 0, …) by (3.13). (3.15 a), from which (3.15 c) follows, is proved in general in <a href="../multisort-species/">multisort-species</a> §3. The first derivation here proved it independently by the same coset count.</p>
+<p><strong>Proposition 1 (independently proved).</strong> Comparing the two specialisations coefficient by coefficient, t_{Y;y}F(x) = F(x, y) if and only if Σ_{θ≠id}|Fix F[Id, θ]| = 0 for all U, V, that is, if and only if S_V acts freely on every F[U, V] ("F is Y-free"). Γ, Sur and Bij are Y-free (a non-identity θ changes some edge label's pair, some non-empty fibre, some value); Φ, Inj and S(X+Y) are not (on (∅, {1, 2}) the empty function, the empty injection and the transposition (1 2) are fixed by the swap). <em>Computational evidence:</em> the criterion compared with orbit counts for Φ, Inj, Sur, Bij, S(X+Y), |U|, |V| ≤ 3 (witness §10).</p>
+<h2 id="2-exercise-317-b-under-the-literal-reading">2. Exercise 3.17 b under the literal reading<a class="headerlink" href="#2-exercise-317-b-under-the-literal-reading" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated (Example 3.32, pp. 93–94; Exercise 3.17 b, p. 105, read as a page image):</em> Γ[U, V] is graphs on vertex set U with distinguishable edges V; the exercise prints Γ(X, Y) = Inj □ (ε(Y), ℘^{[2]}(X)) and Γ_mult(X, Y) = Φ □ (ε(Y), ℘^{[2]}(X)).</p>
+<p><strong>Proposition 2 (independently proved).</strong> Exercise 3.17 b writes Γ = Inj □ (ε(Y), ℘^{[2]}(X)) and Γ_mult = Φ □ (ε(Y), ℘^{[2]}(X)). By the multisort functorial composition of p. 88, F □ (G₁, G₂)[U, V] = F[G₁[U, V], G₂[U, V]], and by substitution (Remark 3.23, Example 3.28) ε(Y)[U, V] = ∅ unless U = ∅, ℘^{[2]}(X)[U, V] = ∅ unless V = ∅. Read that way the right-hand side has one structure on ({u}, {e}) (the empty injection between empty sets) where Γ has none. The identity holds with the two-sort species that ignore the other sort, E(X)·ε(Y) and ℘^{[2]}(X)·E(Y): then F □ (…)[U, V] = F[V, ℘^{[2]}[U]], injections (respectively functions) from edge labels to pairs of vertices, which is Γ (respectively Γ_mult) by definition, naturally. <em>Computational evidence:</em> counts under both readings for |U| ≤ 4, |V| ≤ 3 (witness §10); the strict reading fails at (1, 1) and (2, 2), among others. <em>Relation to other records:</em> <a href="../two-sort-species/">two-sort-species</a> Proposition 4.1 writes ε(Y)[U, V] = V and ℘^{[2]}(X)[U, V] = ℘^{[2]}[U] without remark, and <a href="../multisort-species/">multisort-species</a> §6 implements those cylindrical extensions, citing two-sort-species §4 as showing they are necessary, and says the literal substituted species were not tried. The counterexample above is the missing demonstration: their conclusions hold under the cylindrical reading and fail under the literal one. Γ_R of Exercise 3.17 c needs the same reading.</p>
+<h2 id="3-degree-in-exercise-327-must-mean-number-of-children">3. "Degree" in Exercise 3.27 must mean number of children<a class="headerlink" href="#3-degree-in-exercise-327-must-mean-number-of-children" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated (Exercise 3.27, p. 107, page image read; Exercise 3.18, p. 105; Definition 3.31, p. 93):</em> B(X, T) is "the species of Exercise 5" (it is Exercise 3.18, which also prints "leaves of sort Y"); b bounds "each internal vertex of degree ≤ k" and asks for polynomial in T but not in X; c bounds degree "between 2 and k", names the subspecies G, and then says "Show that F = F(X, T) is polynomial both in T and in X".</p>
+<p>Under the number-of-children reading, a–c hold, and <a href="../multisort-species/">multisort-species</a> §4 proves them. The first derivation here proves them independently by the same edge count.</p>
+<p><strong>Proposition 3 (independently proved).</strong> Read the degree of a vertex as its number of incident edges. A non-root internal vertex with j children then has degree j + 1; the root has degree j.
+(b) For k = 1, no non-root vertex can be internal (it would have degree ≥ 2), so only the single leaf and the root with one leaf child remain. That species is polynomial in X, so b's "not polynomial in X" fails.
+(c) For every k ≥ 2, the root may have 2 children and a non-root internal vertex may have 1 child (degree 2 ≤ k). A root whose two children head chains of one-child vertices, each ending at a leaf, gives a structure with 2 leaves and n internal vertices for every n ≥ 1. That species is not polynomial in X, so c fails.
+So the remark in multisort-species §4, that the conclusions stand under undirected degree, is incorrect for b at k = 1 and for c at every k ≥ 2. ∎
+<em>Computational evidence:</em> the incident-edge species, k = 1, has support {(0, 1), (1, 1)}. For k = 2, 3, 4 and n ≤ 7, the structures with 2 leaves are nonempty for every n (witness §10).</p>
+<h2 id="4-concordance-an-independent-derivation">4. Concordance: an independent derivation<a class="headerlink" href="#4-concordance-an-independent-derivation" title="Permanent link">&para;</a></h2>
+<p>These results were derived and checked here before <a href="../two-sort-species/">two-sort-species</a> and <a href="../multisort-species/">multisort-species</a> were read, from the same pinned source. Each row reports agreement with a numbered result of that record. <em>Standing:</em> independently proved here as well. The full arguments are in the <a href="https://github.com/spin-arb/species-calculus/blob/4e78539335a69261427ebb85ba1c2ad53f9bc995/research/enrichment-and-transport/two-sort-function-species/first-derivation.md">first derivation</a>, the earlier version of this record kept verbatim, and in the witness, with computational evidence over the ranges stated. This is not a review receipt for that record.</p>
+<table>
+<thead>
+<tr>
+<th>two-sort-species</th>
+<th>content</th>
+<th>here</th>
+<th>witness range</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prop. 1.1</td>
+<td>Φ, Inj, Sur, Bij, Φ_R as E-substitutions</td>
+<td>agrees</td>
+<td>§1: Fix for every cycle-type pair, |U|, |V| ≤ 4; Φ_L, Φ_C ≤ 3</td>
+</tr>
+<tr>
+<td>Prop. 1.2</td>
+<td>natural bijections for 3.14 b i–v</td>
+<td>agrees (same bijections: point or remove the image of ∗)</td>
+<td>§1: bijective and natural under all (σ, θ), sizes ≤ 3–4</td>
+</tr>
+<tr>
+<td>Prop. 1.3</td>
+<td>series of 3.14 c–e</td>
+<td>agrees, including type series Π_m(1−x^m y)^{−r̃_m}</td>
+<td>§1: orbit counts ≤ 4</td>
+</tr>
+<tr>
+<td>Prop. 2.1, Cor. 2.2</td>
+<td>alternating octopuses = C(A·B), series b i–iii</td>
+<td>agrees; same one-tentacle convention (the coefficient of xy forces it); the loose convention adds exactly the one-tentacle octopuses, first on (∅, {y})</td>
+<td>§2: |U|, |V| ≤ 3</td>
+</tr>
+<tr>
+<td>Prop. 3.1, Cor. 3.2</td>
+<td>S(X)S(Y)S^mix = S(X+Y), series</td>
+<td>agrees</td>
+<td>§3: ≤ 3</td>
+</tr>
+<tr>
+<td>Prop. 4.2</td>
+<td>Γ, Γ_mult series and t_Y</td>
+<td>agrees</td>
+<td>§4: |U| ≤ 4, |V| ≤ 3</td>
+</tr>
+<tr>
+<td>Prop. 4.1</td>
+<td>functorial-composition forms</td>
+<td>agrees under the cylindrical reading only (§2 above)</td>
+<td>§10</td>
+</tr>
+<tr>
+<td>Prop. 5.1</td>
+<td>G^chro not F(X+Y+Z)</td>
+<td>agrees (cardinality witness 2 ≠ 1 on ({a}, {b}, ∅) against ({a, b}, ∅, ∅))</td>
+<td>§5</td>
+</tr>
+<tr>
+<td>Prop. 6.1, Cor. 6.2</td>
+<td>C(X+Y) = C(X) + C(Y·L(X)), three identities</td>
+<td>agrees</td>
+<td>§6: bijective ≤ 6, natural ≤ 5</td>
+</tr>
+<tr>
+<td>Prop. 7.1, 7.2</td>
+<td>t_Y Sur = Par_v; Touchard; Dobinski</td>
+<td>agrees</td>
+<td>§7: n ≤ 5, Dobinski n ≤ 10 to 10⁻³⁰</td>
+</tr>
+<tr>
+<td>Prop. 8.1, Cor. 8.2</td>
+<td>t_Y S and its three series</td>
+<td>agrees, also in the form (t_{Y;y}S)(x) = (1−y)/(1−x−y)·Π_{j≥1}(1−y^j)⁻¹</td>
+<td>§8</td>
+</tr>
+<tr>
+<td>multisort-species §1</td>
+<td>equivalence of the two descriptions of k-sort species</td>
+<td>agrees (the same functors R, S)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>multisort-species §3</td>
+<td>(3.15 a) in general</td>
+<td>agrees (the same coset count)</td>
+<td>§8: fixed S_V-orbits against the cycle index, |U| + |V| ≤ 5</td>
+</tr>
+<tr>
+<td>multisort-species §4</td>
+<td>Ex. 3.27 a–c, number-of-children reading</td>
+<td>agrees; disagrees with its remark on the other reading (§3)</td>
+<td>§9</td>
+</tr>
+</tbody>
+</table>
+<h2 id="5-what-this-record-does-not-settle">5. What this record does not settle<a class="headerlink" href="#5-what-this-record-does-not-settle" title="Permanent link">&para;</a></h2>
+<ul>
+<li><code>unknown</code>: whether bll-1998 states these exercises with the same numbering and conventions; bll-1998 was not read.</li>
+<li>Not treated here: the operational exercises of §3.3 left open by <a href="../multisort-species/">multisort-species</a> §7.</li>
+<li>Finite checks bound nothing beyond their ranges; every general claim rests on its written argument.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../multisort-species/">Multisort species: equivalence of definitions, partial-derivative calculus, types by a sort, polynomiality, and exhaustive naturality checks</a> — declared dependency; cited in the record's fields; cited in the argument</li>
+<li><a href="../two-sort-species/">Two-sort species: functions, octopuses, mixed permutations, graphs, cutting cycles and types according to a sort</a> — declared dependency; cited in the record's fields; cited in the argument</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/4e78539335a69261427ebb85ba1c2ad53f9bc995/research/enrichment-and-transport/two-sort-function-species/first-derivation.md"><code>research/enrichment-and-transport/two-sort-function-species/first-derivation.md</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/4e78539335a69261427ebb85ba1c2ad53f9bc995/research/enrichment-and-transport/two-sort-function-species/witness.py"><code>research/enrichment-and-transport/two-sort-function-species/witness.py</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/4e78539335a69261427ebb85ba1c2ad53f9bc995/research/enrichment-and-transport/two-sort-function-species/log.md"><code>research/enrichment-and-transport/two-sort-function-species/log.md</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>
