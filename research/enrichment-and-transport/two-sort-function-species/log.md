@@ -11,3 +11,29 @@ Investigation `enrichment-and-transport--two-sort-function-species`. Append-only
 **Accuracy and completeness rule.** Every assertion carries a standing: *source-stated* only with a checked locator; *independently proved* only with the argument in the record, including empty and boundary cases, inverse and naturality for each isomorphism; *computational evidence* only for what `witness.py` checks, with its range printed. Finite checks never upgrade a general claim; a contradicting check withdraws or corrects a statement and is recorded here. A suspected misprint is recorded as such with the reading that makes the statement true, never silently corrected.
 
 **Budget.** One working session (about three hours), one integrated PR. What does not fit goes to `unknown`.
+
+## 2026-12-06 — witness and record
+
+`witness.py` builds Φ, Inj, Sur, Bij, Φ_L, Φ_C, alternating octopuses (both one-tentacle conventions), S^mix, S(X+Y), Γ, Γ_mult, Γ_L, cycles on two sorts and B(X, T) as explicit structures with transport and compares fixed points, orbit counts and explicit bijections with the formulas. First run: two witness bugs, not mathematical failures (an expected first one-tentacle defect at (1, 0) where the first is (0, 1), the single Y-point; `comb(-1, 0)` for multisets from an empty set). Fixed. A mutation run (six deliberate perturbations of formulas or bijections) made 1–22 checks fail each, so the checks bite.
+
+Findings while writing, each added to the witness before the record stated it:
+- Ex. 3.17 b fails under the substitution reading of ε(Y) and ℘^{[2]}(X) (structures only when the other sort is empty); it holds with the cylindrical extensions E(X)·ε(Y), ℘^{[2]}(X)·E(Y). Witness §10: strict reading differs at (1, 1), (2, 2), ….
+- Ex. 3.27 b holds for every k ≥ 1 only with degree = number of children; with incident-edge degree, k = 1 leaves T + X·T. Ex. 3.27 refers to "Exercise 5" for B(X, T) (only Ex. 3.18 defines it) and names the subspecies of part c F instead of G.
+- Ex. 3.15 forces the one-tentacle convention (coefficient of xy is 1).
+- A freeness criterion for t_{Y;y}F(x) = F(x, y), proved with (3.15 a, c) by orbit counting; Inj is *not* Y-free (unused Y-points), contrary to a first guess while drafting.
+
+Final run: 5983 checks, 0 failures, under one second.
+
+## 2026-12-06 — results against the frozen rule
+
+Units treated (a record gives each an argument and a standing): §3.2.1 and Exercises 3.14, 3.15, 3.16, 3.17, 3.23, 3.24, 3.25, 3.26, 3.27 — 10 of the 23 previously uncited ch3 units; part a of the functorial-equivalence exercise of §3.2.1 is proved as Proposition 0 but that exercise is not counted as treated. ch3 treated count: 12 + 10 = 22 of 35.
+
+**Measurement note.** Rerunning `research/species-foundations/denominators-2013/inventory.py` now reports ch3 35/35, because its frozen rule counts any mention by number, and this log's opening paragraph and the record's §10 name the untreated exercises in scope notes. The surface row records 22/35 with this caveat; a numerator that counts only units a record *treats* (for example, units named in a record's `sources` line) would remove the inflation. Not changed here: the inventory belongs to another investigation.
+
+**Not done.** Exercises 3.19 b–3.22 and the weighted block of the exercise list; any reading of bll-1998. No second reader.
+
+**Budget.** Within the frozen bound: one session, one PR.
+
+## 2026-12-06 — page images
+
+pp. 105 and 107 (PDF leaves 109, 111) rendered at 80 dpi and read: Ex. 3.17 b prints Inj □ (ε(Y), ℘^{[2]}(X)) and Φ □ (ε(Y), ℘^{[2]}(X)); Ex. 3.18 prints "leaves of sort Y" for B(X, T); Ex. 3.27 a prints "of Exercise 5" and c prints "Show that F = F(X, T)" for the subspecies G. The extracted text was faithful on all four points.
