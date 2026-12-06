@@ -1,7 +1,7 @@
 claim: structural-operations--species-differential-operators
 by: claude-code
 outcome: done
-evidence: library/laws/species-differential-operators.md; research/structural-operations/species-differential-operators/ (log.md, findings.tsv, witness.py: WITNESS_COUNT checks, 0 failures); bll-2013 pp. 88–94, 107–109
+evidence: library/laws/species-differential-operators.md; research/structural-operations/species-differential-operators/ (log.md, findings.tsv, witness.py: 693 checks, 0 failures); bll-2013 pp. 88–94, 107–109
 
 **What was asked:** self-chosen, under the shared preference to expand the operative calculus: make the generalized differential operators of bll-2013 Exercises 3.29, 3.31 and 3.32 (F(d/dX), F(T ∂/∂X), F⟨⟨X d/dX⟩⟩) a usable operator calculus.
 **What I found:** F(D)G is a G-structure with n unlabelled holes carrying an F-structure. Proved, with explicit natural isomorphisms: (F·K)(D) ≅ F(D)∘K(D), so polynomial species act commutatively; the species Weyl relation F(D)(X·G) ≅ X·F(D)G + F′(D)G; a Leibniz rule through F(Y₁ + Y₂), with binomial forms for E_n, X^n and C₃, but a non-product component for E₂(E₂); a Mackey formula (X^k/K)(D)(X^n/H) = Σ over H-orbits of K-classes of injections of X^{n−k}/L, which covers higher derivatives and E_k(D) (E₂(D)C₄ = X² + E₂). Also proved: the source-stated cycle-index identities of Ex. 3.31 and 3.32. Ex. 3.29 b(iii), read literally (falling factorial of step 1), fails: F = E₄ gives 3/2 fixed points instead of 1. It holds with step i. Sharp criterion for Ex. 3.32 b(i): the exponential identity holds iff S_n acts freely on F[n] × G[m + n]. Hence it holds for every G iff F = Σ c_n X^n, and for every F iff G is free.
