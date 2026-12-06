@@ -704,6 +704,20 @@ def sec4():
     tw = {cycle_type(s): cycle_type(X6[1][s]) for s in Sn(6)}
     print("   twist on cycle types:", {k: v for k, v in tw.items() if k != v})
 
+    # a natural description of T_6: synthematic totals (5 perfect matchings of
+    # U partitioning its 15 pairs); there are 6 of them
+    pairs = [frozenset(c) for c in combinations(range(6), 2)]
+    matchings = [frozenset(M) for M in combinations(pairs, 3) if len(frozenset().union(*M)) == 6]
+    totals = [frozenset(Q) for Q in combinations(matchings, 5) if len(frozenset().union(*Q)) == 15]
+    TOT = gset(6, totals, lambda s, Q: frozenset(frozenset(frozenset(s[x] for x in e) for e in M) for M in Q))
+    stabs = orbit_stabilisers(TOT, 6)
+    check("the synthematic totals of a 6-set: 15 matchings, 6 totals, one orbit, a transposition fixes none, "
+          "image all of S_6: a natural model of T_6 (a transitive 6-point S_6-set with no fixed point of a transposition "
+          "has stabiliser of index 6 not containing a transposition)",
+          len(matchings) == 15 and len(totals) == 6 and len(stabs) == 1 and fixcount(TOT[1][(1, 0, 2, 3, 4, 5)]) == 0
+          and len(set(TOT[1].values())) == 720
+          and all(fixcount(TOT[1][s]) == fixcount(X6[1][s]) for s in Sn(6)))
+
     # ℘[2] at n = 4 hits m = 6 non-surjectively.  A first guess (E•_6 vs T_6)
     # was refuted by this check; it is kept as a recorded negative.
     E2 = sp_ksubsets(4, 2)
