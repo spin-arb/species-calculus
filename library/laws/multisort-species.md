@@ -1,0 +1,53 @@
+# Multisort species: equivalence of definitions, partial-derivative calculus, types by a sort, polynomiality, and exhaustive naturality checks
+
+- **id:** `multisort-species`
+- **kind:** law (complement to [two-sort-species](two-sort-species.md): the parts of bll-2013 §3.2 and its exercises that record does not treat, plus an independent exhaustive witness for its natural isomorphisms)
+- **notation:** as in [two-sort-species](two-sort-species.md). A *k-set* is U = (U₁, …, U_k), a *multibijection* σ = (σ₁, …, σ_k). F[U, V], F[σ, θ] for two sorts; Z_F, F(x, y), F̃(x, y) the cycle index, generating and type series (Definition 3.27); τ_{Y;y}F the species of types according to Y (Definition 3.30); ∂/∂X_i adds a point ∗_i of sort i.
+- **standing:** mixed, marked per section. Finite checks: research/enrichment-and-transport/multisort-species/witness.py (8 539 checks, 0 failures, about 7 s; two negative controls rejected as required), exhaustive in the stated boxes. No second reader.
+- **statement:** (1) B^k and the category of sort-labelled finite sets are equivalent, so the two descriptions of a k-sort species agree (Remark 3.21, Ex. 3.19); a natural isomorphism of multisort species can be checked on adjacent transpositions of each sort. (2) Sum, Leibniz and mixed-partial rules are natural isomorphisms and the chain rule holds by a block-of-the-added-point bijection (Ex. 3.21); the Euler operator Σ X_i ∂/∂X_i is total pointing and X_i ∂/∂X_j recolours one element (Ex. 3.22). (3) Z_{τ_{Y;y}F} = Z_F(x₁, x₂, …; y, y², …) for every two-sort F (formula (3.15 a), proved by coset counting). (4) Rooted trees with leaves of their own sort are polynomial in a sort exactly as degree bounds decide (Ex. 3.27). (5) Weighted subsets ℘_w = E·E(X_y) with the series of Ex. 3.13. (6) The natural isomorphisms of [two-sort-species](two-sort-species.md) pass an exhaustive naturality check, not only a cycle-index check.
+- **hypotheses:** finite sets; G(0,0) = H(0,0) = 0 for substitution; y = 1 in types needs polynomiality in Y (Definition 3.31) or finite type sets.
+- **sources:** `bll-2013` (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9; extracted text, figures not seen; printed page = PDF leaf − 4): §3.2.1 pp. 84–87 (Definitions 3.18–3.20, 3.22, Remarks 3.21, 3.23); §3.2.2 p. 89 (partial derivatives, chain rule), p. 90 (Definition 3.27, (3.13), (3.14)), pp. 92–94 (Definitions 3.30, 3.31, (3.15)); Exercises 3.13 (pp. 102–103), 3.18 (p. 105, for B), 3.19 (p. 105), 3.20–3.22 (p. 106), 3.27 (p. 107). `bll-1998` not read; locators there unknown.
+- **dependencies:** [two-sort-species](two-sort-species.md) (Ex. 3.14–3.17, 3.23–3.26, with proofs), [species-axioms-and-cycle-types](species-axioms-and-cycle-types.md) (unisort S_n-sets, Burnside form), [functorial-composition](functorial-composition.md).
+
+Exercise statements are source-stated; solutions and readings are this record's, with the standing given.
+
+## 1. Two descriptions of a multisort species (Remark 3.21, Ex. 3.19)
+
+*Independently proved.* Let Φ(B,[k]) have objects (U, χ : U → [k]) and morphisms the bijections σ with ψ∘σ = χ. Define R : B^k → Φ(B,[k]) by R(U₁,…,U_k) = (Σ_i U_i × {i}, projection), R(σ) = Σ_i σ_i × id, and S : Φ(B,[k]) → B^k by S(U, χ) = (χ⁻¹(1), …, χ⁻¹(k)), S(σ) = the restrictions of σ to the fibres (well defined because ψ∘σ = χ carries fibres to fibres). The tag-forgetting maps α : S∘R ⇒ Id, ((u,i))_i ↦ (u)_i, and β : R∘S ⇒ Id, (u, χ(u)) ↦ u, are natural isomorphisms (β is sort-preserving; naturality holds because both only forget tags). So a weighted k-sort species is a functor B^k → E_R, or equivalently, composing with S, a functor Φ(B,[k]) → E_R (Ex. 3.19 b). *Finite check (trivial):* S∘R = Id on objects and |Aut(R U)| = ∏|U_i|! for five small k-sets.
+
+*Independently proved, used throughout the witness.* (a) A k-sort species is a family of finite S_{n₁} × … × S_{n_k}-sets; types are orbits. (b) Equal cycle types in every sort give conjugate multibijections, so |Fix F[σ, θ]| depends only on the pair of cycle types and Z_F is well defined. (c) If both transports are homomorphisms, φ∘F[t] = G[t]∘φ for adjacent transpositions t of each sort implies naturality for every multibijection (induction on word length); and functoriality itself follows from F[Id] = Id and F[t∘g] = F[t]∘F[g] for all g and all such t. The witness checks exactly these, for every species it builds.
+
+## 2. Partial-derivative calculus (§3.2.2 p. 89, Ex. 3.21, 3.22)
+
+*Independently proved; natural isomorphisms witnessed n, k ≤ 2 for (Φ, Sur), (Inj, X·Y), (C_alt, Bij).* ∂(F+G)/∂X = ∂F/∂X + ∂G/∂X and ∂²F/∂X∂Y = ∂²F/∂Y∂X are equalities of species (same structures, same transport). Leibniz: in an (F·G)-structure on (U + {∗_X}, V), ∗_X lies in the F-part or the G-part, giving ∂F/∂X·G + F·∂G/∂X.
+
+*Chain rule (Ex. 3.21 b; independently proved, finite witness at cycle-index level only).* ∂F(G,H)/∂X = F_X(G,H)·∂G/∂X + F_Y(G,H)·∂H/∂X. In an F(G,H)-structure on (U + {∗_X}, V) the point ∗_X lies in exactly one block B. If B is a G-block, then B with ∗_X is a ∂G/∂X-structure, and the remaining blocks, with B's slot as the distinguished X-point, form an F_X(G,H)-structure; an H-block gives the second term. This is a natural bijection. The witness compares cycle indices for F = Φ, G = X + X·Y, H = Y + X², n, k ≤ 3 (structures exist at every n, k checked); the explicit bijection is not implemented.
+
+*Ex. 3.22 (interpretation, independently proved; counts witnessed in two sorts, n, k ≤ 3 for Φ, Sur, C_alt).* (a) Σ_i X_i ∂F/∂X_i is total pointing: an F-structure with one distinguished element of any sort, so it multiplies |F[U]| by ‖U‖. (b) X₂ ∂F/∂X₁: an element v of sort 2 together with an F-structure on (U₁ + {v}, U₂ − {v}) — v is used as an element of sort 1. (c) Σ_{i≠j} X_i ∂F/∂X_j: F-structures with one distinguished element whose own sort i differs from the sort j it occupies. (c) is not checked.
+
+## 3. Types according to a sort: formula (3.15 a) in general (Ex. 3.20 c, d)
+
+*Independently proved.* σ ∈ S(U) fixes the Y-type (S(V)-orbit) O of s iff F[σ, θ](s) = s for some θ. For a σ-fixed orbit, the pairs (θ, s ∈ O) with F[σ, θ](s) = s number exactly k!: for each s the admissible θ form a coset of its stabiliser in S(V), of size k!/|O|. A non-fixed orbit contributes no pair. So the number of σ-fixed Y-types with |V| = k is (1/k!) Σ_θ |Fix F[σ, θ]|, and summing gives Z_{τ_{Y;y}F}(x₁, x₂, …) = Z_F(x₁, x₂, …; y, y², …); (3.15 b, c) follow by (3.13), (3.14). [two-sort-species](two-sort-species.md) §0 checks instances; this is the general argument. *Finite witness:* direct orbit computation against Z_F for Φ, Sur, Γ, Γ_mult, S(X+Y) (boxes up to n, k ≤ 4). *Ex. 3.20 c (finite witness only):* (3.13) and (3.14) against direct counts and union-find orbit counts for Φ, Sur, S^mix, C_alt, C(X+Y), n, k ≤ 3.
+
+## 4. Polynomiality of tree species (Ex. 3.27)
+
+B(X,T): rooted trees whose internal vertices (at least one child) have sort X and whose leaves have sort T; the one-vertex tree is a single leaf. The exercise refers to "B(X,T) of Exercise 5"; in this numbering that is the species of Ex. 3.18, whose text names the leaf sort Y while writing B(X,T). *Reading:* the degree of an internal vertex is its number of children.
+
+*Independently proved; witnessed by enumeration, n + t ≤ 5.* (a) A path of n internal vertices ending at one leaf exists for every n, so B is not polynomial in X; a root with t leaf children exists for every t ≥ 1, so B is not polynomial in T. (b) If every degree is ≤ k, counting edges gives n + t − 1 = Σ degrees ≤ kn, so t ≤ (k−1)n + 1: F is polynomial in T; paths remain, so F is not polynomial in X. (c) If every degree is in [2, k], also n + t − 1 ≥ 2n, so n ≤ t − 1: G is polynomial in X and in T. If "degree" meant undirected degree, the bounds shift by one at the root and the conclusions stand.
+
+## 5. Weighted subsets (Ex. 3.13; unisort, §3.1)
+
+*Independently proved; witnessed n ≤ 6.* With w(A) = y^{|A|}, ℘_w ≅ E·E(X_y) by A ↦ (U − A, A), and E(y) = E(X_y). Hence ℘_w(x) = Σ_n (1+y)ⁿ xⁿ/n!. Subsets of an n-set up to S_n are determined by size (one orbit per size, by union-find), so ℘̃_w(x) = Σ_n (1 + y + … + yⁿ) xⁿ = Σ_n (1 − y^{n+1})/(1 − y) xⁿ. A subset fixed by σ is a union of cycles of σ, so |Fix ℘_w[σ]| = ∏_k (1 + y^k)^{σ_k} (e), and averaging gives Z_{℘_w} (d).
+
+## 6. Exhaustive naturality checks for the isomorphisms of two-sort-species
+
+*Computational evidence, independent of the witness of [two-sort-species](two-sort-species.md)* (separate code, separate generic operations: sum, product by dissection, partitional substitution, partial derivative, functorial composition). For each item an explicit forward map φ is checked to be a bijection F[n,k] → G[n,k] and to commute with transport along every adjacent transposition of either sort, which by §1 (c) is naturality; the other record checks these identities as equalities of cycle indices.
+- Ex. 3.14 a: Φ, Inj, Sur, Bij ≅ E(R(X)·Y) by the fibre-block map, n, k ≤ 3; Φ_R for R ∈ {C, L, E₂}, n ≤ 3, k ≤ 2.
+- Ex. 3.14 b i–v: the five bijections, n, k ≤ 3 (forward maps as in two-sort-species Proposition 1.2; (ii) implemented in the direction Y·∂Inj/∂Y → (1+X)·∂Inj/∂X).
+- Ex. 3.16 a (split cycles by sort content), Ex. 3.24 (cut before each Y-element), Example 3.29 (C_alt ≅ C(X·Y), pairing each X with its successor), Ex. 3.25 c (Φ ≅ Sur·E(Y), f ↦ (f onto its image, V − image)), n, k ≤ 3; Ex. 3.17 b (Γ = Inj □ (ε̂(Y), ℘̂^[2](X)), Γ_mult = Φ □ (ε̂(Y), ℘̂^[2](X))), n ≤ 4, k ≤ 3. The witness implements the cylindrical extensions ε̂(Y)[U, V] = V and ℘̂^[2](X)[U, V] = ℘^[2](U), the reading that two-sort-species §4 shows to be necessary; the literal substituted species were not tried here.
+- Series agreeing with that record's closed forms: all of Ex. 3.14 c–e (full cycle index, n, k ≤ 4; Φ_R n ≤ 4, k ≤ 3), 3.15 b i–iii and 3.15 a (n, k ≤ 3) under the same reading of "adjacent", 3.16 b, 3.17 a, c, 3.24, 3.25 a–d, 3.26 b. The extracted text of Z_Φ in 3.14 c is garbled; the reading exp(Σ_n (y_n/n)·exp(Σ_m x_{nm}/m)) is the one both witnesses confirm.
+- *Negative controls:* f ↦ f⁻¹ followed by a fixed swap of two Y-labels (a bijection Bij(X,Y) → Bij(Y,X) that is not natural) and Z_Sur compared with Z_Φ are both rejected by the same harness.
+
+## 7. Not done
+
+*Unknown / open.* Ex. 3.20 a, b, e (complete weighted multisort operations and their laws) beyond what is used here; the explicit chain-rule bijection; Ex. 3.22 c beyond the statement; three-sort species are only counted (Ex. 3.23 is treated in the other record), not implemented; `bll-1998` ch. 2. The §3.1 exercises are treated in [weighted-species-exercises](weighted-species-exercises.md), not here.
