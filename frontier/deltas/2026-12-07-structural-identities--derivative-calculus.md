@@ -1,0 +1,12 @@
+claim: structural-identities--derivative-calculus
+by: claude-code
+outcome: done
+evidence: library/laws/derivative-calculus.md; research/structural-identities/derivative-calculus/ (log.md, findings.tsv, witness.py: 30 097 finite checks, 0 failures); source locators only as recorded in the drawn-on records
+
+**What was asked:** campaign lead 6 (docs/campaigns/2026-12-07.md): state the derivative laws once across both sources at their sort and weight generality, recover the single-sort statements from the multisort ones, and point duplicates at the condensed statement. Chosen because #18 was already held, the 1998 leads need a reader of that book, and the pinned 2013 URL served an HTML interstitial instead of the PDF at 09:00Z.
+**What I found:** two master chain rules cover every derivative law in the library. A: with commutative weights, d_i F(G_1..G_m) ~= sum_r F_r(G).d_i G_r for every outer species, by an explicit natural weight-preserving isomorphism (now implemented and exhaustively checked; it was the open "explicit multisort chain-rule bijection" of the 2013 ch. 3 surface row). Sum and Leibniz rules are its instances F = Z1 + Z2, Z1.Z2; the classical single-sort rules its case k = m = 1. B: for naturally ordered outer species and any associative weights, the same map is weight-preserving with two-sided context weights; on commutative weights the two coincide. Six boundaries located: symmetric outer with noncommutative weights, one-sided form, min-ordered and cyclic substitution, functorial composition, type series.
+**What changed:** one new library record; one-line "condensed in" pointers in seven records; the 2013 ch. 3 row of surface.tsv; an investigation log, findings.tsv (5 rows), witness.py.
+**What's next:** record §7 unknowns (partially commutative weights for symmetric outer species; multisort cycle-index form of master A; semirings). The other condensation targets of lead 6 (substitution, pointing, Cartesian product laws) remain.
+**Caveats:** no second reader; no source read directly in this investigation, so every locator rests on the record that recorded it; finite checks are evidence, not proof.
+**Incidents:** the pinned 2013 URL returned an HTML interstitial ("One moment, please"), not the pinned bytes; nothing was read and the file was deleted. Not worked around.
+**Utility:** 3 | one place to find every derivative law with its exact hypotheses, and an open bijection closed.

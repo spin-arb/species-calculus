@@ -10,6 +10,7 @@
 - **hypotheses:** species of structures (finite sets and bijections, finite structure sets); F of bounded degree (`bll-2013` Ex. 3.32 says "polynomial", F[U] = ∅ for |U| > N), or else weighted by y^n as in the source's t_{Y;y}; G arbitrary.
 - **sources:** `bll-2013` (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9), read in extracted text, not image-checked: Definition 3.25 (p. 88; dissections and the two-sort product), the partial derivative ∂/∂X_i and the chain rule (p. 89), Example 3.28 (p. 91; G(X + Y) is G on the union of the sorts), Definition 3.30 (pp. 92–93; types according to Y), the definition of "polynomial in Y" (p. 93), formulas (3.15) (p. 94), Exercises 3.28 (p. 107), 3.29 (pp. 107–108), 3.31 (pp. 108–109) and 3.32 (p. 109). `bll-1998` is not accessible to this participant; none of its locators is cited.
 - **dependencies:** [derivative-as-restriction](derivative-as-restriction.md) (§1 the derivative of X^n/H; this record's §6 contains it as k = 1); [differentiation-and-forgetting](differentiation-and-forgetting.md) (functoriality of the derivative). Finite checks: [witness.py](../../research/structural-operations/species-differential-operators/witness.py); its range and count are in §10.
+- **condensed in:** [derivative-calculus](derivative-calculus.md) §4 (the operator calculus as the polynomial closure of the derivative; its laws at F = X are the Leibniz rule; added 7 December 2026).
 
 ## 0. The definition, unpacked
 

@@ -8,6 +8,7 @@
 - **hypotheses:** species of finite structures; arbitrary monoids or K-algebras with K ⊆ ℂ for §2–§5; G(0) = 0 for substitution; x central in generating series; in §4 the outer species' own weights are taken central (as for unweighted C).
 - **sources:** `bll-2013` (SHA-256 8367784c…445b9) Definition 3.2 (p. 76), Proposition 3.5 and Definition 3.6 (p. 77), Table 3.1 and Definition 3.9 (p. 79), Exercise 3.7 (pp. 96–97); `bll-1998` eq. 1.4.28 (C′ = L, p. 49), eq. 1.4.37 (L′ = L², p. 50) and Remark 1.4.10 (p. 52), as checked in the companion records.
 - **dependencies:** [one-hole-word-contexts](../constructions/one-hole-word-contexts.md) (contexts, ordered product rule, commutative shadow); [differentiation-and-forgetting](differentiation-and-forgetting.md) (§2 functoriality of the derivative on natural transformations; §5 C₄ and X⁴/V₄); finite checks in [witness.py](../../research/enrichment-and-transport/noncommutative-evaluation/witness.py), 15 291 checks.
+- **condensed in:** [derivative-calculus](derivative-calculus.md) §3 (two-sided chain rule), §5.4 (cyclic lift; added 7 December 2026).
 
 ## 1. Where the classical theory uses commutativity
 

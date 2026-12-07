@@ -8,6 +8,7 @@
 - **hypotheses:** species of structures (finite sets and bijections); formal power series over ℚ; G(0) = 0 for substitution.
 - **sources:** `bll-1998` Definition 1.2.6 (p. 17, eq. 1.2.14), Theorem 1.2.8 (p. 18, eq. 1.2.16), Theorem 1.4.2 (p. 43, eq. 1.4.5), Definition 1.4.5 (pp. 47–48), eq. 1.4.28 (p. 49), Proposition 1.4.8 (p. 49, eq. 1.4.31), Exercise 1.4.24 (p. 58); `bll-2013` Definition 1.11 (p. 17), Theorem 1.13 (p. 18), Theorem 2.15 (p. 39), Definition 2.22 (p. 43), Proposition 2.25 (p. 44).
 - **dependencies:** companion construction [one-hole-word-contexts](../constructions/one-hole-word-contexts.md) (its §5–§6 are the word-level counterpart: multiplication forgets the hole); finite checks in [witness.py](../../research/structural-operations/list-contexts-and-forgetting/witness.py).
+- **condensed in:** [derivative-calculus](derivative-calculus.md) §1 (functoriality, series), §5.6 (type series; added 7 December 2026).
 
 ## 1. Source anchors
 
