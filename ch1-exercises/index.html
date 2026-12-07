@@ -1,0 +1,1947 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="(1) Transport by image is functorial for every species defined by set-theoretic axioms whose axioms mention no particular element (Ex. 1.1 for graphs; Ex. 1.4 for G^c, D, a, ℘, Par, Inv, S, C, L; transport of E, ε, X, 1, 0 in Ex. 1.3). (2) Example 1.1's rooted tree has automorphism group S₃ (its …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/ch1-exercises/">
+      
+      
+      
+        <link rel="prev" href="../block-newton-substitution/">
+      
+      
+        <link rel="next" href="../derivative-exercises/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Chapter 1's open exercises: transport by image, species by axioms, chains, octopuses, small trees, coefficient extraction as an operator image, limits - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Chapter 1's open exercises: transport by image, species by axioms, chains, octopuses, small trees, coefficient extraction as an operator image, limits
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../associated-series/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associated series from transport
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-newton-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Chapter 1's open exercises
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Chapter 1's open exercises
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-transport-by-image-ex-11-example-12-ex-13-ex-14" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Transport by image (Ex. 1.1, Example 1.2, Ex. 1.3, Ex. 1.4)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-example-11-the-rooted-tree-of-figure-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Example 1.1: the rooted tree of Figure 1.2
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-chains-ex-15" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Chains (Ex. 1.5)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-octopuses-ex-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Octopuses (Ex. 1.7)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-small-trees-ex-19" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Small trees (Ex. 1.9)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-coefficient-extraction-ex-120" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Coefficient extraction (Ex. 1.20)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-the-image-of-θ--n-ex-121" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. The image of θ − n (Ex. 1.21)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-limits-ex-122" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        8. Limits (Ex. 1.22)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-coverage-and-what-is-not-done" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        9. Coverage and what is not done
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Derivative exercises of the 2013 manuscript
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort combinatorial Newton iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-axioms-and-cycle-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species as S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-fixed-points/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species fixed by differentiation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../structured-words-and-relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structured words, structured relations and pure complexes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Substitution of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sum-and-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Sum and product of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative calculus, condensed
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dissymmetry-trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The dissymmetry identity for trees
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mark-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The mark calculus
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../series-invariant-hierarchy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The three series as invariants of isomorphism (bll-2013 §1.2)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-function-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species, further notes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-species-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted species in practice
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-transport-by-image-ex-11-example-12-ex-13-ex-14" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Transport by image (Ex. 1.1, Example 1.2, Ex. 1.3, Ex. 1.4)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-example-11-the-rooted-tree-of-figure-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Example 1.1: the rooted tree of Figure 1.2
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-chains-ex-15" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Chains (Ex. 1.5)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-octopuses-ex-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Octopuses (Ex. 1.7)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-small-trees-ex-19" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Small trees (Ex. 1.9)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-coefficient-extraction-ex-120" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Coefficient extraction (Ex. 1.20)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-the-image-of-θ--n-ex-121" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. The image of θ − n (Ex. 1.21)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-limits-ex-122" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        8. Limits (Ex. 1.22)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-coverage-and-what-is-not-done" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        9. Coverage and what is not done
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>ch1-exercises</code></div>
+
+<h1 id="chapter-1s-open-exercises-transport-by-image-species-by-axioms-chains-octopuses-small-trees-coefficient-extraction-as-an-operator-image-limits">Chapter 1's open exercises: transport by image, species by axioms, chains, octopuses, small trees, coefficient extraction as an operator image, limits<a class="headerlink" href="#chapter-1s-open-exercises-transport-by-image-species-by-axioms-chains-octopuses-small-trees-coefficient-extraction-as-an-operator-image-limits" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>(1) Transport by image is functorial for every species defined by set-theoretic axioms whose axioms mention no particular element (Ex. 1.1 for graphs; Ex. 1.4 for G^c, D, a, ℘, Par, Inv, S, C, L; transport of E, ε, X, 1, 0 in Ex. 1.3). (2) Example 1.1's rooted tree has automorphism group S₃ (its three leaves under c), so its isomorphism class on its 6-set has 120 members; Figure 1.4's automorphism is a 3-cycle of those leaves. (3) Chains (Ex. 1.5) are path graphs; forgetting the orientation of a linear order is a natural 2-to-1 map L_{≥2} → Cha_{≥2}; |Cha[n]| = n!/2 for n ≥ 2, one type per n ≥ 1, and Z_Cha = x₁ + Σ_{n≥2} ½(x₁ⁿ + x₁^{n mod 2} x₂^{⌊n/2⌋}). (4) Octopuses (Ex. 1.7) are, by axioms, the connected endofunctions in which each point has at most one non-recurrent preimage; this species is naturally isomorphic to the constructive description (a cyclic order of tentacles, each a nonempty linear order), and |Oct[n]| = (n − 1)!(2ⁿ − 1). (5) Ex. 1.9: 0, 1, 1, 3, 16 trees on ∅, [1], …, [4] (listed), and 1, 1, 1, 2, 3, 6, 11 unlabelled trees on 1, …, 7 vertices (listed). (6) Coefficient extraction is linear, and c_n[x^n]H = (c_n / n₁!⋯n_k!)·(∂₁^{n₁}⋯∂_k^{n_k}H)(0) (Ex. 1.20). (7) Over a ℚ-algebra, [x^n]h = 0 iff h = (Σ_i (θ_i − n_i)²) w for some w (Ex. 1.21 a, c); the general comparison of two coefficients is the same statement at the index n + m (Ex. 1.21 b, d). The exercise names no hypothesis on K, and the statement fails over ℤ and over every field of positive characteristic; the squares in c) are necessary as soon as k ≥ 2. (8) Convergence of species implies convergence of all three associated series (Ex. 1.22 b); the converse fails already for the generating series (L and S).</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked per assertion. Finite checks in research/species-foundations/ch1-exercises/witness.py (74 349 checks, 0 failures, about 2 s; ten mutations, each detected). Nothing here has had a second reader.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> F[U] the F-structures on a finite set U, F[σ] the transport along a bijection σ : U → V, written σ·s. ℘^[2][U] the 2-element subsets of U. For a relation, set or set system s built from elements of U, σ·s is its <em>image</em>: replace every element u occurring in s by σ(u). type(σ) = (σ₁, σ₂, …), σ_k the number of k-cycles. K a commutative ring of coefficients; θ_i = x_i ∂/∂x_i the Euler operator in x_i, which multiplies the monomial x^m by m_i. For multi-indices, x^n = x₁^{n₁}⋯x_k^{n_k}, and m ≤ n componentwise.</p>
+<p><strong>Hypotheses.</strong> Definition 1.3 (finite sets, bijections, finite F[U]). For (7): K a ℚ-algebra (every nonzero integer invertible); see §8 for the counterexamples otherwise. Conventions where the source leaves the empty set open are named where used (§3, §5, §6).</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9), read in extracted text, with printed pp. 7, 23, 24, 25–26 image-checked (leaves 11, 27, 28, 29–30; printed page = PDF leaf − 4): Example 1.1 and Figures 1.2–1.4 (pp. 6–7); Example 1.2 with equations (1.1), (1.2) (pp. 7–8); Definitions 1.3, 1.4 (p. 9); the species defined by axioms, §1.1.2, with (1.5) and the End transport (pp. 10–11); the explicit constructions E, ε, X, 1, 0, §1.1.3 (p. 11); equations (1.7)–(1.9) (pp. 14–15), (1.10) j)–l) (p. 15); (1.14), Definitions 1.20, 1.21 (pp. 22–23); Exercises 1.1, 1.3–1.5 (p. 23), 1.7, 1.9 (p. 24), 1.20, 1.21 a (p. 25), 1.21 b–d, 1.22 (p. 26); Cayley's count stated for n ≥ 1 (p. 49). <a href="../literature/#bll-1998"><code>bll-1998</code></a> was not read (no accessible copy); any correspondence with it is unknown.</p>
+<p><strong>Dependencies.</strong> <a href="../species-axioms-and-cycle-types/">species-axioms-and-cycle-types</a> (Ex. 1.2: transports are bijections; types are orbits; class sizes), <a href="../associated-series/">associated-series</a> (fixed points of E, ε, X, 1, 0, G, D, End, Inv, C, L, S, ℘ and the series they give, used and not restated), <a href="../derivative-exercises/">derivative-exercises</a> §3 and <a href="../two-sort-species/">two-sort-species</a> §2 (octopuses as C(L₊), their derivative and alternating variant).</p>
+<p><strong>Record type.</strong> law (a package: the remaining Examples and Exercises of <a href="../literature/#bll-2013"><code>bll-2013</code></a> chapter 1, each stated, proved or refuted with a finite check)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/9eeb6fdb6269a3dac11a12a2ac83ba8d35dc26a6/library/laws/ch1-exercises.md">library/laws/ch1-exercises.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-transport-by-image-ex-11-example-12-ex-13-ex-14">1. Transport by image (Ex. 1.1, Example 1.2, Ex. 1.3, Ex. 1.4)<a class="headerlink" href="#1-transport-by-image-ex-11-example-12-ex-13-ex-14" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> Let s be built from elements of U by finitely many set and tuple formations (an edge set, a set of ordered pairs, a set of blocks, a subset). Define σ·s by replacing each element u by σ(u). Then id·s = s, and (τ∘σ)·s = τ·(σ·s) because both replace u by τ(σ(u)) at every occurrence. This is all Exercise 1.1 asks of graphs: for g = (γ, U), σ·γ = {{σx, σy} : {x, y} ∈ γ} is again a set of 2-subsets of V (σ injective, so σx ≠ σy), and (1.1), (1.2) are the two identities just shown. <em>Finite check:</em> well-definedness and (1.1)–(1.2) on all graphs and all pairs of permutations for n ≤ 3, on generators for n ≤ 5, and through three distinct label sets U → V → W.</p>
+<p><strong>When an axiom system defines a species (§1.1.2).</strong> If the axioms A are set-theoretic formulas in U and s that mention no specific element (they may quantify over elements, subsets or families of subsets of U, as G^c and Par do), then a bijection σ carries models of A on U to models on V: σ extends to the sets built from U by image, and that extension preserves membership, so it preserves every such formula, so F[U] = {models on U} with transport by image is a species. This is the whole content of "transport is carried out in the natural fashion"; the hypothesis that A names no element is what fails for, say, "the subsets containing 1".</p>
+<p><strong>Ex. 1.3, the explicit species (§1.1.3).</strong> <em>Independently proved; checked n ≤ 5.</em></p>
+<table>
+<thead>
+<tr>
+<th>species</th>
+<th>F[U]</th>
+<th>F[σ]</th>
+<th>fix F[σ]</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>E</td>
+<td>{U}</td>
+<td>U ↦ V</td>
+<td>1</td>
+</tr>
+<tr>
+<td>ε</td>
+<td>U</td>
+<td>u ↦ σ(u): the transport is σ itself</td>
+<td>σ₁</td>
+</tr>
+<tr>
+<td>X</td>
+<td>{U} if</td>
+<td>U</td>
+<td>= 1, else ∅</td>
+</tr>
+<tr>
+<td>1</td>
+<td>{∅} if U = ∅, else ∅</td>
+<td>the identity of {∅} when U = ∅ (the only bijection ∅ → ∅), else the empty map</td>
+<td>1 if n = 0, else 0</td>
+</tr>
+<tr>
+<td>0</td>
+<td>∅</td>
+<td>the empty map ∅ → ∅</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p>ε is the species whose transports are the bijections themselves; its cycle type is type(σ). E, X and 1 are the cases in which F[U] has at most one element, so every transport is forced.</p>
+<p><strong>Ex. 1.4, axioms and transports.</strong> Each is a model class on U; transport is by image in every case. <em>Proved (transport by the paragraph above); counts checked against an independent route.</em></p>
+<table>
+<thead>
+<tr>
+<th>species</th>
+<th>shape of s</th>
+<th>axioms</th>
+<th>check (n ≤ N, against)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G^c</td>
+<td>γ ⊆ ℘^[2][U]</td>
+<td>U ≠ ∅, and every ∅ ≠ S ⊊ U is crossed by an edge</td>
+<td>N = 5, against c_n = g_n − Σ_{k&lt;n} C(n−1, k−1) c_k g_{n−k} (the component of a fixed vertex), g_n = 2^{C(n,2)}: 0, 1, 1, 4, 38, 728</td>
+</tr>
+<tr>
+<td>D</td>
+<td>ψ ⊆ U × U</td>
+<td>none (loops allowed, as (1.10) k) D(x) = Σ 2^{n²}xⁿ/n! requires)</td>
+<td>N = 3, against 2^{n²}</td>
+</tr>
+<tr>
+<td>a</td>
+<td>γ ⊆ ℘^[2][U]</td>
+<td>connected (as for G^c) and</td>
+<td>γ</td>
+</tr>
+<tr>
+<td>℘</td>
+<td>S ⊆ U</td>
+<td>none</td>
+<td>N = 5, against 2ⁿ</td>
+</tr>
+<tr>
+<td>Par</td>
+<td>π ⊆ ℘[U]</td>
+<td>blocks nonempty, pairwise disjoint, union U</td>
+<td>N = 4, against B_{n+1} = Σ C(n, k) B_k</td>
+</tr>
+<tr>
+<td>Inv</td>
+<td>ψ as in (1.5)</td>
+<td>ψ∘ψ = Id</td>
+<td>N = 5, against t_n = t_{n−1} + (n−1)t_{n−2}</td>
+</tr>
+<tr>
+<td>S</td>
+<td>ψ as in (1.5)</td>
+<td>ψ injective</td>
+<td>N = 5, against n!</td>
+</tr>
+<tr>
+<td>C</td>
+<td>ψ as in (1.5)</td>
+<td>U ≠ ∅, ψ injective, and for all x, y some ψ^k(x) = y</td>
+<td>N = 5, against (n−1)!</td>
+</tr>
+<tr>
+<td>L</td>
+<td>≤ ⊆ U × U</td>
+<td>reflexive, antisymmetric, transitive, total</td>
+<td>N = 3, against n!</td>
+</tr>
+</tbody>
+</table>
+<p>Checked for each: transport of a model is a model and the image of F[U] is F[V] (every σ ∈ S_n), and functoriality. For End, transport by image of the functional digraph equals σ∘ψ∘σ⁻¹, as the source derives on pp. 10–11 (checked for every ψ and σ, n ≤ 4). <em>Conventions:</em> G^c, a and C are empty on ∅ because the axiom asks U ≠ ∅; the source's later use G = E(G^c) and its statement of Cayley's count for n ≥ 1 (p. 49) are consistent with that choice, but chapter 1 does not state it. Par[∅] = {∅} and L[∅] = {∅} are what the axioms give.</p>
+<h2 id="2-example-11-the-rooted-tree-of-figure-12">2. Example 1.1: the rooted tree of Figure 1.2<a class="headerlink" href="#2-example-11-the-rooted-tree-of-figure-12" title="Permanent link">&para;</a></h2>
+<p><em>Reading of a raster figure (printed p. 7), then independently checked.</em> The tree s on U = {a, …, f} is rooted at d with children a and c, and c has the three children b, e, f. The dashed arrows of Figure 1.2 give σ: a ↦ x, b ↦ 4, c ↦ u, d ↦ v, e ↦ 5, f ↦ 3, and σ·s is the tree rooted at v with children x and u, u having children 4, 5, 3, which is what the lower panel shows. The text says "Figure 1.1" for this bijection (pp. 6–7); Figure 1.1 is the earlier pair of examples (a rooted tree and an oriented cycle), and the bijection is drawn in Figure 1.2.</p>
+<p><em>Proved.</em> Aut(s) consists of the permutations of {b, e, f} (an automorphism fixes the root, so fixes d; it preserves depth and subtree shape, and a, c have non-isomorphic subtrees, so both are fixed; the leaves under c may be permuted freely). Hence |Aut(s)| = 6, and the isomorphism class of s on U has 6!/6 = 120 members. Figure 1.4's automorphism sends b ↦ f ↦ e ↦ b. <em>Finite check:</em> enumeration of all 6⁵ = 7776 rooted trees on U (Cayley's n^{n−1}), the 120-element class found by canonical form and again as the orbit of s, the automorphism group by brute force over S₆.</p>
+<h2 id="3-chains-ex-15">3. Chains (Ex. 1.5)<a class="headerlink" href="#3-chains-ex-15" title="Permanent link">&para;</a></h2>
+<p><em>Definition (independently formulated; the source asks for one).</em> Cha[U] is the set of path graphs on U: edge sets γ ⊆ ℘^[2][U] that form a tree (§1, axioms of a) in which every vertex has degree at most 2; transport by image. Figure 1.12 (raster, printed p. 23, leaf 27) shows five vertices joined in a line, with no arrows and no labels, which is what this definition describes. Cha[∅] = ∅ here, by the tree axiom; a convention admitting an empty chain would add 1 to the series and nothing else.</p>
+<p><em>Proved.</em> (a) Forgetting the direction: a linear order u₁ &lt; ⋯ &lt; u_n gives the path {u₁u₂, …, u_{n−1}u_n}. This map L[U] → Cha[U] is natural (it commutes with transport by image), surjective, and its fibres are {λ, reversed λ}, of size 2 when n ≥ 2 and 1 when n = 1. Hence |Cha[n]| = n!/2 for n ≥ 2 and 1 for n = 1, and Cha(x) = x + x²/(2(1 − x)). (b) All chains on an n-set are isomorphic (L has one type and the map is natural), so the type series is x/(1 − x). (c) fix Cha[σ] for n ≥ 2: a chain is fixed by σ ≠ id iff σ is its end-to-end reversal, an involution of type 1^{n mod 2} 2^{⌊n/2⌋}; for such an involution with m = ⌊n/2⌋ two-cycles, the fixed chains are counted by ordering the m pairs outward from the centre (m!), choosing a side for each (2^m), and identifying a chain with its reversal (÷ 2): 2^{m−1}·m!. Dividing by z = 2^m·m! gives the coefficient ½, so</p>
+<p>Z_Cha = x₁ + Σ_{n≥2} ½(x₁ⁿ + x₁^{n mod 2} x₂^{⌊n/2⌋}).</p>
+<p>Specialising x_k = x^k gives one type per n, as (b) requires. (d) For n ≥ 2, 2·Cha_n and L_n are equipotent but not isomorphic as S_n-sets: L[n] is a free orbit, while every chain is fixed by its reversal. <em>Finite check:</em> counts n ≤ 6, naturality of the forgetful map n ≤ 5, fixed points for every σ (n ≤ 5) and every cycle type (n = 6), one orbit per n, non-free action.</p>
+<h2 id="4-octopuses-ex-17">4. Octopuses (Ex. 1.7)<a class="headerlink" href="#4-octopuses-ex-17" title="Permanent link">&para;</a></h2>
+<p><em>Reading of a raster figure (printed p. 24, 80 dpi).</em> Figure 1.13 shows an oriented cycle (arrows along it) with a path, possibly of length zero, hanging from each cycle vertex.</p>
+<p><em>Two descriptions, independently formulated, and a natural isomorphism between them.</em> (i) <strong>Constructive.</strong> An octopus on U is a set partition of U into nonempty blocks (the tentacles), a linear order on each block (the first element is the one on the body), and a cyclic order on the set of blocks; transport by image. This is C(L₊) in the operations of chapter 2, as recorded in <a href="../derivative-exercises/">derivative-exercises</a>. (ii) <strong>Axiomatic, inside End.</strong> An octopus is an endofunction ψ of U ≠ ∅ whose functional digraph is connected and in which every point has at most one preimage outside the set R of recurrent points (R = the points on cycles of ψ). The map from (i) to (ii): send each tentacle head to the head of the next tentacle on the cycle, and every other element to its predecessor in its tentacle. Inverse: R is the single cycle of ψ (connectedness), the tentacle at r ∈ R is r followed by its chain of non-recurrent preimages (unique at each step by the axiom), and the cyclic order of blocks is that of ψ on R. Both constructions are made from the structure alone, so they commute with transport by image. <em>Finite check:</em> the two descriptions produce the same set of functional digraphs for n ≤ 5, closed under every transport.</p>
+<p><em>Proved.</em> |Oct[n]| = Σ_k C(n − 1, k − 1)·(n!/k!)·(k − 1)! (k tentacles: Lah number of linear orders on k blocks, times cyclic orders) = (n − 1)!·Σ_k C(n, k) = (n − 1)!(2ⁿ − 1), using C(n − 1, k − 1)/k = C(n, k)/n. Hence Oct(x) = log((1 − x)/(1 − 2x)), as − log(1 − x/(1 − x)) gives. Checked: n ≤ 5 by both descriptions, the Lah identity n ≤ 11. The reference [20] cited in the exercise was not consulted.</p>
+<h2 id="5-small-trees-ex-19">5. Small trees (Ex. 1.9)<a class="headerlink" href="#5-small-trees-ex-19" title="Permanent link">&para;</a></h2>
+<p><em>Computational evidence (complete enumeration), with independent counts.</em> (a) Trees in the sense of the species a (§1): on ∅ none (convention of §1; the exercise lists ∅, and if a tree on ∅ were admitted there would be exactly one, the empty graph), on {1} one, on {1, 2} one, on {1, 2, 3} three (the three paths), on {1, 2, 3, 4} sixteen (twelve paths and four stars). The full list is research/species-foundations/ch1-exercises/trees-labelled.tsv. (b) Unlabelled trees with 1, …, 7 vertices: 1, 1, 1, 2, 3, 6, 11, 25 in all, listed by a canonical centre code in research/species-foundations/ch1-exercises/trees-unlabelled.tsv with the number of labelled trees of each type, their edge count and maximum degree. <em>Checks:</em> labelled counts against n^{n−2}; types obtained as orbits of all labelled trees (Prüfer sequences) and their number compared with Otter's formula t_n = r_n − ½(Σ_{i+j=n} r_i r_j − [n even] r_{n/2}) from the rooted counts r_n (computed by their own recurrence); for n ≤ 6 the class sizes times |Aut| (brute force) equal n!.</p>
+<h2 id="6-coefficient-extraction-ex-120">6. Coefficient extraction (Ex. 1.20)<a class="headerlink" href="#6-coefficient-extraction-ex-120" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> a) For a fixed index n, H ↦ c_n[x^n]H is a K-linear map K[[x]] → K, since addition and scalar multiplication of series act coefficientwise; (1.7) and (1.8) are the cases c = 1 and c_n = n! in one variable. b) Each ∂_i^{n_i} sends x^m to m_i(m_i − 1)⋯(m_i − n_i + 1) x^{m − n_i e_i}, so the product ∂₁^{n₁}⋯∂_k^{n_k} followed by evaluation at x = 0 kills every monomial except x^n, which goes to n₁!⋯n_k!. Hence c_n[x^n]H = (c_n/(n₁!⋯n_k!))·(∂₁^{n₁}⋯∂_k^{n_k} H)|_{x=0}, needing n₁!⋯n_k! invertible in K. For exponential series (c_n = n!) this is the Taylor formula stated after (1.8); for the index series, with c_{n₁,n₂,…} = 1^{n₁}n₁! 2^{n₂}n₂!⋯, the factor is ∏ k^{n_k}. Evaluation at 0 is itself the image of the projection onto constants, so the whole map is "differentiate, then take the constant term". <em>Finite check:</em> both statements on 60 random rational series in 1–3 variables.</p>
+<h2 id="7-the-image-of-θ--n-ex-121">7. The image of θ − n (Ex. 1.21)<a class="headerlink" href="#7-the-image-of-θ--n-ex-121" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved, K a ℚ-algebra.</em> a) θ = t d/dt multiplies t^k by k, so (θ − n)w = Σ_k (k − n) w_k t^k. Its t^n coefficient is always 0; conversely, if u_n = 0, then w_k = u_k/(k − n) (k ≠ n) and w_n arbitrary solves (θ − n)w = u. So the image of θ − n is exactly {u : [t^n]u = 0}, and its kernel is K·t^n. b) Put U = n_{⟨n−k⟩}u − t^{n−k}v with n_{⟨n−k⟩} = n!/k!. Its t^n coefficient is (n!/k!)u_n − v_k, so by a) U lies in the image of θ − n iff n![t^n]u = k![t^k]v, which is the statement. c) In k variables, D = Σ_i (θ_i − n_i)² multiplies x^m by d(m) = Σ_i (m_i − n_i)², a nonnegative integer that vanishes only at m = n; so D's image is {h : [x^n]h = 0}, with w_m = h_m/d(m). d) <em>Formulated here.</em> For nonzero c_n, c_m and multi-indices n, m:</p>
+<p>c_n[x^n]u = c_m[x^m]v  ⇔  c_n x^m u − c_m x^n v = Σ_i (θ_i − n_i − m_i)² w for some w,</p>
+<p>because the coefficient of x^{n+m} on the left side is c_n u_n − c_m v_m; apply c) at the index n + m. When m ≤ n the same argument at the index n gives the form of b): (c_n/c_m)u − x^{n−m}v = Σ_i (θ_i − n_i)² w, which for one variable, c_n = n!, c_m = k! is b) exactly. <em>Finite check:</em> a)–d) on random rational series (solutions verified by applying the operator, converses by the vanishing coefficient).</p>
+<p><em>The hypothesis the exercise omits (refuted otherwise).</em> Over ℤ, u = t^{n+2} has [t^n]u = 0 but (θ − n)w = u needs 2w_{n+2} = 1. Over a field of characteristic p, θ − n multiplies t^{n+p} by p = 0, so u = t^{n+p} is not in the image (machine-checked exhaustively over 𝔽₂ and 𝔽₃, n ≤ 2, degree ≤ n + p + 1). c) fails in characteristic p as well, and in d) the division by c_m needs c_m invertible. The squares in c) matter: for k ≥ 2 the unsquared Σ_i(θ_i − n_i) kills x^m whenever Σ m_i = Σ n_i, so with m = n − e_i + e_j (n_i ≥ 1) the monomial x^m has zero x^n coefficient but is not in its image (checked at three indices).</p>
+<h2 id="8-limits-ex-122">8. Limits (Ex. 1.22)<a class="headerlink" href="#8-limits-ex-122" title="Permanent link">&para;</a></h2>
+<p><em>a) Definition, formulated here.</em> Index series Z_n converge to Z, lim Z_n = Z, if for every N ≥ 0 there is K with Z_n =_N Z for all n ≥ K, where =_N compares the truncations (1.14) to monomials of weight n₁ + 2n₂ + 3n₃ + ⋯ ≤ N. (The exercise's definition for one-variable series asks N &gt; 0; nothing changes if N = 0 is included, since =_N implies =_{N′} for N′ ≤ N.)</p>
+<p><em>b) Independently proved.</em> The weight-≤N parts of F(x), F̃(x) and Z_F depend only on F_{≤N}: the coefficient of xᵏ in F(x) is |F[k]|/k!, in F̃(x) the number of orbits of S_k on F[k], and the weight-k part of Z_F is (1/k!)Σ_{σ∈S_k} fix F[σ] x^{type σ}. If F_n =_N F, then F_{n,≤N} = F_{≤N} as species (Definition 1.20; in the source "=" between species means isomorphism, p. 22), and isomorphic species have equal series (<a href="../species-axioms-and-cycle-types/">species-axioms-and-cycle-types</a> §7). So F_n =_N F implies contact of order N for all three series, and convergence passes to the series with the same K. <em>Finite check:</em> for S and its truncations S_{≤M}, Z_{S≤M} =_K Z_S exactly for K ≤ M (n ≤ 5).</p>
+<p><em>The converse fails.</em> The constant sequence F_n = L has lim F_n(x) = S(x), since L(x) = S(x) = 1/(1 − x), but L ≄ S (two types against one on a 2-set), so no species limit. Whether convergence of the cycle index series alone forces convergence of species is not settled here: it would need two non-isomorphic species with equal cycle index series, i.e. S_n-sets with equal permutation character that are not isomorphic; this record does not establish whether such exist for the symmetric groups (<em>unknown</em>).</p>
+<h2 id="9-coverage-and-what-is-not-done">9. Coverage and what is not done<a class="headerlink" href="#9-coverage-and-what-is-not-done" title="Permanent link">&para;</a></h2>
+<p>Covered here, with the standing marked above: Examples 1.1, 1.2; Exercises 1.1 (now proved, not only checked), 1.3, 1.4, 1.5, 1.7, 1.9, 1.20, 1.21, 1.22. With <a href="../species-axioms-and-cycle-types/">species-axioms-and-cycle-types</a> and <a href="../associated-series/">associated-series</a>, every numbered Exercise of chapter 1 and every Example of §1.1–§1.2 now has a record. <em>Not done:</em> no second reader; the cycle index of Oct; the source's reference [20] for octopuses not consulted; the axiom-level transport argument is checked only for the listed species.</p>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../associated-series/">Associated series from transport: fixed-point counts, closed cycle indices, and the order-dependent bijections L ≡ S</a> — declared dependency; cited in the argument</li>
+<li><a href="../derivative-exercises/">Derivative exercises of the 2013 manuscript: series transfer, ballots, octopuses, trees, higher derivatives, an exponential intertwiner</a> — declared dependency; cited in the argument</li>
+<li><a href="../species-axioms-and-cycle-types/">Species as S_n-sets: functoriality, isomorphism types, cycle types of transport</a> — declared dependency; cited in the argument</li>
+<li><a href="../two-sort-species/">Two-sort species: functions, octopuses, mixed permutations, graphs, cutting cycles and types according to a sort</a> — declared dependency</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/9eeb6fdb6269a3dac11a12a2ac83ba8d35dc26a6/research/species-foundations/ch1-exercises/trees-labelled.tsv"><code>research/species-foundations/ch1-exercises/trees-labelled.tsv</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/9eeb6fdb6269a3dac11a12a2ac83ba8d35dc26a6/research/species-foundations/ch1-exercises/trees-unlabelled.tsv"><code>research/species-foundations/ch1-exercises/trees-unlabelled.tsv</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/9eeb6fdb6269a3dac11a12a2ac83ba8d35dc26a6/research/species-foundations/ch1-exercises/witness.py"><code>research/species-foundations/ch1-exercises/witness.py</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>
