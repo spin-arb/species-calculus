@@ -17,3 +17,19 @@ Investigation `species-foundations--mark-calculus`. Append-only. Entered from th
 ## Sources read
 
 - `bll-2013` (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9, cached copy hash-verified 2026-12-07), extracted text, not image-checked: Prop. 2.3 (p. 30), Prop. 2.10 (p. 32), Thm 2.15 (p. 38), Prop. 2.25 (p. 44), Prop. 2.33 (p. 48), Prop. 2.38 (p. 52), Prop. 2.42 and 2.44 (p. 56); Thm 1.13 (p. 18). `bll-1998` not accessible; nothing from it is used.
+
+## 2026-12-07 — correction to the "Sources read" entry above, before the record was integrated
+
+Printed pages recomputed from the form-feed leaf count of the pinned PDF text (printed = leaf − 4, as in species-axioms-and-cycle-types): Prop. 2.10 is on p. 33 (not 32), Thm 2.15 and Def. 2.16 on p. 39 (not 38), Prop. 2.44 on p. 57 (not 56). Also read: Definitions 2.1 (p. 29), 2.9 (p. 32), 2.14 (p. 37), 2.22 (p. 43), 2.31 (p. 47), 2.35 (p. 51), 2.40 (p. 55). The entry above is kept as written.
+
+## 2026-12-07 — results against the frozen rule
+
+`witness.py`: 5720 checks, 0 failures, about 8 s (transcript witness-output.txt). Subgroup classes of S_n for n ≤ 5 only (n = 6 not attempted within budget).
+
+- H1 confirmed (and proved, record §1): every formula matches brute force at every subgroup class in range; the derived groups are sections (witness §2, 342 derived groups inherit each level).
+- H2 proved (record §2, Theorem 2.1); corroborated on separating pairs (witness §5, 137 checks).
+- H3 confirmed: kernel dimensions (cyclic, abelian, nilpotent, solvable, all) = (1,1,1,0,0), (6,4,3,0,0), (12,10,9,2,0) in degrees 3, 4, 5, and Proposition 3.1 proves dim = c(n) − c_𝒞(n) in general; explicit separating pairs at every step.
+- H4 confirmed: weighted substitution needs ψ_{|O|}; without it 39 of 108 cases fail.
+- **First-draft error, kept for the record.** The first version of the Young-subgroup control asserted that marks at Young subgroups are functions of the permutation character, confusing fixed points of S_λ with orbits of S_λ (Frobenius reciprocity counts orbits). The rank check failed (3 failures, degrees 3–5) and the claim was withdrawn; the control now exhibits C₄ and X⁴/V₄, equal at Young subgroups, separated by – □ (E•×E•).
+- The search for a "no-pair" Young control in degrees 3, 4 under ′ and E₂ □ – found nothing; the separation needs an inner species whose ρ-image of a Young subgroup is not Young.
+- Not reached: the converse of Theorem 2.1, virtual species, n ≥ 6, minimality of pairs.
