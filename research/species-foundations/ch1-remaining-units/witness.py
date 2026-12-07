@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Finite witnesses for the remaining open units of bll-2013 chapter 1.
 
-Records: library/constructions/ch1-species-axiomatics.md (Examples 1.1, 1.2; Ex. 1.3-1.5, 1.7, 1.9)
-and library/laws/coefficient-extraction-and-limits.md (Ex. 1.20-1.22).
+An independent re-derivation of the units recorded in library/laws/ch1-exercises.md (Examples 1.1,
+1.2; Ex. 1.3-1.5, 1.7, 1.9, 1.20-1.22), made concurrently with it; its additions are folded into
+that record as addenda (see log.md).
 
 Species are explicit finite S_n-sets: structures on {0..n-1} with explicit transport. Axiomatic
 species are obtained by evaluating the axiom predicate on every candidate datum of the ambient
