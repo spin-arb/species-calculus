@@ -15,3 +15,15 @@ Investigation `structural-operations--sum-and-product`. Append-only.
 **Completeness target.** Each of the 15 units gets an entry in coverage.tsv with a disposition (proved, refuted and corrected, source-stated only, or open with reason).
 
 **Budget.** One working session (about three hours) and one integrated PR. Open items are recorded as `unknown` or `conjecture`.
+
+## 2026-12-07 — results against the frozen rule
+
+**Method.** Read §2.1 and Exercises 2.1–2.13 in extracted text; image-checked pp. 35 and 62 (leaves 39, 66 at 110 dpi) where a formula or a hypothesis decided a verdict. Wrote the proofs by hand, then witness.py: species as gen/transport pairs, sum and product built from Definitions 2.1 and 2.9, isomorphisms checked for bijectivity, inverse and naturality along permutations and a relabelling; series checked through fixed-point counts by enumeration and truncated multivariate series arithmetic.
+
+**Checks of the checker.** Before relying on check_iso, two mutated maps were run against it (a non-bijective map on L, and a wrong inverse for ℘ ≅ E·E); both were reported as failures (bijection, inverse and naturality lines), so the check is not vacuous.
+
+**Verdicts.** 14 of the 15 units proved or answered; Ex. 2.9 b "only if" and c refuted as literally stated by zero-product counterexamples and replaced by a corrected characterisation (record §4, Theorem 4.1), proved by hand only: infinite families have no finite witness. Ex. 2.4 d and Ex. 2.11 answered negatively with proofs. One located erratum (p. 35). Units and dispositions: coverage.tsv.
+
+**Outcome.** Record library/laws/sum-and-product.md. Witness: 2688 checks, 0 failures, about 2 s.
+
+**Budget.** Within the frozen bound: one session, one PR. Open: the cycle index of an infinite product (record §6).
