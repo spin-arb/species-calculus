@@ -1,0 +1,1788 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="(1) Seven formulas. For K ≤ Sym(V): φK(F + G) = φK(F) + φK(G); φK(F × G) = φK(F)·φK(G); φK(F·G) = Σ{U K-invariant} φ{K|U}(F)·φ{K|V∖U}(G); φK(F′) = φ{K⁺}(F); φK(F•) = |V^K|·φK(F); φK(F∘G) = Σ{π K-invariant} φ{K̄}(F)·∏{orbits O of K̄} φ{KB|B}(G) (one block B chosen in each orbit; G[∅] = ∅); …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/mark-calculus/">
+      
+      
+      
+        <link rel="prev" href="../substitution-flow/">
+      
+      
+        <link rel="next" href="../series-invariant-hierarchy/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>The mark calculus: every operation on tables of marks, and the invariants it leaves - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              The mark calculus: every operation on tables of marks, and the invariants it leaves
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../associated-series/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associated series from transport
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-newton-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Derivative exercises of the 2013 manuscript
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort combinatorial Newton iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-axioms-and-cycle-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species as S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-fixed-points/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species fixed by differentiation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../structured-words-and-relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structured words, structured relations and pure complexes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Substitution of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sum-and-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Sum and product of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative calculus, condensed
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dissymmetry-trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The dissymmetry identity for trees
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The mark calculus
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The mark calculus
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#0-why-marks-and-what-this-record-condenses" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        0. Why marks, and what this record condenses
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-the-seven-formulas" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. The seven formulas
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-compatibility-theorem" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Compatibility theorem
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-hierarchy-between-the-cycle-index-and-isomorphism" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Hierarchy between the cycle index and isomorphism
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-multisort-form" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Multisort form
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-weighted-form-and-the-adams-operation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Weighted form and the Adams operation
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-consequences-and-limits" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Consequences and limits
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../series-invariant-hierarchy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The three series as invariants of isomorphism (bll-2013 §1.2)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-function-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species, further notes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-species-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted species in practice
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#0-why-marks-and-what-this-record-condenses" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        0. Why marks, and what this record condenses
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-the-seven-formulas" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. The seven formulas
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-compatibility-theorem" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Compatibility theorem
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-hierarchy-between-the-cycle-index-and-isomorphism" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Hierarchy between the cycle index and isomorphism
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-multisort-form" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Multisort form
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-weighted-form-and-the-adams-operation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Weighted form and the Adams operation
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-consequences-and-limits" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Consequences and limits
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>mark-calculus</code></div>
+
+<h1 id="the-mark-calculus-every-operation-on-tables-of-marks-and-the-invariants-it-leaves">The mark calculus: every operation on tables of marks, and the invariants it leaves<a class="headerlink" href="#the-mark-calculus-every-operation-on-tables-of-marks-and-the-invariants-it-leaves" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>(1) <strong>Seven formulas.</strong> For K ≤ Sym(V): φ_K(F + G) = φ_K(F) + φ_K(G); φ_K(F × G) = φ_K(F)·φ_K(G); φ_K(F·G) = Σ_{U K-invariant} φ_{K|U}(F)·φ_{K|V∖U}(G); φ_K(F′) = φ_{K⁺}(F); φ_K(F•) = |V^K|·φ_K(F); φ_K(F∘G) = Σ_{π K-invariant} φ_{K̄}(F)·∏_{orbits O of K̄} φ_{K_B|B}(G) (one block B chosen in each orbit; G[∅] = ∅); φ_K(F□G) = φ_{ρ_G(K)}(F). Each group on the right is a section of K. The cycle-index formulas of <a href="../literature/#bll-2013"><code>bll-2013</code></a> (Prop. 2.3, 2.10, Thm 2.15, Prop. 2.25, 2.33, 2.38, 2.44) are these formulas at cyclic K. (2) <strong>Compatibility theorem.</strong> For every section-closed class 𝒞, μ_𝒞(F op G) is determined by μ_𝒞(F) and μ_𝒞(G) for each of the seven operations; μ_𝒞 is equivalent to "Res_K F[n] ≅ Res_K G[n] for every K ≤ S_n in 𝒞". 𝒞 = trivial groups gives the labelled series F(x); 𝒞 = cyclic groups gives Z_F; 𝒞 = all finite groups gives isomorphism. (3) <strong>Hierarchy.</strong> In degree n the kernel of μ_𝒞 on the Burnside ring of S_n has dimension c(n) − c_𝒞(n) (subgroup classes of S_n minus those in 𝒞), so μ_𝒞 is complete in degree n iff S_n ∈ 𝒞. Cyclic ⊊ abelian ⊊ nilpotent ⊊ solvable ⊊ all gives kernel dimensions 1, 1, 1, 0, 0 in degree 3; 6, 4, 3, 0, 0 in degree 4; 12, 10, 9, 2, 0 in degree 5, with explicit separating pairs of species at each step. (4) <strong>Weighted form.</strong> With weights in a commutative ring, all formulas hold for weighted marks except substitution, where each orbit O of blocks contributes the power sum Σ_γ w(γ)^{|O|} over fixed G-structures; with monomial weights this is the Adams operation ψ_{|O|} applied to the weighted mark, and omitting it is wrong.</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked on each assertion. Nothing here has had a second reader.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> For a species F, a finite set V and a group K of permutations of V, the <strong>mark</strong> φ_K(F) = |F[V]^K| is the number of F-structures on V fixed by F[k] for every k ∈ K. It depends only on the conjugacy class of K after any bijection V → [n] (naturality), so marks are indexed by n and the subgroup classes of S_n. A <strong>section</strong> of K is a homomorphic image of a subgroup of K. A class 𝒞 of finite groups is <strong>section-closed</strong> if it contains the trivial group and is closed under isomorphism, subgroups and homomorphic images. The 𝒞-<strong>marks</strong> of F are μ_𝒞(F) = (φ_K(F))_{n ≥ 0, K ≤ S_n, K ∈ 𝒞}. For K acting on V: K|_U is the image of K in Sym(U) for a K-invariant U ⊆ V; for a K-invariant partition π of V, K̄ ≤ Sym(π) is the image of K acting on blocks and K_B|_B the stabiliser of the block B acting on B; ρ_G(K) ≤ Sym(G[V]) is the image of K under k ↦ G[k]; K⁺ is K acting on V + {∗} fixing ∗.</p>
+<p><strong>Hypotheses.</strong> species of structures (finite sets and bijections, F[V] finite); G[∅] = ∅ for F∘G; weights in a commutative ring, preserved by transport, multiplicative over the components of a structure (§5). Virtual species are not treated.</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9, cached copy hash-verified 2026-12-07), read in extracted text, not image-checked: Theorem 1.13 (p. 18); Proposition 2.3 (p. 30); Proposition 2.10 (p. 33); Theorem 2.15 and Definition 2.16 (p. 39); Proposition 2.25 (p. 44); Proposition 2.33 (p. 48); Proposition 2.38 (p. 52); Propositions 2.42 (p. 56) and 2.44 (p. 57); definitions of the operations: Definitions 2.1 (p. 29), 2.9 (p. 32), 2.14 (p. 37), 2.22 (p. 43), 2.31 (p. 47), 2.35 (p. 51), 2.40 (p. 55). <a href="../literature/#bll-1998"><code>bll-1998</code></a> not accessible to this participant; whether it states any result below is <em>unknown</em>. Marks, Burnside's theorem and the triangularity of the table of marks are standard group theory, not located in an admitted source.</p>
+<p><strong>Dependencies.</strong> <a href="../cartesian-product/">cartesian-product</a> §3 (marks: multiplicativity for ×, completeness by triangularity, Z = cyclic marks); <a href="../series-invariant-hierarchy/">series-invariant-hierarchy</a> §4 and §7 (kernel of Z, the degree-3 and degree-4 pairs; the open question answered in §3 here); <a href="../functorial-composition-as-restriction/">functorial-composition-as-restriction</a> §1 and <a href="../functorial-composition/">functorial-composition</a> §5 (□ as restriction along ρ_n; marks of ℘□G); <a href="../derivative-as-restriction/">derivative-as-restriction</a> §1 (′ as restriction to S_{n−1}); <a href="../species-axioms-and-cycle-types/">species-axioms-and-cycle-types</a> §2, §4. Finite checks: <a href="https://github.com/spin-arb/species-calculus/blob/0c74af7428c5549342d0eb3ebb2e162953af4d59/research/species-foundations/mark-calculus/witness.py">witness.py</a> (5720 checks, 0 failures, about 8 s; transcript in witness-output.txt); log and frozen rule in <a href="https://github.com/spin-arb/species-calculus/blob/0c74af7428c5549342d0eb3ebb2e162953af4d59/research/species-foundations/mark-calculus/log.md">log.md</a>.</p>
+<p><strong>Record type.</strong> law (a condensation: one formula per operation on the complete invariant of a species, and a classification-style theorem producing invariants compatible with all operations)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/0c74af7428c5549342d0eb3ebb2e162953af4d59/library/laws/mark-calculus.md">library/laws/mark-calculus.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="0-why-marks-and-what-this-record-condenses">0. Why marks, and what this record condenses<a class="headerlink" href="#0-why-marks-and-what-this-record-condenses" title="Permanent link">&para;</a></h2>
+<p>A species in degree n is a finite S_n-set (species-axioms-and-cycle-types §2), and a finite Q-set is determined up to isomorphism by its marks at all subgroups of Q (Burnside's theorem; proved by triangularity in cartesian-product §3). So the table of marks is the complete invariant, and the three series of <a href="../literature/#bll-2013"><code>bll-2013</code></a> ch. 1 are parts of it: F(x) is the mark at the trivial group, Z_F the marks at cyclic groups (fix F[σ] = φ_⟨σ⟩(F)), and F̃(x) the Burnside average of the cyclic marks. The library already used marks operation by operation: × in cartesian-product §3, □ in functorial-composition §5 and functorial-composition-as-restriction §4, Z as the cyclic part in series-invariant-hierarchy §4. This record states once how <em>every</em> operation acts on marks, why each formula only looks at sections of K, and what follows: an explicit family of invariants between Z_F and isomorphism that all operations respect. That closes the question left <em>unknown</em> in series-invariant-hierarchy §7 ("whether any such series fits the operations").</p>
+<h2 id="1-the-seven-formulas">1. The seven formulas<a class="headerlink" href="#1-the-seven-formulas" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved</em>, each from the definition of the operation's transport. In every case "fixed by K" means fixed by every k ∈ K.</p>
+<ul>
+<li><strong>Sum</strong> (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Def. 2.1, p. 29). A structure of F + G is a tagged F- or G-structure, transported within its summand: φ_K(F + G) = φ_K(F) + φ_K(G).</li>
+<li><strong>Cartesian product</strong> (Def. 2.35, p. 51). (f, g) is fixed iff f and g are: φ_K(F × G) = φ_K(F)·φ_K(G). (Recorded in cartesian-product §3.)</li>
+<li><strong>Product</strong> (Def. 2.9, p. 32). A structure is (U, f, g) with f ∈ F[U], g ∈ G[V ∖ U], transported to (kU, F[k|_U]f, G[k|_{V∖U}]g). It is fixed iff kU = U for all k (U is K-invariant), f is fixed by K|_U and g by K|_{V∖U}. Summing over the K-invariant subsets U (the unions of K-orbits) gives the formula. K|_U is a quotient of K.</li>
+<li><strong>Derivative</strong> (Def. 2.22, p. 43). F′[V] = F[V + {∗}] with transport F[k⁺]: φ_K(F′) = φ_{K⁺}(F), and K⁺ ≅ K.</li>
+<li><strong>Pointing</strong> (Def. 2.31, p. 47). (s, v) is fixed iff s is fixed and v is a fixed point of K on V: φ_K(F•) = |V^K|·φ_K(F).</li>
+<li><strong>Substitution</strong> (Def. 2.14, p. 37; G[∅] = ∅). A structure is (π, f, (γ_B)_{B∈π}), f an F-structure on the set π of blocks, γ_B ∈ G[B]; k sends it to (kπ, F[k̄]f, (G[k|_B]γ_B)_{kB}). It is fixed iff (i) π is K-invariant, (ii) f is fixed by K̄, and (iii) γ_{kB} = G[k|_B]γ_B for all k, B. Condition (iii) on one orbit O = K̄·B is equivalent to: γ_B is fixed by K_B|_B, and the other γ_{B′} are its transports. Necessity: k ∈ K_B gives γ_B = G[k|_B]γ_B. Sufficiency: define γ_{kB} = G[k|_B]γ_B; if kB = k′B then k⁻¹k′ ∈ K_B, so G[k′|_B]γ_B = G[k|_B]G[(k⁻¹k′)|_B]γ_B = G[k|_B]γ_B, well defined, and (iii) then holds by functoriality. Hence φ_K(F∘G) = Σ_π φ_{K̄}(F) ∏_O φ_{K_B|B}(G). K̄ is a quotient of K, K_B|_B a quotient of a subgroup.</li>
+<li><strong>Functorial composition</strong> (Def. 2.40, p. 55). (F□G)[V] = F[G[V]] with transport F[G[k]]: a structure is fixed by K iff it is fixed by the group ρ_G(K) = {G[k]} ≤ Sym(G[V]), so φ_K(F□G) = φ_{ρ_G(K)}(F). ρ_G(K) is a quotient of K. (This is functorial-composition-as-restriction §1 read on marks.)</li>
+</ul>
+<p><strong>Boundary.</strong> V = ∅: K is trivial, every K-invariant subset or partition is empty, and the formulas give φ(F·G) = |F[∅]||G[∅]|, φ(F∘G) = |F[∅]| (the empty partition, no orbits), as the definitions require. A K-invariant partition may have blocks in several K̄-orbits of different sizes; the product runs over all of them.</p>
+<p><strong>The source's series are the cyclic case.</strong> <em>Independently proved; the source states the results, not this derivation.</em> With K = ⟨σ⟩ every formula becomes a statement about fix F[σ]: the product formula sums over σ-invariant splittings, giving Z_{F·G} = Z_F·Z_G (Prop. 2.10 c, p. 33); the derivative and pointing formulas give Z_{F′} = ∂Z_F/∂x₁ and Z_{F•} = x₁∂Z_F/∂x₁ (Prop. 2.25 c, p. 44; Prop. 2.33 c, p. 48), since |V^σ| = σ₁ and σ⁺ has one more fixed point; × gives the Hadamard product (Prop. 2.38 c, p. 52); in the substitution formula K̄ = ⟨σ̄⟩, an orbit of k blocks has stabiliser ⟨σ^k⟩ acting on its block, which is Pólya's derivation of the plethysm Z_{F∘G} = Z_F(Z_G(x₁, x₂, …), Z_G(x₂, x₄, …), …) (Thm 2.15 c, p. 39); □ gives fix F at the cycle type of G[σ] (Prop. 2.42, p. 56; Prop. 2.44, p. 57). Exponential series are the case K = 1 (Prop. 2.3 a, 2.10 a, 2.15 a, …).</p>
+<p><em>Computational evidence.</em> Brute-force marks of the composite against the formula, with operand marks computed from structures at the derived groups, for every subgroup class K ≤ S_n: sum, ×, · on 60 operand pairs, n ≤ 4 (1096 checks each); ′ and • on 10 species, n ≤ 4 (190 each); ∘ on 10 outer and 6 inner species, n ≤ 4 (1052); □ on 35 pairs, n ≤ 3 (280) (witness §1).</p>
+<h2 id="2-compatibility-theorem">2. Compatibility theorem<a class="headerlink" href="#2-compatibility-theorem" title="Permanent link">&para;</a></h2>
+<p><strong>Theorem 2.1.</strong> <em>Independently proved.</em> Let 𝒞 be section-closed. For F, F′, G, G′ with μ_𝒞(F) = μ_𝒞(F′) and μ_𝒞(G) = μ_𝒞(G′), and each operation op ∈ {+, ·, ×, ′, •, ∘ (G[∅] = ∅), □}, μ_𝒞(F op G) = μ_𝒞(F′ op G′).</p>
+<p><em>Proof.</em> Fix K ≤ S_n with K ∈ 𝒞. For +, ×, ·, ′, •, ∘ the formulas of §1 express φ_K of the result as a polynomial in marks of the operands at groups K|_U, K⁺, K̄ and K_B|_B, together with data (the K-invariant subsets and partitions, |V^K|, the orbits of K̄) that depend on K alone. Each of these groups is a section of K, hence in 𝒞, and a mark at a subgroup of Sym(W) equals the mark at its transport to S_{|W|}, still in 𝒞 by isomorphism-closure. So the right-hand sides agree for (F, G) and (F′, G′).</p>
+<p>For □, φ_K(F□G) = φ_{ρ_G(K)}(F). ρ_G(K) ∈ 𝒞, so it suffices that ρ_G(K) and ρ_{G′}(K) are conjugate by a bijection G[n] → G′[n]. Every subgroup L ≤ K lies in 𝒞, so φ_L(G) = φ_L(G′) for all L ≤ K, and by Burnside's theorem for the group K the K-sets Res_K G[n] and Res_K G′[n] are isomorphic. A K-equivariant bijection β : G[n] → G′[n] satisfies βG[k]β⁻¹ = G′[k], so βρ_G(K)β⁻¹ = ρ_{G′}(K), and F[β] maps the ρ_G(K)-fixed F-structures bijectively onto the ρ_{G′}(K)-fixed ones. ∎</p>
+<p><strong>Corollary 2.2 (local form).</strong> <em>Independently proved.</em> μ_𝒞(F) = μ_𝒞(G) iff for every n and every K ≤ S_n in 𝒞, Res_K F[n] ≅ Res_K G[n]. (⇒ is Burnside for K, as in the proof; ⇐ restricts the isomorphism.) For 𝒞 = cyclic this says the permutations F[σ], G[σ] have equal cycle type for every σ, the familiar meaning of Z_F = Z_G (species-axioms-and-cycle-types §4).</p>
+<p><strong>What is new and what is not.</strong> Compatibility of Z_F with all seven operations is source-stated (the propositions listed in §1). Compatibility of the full table of marks is trivial (it is isomorphism). The theorem supplies every intermediate case, and says exactly why they work: no operation ever asks about K more than its sections. Section-closed classes include cyclic, abelian, nilpotent, solvable and all groups; p-groups for a fixed prime; groups of exponent dividing m; abelian groups of exponent dividing m. Their intersections are section-closed, so the compatible invariants form a lattice.</p>
+<p><strong>Two controls.</strong> <em>Independently proved, with computational evidence.</em> Families of permutation groups that are not abstract section-closed classes can fail. (a) Marks at the full symmetric groups only: X·E₂ and 0 agree there in every degree (X·E₂ has no S_3-invariant structure), but (X·E₂)′ = E₂ + X² has one S₂-invariant structure and 0′ has none, so this family is not compatible with differentiation; it is not subgroup-closed. (b) Marks at Young subgroups S_λ: C₄ and X⁴/V₄ (V₄ the normal Klein group) agree at every Young subgroup of S₄, and stay equal there after ′, •, × C and · X, but C₄ □ (E•×E•) and X⁴/V₄ □ (E•×E•) differ at S₂ (2 against 6 fixed structures), because S₂ acts on the four pairs of a 2-set by a double transposition, which is not a Young subgroup of S₄ (witness §7).</p>
+<h2 id="3-hierarchy-between-the-cycle-index-and-isomorphism">3. Hierarchy between the cycle index and isomorphism<a class="headerlink" href="#3-hierarchy-between-the-cycle-index-and-isomorphism" title="Permanent link">&para;</a></h2>
+<p><strong>Proposition 3.1.</strong> <em>Independently proved.</em> In degree n, let c(n) be the number of conjugacy classes of subgroups of S_n and c_𝒞(n) the number in 𝒞. The 𝒞-mark map B(S_n) → Q^{c_𝒞(n)} on the Burnside ring has kernel of dimension c(n) − c_𝒞(n); hence μ_𝒞 is complete in degree n iff every subgroup of S_n lies in 𝒞, iff S_n ∈ 𝒞. <em>Proof.</em> The rows of the table of marks are linearly independent (triangular with nonzero diagonal, cartesian-product §3), so any c_𝒞(n) of them have rank c_𝒞(n). If S_n ∉ 𝒞, the kernel is nonzero; if S_n ∈ 𝒞, all subgroups are. ∎</p>
+<p>Consequences: abelian and nilpotent marks are complete exactly in degrees ≤ 2 (as Z is), solvable marks exactly in degrees ≤ 4, and every proper section-closed class fails from some degree on, since S_n ∈ 𝒞 for all n forces 𝒞 to contain every finite group (Cayley).</p>
+<p><em>Computational evidence (exact over Q, witness §3).</em> Subgroup classes c(n) = 1, 2, 4, 11, 19 for n = 1, …, 5 (156 subgroups of S₅). Kernel dimensions for (cyclic, abelian, nilpotent, solvable, all): degree 3: (1, 1, 1, 0, 0); degree 4: (6, 4, 3, 0, 0); degree 5: (12, 10, 9, 2, 0). Each mark submatrix has full row rank, as Proposition 3.1 predicts. The cyclic column reproduces series-invariant-hierarchy §4.</p>
+<p><strong>Separating pairs.</strong> <em>Computational evidence: each pair is built from explicit structures (cosets of the named subgroups) and its marks are counted at every subgroup class (witness §4, §7).</em> Here X^n/H is the species of cosets fH of bijections f : [n] → V; E₂·E₂ = X⁴/⟨(12),(34)⟩, E₂(E₂) = X⁴/D₄, X·E₃ = X⁴/S₃, C₄ = X⁴/⟨(1234)⟩, and X⁴/A₄ has two structures (the two orientations).</p>
+<ul>
+<li><em>Equal Z, different abelian marks (degree 4).</em> E₂·E₂ + E₄ against X·E₃ + E₂(E₂), the pair of series-invariant-hierarchy §4: marks 3 against 1 at the non-normal Klein group ⟨(12),(34)⟩ and 1 against 3 at the normal Klein group. Abelian marks detect what Z misses here.</li>
+<li><em>Equal abelian marks, different nilpotent marks (degree 4).</em> X⁴/⟨(12)(34)⟩ + 2E₄ against E₂·E₂ + C₄ + X⁴/A₄ (14 structures each): equal at all seven abelian classes, 2 against 0 at D₄.</li>
+<li><em>Equal nilpotent marks, different solvable marks.</em> Degree 3: 2X·E₂ + C₃ against X³ + 2E₃ (the pair of derivative-as-restriction §2), 0 against 2 at S₃; in S₃ the nilpotent subgroups are the cyclic ones. Degree 4: X⁴/V₄ + 2E₄ (V₄ the normal Klein group) against 2E₂(E₂) + X⁴/A₄ (8 each), differing only at S₃ and S₄.</li>
+<li><em>Equal solvable marks, not isomorphic (degree 5).</em> X³·E₂ + E₂·E₃ + X⁵/F₂₀ + X·E₄ against X·E₂² + X·C₄ + X²·E₃ + E₅ (81 structures each; F₂₀ the affine group of the line over Z/5, 6 structures): equal at all 17 solvable classes, 0 against 1 at A₅ and S₅.</li>
+</ul>
+<p>Degree 5 also has pairs for each lower step (witness §4). Minimal sizes are not claimed: the search ranged over small combinations of a kernel basis.</p>
+<p><strong>Corroboration of Theorem 2.1.</strong> <em>Computational evidence.</em> For each degree-≤ 4 separating pair (P, Q) at level 𝒞 and each of ′, •, × C, · X, E₂ □ –, – □ E•, the results agree at every 𝒞-class, in degrees up to 5, while often differing just above the level (for instance P·X and Q·X for the abelian/nilpotent pair differ at three non-abelian classes of S₅); 137 checks (witness §5). §2 of the witness confirms the group-theoretic step directly: for every K ≤ S_n (n ≤ 4), every restriction to an invariant set, block action, block stabiliser and image ρ_G(K) for G ∈ {℘, C, L, graphs} is cyclic, abelian, nilpotent or solvable whenever K is (342 derived groups).</p>
+<h2 id="4-multisort-form">4. Multisort form<a class="headerlink" href="#4-multisort-form" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved; not computed.</em> A k-sort species in multidegree (n₁, …, n_k) is an (S_{n₁} × ⋯ × S_{n_k})-set (multisort-species §1), and marks are taken at subgroups K of that product. The proofs of §1 use only "fixed by every k" and so go through verbatim: invariant splittings respect sorts; the multisort derivative ∂_i adjoins a fixed point of sort i; in F(G₁, …, G_m) a block of sort-class r carries a G_r-structure, K̄ acts on the blocks of each sort of F, and the formula runs over K-invariant sorted partitions. Every derived group is again a section of K, so Theorem 2.1 holds for multisort species with the same proof, and single-sort statements are the case k = 1.</p>
+<h2 id="5-weighted-form-and-the-adams-operation">5. Weighted form and the Adams operation<a class="headerlink" href="#5-weighted-form-and-the-adams-operation" title="Permanent link">&para;</a></h2>
+<p>Let weights lie in a commutative ring R, preserved by transport (w(F[σ]s) = w(s)) and multiplicative over components (w(f, g) = w(f)w(g) for · and ×; for F∘G, w = w(f)·∏_B w(γ_B)), as in <a href="../literature/#bll-2013"><code>bll-2013</code></a> §3.1. The <strong>weighted mark</strong> is φ^w_K(F) = Σ_{s ∈ F[V]^K} w(s).</p>
+<ul>
+<li><em>Independently proved.</em> The formulas of §1 for +, ×, ·, ′ and • hold verbatim with weighted marks (each fixed composite structure is counted with the product of its parts' weights).</li>
+<li><em>Independently proved.</em> For substitution, the fixed family on an orbit O consists of |O| transports of one fixed γ_B, all of weight w(γ_B), so the orbit contributes w(γ_B)^{|O|}: φ^w_K(F∘G) = Σ_π φ^w_{K̄}(F) ∏_O p_{|O|}(G; K_B|_B), with p_m(G; L) = Σ_{γ fixed by L} w(γ)^m. When R is a polynomial ring and every weight is a monomial (as for the weights of <a href="../literature/#bll-2013"><code>bll-2013</code></a> §3.1 built from counting variables), p_m = ψ_m φ^w, where ψ_m is the ring map raising each variable to the m-th power: the species form of the plethystic rule x_k ↦ p_k at the level of marks. For general weights p_m is not a function of φ^w, and the invariant must carry the power sums.</li>
+<li><em>Computational evidence.</em> For F ∈ {E, E₂, L, C, X, ℘} and G = ℘ restricted to nonempty sets weighted by t^{|chosen subset|}, the weighted formula with ψ matches brute force at every subgroup class of S_n, n ≤ 4 (108 checks); without ψ it is wrong in 39 of them (witness §6).</li>
+<li><em>Unknown here.</em> Weighted functorial composition (not defined in the admitted 2013 text) and noncommutative weights, where noncommutative-weights already shows substitution itself needs repair.</li>
+</ul>
+<h2 id="6-consequences-and-limits">6. Consequences and limits<a class="headerlink" href="#6-consequences-and-limits" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Use.</strong> To decide F op G ≅ F′ op G′, compare marks; to transport an invariant through a construction, check that the invariant is μ_𝒞 for a section-closed 𝒞. A claim "Z_F = Z_G, hence Z_{F op G} = Z_{G op H}" is an instance; so is the same claim for abelian or solvable marks, which are strictly sharper (§3).</li>
+<li><strong>The type series is not of this form.</strong> F̃ is the Burnside average of cyclic marks, not a family of marks, and is not compatible with differentiation (differentiation-and-forgetting, "Type series: no"); Theorem 2.1 does not apply to it.</li>
+<li><strong>℘□G again.</strong> The mark of ℘ at ρ_G(K) is 2^{|G[n]/K|}, which depends only on the cyclic marks of G through Burnside's lemma; this is why ℘□G sees exactly Z_G (functorial-composition §5, Theorem 2). Replacing ℘ by an outer species that detects more of ρ_G(K) detects more of G, up to μ_all.</li>
+<li><em>Unknown.</em> Whether every invariant of species that is compatible with all seven operations and refines F(x) is μ_𝒞 for some section-closed 𝒞 (the converse of Theorem 2.1); virtual species and substitution into them; kernel dimensions for n ≥ 6 (c(6) = 56 is not computed here); minimal separating pairs beyond degree 3.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../functorial-composition-as-restriction/">Functorial composition as restriction</a> — declared dependency</li>
+<li><a href="../functorial-composition/">Functorial composition as restriction along a homomorphism</a> — declared dependency</li>
+<li><a href="../species-axioms-and-cycle-types/">Species as S_n-sets: functoriality, isomorphism types, cycle types of transport</a> — declared dependency</li>
+<li><a href="../cartesian-product/">The Cartesian product as a product of S_n-sets</a> — declared dependency</li>
+<li><a href="../derivative-as-restriction/">The derivative as restriction</a> — declared dependency</li>
+<li><a href="../series-invariant-hierarchy/">The three series as invariants of isomorphism (bll-2013 §1.2): a strict hierarchy</a> — declared dependency</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/0c74af7428c5549342d0eb3ebb2e162953af4d59/research/species-foundations/mark-calculus/witness.py"><code>research/species-foundations/mark-calculus/witness.py</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/0c74af7428c5549342d0eb3ebb2e162953af4d59/research/species-foundations/mark-calculus/log.md"><code>research/species-foundations/mark-calculus/log.md</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>
