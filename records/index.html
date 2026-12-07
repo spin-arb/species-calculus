@@ -17,7 +17,7 @@
         <link rel="prev" href="./..">
       
       
-        <link rel="next" href="../block-newton-substitution/">
+        <link rel="next" href="../associated-series/">
       
       
         
@@ -293,6 +293,17 @@
   
     <nav class="md-nav" aria-label="Laws">
       <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#associated-series" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Associated series from transport: fixed-point counts, closed cycle indices, and the order-dependent bijections L ≡ S
+      </span>
+    </span>
+  </a>
+  
+</li>
         
           <li class="md-nav__item">
   <a href="#block-newton-substitution" class="md-nav__link">
@@ -694,6 +705,33 @@
 
             </label>
             <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../associated-series/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associated series from transport
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
               
                 
                   
@@ -1660,6 +1698,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#associated-series" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Associated series from transport: fixed-point counts, closed cycle indices, and the order-dependent bijections L ≡ S
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#block-newton-substitution" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -2026,8 +2075,15 @@
 <div class="eyebrow">Species calculus · Library</div>
 
 <h1 id="records">Records<a class="headerlink" href="#records" title="Permanent link">&para;</a></h1>
-<p>All 28 records in the canonical library, generated from <code>library/</code> at build time. Each page shows the record's statement, standing, source locators, argument and evidence exactly as the record gives them.</p>
+<p>All 29 records in the canonical library, generated from <code>library/</code> at build time. Each page shows the record's statement, standing, source locators, argument and evidence exactly as the record gives them.</p>
 <h2 id="laws">Laws<a class="headerlink" href="#laws" title="Permanent link">&para;</a></h2>
+<h3 id="associated-series"><a href="../associated-series/">Associated series from transport: fixed-point counts, closed cycle indices, and the order-dependent bijections L ≡ S</a><a class="headerlink" href="#associated-series" title="Permanent link">&para;</a></h3>
+<div class="record-summary">
+<p>For each species above, fix F[σ] has an explicit expression in the cycle type of σ, proved from the transport (§2). The source's labelled series (1.10), type series (1.11) and cycle index series (1.13) follow from these by Theorem 1.13, and so do closed forms the source does not give: Z_C = Σ_d (φ(d)/d) log 1/(1 − x_d), Z_℘ = Z_E², Z_Inv = ∏_k exp(t_k x_k/k + x_k²/(2k)), and coefficient formulas for Z_End, Z_G, Z_D (§2, §3). Equipotence is exactly equality of labelled series (§4). The bijections L[U] → S[U] of Examples 1.18 and 1.19 are natural along increasing bijections of totally ordered sets, hence isomorphisms of the species restricted to ordered sets, while no natural bijection L[n] → S[n] exists for any n ≥ 2 (§5). The fundamental transformation sends left-to-right minima to cycles and keeps exactly the list arcs that do not enter a minimum (§5). Definition 1.10 has a slip: "σ_k = 0 if k ≥ n" is false at k = n (§1).</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked per assertion. Finite checks: <a href="https://github.com/spin-arb/species-calculus/blob/f00d8cc8a51e57ee0269d5cc79db72d334a41b7f/research/species-foundations/associated-series-ch1/witness.py">witness.py</a>, 98 712 checks, 0 failures, eight mutations each detected. No second reader.</p>
+</div>
 <h3 id="block-newton-substitution"><a href="../block-newton-substitution/">Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems</a><a class="headerlink" href="#block-newton-substitution" title="Permanent link">&para;</a></h3>
 <div class="record-summary">
 <p>Let <span class="arithmatex">\(\vec{Y} = \vec{H}(X, \vec{Y})\)</span> be a well-founded multisort implicit species system: <span class="arithmatex">\(\vec{H}(0, \vec{0}) = \vec{0}\)</span> and <span class="arithmatex">\(J_0\)</span> is nilpotent (<span class="arithmatex">\(J_0^m = 0\)</span>, possibly <span class="arithmatex">\(J_0 \neq 0\)</span>). By nonnegativity of species, every principal submatrix <span class="arithmatex">\((J_0)_{PP}\)</span> inherits nilpotence. For any block <span class="arithmatex">\(P \subseteq \{1, \dots, m\}\)</span> and any jointly hereditary <span class="arithmatex">\(\vec{B} \subseteq \vec{A}\)</span>, the block Newton step <span class="arithmatex">\(N_P(\vec{B})\)</span> is realised as a genuine jointly hereditary subspecies of <span class="arithmatex">\(\vec{A}\)</span> by an explicit natural <em>block-spine decomposition</em> <span class="arithmatex">\(\vec{D}_P \cong (I - J_{PP}(\vec{B}))^{-1}(\vec{\Delta}_P(\vec{B}) + \vec{Q}_P(\vec{B}))\)</span>, preserving monotonicity. For any ordered partition <span class="arithmatex">\(\mathcal{P} = (P_1, \dots, P_r)\)</span>, the <span class="arithmatex">\(k\)</span>-th sweep <span class="arithmatex">\(N_{\mathcal{P}}^k(\vec{0})\)</span> is exactly the subspecies <span class="arithmatex">\(\{t \in \vec{A} : \mathrm{st}_{\mathcal{P}}(t) \le k\}\)</span> for a closed-form recursive tree complexity <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}\)</span>, unifying simultaneous Newton (<span class="arithmatex">\(r = 1\)</span>), coordinate Gauss–Seidel Newton (<span class="arithmatex">\(|P_a| = 1\)</span>) and topological SCC-block Newton. This yields a sharp convergence dichotomy: if <span class="arithmatex">\(\mathcal{P}\)</span> keeps every strongly connected component (SCC) of <span class="arithmatex">\(G_{\text{act}}\)</span> inside a single block, then <span class="arithmatex">\(\mathrm{st}_{\mathcal{P}}(t) \le \mathrm{st}_{\text{sim}}(t) + d\)</span> (where <span class="arithmatex">\(d = 0\)</span> in topological SCC order, giving species-level dominance <span class="arithmatex">\(N_{\text{sim}}^k(\vec{0}) \subseteq N_{\text{SCC}}^k(\vec{0})\)</span> and exponential contact <span class="arithmatex">\(\ge 2^{k-d}\)</span>); if <span class="arithmatex">\(\mathcal{P}\)</span> splits any directed cycle of <span class="arithmatex">\(G_{\text{act}}\)</span>, some sort on that cycle drops to linear contact <span class="arithmatex">\(\mathrm{ord}(A_{s_0} - N_{\mathcal{P}}^k(\vec{0})_{s_0}) = O(k)\)</span>. Under subsystem elimination (<span class="arithmatex">\(\vec{V} = \vec{\Phi}(X, \vec{U})\)</span> substituted into <span class="arithmatex">\(\vec{U} = \vec{F}(X, \vec{U}, \vec{V})\)</span>), edge-contraction monotonicity <span class="arithmatex">\(\mathrm{st}(T/e) \le \mathrm{st}(T)\)</span> implies natural <em>substitution dominance</em> <span class="arithmatex">\(N_{\text{sys}}^k(\vec{0})_U \subseteq N_{\text{elim}}^k(\vec{0})\)</span> for all <span class="arithmatex">\(k \ge 0\)</span>. Exact invariance holds via Schur-complement intertwining for homogeneous linear <span class="arithmatex">\(\vec{G}\)</span>, fails for affine linear <span class="arithmatex">\(\vec{G}\)</span> with <span class="arithmatex">\(V\)</span>-leaves (<span class="arithmatex">\(U = X + U\cdot V, V = X\)</span>), holds even for nonlinear <span class="arithmatex">\(\vec{G}\)</span> whenever every <span class="arithmatex">\(V\)</span>-crown is <em>Strahler-neutral</em> (<span class="arithmatex">\(U = X + X\cdot V, V = E_2(U)\)</span>), and fails with <span class="arithmatex">\(m - 1\)</span> consecutive stalled simultaneous Newton steps on a nonlinear <span class="arithmatex">\(m\)</span>-cycle. Finally, <em>joint</em> (cross-sort) heredity is strictly necessary: on <span class="arithmatex">\(Y_1 = X + E_2(Y_2), Y_2 = X + E_2(Y_1)\)</span>, the componentwise hereditary subspecies <span class="arithmatex">\((X + E_2(X), 0)\)</span> yields a closed-form virtual Newton step with degree-4 part <span class="arithmatex">\(X^4/(S_2 \wr S_2) - X^4/(S_2 \times S_2)\)</span> (<span class="arithmatex">\(-3\)</span> labelled structures, cycle-index coefficient <span class="arithmatex">\(-1/8\)</span> at <span class="arithmatex">\(x_1^4\)</span>, yet unlabelled type count <span class="arithmatex">\(0\)</span>).</p>
