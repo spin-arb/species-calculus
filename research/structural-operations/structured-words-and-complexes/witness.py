@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Finite checks for library/laws/structured-words-and-complexes.md.
+"""Finite checks for research/structural-operations/structured-words-and-complexes (bll-2013 Ex. 2.57-2.59;
+see library/laws/structured-words-and-relations.md for the condensed statements).
 
 Species are realised on [m] = (0, ..., m-1) by structs(m) (canonical
 hashable structures) and act(b, s) (transport along the permutation b, a
