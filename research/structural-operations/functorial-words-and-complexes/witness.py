@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Finite witness for library/laws/structured-words.md (bll-2013 Ex. 2.57-2.59).
+"""Finite witness for bll-2013 Ex. 2.57-2.59 (investigation functorial-words-and-complexes;
+condensed record: library/laws/structured-words-and-relations.md; draft record at c314756).
 
 Standard library only. Every check increments CHECKS; any failure increments
 FAILS and is printed. Negative controls must fail and are counted as checks
