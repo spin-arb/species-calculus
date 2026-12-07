@@ -1,0 +1,33 @@
+
+## A. Subgroup classes and kernel dimensions (record §3, Prop. 3.1)  (checks so far 0, 3 s)
+n=1 c(n)=1 kernel dims (0, 0, 0, 0, 0)
+n=2 c(n)=2 kernel dims (0, 0, 0, 0, 0)
+n=3 c(n)=4 kernel dims (1, 1, 1, 0, 0)
+n=4 c(n)=11 kernel dims (6, 4, 3, 0, 0)
+n=5 c(n)=19 kernel dims (12, 10, 9, 2, 0)
+n=6 c(n)=56 kernel dims (45, 36, 31, 6, 0)
+
+## B. The seven formulas (record §1), brute force against derived groups, n <= 4  (checks so far 236, 4 s)
+per operation: {'+': 1900, 'x': 1900, '.': 1900, "'": 247, '*': 247, 'o': 1197, '[]': 560}
+
+## C. Derived groups inherit every level (n <= 4)  (checks so far 8187, 17 s)
+
+## D. Separating pairs (record §3) from explicit structures  (checks so far 8510, 17 s)
+Z-pair (deg 4): |P|=7 |Q|=7 equal at all cyclic classes; differ at (|K|, P, Q) [(4, 3, 1), (4, 1, 3), (12, 1, 0), (24, 1, 0)]
+abelian/nilpotent pair (deg 4): |P|=14 |Q|=14 equal at all abelian classes; differ at (|K|, P, Q) [(6, 2, 0), (8, 2, 0), (24, 2, 0)]
+nilpotent/solvable pair (deg 3): |P|=8 |Q|=8 equal at all nilpotent classes; differ at (|K|, P, Q) [(6, 0, 2)]
+nilpotent/solvable pair (deg 4): |P|=8 |Q|=8 equal at all nilpotent classes; differ at (|K|, P, Q) [(6, 2, 0), (24, 2, 0)]
+solvable/all pair (deg 5): |P|=81 |Q|=81 equal at all solvable classes; differ at (|K|, P, Q) [(60, 0, 1), (120, 0, 1)]
+
+## E. Corroboration of Theorem 2.1 on the pairs (operations applied, degree <= 5)  (checks so far 8531, 17 s)
+abelian pair . X differs at 3 classes of S5 (orders [6, 8, 24]), abelian among them: 0
+
+## F. The two controls (record §2)  (checks so far 8956, 18 s)
+C4 [] (E*xE*) vs X4/V4 [] (E*xE*) at S2: 2 vs 6
+
+## G. Weighted form (record §5): Adams operations on block orbits  (checks so far 9045, 18 s)
+monic-monomial weights, n = 1..4: 108 cases, psi formula exact in all, bare formula wrong in 39
+E(X_2): psi_m form wrong at 14 subgroup classes (n=1..4); power-sum form exact
+E(X_-t): psi_m form wrong at 8 subgroup classes (n=1..4); power-sum form exact
+
+checks: 9343, failures: 0, 18 s
