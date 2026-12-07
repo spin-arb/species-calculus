@@ -1,0 +1,9 @@
+kind	finding	standing	evidence
+proof	bll-2013 Ex. 2.58 a: fix F<m>[sigma] = Z_{F_m}(fix sigma, fix sigma^2, ...) by a twisted Burnside lemma	independently-proved; computational-evidence	library/laws/structured-words-and-relations.md §1; witness.py ex258
+closed-form	Ex. 2.58 b: F<m>(x) = e^x (1/m!) sum_beta fix F[beta] T_{c(beta)}(x); type series = (1-x)^{-1} sum_k t_k x^k, t_k = |(F[m] x Pi_k[m])/S_m|	independently-proved; computational-evidence	§2; witness.py ex258, ex258_surjective
+theorem	F<m> = E.F<m>_surj naturally, degree-m part of F<m>_surj is F_m; F<m> = G<m> iff F_m = G_m	independently-proved	§3
+counterexample	Z_{F<m>} sees only Z_{F_m}: A = X^3+2E_3, B = 2X.E_2+C_3 give Z_{A<3>} = Z_{B<3>} but A<3> not iso B<3> (marks differ at S_3 on 3-sets, 2 vs 0)	independently-proved; computational-evidence	§3 Cor. 3.3; witness.py ex_marks
+refutation	Ex. 2.57 a false under its own vertex condition (m=0, n=1: 1 vs 2); correct: E.C^[m] = P box P^[m+1], or equality with the vertex condition dropped	independently-proved; computational-evidence	§4; witness.py ex257
+correction	Ex. 2.57 b: P_m has total degree m+1 but rational coefficients (coefficient 1/2 on sigma_1^2 in P_1); integer-valued, not in Z[sigma] for m >= 1	independently-proved; computational-evidence	§4; witness.py ex257
+proof	Ex. 2.59 a, b hold as printed ([i_1..i_m] = lcm)	independently-proved; computational-evidence	§5; witness.py ex259
+open-question	does F -> F<m> interact with product by a shuffle formula? species-level form of word/necklace-multiset bijections in the admitted sources?	unknown	§6
