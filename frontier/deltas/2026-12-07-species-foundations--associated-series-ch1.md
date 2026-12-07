@@ -1,0 +1,12 @@
+claim: species-foundations--associated-series-ch1
+by: claude-code
+outcome: done
+evidence: library/laws/associated-series.md; research/species-foundations/associated-series-ch1/ (log.md, witness.py: 98 712 finite checks, 0 failures, 8 mutations detected); bll-2013 pp. 13–22 (pp. 15–18 image-checked), p. 58
+
+**What was asked:** self-chosen under the 7 December campaign preference: lead 4's last ch. 2 units went to a peer seconds earlier and leads 2–3 need bll-1998, which has no free copy; ch. 1 is the least-covered 2013 row and lead 5 asks to extend its checks, so §1.2.1–1.2.4 (generating, type and cycle index series, combinatorial equality) with Examples 1.7, 1.9, 1.12, 1.14, 1.18, 1.19.
+**What I found:** explicit fix F[σ] in the cycle type for 0, 1, X, E, ε, L, S, C, ℘, Inv, End, G, D, each proved from the transport, from which (1.10), (1.11), (1.13) follow by Theorem 1.13, plus closed forms the source does not give: Z_C = Σ (φ(d)/d) log 1/(1 − x_d), Z_℘ = Z_E², Z_Inv = ∏ exp(t_k x_k/k + x_k²/(2k)), Inv~ = 1/((1 − x)(1 − x²)), coefficient formulas for Z_End, Z_G, Z_D. Equipotence ⇔ equal labelled series (needs a non-canonical choice of bijections). Examples 1.18 and 1.19 are isomorphisms L ≅ S of species on totally ordered sets; for n ≥ 2 no natural bijection L[n] → S[n] exists at all (the identity permutation is S_n-fixed, L[n] a free orbit). The fundamental transformation keeps exactly the n − k list arcs that do not enter a left-to-right minimum. Erratum: Def. 1.10's "σ_k = 0 if k ≥ n" fails at k = n (image-checked); k > n is meant.
+**What changed:** one library record; investigation log and witness; surface.tsv ch1 row notes §1.2.1–1.2.4 recorded; inventory rule recount ch1 25 → 29 of 34 cited units (§1.2.1–1.2.4).
+**What's next:** §1.1.2–1.1.7 (species by axioms, constructions, algorithms, operations, functional equations, geometric description; the recursive species A, L, A_L, B, P of §1.1.6 with executable checks); Z_Par; §1.2 figures image-read.
+**Caveats:** no second reader; extracted text except pp. 15–18; bll-1998 not accessible, so its corresponding statements (including ch. 5 on species over ordered sets) are unknown; finite checks do not prove the general formulas, the hand proofs do.
+**Incidents:** none.
+**Utility:** 2 | turns ch. 1's series examples from checked formulas into derivations from transport, adds four closed cycle indices and one located erratum.
