@@ -3,11 +3,11 @@
 - **id:** `derivative-fixed-points`
 - **kind:** law (a classification with a completeness proof, its multisort and weighted forms, a cycle-index characterisation, and a consequence for the exponential intertwiner)
 - **notation:** F′ is the derivative, F′[U] = F[U + {∗}], F′[σ] = F[σ + id_∗] (`bll-2013` Definition 2.22, p. 43); F^{(k)} the k-th derivative; ∂/∂X the partial derivative of a species in several sorts (`bll-2013` §3.2, Ex. 3.21, p. 106). G_n is the degree-n part of G, an S_n-set. For a residue r mod k, F_{≡r} = Σ_{n ≡ r (mod k)} F_n. E is the species of sets, E_n its degree-n part. sgn is the sign of a permutation. **Ω**, the species of *signed orientations*, is defined in §1. "Restriction" of an S_{n+k}-set to S_n is along σ ↦ σ + id on the k extra points.
-- **standing:** mixed, marked on each assertion. Nothing here has had a second reader.
+- **standing:** mixed, marked on each assertion. **Second reading** (2026-12-07, a different participant; [log](../../research/structural-operations/derivative-fixed-points-second-reading/log.md)): every locator, theorem and proof re-derived and agreed. One false count corrected (§1: the natural isomorphisms Ω′ ≅ Ω are not two but a torsor under ∏_n C₂) and two wordings tightened (§1, inverse of φ; §6, Ω gives 2e^h). Two unknowns settled by the second reader: the multisort cycle-index analogue is false (§4, counterexample) and the virtual solutions are classified (§9).
 - **statement:** (1) Ω[U] is a two-element set for every finite U, including ∅, on which σ acts by its sign; Ω′ ≅ Ω by appending ∗ last. (2) **G′ ≅ G iff G ≅ aE + bΩ** for unique a, b ≥ 0. More generally G^{(k)} ≅ G iff G ≅ Σ_{r mod k} (a_r E_{≡r} + b_r Ω_{≡r}). (3) For species, the series condition already suffices: ∂Z_G/∂x₁ = Z_G iff G′ ≅ G, although many series satisfy the differential equation, and the exponential generating series alone does not suffice. (4) In several sorts, ∂G/∂X ≅ G iff G ≅ Θ(T), for a species T in the other sorts with a natural involution, where Θ(T)[U; V] = (Ω[U] × T[V])/C₂. The solutions are not all of the form E(X)·A(Y) + Ω(X)·B(Y): Ω(X + Y) is one that is not. (5) Weighted: G ≅ Σ_w (a_w E + b_w Ω) with structures of weight w. (6) The regrouping (G(H)·F)′ ≅ G(H)·(F′ + H′·F), for all F and all H with H(0) = 0, holds exactly when G ≅ aE + bΩ. This settles the unknown of [derivative-exercises](derivative-exercises.md) §6: Ω is a species other than a multiple of E with Ω′ ≅ Ω.
 - **hypotheses:** species of structures (finite sets and bijections, F[U] finite). No hypothesis on G[∅]. Substitution G(H) needs H[∅] = ∅ (`bll-2013` Definition 2.14, p. 37).
 - **sources:** `bll-2013` (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9), read in extracted text, not image-checked: Definition 2.14 (p. 37), Definition 2.22 (p. 43), Exercise 2.36 (p. 68), §3.2 and Exercise 3.21 (pp. 84–88, 106). The question itself comes from [derivative-exercises](derivative-exercises.md) §6 and §9, not from the source. Neither the species Ω nor any statement below is located in `bll-2013`. `bll-1998` was not consulted: whether it treats this question is *unknown*. One standard fact of group theory is used: for N ≥ 5 the normal subgroups of S_N are 1, A_N and S_N.
-- **dependencies:** [derivative-as-restriction](derivative-as-restriction.md) §1 (a species is, degree by degree, an S_n-set; the derivative is restriction to S_{n−1}); [derivative-exercises](derivative-exercises.md) §6 (the regrouping and the open question); [multisort-species](multisort-species.md) (two-sort species and partial derivatives); [cartesian-product](cartesian-product.md) (marks; the cycle index is not a complete invariant from degree 3); finite checks in [witness.py](../../research/structural-operations/derivative-fixed-points/witness.py) (76 255 checks, 0 failures).
+- **dependencies:** [derivative-as-restriction](derivative-as-restriction.md) §1 (a species is, degree by degree, an S_n-set; the derivative is restriction to S_{n−1}); [derivative-exercises](derivative-exercises.md) §6 (the regrouping and the open question); [multisort-species](multisort-species.md) (two-sort species and partial derivatives); [cartesian-product](cartesian-product.md) (marks; the cycle index is not a complete invariant from degree 3); finite checks in [witness.py](../../research/structural-operations/derivative-fixed-points/witness.py) (76 255 checks, 0 failures) and the independent second-reading [witness.py](../../research/structural-operations/derivative-fixed-points-second-reading/witness.py) (10 892 checks, 0 failures).
 
 ## 1. The species Ω of signed orientations
 
@@ -25,10 +25,10 @@
 *Independently proved.* φ_U : Ω[U] → Ω[U + {∗}], [f, ε] ↦ [f ⊕ ∗, ε], where f ⊕ ∗ : [n + 1] → U + {∗} extends f by n + 1 ↦ ∗.
 
 - **Well defined.** For π ∈ S_n, (f∘π⁻¹) ⊕ ∗ = (f ⊕ ∗)∘(π + id)⁻¹ and sgn(π + id) = sgn(π).
-- **Inverse.** Every g : [n + 1] → U + {∗} is (f ⊕ ∗)∘π for a unique π ∈ S_{n+1} moving the position of ∗ to n + 1 and a bijection f : [n] → U; send [g, ε] to [f, sgn(π)·ε]. Both composites are identities by the orbit relation.
+- **Inverse.** Every g : [n + 1] → U + {∗} is (f ⊕ ∗)∘π for some π ∈ S_{n+1} moving the position of ∗ to n + 1 and a bijection f : [n] → U determined by π (π itself is not unique); send [g, ε] to [f, sgn(π)·ε], which does not depend on the choice of π by the orbit relation. Both composites are identities by the orbit relation.
 - **Naturality.** (σ + id_∗)∘(f ⊕ ∗) = (σ∘f) ⊕ ∗, so φ_V ∘ Ω[σ] = Ω′[σ] ∘ φ_U for every bijection σ : U → V.
 - **Boundary.** U = ∅: φ sends [∅, ε] to the orientation of the singleton {∗} with sign ε.
-- **Higher derivatives.** Appending ∗₁, …, ∗_k in a fixed order gives Ω ≅ Ω^{(k)} by the same argument. Appending ∗ first instead of last is also a natural isomorphism. It differs from φ by the sign (−1)^n, so Ω′ ≅ Ω has two natural isomorphisms.
+- **Higher derivatives.** Appending ∗₁, …, ∗_k in a fixed order gives Ω ≅ Ω^{(k)} by the same argument. Appending ∗ first instead of last is also a natural isomorphism. It differs from φ by the sign (−1)^n. These are two of many: a natural transformation of species is a family of equivariant maps, one per degree, with no condition linking degrees, and each Ω_n has exactly two S_n-automorphisms (identity and negation). So Aut(Ω) ≅ ∏_{n≥0} C₂ and the natural isomorphisms Ω′ ≅ Ω form a torsor under it, uncountably many. (The first reading said "two natural isomorphisms"; corrected at the second reading. *Computational evidence:* exactly two S_n-equivariant bijections Ω′_n → Ω_n for n ≤ 5; second-reading witness §2.)
 
 E′ ≅ E by the unique map E[U] → E[U + {∗}], so (aE + bΩ)′ ≅ aE + bΩ for all a, b.
 
@@ -86,7 +86,17 @@ where C₂ acts by (o, t) ↦ (−o, ι t), and transport is componentwise. *Ind
 
 *Computational evidence.* Functoriality of Θ and naturality of ∂Θ/∂X ≅ Θ, for T = Ω(Y) with negation and T = 2L(Y) with the swap, n, m ≤ 3. Θ(Ω(Y), −) agrees with the joint sign, n, m ≤ 3. The fixed-point counts (0, 2) in bidegree (2, 2). (witness §4)
 
-*Unknown.* The multisort analogue of Theorem 2, whether ∂Z_G/∂x₁ = Z_G in the X-variables already forces ∂G/∂X ≅ G, is not settled here. The analogue of Lemma C for Θ(T) needs a separate argument.
+**Proposition 3′ (the multisort analogue of Theorem 2 is false).** *Independently proved at the second reading.* There is a two-sort species G(X; Y) with ∂Z_G/∂x₁ = Z_G (multisort cycle index) but ∂G/∂X ≇ G. Namely, with Y-degree 2 only,
+
+G = [Ω(X)·L₂(Y) + 2E(X)·E₂(Y)]_{X-even} + [E(X)·L₂(Y) + Ω(X)·E₂(Y) + Ω(X + Y)]_{X-odd, Y-degree 2},
+
+where L₂ is the species of linear orders restricted to 2-sets, E₂ of 2-sets, and the subscripts keep the stated parities of the X-degree.
+
+- **Why Lemma C fails here.** For n ≥ 2 every summand is inflated along sgn × id : S_n × S₂ → C₂ × S₂ = V, the Klein group ⟨ι, τ⟩ (ι the image of an odd σ). The inflations of V/1, V/V, V/⟨ι⟩, V/⟨τ⟩, V/⟨ιτ⟩ are Ω(X)L₂(Y), E(X)E₂(Y), E(X)L₂(Y), Ω(X)E₂(Y) and Ω(X + Y) in bidegree (n, 2), by their stabilisers: A_n × 1, everything, S_n × 1, A_n × S₂, and {(σ, τ) : sgn σ = sgn τ}. So the even part inflates P = V/1 + 2·V/V and the odd part Q = V/⟨ι⟩ + V/⟨τ⟩ + V/⟨ιτ⟩.
+- **Same cycle index.** P and Q both have 6 points, and each involution of V fixes 2 points of each. Restriction from S_{n+1} × S₂ to S_n × S₂ commutes with inflation for n ≥ 2, so the degree-(n, 2) parts of G and of ∂G/∂X are inflations of P and Q in some order, with the same fixed-point counts for every (σ, τ). In X-degrees 0 and 1 both formulas give 2L₂(Y) + 2E₂(Y), and so does the restriction of either part. Hence Z_{∂G/∂X} = Z_G.
+- **Not isomorphic.** Inflation along a surjection is injective on isomorphism classes and P ≇ Q (P has a free orbit, Q none). So the bidegree-(n, 2) parts of ∂G/∂X and G differ for every n ≥ 2.
+
+The general reason: the single-sort proof needs the large-degree parts to be sums of E_n and Ω_n, which have no cycle-index twins (Lemma C). In several sorts they are inflations of C₂ × S_m-sets, and C₂ × S_m is not cyclic for m ≥ 2, so twins exist. The analogue does hold where the Y-degrees m ≤ 1 (then C₂ × S_m is cyclic and Lemma C's argument goes through); that remark is *independently proved* only in outline. *Computational evidence:* functoriality, equal bivariate fixed-point counts per pair of cycle types, and non-isomorphism through stabiliser patterns modulo A_n, for X-degree n ≤ 5, with a negative control. (second-reading witness §4)
 
 ## 5. Weighted species
 
@@ -104,7 +114,7 @@ where C₂ acts by (o, t) ↦ (−o, ι t), and transport is componentwise. *Ind
 
 *Explicit map for Ω.* An (Ω(H)·F)-structure on U + {∗} is a partition of a subset of U + {∗} into H-blocks, an orientation of the set of blocks, and an F-structure on the rest. If ∗ is in the F-part, keep everything. If ∗ is in a block B₀, use the inverse of φ (§1) on the block set: reorder so that B₀ is last, correcting the sign, and drop B₀. The result is an orientation of the remaining blocks, together with B₀ ∖ {∗} carrying an H′-structure and the F-structure. *Computational evidence:* injective, with inverse, and natural, for H ∈ {E₊, X + X²} and F ∈ {E, L}, n ≤ 4 (naturality n ≤ 3). (witness §5)
 
-So the operator identity behind Ex. 2.36 has exactly a two-parameter family of combinatorial lifts. Taking generating series, both E and Ω give e^{h}, because Ω(x) = 2e^x. Only the cycle index, or the degree-2 part, sees the difference.
+So the operator identity behind Ex. 2.36 has exactly a two-parameter family of combinatorial lifts. Taking generating series, E gives e^{h} and Ω gives 2e^{h}, because Ω(x) = 2e^x. Only the cycle index, or the degree-2 part, sees the difference.
 
 ## 7. G′ ≅ m·G: what is known
 
@@ -114,7 +124,19 @@ So the operator identity behind Ex. 2.36 has exactly a two-parameter family of c
 
 ## 8. Unknowns
 
-- *Unknown.* The multisort cycle-index analogue (§4).
+- *Settled at the second reading (negatively).* The multisort cycle-index analogue: Proposition 3′ (§4).
 - *Unknown.* The classification of G′ ≅ mG for m ≥ 2 (§7).
 - *Unknown.* Whether `bll-1998` mentions Ω or this classification.
-- *Unknown.* Virtual species: Lemma A is applied to orbits of actual sets, so the proof does not cover virtual species. Whether G′ = G has virtual solutions other than aE + bΩ with a, b ∈ ℤ is not settled.
+- *Settled at the second reading.* Virtual species: G′ = G has many virtual solutions other than aE + bΩ (§9).
+
+## 9. Virtual solutions
+
+*Independently proved at the second reading.* Work in the ring of virtual species: formal differences of species, degree by degree the Burnside ring B(S_n) of S_n-sets. `bll-2013` does not define it (it cites Yeh's calculus of virtual species, reference [334], p. 130, bibliographically only); the derivative, sum, product and the Leibniz rule extend additively.
+
+- **E is invertible.** E = 1 + E₊ with E₊ having no constant term, so E^{−1} = Σ_{k≥0} (−1)^k E₊^k is a finite sum in each degree. From E′ = E and Leibniz, (E^{−1})′ = −E^{−1}.
+- **Reduction.** For a virtual species G put K = E^{−1}·G. Then G′ = E·(K + K′), so G′ = G iff K′ = 0. Hence *the virtual solutions of G′ = G are exactly E·K with K′ = 0*, and K′ = 0 means that each K_n lies in the kernel of restriction B(S_n) → B(S_{n−1}), with no condition linking degrees.
+- **The kernel is large.** Ω₂ − 2E₂ is in the kernel in degree 2 (both restrict to 2X). Computed ranks of the kernel for n = 1, …, 5: 0, 1, 2, 7, 8 (that is, restriction is surjective after tensoring with ℚ and the kernel has rank c(n) − c(n − 1), with c(n) the number of conjugacy classes of subgroups of S_n: 1, 2, 4, 11, 19).
+- **Example.** G = E·(Ω₂ − 2E₂) = E·Ω₂ − 2E·E₂ satisfies G′ = G. It is not aE + bΩ for any integers a, b: its degree-2 part Ω₂ − 2E₂ forces a = −2, b = 1, and in degree 3 its marks are (0, −2, 0, 0) on (1, C₂, C₃, S₃) while those of −2E₃ + Ω₃ are (0, −2, 0, −2).
+- **Ω in this form.** Ω = E·(E^{−1}Ω), so E^{−1}Ω is a virtual species with zero derivative. Theorem 1 then says: E·K is an actual species iff K = a + b·E^{−1}Ω with a, b ≥ 0.
+
+*Computational evidence.* G′ = G for G = E·Ω₂ − 2E·E₂ by marks over all conjugacy classes of subgroups of S_n, n ≤ 5; the difference from −2E + Ω in degree 3; the kernel ranks. (second-reading witness §5)
