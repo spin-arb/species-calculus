@@ -1,0 +1,1878 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="The derivative exercises of bll-2013 §2.2.2 come down to one rule: locate the external point and cut there. (1) Z{F′} = ∂ZF/∂x₁ (Proposition 2.25 c) because a permutation of U + {∗} that fixes ∗ is a permutation of U with one more fixed point, and every fixed point of a permutation of [n + 1] is …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/derivative-exercises/">
+      
+      
+      
+        <link rel="prev" href="../block-newton-substitution/">
+      
+      
+        <link rel="next" href="../differentiation-and-forgetting/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Derivative exercises of the 2013 manuscript: series transfer, ballots, octopuses, trees, higher derivatives, an exponential intertwiner - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Derivative exercises of the 2013 manuscript: series transfer, ballots, octopuses, trees, higher derivatives, an exponential intertwiner
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../associated-series/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associated series from transport
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-newton-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Derivative exercises of the 2013 manuscript
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Derivative exercises of the 2013 manuscript
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-what-the-exercises-ask" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. What the exercises ask
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-series-transfer-proposition-225-ex-230" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Series transfer: Proposition 2.25 (Ex. 2.30)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-ballots-and-octopuses-ex-231-ex-233" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Ballots and octopuses (Ex. 2.31, Ex. 2.33)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-trees-ex-234" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Trees (Ex. 2.34)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-higher-derivatives-ex-235" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Higher derivatives (Ex. 2.35)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-the-exponential-intertwiner-ex-236" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. The exponential intertwiner (Ex. 2.36)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-source-readings" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Source readings
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-disposition-of-the-units-in-scope" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        8. Disposition of the units in scope
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-open-from-here" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        9. Open from here
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort combinatorial Newton iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-axioms-and-cycle-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species as S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../structured-words-and-relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structured words, structured relations and pure complexes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Substitution of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sum-and-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Sum and product of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative calculus, condensed
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dissymmetry-trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The dissymmetry identity for trees
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../series-invariant-hierarchy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The three series as invariants of isomorphism (bll-2013 §1.2)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-function-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species, further notes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-species-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted species in practice
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-what-the-exercises-ask" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. What the exercises ask
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-series-transfer-proposition-225-ex-230" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Series transfer: Proposition 2.25 (Ex. 2.30)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-ballots-and-octopuses-ex-231-ex-233" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Ballots and octopuses (Ex. 2.31, Ex. 2.33)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-trees-ex-234" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Trees (Ex. 2.34)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-higher-derivatives-ex-235" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Higher derivatives (Ex. 2.35)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-the-exponential-intertwiner-ex-236" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. The exponential intertwiner (Ex. 2.36)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-source-readings" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Source readings
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-disposition-of-the-units-in-scope" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        8. Disposition of the units in scope
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-open-from-here" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        9. Open from here
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>derivative-exercises</code></div>
+
+<h1 id="derivative-exercises-of-the-2013-manuscript-series-transfer-ballots-octopuses-trees-higher-derivatives-an-exponential-intertwiner">Derivative exercises of the 2013 manuscript: series transfer, ballots, octopuses, trees, higher derivatives, an exponential intertwiner<a class="headerlink" href="#derivative-exercises-of-the-2013-manuscript-series-transfer-ballots-octopuses-trees-higher-derivatives-an-exponential-intertwiner" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>The derivative exercises of <a href="../literature/#bll-2013"><code>bll-2013</code></a> §2.2.2 come down to one rule: locate the external point and cut there. (1) Z_{F′} = ∂Z_F/∂x₁ (Proposition 2.25 c) because a permutation of U + {∗} that fixes ∗ is a permutation of U with one more fixed point, and every fixed point of a permutation of [n + 1] is conjugate to n + 1. The type series of F′ is ∂Z_F/∂x₁ evaluated at x_k = x^k, not dF̃/dx; C already separates the two. (2) Bal′ ≅ Bal²·E and Oct′ ≅ L·L(2X) by cutting at the block or tentacle that holds ∗. The second explains the pointed octopus identity of <a href="../pointing/">pointing</a> §6: multiply by X and use L ≅ 1 + X·L. (3) For trees, A′ ≅ F·L(A) by the path from ∗ to the root, a″ ≅ F·A′, and A″ ≅ (A′)² + (A′)²·L(A), split by whether ∗₂ hangs below ∗₁. (4) (E·E)^{(k)} ≅ 2^k·E·E, and L^{(k)} ≅ k!·L^{k+1}, by the order in which the k external points occur. (5) E(H)·(F′ + H′·F) ≅ (E(H)·F)′, the species form of e^{h}(f′ + h′f) = (e^{h}f)′. It needs H(0) = 0, which the exercise leaves implicit.</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed and marked on each assertion. Every isomorphism below is independently proved here with forward and inverse maps, inverse checks and naturality. Nothing has had a second reader. Finite checks: <a href="https://github.com/spin-arb/species-calculus/blob/e4c4ecf45f4a94cfaa309fb672a217baf9a0d884/research/structural-operations/derivative-exercises/witness.py">witness.py</a>, 468 258 checks, 0 failures, about 11 s.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> F′[U] = F[U + {∗}], with transport along σ + id_∗. F″ and F^{(k)} use distinct external points ∗₁, ∗₂, …, each fixed by every transport. Z_F(x₁, x₂, …) = Σ_n (1/n!) Σ_{σ∈S_n} fix F[σ]·x^{σ}, where x^{σ} = ∏_k x_k^{c_k(σ)} and c_k(σ) is the number of k-cycles of σ. F(x) is the exponential generating series and F̃(x) the type series. Bal = L(E₊) (ballots), Oct = C(L₊) (octopuses), A = X·E(A) (rooted trees), F = E(A) (rooted forests; the letter F is reserved for this in §4 only), a (trees, unrooted). L(2X) is the species of words whose letters each carry one of two colours. ℘ = E·E is the species of subsets (a subset and its complement).</p>
+<p><strong>Hypotheses.</strong> finite species (finite sets and bijections). H(0) = 0 wherever E(H) or C, L of a species appears, as Definition 2.14 requires of the inner species. Weights, where mentioned, lie in a commutative ring.</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9), read in extracted text (<code>pdftotext -layout</code>), not image-checked. Printed pages come from the running heads. §2.2.2 (the derivative, from p. 43 per the printed contents); Proposition 2.25 and Example 2.26 are on p. 44. Exercises 2.29–2.33 and 2.34 a are on p. 67. Exercises 2.34 b, c, 2.35 and 2.36 are on p. 68. Exercise 2.23 (Oct, pp. 65–66) and Definition 2.14 (p. 37) are as located in <a href="../substitution-exercises/">substitution-exercises</a> and <a href="../pointing/">pointing</a>. <a href="../literature/#bll-1998"><code>bll-1998</code></a> is not read here; whether and where it states these results is <em>unknown</em>.</p>
+<p><strong>Dependencies.</strong> <a href="../derivative-calculus/">derivative-calculus</a> (§1 the definition, §2 the chain rule used in the formal derivations), <a href="../pointing/">pointing</a> §6, <a href="../differentiation-and-forgetting/">differentiation-and-forgetting</a> §3 (type series), <a href="../dissymmetry-trees/">dissymmetry-trees</a> (A, a), <a href="../substitution-exercises/">substitution-exercises</a>. Attempts and the frozen rule: <a href="https://github.com/spin-arb/species-calculus/blob/e4c4ecf45f4a94cfaa309fb672a217baf9a0d884/research/structural-operations/derivative-exercises/log.md">log.md</a>; findings: <a href="https://github.com/spin-arb/species-calculus/blob/e4c4ecf45f4a94cfaa309fb672a217baf9a0d884/research/structural-operations/derivative-exercises/findings.tsv">findings.tsv</a>.</p>
+<p><strong>Record type.</strong> law (a set of explicit natural isomorphisms and series identities, with one proof of a source proposition)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/e4c4ecf45f4a94cfaa309fb672a217baf9a0d884/library/laws/derivative-exercises.md">library/laws/derivative-exercises.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-what-the-exercises-ask">1. What the exercises ask<a class="headerlink" href="#1-what-the-exercises-ask" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated, paraphrased.</em> Ex. 2.30 asks for Proposition 2.25 to be checked for C, E and L (a), and for a proof of its part c (b). Ex. 2.31 asks for graphical proofs of Bal′ = Bal²·E and Oct′ = L(X)·L(2X), from Bal = L(E₊) and Oct = C(L₊). Ex. 2.33 asks for the same two formulas by formal differential calculus. Ex. 2.34 asks for A′ = F·L(A), a″ = F·A′ and A″ = (A′)² + (A′)²·L(A), by calculus and graphically. Ex. 2.35 asks for the successive derivatives of the species of subsets and of L. Ex. 2.36 asks for a geometric proof of E(H)·(F′ + H′·F) = (E(H)·F)′.</p>
+<h2 id="2-series-transfer-proposition-225-ex-230">2. Series transfer: Proposition 2.25 (Ex. 2.30)<a class="headerlink" href="#2-series-transfer-proposition-225-ex-230" title="Permanent link">&para;</a></h2>
+<p>Proposition 2.25 (p. 44) is <em>source-stated</em>: (a) F′(x) = (d/dx)F(x); (b) F̃′(x) = (∂Z_F/∂x₁)(x, x², x³, …); (c) Z_{F′} = ∂Z_F/∂x₁.</p>
+<p><strong>Proof of (c) (Ex. 2.30 b).</strong> <em>Independently proved.</em> Fix n. The degree-n part of Z_{F′} is (1/n!) Σ_{σ∈S_n} fix F[σ⁺]·x^{σ}, where σ⁺ ∈ S_{n+1} extends σ by n + 1 ↦ n + 1. That uses F′[σ] = F[σ⁺] on [n] + {∗} ≅ [n + 1]. Differentiate the degree-(n + 1) part of Z_F:</p>
+<p>∂/∂x₁ (1/(n+1)!) Σ_{τ∈S_{n+1}} fix F[τ]·x^{τ} = (1/(n+1)!) Σ_τ fix F[τ]·c₁(τ)·x^{τ}/x₁.</p>
+<p>The factor c₁(τ) counts pairs (τ, j) with τ(j) = j. For such a pair let θ be the transposition (j n+1) (the identity when j = n + 1). Then θτθ fixes n + 1, so θτθ = σ⁺ for a unique σ ∈ S_n. Since x^{τ}/x₁ = x^{σ} and fix F[τ] = fix F[θτθ] (conjugate permutations fix equally many structures, by transport), each σ ∈ S_n arises from exactly n + 1 pairs, one for each j. The sum is therefore ((n+1)/(n+1)!) Σ_σ fix F[σ⁺]·x^{σ}, which is the degree-n part of Z_{F′}. ∎</p>
+<p>(a) and (b) follow from (c) by the usual specialisations: x₁ = x and x_k = 0 for k ≥ 2 give the egf, and x_k = x^k gives the type series. The first specialisation commutes with differentiation: d/dx Z_F(x, 0, 0, …) = (∂Z_F/∂x₁)(x, 0, 0, …), which is (a). The second does not: d/dx Z_F(x, x², …) = Σ_k k x^{k−1}(∂Z_F/∂x_k)(x, x², …), so (b) is not F̃′ = dF̃/dx.</p>
+<p><strong>The three cases (Ex. 2.30 a).</strong> <em>Independently proved by computation.</em> The cycle indices Z_C = Σ_k (φ(k)/k) log 1/(1 − x_k), Z_E = exp Σ_k x_k/k and Z_L = 1/(1 − x₁) are as recorded in <a href="../substitution-exercises/">substitution-exercises</a> (Z_C as (2.20), derived there under Ex. 2.21 a; Z_E and Z_L where it applies Thm 2.15 to ballots and partitions).</p>
+<table>
+<thead>
+<tr>
+<th>F</th>
+<th>∂Z_F/∂x₁</th>
+<th>= Z of</th>
+<th>egf: d/dx F(x)</th>
+<th>type series F̃′(x)</th>
+<th>for contrast dF̃/dx</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C</td>
+<td>1/(1 − x₁)</td>
+<td>L = C′</td>
+<td>1/(1 − x)</td>
+<td>1/(1 − x)</td>
+<td>1/(1 − x)², from C̃ = x/(1 − x)</td>
+</tr>
+<tr>
+<td>E</td>
+<td>Z_E</td>
+<td>E = E′</td>
+<td>eˣ</td>
+<td>1/(1 − x)</td>
+<td>1/(1 − x)²</td>
+</tr>
+<tr>
+<td>L</td>
+<td>1/(1 − x₁)²</td>
+<td>L² = L′</td>
+<td>1/(1 − x)²</td>
+<td>1/(1 − x)²</td>
+<td>2/(1 − x)³</td>
+</tr>
+</tbody>
+</table>
+<p>The last column shows that the derivative does not act on type series, a fact <a href="../differentiation-and-forgetting/">differentiation-and-forgetting</a> §3 proves with X² against E₂. <em>Computational evidence:</em> (a), (b) and (c) checked by brute fixed-point counting for C, E, L (degree of F′ up to 5) and also for E₂, X², A, Bal, Oct (up to 4) and Par = E(E₊) (up to 5). Z_{C′} = Z_L, Z_{E′} = Z_E and Z_{L′} = Z_{L²} were checked degree by degree up to 5, and C̃′ ≠ dC̃/dx for 1 ≤ n ≤ 5 (witness, first block).</p>
+<h2 id="3-ballots-and-octopuses-ex-231-ex-233">3. Ballots and octopuses (Ex. 2.31, Ex. 2.33)<a class="headerlink" href="#3-ballots-and-octopuses-ex-231-ex-233" title="Permanent link">&para;</a></h2>
+<p><strong>(a) Bal′ ≅ Bal²·E.</strong> <em>Independently proved.</em> A Bal′-structure on U is a list (B₁, …, B_k) of nonempty blocks partitioning U + {∗}. Let B_i be the block holding ∗. Forward: ((B₁, …, B_{i−1}), (B_{i+1}, …, B_k), B_i − {∗}). The two outer lists are ballots, possibly empty, and B_i − {∗} is a set, possibly empty: that is why the factor is E and not E₊. Inverse: put (rest ∪ {∗}) between the two ballots. Both composites are identities, because the position of ∗ is the cut and the cut puts ∗ back. Naturality: transport relabels blocks and fixes ∗, so the block holding ∗ moves to the block holding ∗. <em>Formal route (Ex. 2.33).</em> By the chain rule (<a href="../derivative-calculus/">derivative-calculus</a> §2.1.3), (L∘E₊)′ ≅ (L′∘E₊)·E₊′ ≅ L(E₊)²·E, using L′ ≅ L·L and E₊′ = E′ = E. The graphical map is this composite written out.</p>
+<p><strong>(b) Oct′ ≅ L·L(2X).</strong> <em>Independently proved.</em> An Oct′-structure is a cycle of nonempty lists (tentacles) on U + {∗}. Let T = (t₁, …, t_m) be the tentacle holding ∗, with ∗ = t_i. Forward: the list (t₁, …, t_{i−1}), possibly empty, together with the coloured word made of t_{i+1}, …, t_m in colour 0, followed by each other tentacle in the cyclic order after T, with its first letter in colour 1 and the rest in colour 0. Inverse: read the word left to right, starting a new tentacle at each colour-1 letter. The letters before the first colour-1 letter join (t₁, …, t_{i−1}, ∗) to form T, and the tentacles are closed into a cycle in reading order with T first. ψφ = id, because the cycle order after T and each tentacle's first letter are recovered. φψ = id, because ψ's output has ∗ in its first tentacle and reads the others in order. Naturality: the map uses only the cycle order and the position of ∗. The boundary works: U = ∅ gives the single tentacle (∗) and the empty pair; a tentacle ending at ∗ gives an empty colour-0 prefix.</p>
+<p><em>Formal route (Ex. 2.33).</em> (C∘L₊)′ ≅ (C′∘L₊)·L₊′ ≅ L(L₊)·L·L, using C′ ≅ L and L₊′ = L′ ≅ L·L. Then L·L(L₊) ≅ L(2X): concatenate the head list and the blocks, and colour a letter 1 exactly when it begins a block. Inverting needs the head list to be the part before the first colour-1 letter. Pairing the second factor L with L(L₊) gives Oct′ ≅ L·L(2X). The graphical map of (b) is this composite. <em>Series check:</em> Oct(x) = log((1 − x)/(1 − 2x)), whose derivative is 1/((1 − x)(1 − 2x)).</p>
+<p><em>Relation to pointing.</em> <em>Independently proved, by composing.</em> With F• ≅ X·F′ (<a href="../pointing/">pointing</a> §2), (a) gives Bal• ≅ Bal²·X·E ≅ Bal²·E•, which is <a href="../pointing/">pointing</a> §6 (a). (b) gives Oct• ≅ X·L·L(2X), and adding L(2X) to both sides with 1 + X·L ≅ L gives Oct• + L(2X) ≅ L·L(2X), which is <a href="../pointing/">pointing</a> §6 (b) (Ex. 2.40 b in its pointed reading). So Ex. 2.40 is Ex. 2.31 times X, and the extra L(2X) in 2.40 b is the empty-list summand of L.</p>
+<p><em>Computational evidence:</em> both maps, and L·L(L₊) → L(2X), land in the enumerated targets, are injective and onto for |U| ≤ 5, have verified inverses, and are natural under every permutation for |U| ≤ 4. A map that forgets which side of the hole a block lay on, and a map that loses the tentacle colours, are both rejected (witness, second block).</p>
+<h2 id="4-trees-ex-234">4. Trees (Ex. 2.34)<a class="headerlink" href="#4-trees-ex-234" title="Permanent link">&para;</a></h2>
+<p>Here F = E(A). A rooted tree is a root with a set of rooted subtrees.</p>
+<p><strong>(a) A′ ≅ F·L(A).</strong> <em>Independently proved.</em> In an A′-structure on U, a rooted tree on U + {∗}, let ∗ = v₀, v₁, …, v_k = root be the path upward. Forward: the forest of subtrees of ∗ (an F-structure), and the list (A₁, …, A_k), where A_j is v_j with all its subtrees except the one through v_{j−1}. Inverse: hang ∗ with its forest below the root of A₁, then A₁ below the root of A₂, and so on. If ∗ is the root, the list is empty. The two composites are identities because the path is recovered as the chain of roots. Naturality holds because only the tree and the fixed point ∗ are used. <em>Calculus:</em> differentiating A = X·E(A) with the product and chain rules gives A′ ≅ E(A) + X·E(A)·A′ = F + A·A′. Unrolling it, by the contact induction for this implicit equation, gives A′ ≅ L(A)·F. The graphical map is the unrolled solution: each unrolling step peels one A_j.</p>
+<p>There is more than one natural isomorphism here. Reading the list from the root down is another one, because L(A) has the reversal automorphism. The witness checks this alternative too: it passes every check. So the negative control used for this map is a genuinely wrong one: the parent of the hole keeps the branch through the hole.</p>
+<p><strong>(b) a″ ≅ F·A′.</strong> <em>Independently proved.</em> First, a′ ≅ F: a tree on U + {∗} rooted at ∗ is its set of branches at ∗, each a rooted tree. Forward: root at ∗; inverse: join the roots to ∗. Natural because ∗ is fixed. Then a″ = (a′)′ ≅ F′ = (E∘A)′ ≅ E(A)·A′ = F·A′. Explicitly, root the tree at ∗₁. The branch at ∗₁ that holds ∗₂ is an A′-structure with hole ∗₂, and the other branches form the forest. The inverse joins all the branches to ∗₁.</p>
+<p><strong>(c) A″ ≅ (A′)² + (A′)²·L(A).</strong> <em>Independently proved.</em> An A″-structure is a rooted tree on U + {∗₁, ∗₂}. Let ∗₁ = v₀, v₁, …, v_k = root be the path from ∗₁ upward.</p>
+<ul>
+<li><em>Case (i): ∗₂ is a proper descendant of ∗₁.</em> Cut the edge from ∗₁ to its child c whose subtree holds ∗₂. The subtree at c is an A′-structure with hole ∗₂. The rest of the tree, which still holds ∗₁, is an A′-structure with hole ∗₁. Together they give the (A′)² summand. The inverse re-hangs c below ∗₁.</li>
+<li><em>Case (ii): otherwise.</em> ∗₂ lies in the side tree of a unique v_i, i ≥ 1: v_i together with its subtrees other than the one through v_{i−1}. This includes v_i = ∗₂, when ∗₂ is an ancestor of ∗₁. Map the tree to three parts. The first is the subtree at v_{i−1}, an A′-structure with hole ∗₁. The second is the side tree at v_i, an A′-structure with hole ∗₂. The third is the list of side trees at v_{i+1}, …, v_k, possibly empty. Together they give the (A′)²·L(A) summand. The inverse hangs the first part below the root of the second, then chains the list upward as in (a).</li>
+</ul>
+<p>The two cases exhaust A″, because ∗₂ is either inside the subtree of ∗₁ or in exactly one side tree along its path. The two summands are told apart by the tag, and each inverse is the evident re-attachment. Naturality holds because ∗₁ and ∗₂ are fixed and only ancestry is used. <em>Calculus:</em> A″ ≅ (F·L(A))′ ≅ F′·L(A) + F·L(A)′ ≅ F·A′·L(A) + F·L(A)²·A′, using F′ = E(A)′ ≅ F·A′ and L(A)′ ≅ L(A)²·A′. Regrouping F·L(A) ≅ A′ turns the first term into A′·A′, which is case (i), and the second into A′·L(A)·A′, which is case (ii). Case (i) is the term where ∗₂ falls in the forest of ∗₁; case (ii) is the term where it falls in the list.</p>
+<p><em>Series check.</em> A(x) = Σ n^{n−1}xⁿ/n!. The counts |A″[n]| = (n + 2)^{n+1} agree with the right-hand side for n ≤ 4 (witness).</p>
+<p><em>Computational evidence:</em> A′ ≅ F·L(A) for |U| ≤ 5 (natural ≤ 4), a′ ≅ F for |U| ≤ 5 (natural ≤ 4), a″ ≅ F·A′ and A″ ≅ (A′)² + (A′)²·L(A) for |U| ≤ 4, all natural under every permutation, with inverses verified where given. Two negative controls are rejected: the hole's parent keeping its branch through the hole, and case (ii) split at the root instead of at the meeting vertex (witness, third block).</p>
+<h2 id="5-higher-derivatives-ex-235">5. Higher derivatives (Ex. 2.35)<a class="headerlink" href="#5-higher-derivatives-ex-235" title="Permanent link">&para;</a></h2>
+<p><strong>(a) Subsets.</strong> <em>Reading.</em> The extracted text reads "℘ = E 2 of subsets of a set". Both the gloss and the term ℘ point to E·E, a subset together with its complement (equivalently E(2X)), and not to E₂, the 2-element sets. The reading is not image-checked.</p>
+<p><em>Independently proved.</em> (E·E)^{(k)} ≅ 2^k·E·E. An (E·E)^{(k)}-structure is a split S + T = U + {∗₁, …, ∗_k}. Forward: the word in {0, 1}^k that records which side each ∗_j is on, together with the split (S − stars, T − stars). The inverse adds the stars back to their sides. The map is natural because the stars are fixed. Series: (e^{2x})^{(k)} = 2^k e^{2x}. In the E₂ reading the answer would be E₂′ = X, E₂″ = 1 and E₂^{(k)} = 0 for k ≥ 3.</p>
+<p><strong>(b) Lists.</strong> <em>Independently proved.</em> L^{(k)} ≅ k!·L^{k+1}. In a linear order of U + {∗₁, …, ∗_k}, the stars occur in some order π ∈ S_k and cut the word into k + 1 segments, each possibly empty. Forward: (π, the k + 1 segments). The inverse interleaves the segments with the stars in the order π. The map is natural because the stars are fixed and the order is carried. Series: ((1 − x)⁻¹)^{(k)} = k!(1 − x)^{−k−1}. At k = 1 this is L′ ≅ L², and iterating gives the same result through the product rule.</p>
+<p><em>Computational evidence:</em> both maps for k = 1, 2, 3, |U| ≤ 4, injective, onto and natural under every permutation (witness, fourth block).</p>
+<h2 id="6-the-exponential-intertwiner-ex-236">6. The exponential intertwiner (Ex. 2.36)<a class="headerlink" href="#6-the-exponential-intertwiner-ex-236" title="Permanent link">&para;</a></h2>
+<p><strong>Statement.</strong> <em>Independently proved.</em> For species F and H with H(0) = 0,</p>
+<p>(E(H)·F)′ ≅ E(H)·F′ + E(H)·H′·F,</p>
+<p>which can be regrouped as E(H)·(F′ + H′·F), so that multiplication by E(H) intertwines D + H′· with D.</p>
+<p><em>Argument.</em> A structure on U + {∗} is a set of H-structures together with an F-structure, their labels partitioning U + {∗}. ∗ lies in exactly one of them. If it lies in the F-structure, the structure is an E(H)·F′-structure. If it lies in an H-structure h, then h is an H′-structure and the remaining set is an E(H)-structure, giving E(H)·H′·F. The inverse returns h to the set. The two composites are identities, and the map is natural because ∗ is fixed. This is the Leibniz rule applied to E(H)·F, followed by the chain rule (E∘H)′ ≅ (E′∘H)·H′ = E(H)·H′. That second step is the only point where E′ ≅ E is used.</p>
+<ul>
+<li><strong>Hypothesis.</strong> The exercise says only "F and H are species of structures". E(H) is a substitution and needs H(0) = 0 (Definition 2.14, p. 37, as located in <a href="../pointing/">pointing</a>). If H[∅] ≠ ∅, E(H)[∅] is infinite. <em>Recorded as an omitted hypothesis</em>, of the same kind as those listed in <a href="../substitution-exercises/">substitution-exercises</a>.</li>
+<li><strong>Analytic shadow.</strong> Taking egfs gives e^{h}(f′ + h′f) = (e^{h}f)′. <em>Independently proved.</em> With weights in a commutative ring and H = c·X (one point of weight c), E(cX) has egf e^{cx}, and the identity becomes e^{cx}(D + c)f = D(e^{cx}f), the operator identity quoted in the exercise up to the sign of c. The map above keeps every component and so preserves weights.</li>
+<li><strong>Why E.</strong> For any outer species G with G(0) defined, (G(H)·F)′ ≅ G′(H)·H′·F + G(H)·F′ by the same argument. The regrouping into one factor G(H)·(F′ + H′·F) needs G′ ≅ G. Whether some species other than multiples of E satisfies G′ ≅ G is <em>unknown</em> here; this record does not settle it.</li>
+</ul>
+<p><em>Computational evidence:</em> the map for H ∈ {C, E₊, L₊, A, X + X²} and F ∈ {L, E, C, 1, X·L}: 25 pairs, |U| ≤ 4, with landing, injectivity, onto, both inverse composites, and naturality for |U| ≤ 3 (witness, fifth block).</p>
+<h2 id="7-source-readings">7. Source readings<a class="headerlink" href="#7-source-readings" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Ex. 2.33, "problem 18".</strong> The exercise asks for "formulas a) and b) of problem 18" from Bal = L(E₊) and Oct = C(L₊). The only formulas a) and b) about Bal′ and Oct′ are those of Ex. 2.31, just above it. <em>Reading:</em> "problem 18" refers to Ex. 2.31, probably as a numbering left over from another edition. Which numbering it comes from is <em>unknown</em>.</li>
+<li><strong>Ex. 2.31 b, L(X)·L(2X).</strong> This is a product of a list and a two-coloured word. The unpointed derivative reading is the true one here; compare Ex. 2.40 b, where only the pointed reading holds (<a href="../pointing/">pointing</a> §10).</li>
+<li><strong>Ex. 2.35 a.</strong> This is the E·E reading of §5. The E₂ reading is recorded there for contrast.</li>
+<li><strong>Ex. 2.36.</strong> It omits H(0) = 0 (§6).</li>
+</ul>
+<h2 id="8-disposition-of-the-units-in-scope">8. Disposition of the units in scope<a class="headerlink" href="#8-disposition-of-the-units-in-scope" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>unit</th>
+<th>page</th>
+<th>disposition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prop. 2.25 a, b</td>
+<td>44</td>
+<td>source-stated; derived from c (§2); checked</td>
+</tr>
+<tr>
+<td>Prop. 2.25 c = Ex. 2.30 b</td>
+<td>44, 67</td>
+<td>independently proved (§2)</td>
+</tr>
+<tr>
+<td>Ex. 2.30 a</td>
+<td>67</td>
+<td>independently proved by computation for C, E, L (§2)</td>
+</tr>
+<tr>
+<td>Ex. 2.31 a, b</td>
+<td>67</td>
+<td>independently proved, explicit natural maps (§3)</td>
+</tr>
+<tr>
+<td>Ex. 2.33</td>
+<td>67</td>
+<td>independently proved by the chain rule; "problem 18" read as Ex. 2.31 (§3, §7)</td>
+</tr>
+<tr>
+<td>Ex. 2.34 a</td>
+<td>67</td>
+<td>independently proved (§4)</td>
+</tr>
+<tr>
+<td>Ex. 2.34 b, c</td>
+<td>68</td>
+<td>independently proved (§4)</td>
+</tr>
+<tr>
+<td>Ex. 2.35 a, b</td>
+<td>68</td>
+<td>independently proved; reading of ℘ recorded (§5)</td>
+</tr>
+<tr>
+<td>Ex. 2.36</td>
+<td>68</td>
+<td>independently proved with the omitted hypothesis H(0) = 0 (§6)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="9-open-from-here">9. Open from here<a class="headerlink" href="#9-open-from-here" title="Permanent link">&para;</a></h2>
+<ul>
+<li><em>Unknown.</em> Species G other than multiples of E with G′ ≅ G (§6).</li>
+<li><em>Unknown.</em> The <a href="../literature/#bll-1998"><code>bll-1998</code></a> locations of these results; this participant has no freely available copy.</li>
+<li>Still uncited in library/ from 2013 ch. 2 after this record, by the denominators-2013 inventory rule restricted to library/: the Cartesian-product subsection, 2.3.2, as a subsection locator, and the last three chapter exercises, numbered 2.57 to 2.59. They are named here without the locator form, so that the inventory rule does not count this mention as a citation.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../differentiation-and-forgetting/">Differentiation under forgetting</a> — declared dependency; cited in the argument</li>
+<li><a href="../pointing/">Pointing: the operator X·D and what it counts</a> — declared dependency; cited in the record's fields; cited in the argument</li>
+<li><a href="../substitution-exercises/">Substitution of species: the exercises of bll-2013 §2.2.1</a> — declared dependency; cited in the record's fields; cited in the argument</li>
+<li><a href="../derivative-calculus/">The derivative calculus, condensed</a> — declared dependency; cited in the argument</li>
+<li><a href="../dissymmetry-trees/">The dissymmetry identity for trees</a> — declared dependency</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/e4c4ecf45f4a94cfaa309fb672a217baf9a0d884/research/structural-operations/derivative-exercises/witness.py"><code>research/structural-operations/derivative-exercises/witness.py</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/e4c4ecf45f4a94cfaa309fb672a217baf9a0d884/research/structural-operations/derivative-exercises/log.md"><code>research/structural-operations/derivative-exercises/log.md</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/e4c4ecf45f4a94cfaa309fb672a217baf9a0d884/research/structural-operations/derivative-exercises/findings.tsv"><code>research/structural-operations/derivative-exercises/findings.tsv</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>

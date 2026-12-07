@@ -1,0 +1,1697 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="(1) Words. fix F^<m>[σ] = Z{Fm}(f₁, f₂, …) (Exercise 2.58 a), by a twisted Burnside count. Hence F^<m>(x) = e^x·(1/m!) Σβ fix F[β]·T{c(β)}(x) and F̃^<m>(x) = (1 − x)⁻¹ Σ{k=0}^{m} tk x^k with tk the number of Sm-orbits on F[m] × Πk[m] (Exercise 2.58 b). (2) Factorisation. F^<m> ≅ E·F^<m>surj …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/structured-words-and-relations/">
+      
+      
+      
+        <link rel="prev" href="../species-powers/">
+      
+      
+        <link rel="next" href="../substitution-exercises/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Structured words, structured relations and pure complexes - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Structured words, structured relations and pure complexes
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../associated-series/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associated series from transport
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-newton-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Derivative exercises of the 2013 manuscript
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort combinatorial Newton iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-axioms-and-cycle-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species as S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structured words, structured relations and pure complexes
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structured words, structured relations and pure complexes
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-f-structured-words-the-fixed-point-formula-exercise-258-a" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. F-structured words: the fixed-point formula (Exercise 2.58 a)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-the-two-series-exercise-258-b" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. The two series (Exercise 2.58 b)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-the-factorisation-fm--efmsurj-and-what-fm-remembers" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. The factorisation F^&lt;m&gt; = E·F^&lt;m&gt;_surj, and what F^&lt;m&gt; remembers
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-pure-m-complexes-exercise-257" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Pure m-complexes (Exercise 2.57)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-relations-exercise-259" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Relations (Exercise 2.59)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-links-and-open-items" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Links and open items
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Substitution of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sum-and-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Sum and product of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative calculus, condensed
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dissymmetry-trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The dissymmetry identity for trees
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../series-invariant-hierarchy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The three series as invariants of isomorphism (bll-2013 §1.2)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-function-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species, further notes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-species-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted species in practice
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-f-structured-words-the-fixed-point-formula-exercise-258-a" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. F-structured words: the fixed-point formula (Exercise 2.58 a)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-the-two-series-exercise-258-b" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. The two series (Exercise 2.58 b)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-the-factorisation-fm--efmsurj-and-what-fm-remembers" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. The factorisation F^&lt;m&gt; = E·F^&lt;m&gt;_surj, and what F^&lt;m&gt; remembers
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-pure-m-complexes-exercise-257" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Pure m-complexes (Exercise 2.57)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-relations-exercise-259" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Relations (Exercise 2.59)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-links-and-open-items" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Links and open items
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>structured-words-and-relations</code></div>
+
+<h1 id="structured-words-structured-relations-and-pure-complexes">Structured words, structured relations and pure complexes<a class="headerlink" href="#structured-words-structured-relations-and-pure-complexes" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>(1) <strong>Words.</strong> fix F^&lt;m&gt;[σ] = Z_{F_m}(f₁, f₂, …) (Exercise 2.58 a), by a twisted Burnside count. Hence F^&lt;m&gt;(x) = e^x·(1/m!) Σ_β fix F[β]·T_{c(β)}(x) and F̃^&lt;m&gt;(x) = (1 − x)⁻¹ Σ_{k=0}^{m} t_k x^k with t_k the number of S_m-orbits on F[m] × Π_k[m] (Exercise 2.58 b). (2) <strong>Factorisation.</strong> F^&lt;m&gt; ≅ E·F^&lt;m&gt;_surj naturally, where F^&lt;m&gt;_surj takes only surjective ϕ, and the degree-m part of F^&lt;m&gt;_surj is F_m itself. So F^&lt;m&gt; ≅ G^&lt;m&gt; iff F_m ≅ G_m, although the cycle index of F^&lt;m&gt; sees only Z_{F_m}: for A = X³ + 2E₃ and B = 2X·E₂ + C₃, Z_A = Z_B and Z_{A^&lt;3&gt;} = Z_{B^&lt;3&gt;}, but A^&lt;3&gt; ≇ B^&lt;3&gt;. (3) <strong>Relations.</strong> Both fixed-point formulas of Exercise 2.59 hold as printed. (4) <strong>Pure complexes.</strong> Exercise 2.57 a is false under its own definition of a complex (each vertex of U a simplex): there E·C^[m] ≅ ℘ □ ℘^[m+1], and C^[m] = ℘ □ ℘^[m+1] holds exactly when the vertex condition is dropped. Under that reading 2.57 b holds with P_m of total degree m + 1, but P_m is an integer-valued polynomial in ℚ[σ₁, σ₂, …], not in ℤ[σ₁, σ₂, …].</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked on each assertion. Nothing here has had a second reader.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> For a species F, F_m is its restriction to cardinality m, so F[m] is a finite S_m-set. Φ[m, V] is the set of maps [m] → V. F^&lt;m&gt;[V] = (F[m] × Φ[m, V])/S_m with β·(s, ϕ) = (F[β]s, ϕ∘β⁻¹), and σ ∈ S(V) acts on orbits by [s, ϕ] ↦ [s, σ∘ϕ]. For a permutation σ, σ_i is its number of i-cycles and f_k = fix σ^k = Σ_{d|k} dσ_d. F □ G is functorial composition, (F □ G)[U] = F[G[U]] (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Definition 2.40, p. 55). ℘ is the species of subsets, ℘^[k] that of k-subsets, Π_k the species of set partitions into exactly k blocks. [i₁, …, i_m] is the least common multiple. T_c(x) = Σ_k S(c, k)x^k is the Touchard polynomial (S the Stirling numbers of the second kind).</p>
+<p><strong>Hypotheses.</strong> species of structures (finite sets and bijections, F[U] finite); m ≥ 0. No hypothesis G(0) = 0 is needed: □ and F ↦ F^&lt;m&gt; are defined for all species.</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9): Exercises 2.57, 2.58, 2.59 (pp. 72–73), image-checked from PDF leaves 76–77; Exercise 2.56 (p. 72) for the covering analogue; Definition 2.40 (p. 55) in extracted text. Reference [74] of Exercise 2.58 is not admitted and was not read. <a href="../literature/#bll-1998"><code>bll-1998</code></a> has no freely available copy and was not read: whether it states any result below is <em>unknown</em>.</p>
+<p><strong>Dependencies.</strong> <a href="../functorial-composition/">functorial-composition</a> (§2.6, the covering form E·Cov ≅ ℘ □ ℘₊ that §4 below parallels; its Theorem 2, ℘ □ G determined by Z_G); <a href="../cartesian-product/">cartesian-product</a> (which treats §2.3.2, pp. 51–54, item by item; marks as a complete invariant of S_n-sets, the cycle index as their cyclic part); finite checks in <a href="https://github.com/spin-arb/species-calculus/blob/56e050730d2d234ed79dd970583ee458b9a75c98/research/structural-operations/structured-words-and-relations/witness.py">witness.py</a> (20 572 checks, 0 failures, about 1 s; ranges stated per section).</p>
+<p><strong>Record type.</strong> law (fixed-point formulas with complete arguments, closed series, a natural factorisation, a corrected exercise, a separation result)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/56e050730d2d234ed79dd970583ee458b9a75c98/library/laws/structured-words-and-relations.md">library/laws/structured-words-and-relations.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-f-structured-words-the-fixed-point-formula-exercise-258-a">1. F-structured words: the fixed-point formula (Exercise 2.58 a)<a class="headerlink" href="#1-f-structured-words-the-fixed-point-formula-exercise-258-a" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated.</em> The definition of F^&lt;m&gt; above, the examples L^&lt;m&gt; (words of length m), E^&lt;m&gt; (abelian words, that is multisets) and C^&lt;m&gt; (circular words), and the formula fix F^&lt;m&gt;[σ] = Z_{F_m}(fix σ, fix σ², …) to be proved (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Exercise 2.58, p. 73).</p>
+<p><strong>Lemma 1.1 (twisted Burnside).</strong> <em>Independently proved.</em> Let a finite group G act on a finite set Y and let σ be a permutation of Y commuting with every g ∈ G. Then σ permutes the G-orbits, and the number of orbits fixed by σ is (1/|G|)·Σ_{g∈G} |{y : gy = σy}|.</p>
+<p><em>Proof.</em> Count pairs (g, y) with gy = σy. If the orbit O of y is not fixed, σy ∉ O and y contributes nothing. If O is fixed, σy ∈ O, so {g : gy = σy} is a left coset of Stab(y) and has |Stab(y)| elements; summing over y ∈ O gives |O|·|Stab(y)| = |G|. So the sum is |G| times the number of fixed orbits. ∎</p>
+<p><strong>Theorem 1.2.</strong> <em>Independently proved.</em> For every species F, m ≥ 0, finite V and σ ∈ S(V), fix F^&lt;m&gt;[σ] = Z_{F_m}(f₁, f₂, f₃, …), f_k = fix σ^k.</p>
+<p><em>Proof.</em> Apply Lemma 1.1 with G = S_m acting on Y = F[m] × Φ[m, V] and σ acting by ϕ ↦ σ∘ϕ, which commutes with β. For β ∈ S_m, β·(s, ϕ) = σ·(s, ϕ) means F[β]s = s and ϕ∘β⁻¹ = σ∘ϕ, that is ϕ(β⁻¹(i)) = σ(ϕ(i)) for all i ∈ [m]. Along a cycle (i, β⁻¹i, β⁻²i, …) of length k this forces ϕ(β⁻ʲi) = σʲ(ϕ(i)) and σ^k(ϕ(i)) = ϕ(i), and any v = ϕ(i) ∈ Fix(σ^k) extends uniquely along the cycle. So the number of admissible ϕ is Π_k (f_k)^{β_k}, β_k the number of k-cycles of β, and the count is (1/m!) Σ_β fix F[β] Π_k f_k^{β_k} = Z_{F_m}(f₁, f₂, …). The case m = 0 reads fix F^&lt;0&gt;[σ] = |F[∅]|; the case V = ∅ gives 0 unless m = 0. ∎</p>
+<p><em>Computational evidence.</em> The formula against literal orbit enumeration for F ∈ {L, E, C, S, ℘, graphs}, 0 ≤ m ≤ 4 (graphs m ≤ 3), 0 ≤ |V| ≤ 4 (|V| ≤ 3 when m = 4), every σ (witness, ex258).</p>
+<p>Examples. L^&lt;m&gt;: Z_{L_m} = x₁^m, fix = f₁^m. E^&lt;m&gt;: fix = h_m(f₁, f₂, …) = the number of σ-stable multisets of size m. C^&lt;m&gt;: fix = (1/m)Σ_{d|m} φ(d) f_d^{m/d}, the necklace count at σ = id.</p>
+<h2 id="2-the-two-series-exercise-258-b">2. The two series (Exercise 2.58 b)<a class="headerlink" href="#2-the-two-series-exercise-258-b" title="Permanent link">&para;</a></h2>
+<p><strong>Labelled series.</strong> <em>Independently proved.</em> At σ = id_[n], f_k = n for all k, so |F^&lt;m&gt;[n]| = Z_{F_m}(n, n, …) = (1/m!) Σ_β fix F[β]·n^{c(β)}, c(β) the number of cycles. With Σ_n n^c x^n/n! = e^x T_c(x),</p>
+<p>F^&lt;m&gt;(x) = e^x · (1/m!) Σ_{β∈S_m} fix F[β]·T_{c(β)}(x),</p>
+<p>an exponential times a polynomial of degree ≤ m. Its coefficients are explained by §3: the polynomial is Σ_k |F^&lt;m&gt;_surj[k]| x^k/k!. For L this is Σ_n n^m x^n/n!; for E it gives C(n + m − 1, m).</p>
+<p><strong>Type series.</strong> <em>Independently proved.</em> Unlabelled F^&lt;m&gt;-structures on n points are the S_m × S_n-orbits on F[m] × [n]^[m]. Such an orbit is determined by the S_m-orbit of (s, the partition of [m] into the nonempty fibres of ϕ), with k = |im ϕ| ≤ n blocks: relabelling V can send any two maps with the same fibre partition to each other, and the n − k unused points carry no information. So the number of types on n points is Σ_{k ≤ n} t_k with t_k = |(F[m] × Π_k[m])/S_m| = (1/m!) Σ_β fix F[β]·fix Π_k[β], and</p>
+<p>F̃^&lt;m&gt;(x) = (1 − x)⁻¹ Σ_{k=0}^{m} t_k x^k,</p>
+<p>a rational function whose numerator counts the F_m-structures equipped with a partition into k blocks, up to isomorphism. For L, t_k = S(m, k) (L is free, so every pair has trivial stabiliser); for E, t_k = p(m, k), the partitions of m into k parts, recovering the counts of words and of multisets up to renaming the alphabet.</p>
+<p><em>Computational evidence.</em> The labelled count and Σ_k t_k against Burnside over σ (all six species, ranges of §1) and against a direct S_m × S_n orbit enumeration that does not use Burnside (n, m ≤ 3) (witness, ex258).</p>
+<h2 id="3-the-factorisation-fm--efmsurj-and-what-fm-remembers">3. The factorisation F^&lt;m&gt; = E·F^&lt;m&gt;_surj, and what F^&lt;m&gt; remembers<a class="headerlink" href="#3-the-factorisation-fm--efmsurj-and-what-fm-remembers" title="Permanent link">&para;</a></h2>
+<p><strong>Proposition 3.1.</strong> <em>Independently proved.</em> Let F^&lt;m&gt;_surj[W] be the orbits (s, ϕ) with ϕ : [m] → W surjective. Then [s, ϕ] ↦ (im ϕ; [s, ϕ] ∈ F^&lt;m&gt;_surj[im ϕ]; V ∖ im ϕ) is a natural isomorphism F^&lt;m&gt; ≅ F^&lt;m&gt;_surj · E. The image is well defined on orbits because ϕ∘β⁻¹ has the same image; it is natural because σ∘ϕ has image σ(im ϕ); its inverse forgets the E-part. F^&lt;m&gt;_surj vanishes above degree m, and its degree-m part is naturally F_m: on |W| = m, a surjection is a bijection, and [s, ϕ] ↦ F[ϕ](s) ∈ F[W] is well defined (F[ϕ∘β⁻¹](F[β]s) = F[ϕ]s), bijective (each orbit has a unique representative with ϕ any fixed bijection) and natural.</p>
+<p><em>Computational evidence.</em> |F^&lt;m&gt;[n]| = Σ_k C(n, k)|F^&lt;m&gt;_surj[k]|, |F^&lt;m&gt;_surj[m]| = |F[m]|, and |F^&lt;m&gt;_surj[k]| = (k!/m!) Σ_β fix F[β]·S(c(β), k) for the six species, m ≤ 3, n ≤ 4 (witness, ex258_surjective).</p>
+<p><strong>Theorem 3.2.</strong> <em>Independently proved.</em> F^&lt;m&gt; ≅ G^&lt;m&gt; as species iff F_m ≅ G_m.</p>
+<p><em>Proof.</em> If F_m ≅ G_m by α, then [s, ϕ] ↦ [α(s), ϕ] is a natural isomorphism. Conversely suppose E·H ≅ E·H′ with H = F^&lt;m&gt;_surj, H′ = G^&lt;m&gt;_surj. In degree n, (E·H)_n is the S_n-set H_n + Σ_{k&lt;n} (E·H)_{n,k}, where the second summand, the structures whose H-part lives on a k-subset, is determined up to isomorphism by H_k. By induction on n, H_k ≅ H′_k for k &lt; n, so H_n + Q ≅ H′_n + Q′ with Q ≅ Q′; finite S_n-sets decompose uniquely into transitive orbits, so H_n ≅ H′_n. At n = m this is F_m ≅ G_m by Proposition 3.1. ∎</p>
+<p><strong>Corollary 3.3 (the cycle index of F^&lt;m&gt; forgets).</strong> <em>Independently proved.</em> By Theorem 1.2, Z_{F^&lt;m&gt;} depends only on Z_{F_m}. Take A = X³ + 2E₃ and B = 2X·E₂ + C₃, whose cycle indices agree (<a href="../derivative-as-restriction/">derivative-as-restriction</a> §2). Then Z_{A^&lt;3&gt;} = Z_{B^&lt;3&gt;}, but A_3 ≇ B_3, so A^&lt;3&gt; ≇ B^&lt;3&gt; by Theorem 3.2. Concretely, on a 3-set V, A^&lt;3&gt;[V] contains two multisets {a, b, c} of distinct letters, each fixed by all of S(V), while B^&lt;3&gt;[V] (two copies of pairs (letter, 2-multiset), and the circular words of length 3) has no structure fixed by all of S(V): the full symmetric group distinguishes them.</p>
+<p><em>Computational evidence.</em> The tables of marks of A^&lt;3&gt; and B^&lt;3&gt; on n-sets agree at every subgroup for n = 2, differ only at S₃ (2 against 0) for n = 3, and differ only at the four subgroups of order 6 isomorphic to S₃ (5 against 3) among the 30 subgroups of S₄ for n = 4 (witness, ex_marks).</p>
+<p>So the word construction is faithful on degree-m parts, and every loss of information in Exercise 2.58 is a loss of passing from F^&lt;m&gt; to its series, not from F_m to F^&lt;m&gt;.</p>
+<h2 id="4-pure-m-complexes-exercise-257">4. Pure m-complexes (Exercise 2.57)<a class="headerlink" href="#4-pure-m-complexes-exercise-257" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated.</em> A simplicial complex on U is a collection of subsets containing every singleton {u}, u ∈ U, and closed under nonempty subsets; a pure m-complex is one whose maximal simplices all have dimension m; the exercise asks to show (a) C^[m] = ℘ □ ℘^[m+1] and (b) fix C^[m][σ] = 2^{P_m(σ₁, σ₂, …)} with P_m ∈ ℤ[σ₁, σ₂, …] of total degree m + 1 (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Exercise 2.57, pp. 72–73, image-checked).</p>
+<p><strong>Refutation of (a) as stated.</strong> <em>Independently proved.</em> A pure m-complex is determined by its set 𝒮 of maximal simplices, a set of (m + 1)-subsets; the vertex condition says ∪𝒮 = U. A ℘ □ ℘^[m+1]-structure is an arbitrary set of (m + 1)-subsets. Smallest counterexample: m = 0, |U| = 1, where C^[0][U] has one element and (℘ □ ℘^[1])[U] has two. In general C^[0] = E, while ℘ □ ℘^[1] ≅ ℘.</p>
+<p><strong>The correct statements.</strong> <em>Independently proved.</em> (i) 𝒮 ↦ (∪𝒮; 𝒮; U ∖ ∪𝒮) is a natural isomorphism ℘ □ ℘^[m+1] ≅ C^[m]·E, exactly as for coverings in Exercise 2.56 a (<a href="../functorial-composition/">functorial-composition</a> §2.6); its inverse forgets the E-part, and naturality is that σ commutes with unions. Taking cardinalities, Σ_j C(n, j)|C^[m][j]| = 2^{C(n, m+1)}. (ii) If a complex on U is allowed to have vertex set a subset of U (the vertex condition dropped), the same 𝒮 is a bijection and C^[m] = ℘ □ ℘^[m+1] holds as printed. <em>Computational evidence.</em> Enumeration for n ≤ 5, m ≤ 3 where C(n, m + 1) ≤ 10: for example C^[1] counts 1, 0, 1, 4, 41, 768 for n = 0, …, 5 (graphs without isolated vertices), against 2^{C(n,2)} (witness, ex257).</p>
+<p><strong>Part (b).</strong> <em>Independently proved.</em> fix (℘ □ G)[σ] = 2^{c}, c the number of cycles of the permutation G[σ] of G[U] (a σ-fixed set of G-structures is a union of cycles). For G = ℘^[k], k = m + 1, a k-subset T meets some distinct cycles c₁, …, c_r of σ in sizes a_j ≥ 1 with Σa_j = k, so r ≤ k. The number of σ-orbits of such T depends only on the pairs (|c_j|, a_j); the number of ways to choose the cycles is a product of binomials C(σ_i, ·). So the number of cycles is</p>
+<p>P_m(σ) = Σ over multisets {(i_j, a_j)} with Σa_j = m + 1 of [Π_i C(σ_i, r_i)·(r_i! / Π mult!)] · N(i, a),</p>
+<p>with N(i, a) = (1/[i₁, …, i_r]) Σ_t Π_j |{a_j-subsets of ℤ/i_j invariant under +t}| a Burnside count. This is a polynomial of total degree m + 1 (the term r = m + 1, all i_j = 1, is C(σ₁, m + 1)). Its coefficients are rational: P_1(σ) restricted to σ = id_n equals C(n, 2), so the coefficient of σ₁² is 1/2, and since a polynomial is determined by its values on ℕ^∞, <strong>P_m ∉ ℤ[σ₁, σ₂, …] for m ≥ 1</strong>. It is integer-valued, and it lies in the ℤ-span of products of binomial coefficients C(σ_i, r). The printed "ℤ[σ₁, σ₂, …]" is therefore read as a slip for "integer-valued". At m = 0, P_0 = σ₁ + σ₂ + … ∈ ℤ[σ] does hold.</p>
+<p>Under the literal reading, Möbius inversion of (i) over the Boolean lattice of σ-stable subsets W ⊆ U gives fix C^[m][σ] = Σ_W (−1)^{(cycles of σ off W)} 2^{P_m(σ|_W)}. <em>Computational evidence.</em> P_m against the cycle count of σ on (m + 1)-subsets for every σ ∈ S_n, n ≤ 6, m ≤ 3; the Möbius form against direct enumeration of pure complexes, n ≤ 4, m ≤ 2 (witness, ex257, ex257_literal).</p>
+<h2 id="5-relations-exercise-259">5. Relations (Exercise 2.59)<a class="headerlink" href="#5-relations-exercise-259" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated.</em> Rel^[m] = ℘ □ L^&lt;m&gt;, Rel_F^[m] = ℘ □ F^&lt;m&gt;, and the two fixed-point formulas (a) fix Rel^[m][σ] = 2^{Σ_{i₁,…,i_m ≥ 1} i₁⋯i_m σ_{i₁}⋯σ_{i_m}/[i₁, …, i_m]} and (b) fix Rel_F^[m][σ] = 2^{(1/ω) Σ_{d|ω} φ(ω/d) Z_{F_m}(f_d, f_{2d}, …)}, ω the order of σ (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Exercise 2.59, p. 73, image-checked; "[i₁, …, i_m]" read as the least common multiple).</p>
+<p><em>Independently proved.</em> fix (℘ □ G)[σ] = 2^{c(G[σ])} as in §4. (a) L^&lt;m&gt;[U] = U^m; an m-tuple of σ-cycles of lengths i₁, …, i_m carries i₁⋯i_m tuples, permuted by σ in cycles of length [i₁, …, i_m]; summing over ordered tuples of cycles gives the exponent. (b) A permutation τ of a finite set whose order divides ω has (1/ω)Σ_{j=0}^{ω−1} fix τ^j cycles (Burnside for ⟨τ⟩ acting through ℤ/ω), and τ^j has the same fixed points as τ^{gcd(j, ω)}; grouping by d = gcd(j, ω) gives (1/ω)Σ_{d|ω} φ(ω/d) fix τ^d. With τ = F^&lt;m&gt;[σ], τ^d = F^&lt;m&gt;[σ^d] and Theorem 1.2 gives fix τ^d = Z_{F_m}(fix σ^d, fix σ^{2d}, …) = Z_{F_m}(f_d, f_{2d}, …). f_k = Σ_{d|k} dσ_d because a point is fixed by σ^k iff its cycle length divides k. Both formulas hold as printed; (a) is the case F = L of (b) by a different grouping.</p>
+<p><em>Computational evidence.</em> Both formulas against the cycle count of σ on the literal orbit set F^&lt;m&gt;[U] for the six species, 1 ≤ m ≤ 3, |U| ≤ 5 (≤ 4 for m = 3), every σ; f_k = Σ_{d|k} dσ_d for k ≤ 6; and "fixed subsets = 2^{cycles}" by enumerating stable subsets in small cases (witness, ex259).</p>
+<h2 id="6-links-and-open-items">6. Links and open items<a class="headerlink" href="#6-links-and-open-items" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Circular words and the derived Burrows–Wheeler lead.</strong> C^&lt;m&gt; is the species of necklaces of length m over an alphabet, and S^&lt;m&gt; that of multisets of necklaces with total length m. |S^&lt;2&gt;[2]| = 6 ≠ 4 = |L^&lt;2&gt;[2]|, so the classical bijections between words and multisets of (primitive) necklaces are not instances of an isomorphism F^&lt;m&gt; ≅ G^&lt;m&gt;, which by Theorem 3.2 would need F_m ≅ G_m; they pass through primitivity, a property of the colouring, which F^&lt;m&gt; does not express. <em>Independently proved</em> (the count); whether a species-level form of those bijections exists in the admitted sources is <em>unknown</em>.</li>
+<li>Whether F ↦ F^&lt;m&gt; commutes with the other operations (for example (F·G)^&lt;m&gt; against Σ_{j+k=m} F^&lt;j&gt;·G^&lt;k&gt; twisted by shuffles) is not attempted here: <em>unknown</em>.</li>
+<li><a href="../literature/#bll-1998"><code>bll-1998</code></a> was not read; reference [74] was not read.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../functorial-composition/">Functorial composition as restriction along a homomorphism</a> — declared dependency; cited in the argument</li>
+<li><a href="../cartesian-product/">The Cartesian product as a product of S_n-sets</a> — declared dependency</li>
+<li><a href="../derivative-as-restriction/">The derivative as restriction</a> — cited in the argument</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/56e050730d2d234ed79dd970583ee458b9a75c98/research/structural-operations/structured-words-and-relations/witness.py"><code>research/structural-operations/structured-words-and-relations/witness.py</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>
