@@ -18,3 +18,10 @@ Investigation `enrichment-and-transport--weighted-multisort-operations`. Append-
 5. *Coverage.* Ex. 3.20 parts are counted covered only for what the record proves.
 
 **Budget.** One session, one PR; witness under ~2 minutes CPU.
+
+## 2026-12-07 — results
+
+- Witness (`python3 witness.py`, default total size ≤ 4, functorial composition, functoriality and series checks ≤ 3; about 22 s): 1 782 677 checks, 0 failures. Negative controls rejected: a fixed label swap on G·G (non-natural bijection), the identity C_t → C (not weight-preserving), and the Example 3.28 map into F × Col with palette weight s² (outer weight raised). `python3 witness.py 3` runs the same checks at total size ≤ 3 in under a second (42 262 checks).
+- First runs: a bug in the derivative's transport (keyword dictionary), a vacuous product triple (Φ·X_s has no structures in any box) replaced by (Φ, graphs, (E)_a), a first non-natural control that was not rejected because Φ·Φ on ([2],[1]) has only two structures, both fixed by the swap (replaced by graphs), and E(X_s) wrongly implemented as E(X_s + Y) (fixed: EsetSort). None changed a frozen rule. Every reported law has structures in at least one box; the per-law box counts are printed.
+- Total size 4 for functorial composition was abandoned for cost (graphs squared at size 4 have 4096 structures, each transported through 64 inner structures for every automorphism); the record states ≤ 3 for those checks.
+- Coverage: Ex. 3.20 a, b, e are covered by library/laws/weighted-multisort-operations.md as stated in its §10 (b: every analogue except Ex. 2.44 b ii and Ex. 2.4 d in this generality). With multisort-species §3 for c, d, Ex. 3.20 is covered except the weighted multisort plethysm (3.14 b), which is not checked. Inventory counts are unchanged (every locator was already cited).
