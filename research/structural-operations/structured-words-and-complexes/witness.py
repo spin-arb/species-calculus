@@ -519,7 +519,14 @@ for n in range(0, 8):
         for k in range(1, 4):
             check(f"P formula k={k} type={lam}", P_formula(t, k, max(lam) if lam else 1) == sub_orbits(sig, k))
         check(f"P_1 closed type={lam}", P1_closed(t) == sub_orbits(sig, 2))
-print("   every cycle type with n <= 7, k = m+1 <= 3")
+        # bll-2013 eq. (2.31), p. 58: the k-cycle counts of P^[2][sigma]; their sum is P_1
+        tot31 = Fraction(0)
+        for k in range(1, 2 * n + 2):
+            tot31 += Fraction(sum(gcd(i, j) * t.get(i, 0) * t.get(j, 0)
+                                  for i in range(1, n + 1) for j in range(1, n + 1) if lcm([i, j]) == k), 2)
+            tot31 += t.get(2 * k, 0) - t.get(k, 0) + Fraction(k % 2, 2) * t.get(k, 0)
+        check(f"sum_k (2.31) = P_1 type={lam}", tot31 == P1_closed(t))
+print("   every cycle type with n <= 7, k = m+1 <= 3; eq. (2.31) summed over k equals P_1")
 check("P_m(id_n) = C(n, m+1): leading coefficient 1/(m+1)!",
       all(sub_orbits(tuple(range(n)), m + 1) == comb(n, m + 1) for n in range(7) for m in range(3)))
 
