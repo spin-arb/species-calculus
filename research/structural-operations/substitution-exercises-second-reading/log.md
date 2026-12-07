@@ -1,0 +1,31 @@
+# Investigation log: second reading of the substitution exercises (bll-2013 Ex. 2.14–2.22, 2.24–2.26, 2.28, 2.29)
+
+Investigation `structural-operations--substitution-exercises-second-reading`. Append-only. Draws on `cc16e51:library/laws/substitution-exercises.md` (merged 7 December) and its investigation research/structural-operations/substitution-exercises/.
+
+## 2026-12-07 — question, rule and budget (frozen at acquisition, 23:06Z)
+
+**Question.** Does an independent second reading of library/laws/substitution-exercises.md against the page images confirm every locator, verdict and hypothesis correction, and can its open items be settled?
+
+**How chosen.** Run 41f68f asked for preference to the bll-2013 units still uncited or without a second reader (ch. 1, ch. 2 records, substitution exercises), then the open questions recorded by the 7 December second readings. At acquisition no hold was live; the substitution-exercises record stated "Nothing here has had a second reader" and "not image-checked", and named one dependency it used without proof (Thm 2.15 c, whose proof the source defers).
+
+**Sources allowed.** `bll-2013`, fetched 2026-12-07 from the registered URL, SHA-256 8367784c…445b9 matched, into the ignored sources/cache/. Text by `pdftotext -layout`; page images by `pdftoppm` at 130 dpi of PDF pages 45 and 67–71 (book pp. 41, 63–67; offset +4). Every other locator is checked against the page break of the extracted text. `bll-1998` is not accessible and is not cited.
+
+**Rule.** Each section of the record is re-derived from the definitions before its argument is read, then compared. A disagreement is either a correction (with evidence) or recorded as a reading. The independent witness shares no code with the first one and is written without reading it; every Z it compares is computed by fixed-point counting, never from a closed form on both sides. Mutations are run once, not kept.
+
+**Budget.** The 3-hour lease and one integrated PR.
+
+## 2026-12-07 — results
+
+**Locators.** All correct against the page breaks: Thm 1.13 (p. 18), Ex. 1.5 (p. 23), Ex. 1.7 (p. 24), Def. 2.5 (p. 30; the first log's scope paragraph says p. 29, the record says p. 30, which is right), Def. 2.14, (2.11), (2.12) (pp. 37–38), Thm 2.15, Def. 2.16, Example 2.17, (2.15) (p. 39), Examples 2.18, 2.19, (2.16)–(2.18) (p. 40), (2.19), (2.20), Example 2.20 (p. 41), Def. 2.22 (p. 43), Ex. 2.9 (p. 62), Exercises 2.14–2.15 (pp. 63–64), 2.16–2.19 (p. 64), 2.20–2.22 (p. 65), 2.24–2.26, 2.28 (p. 66), 2.28 b, 2.29 (p. 67).
+
+**Page images.** (1) Ex. 2.19 c (p. 64) prints Π_{k≥1} 1/(1 − x^k) = exp Σ_{n≥1} (1/n) x^n/(1 − x^n): index and summand agree. Only (2.19) a on p. 41 prints the index as n under a summand in k. The record's observation named both; correction: it holds for (2.19) a only. (2) Ex. 2.25 b i prints cleanly as Σ_{n≥1} (Σ_{d|n} d) xⁿ/n; the garbling was in extraction only, and the record's reading is the printed one. (3) Ex. 2.25 c's "Exercise 1.15" is a live (coloured) cross-reference to Ex. 1.15 (cycle types, p. 24); chains are Ex. 1.5 (p. 23). The mismatch is in the source, not in extraction. (4) Ex. 2.15 d i prints "x_{<n>} := x (x − 1) ⋯ (x − n + 1), )," with a stray parenthesis: typographical. (5) Ex. 2.28's condition, b i–iii and Ex. 2.29 read as the record reads them.
+
+**Arguments re-derived.** §1 a–c (functoriality, associativity with both inverses, both units and the F[∅] = ∅ requirement for X∘F, distributivity, F∘0 = F₀, (F∘G)(x) = F(G(x))); §2 (S^[k] = E_k∘C, Par^[k] = E_k∘E₊, EGFs, both recurrences with the insertion argument, d i and d ii by polynomial identity at integers); §3 (2.16 differs first at n = 3; 2.17 by the specialisation homomorphism); §4 (End = S∘A by recurrent points, the degree-by-degree fixed point of (2.15)); §5; §6 (Möbius inversion and the constant-term obstruction c·Σ1/k; 2.21 via Σ_{k|n} μ(k)/k = φ(n)/n); §7; §8 (1 − x/(1 − x²) = (1 − x − x²)/(1 − x²); the Lucas logarithm); §9 (2.25 a counterexample F = 1; F(0) = 0 sufficiency; regular octopuses; chains cut at the middle; 2.26 and the degenerate product); §10 (series-cover lemma; collapse/blow-up; the plethystic inverse x₁/(1 + x₁)); §11 (set successor). No error found in any verdict, proof or hypothesis correction.
+
+**Complement: a proof of Thm 2.15 c.** The record used (2.13) c as source-stated. It is now proved from fixed points (record §1 d): a σ-fixed (F∘G)-structure decomposes into block-cycles; a block-cycle of k blocks of size m contributes (km)!/k · (1/m!) Σ_τ fix G[τ] with every weight x_j moved to x_{kj}, i.e. its exponential weight is (1/k)(Z_G)_k in degree km; an unordered set of c_k block-cycles of length k, together with a σ̄-fixed F-structure on the blocks, gives Σ_c fix F(c) Π_k (Z_G)_k^{c_k}/(k^{c_k} c_k!) = Z_F((Z_G)_1, (Z_G)_2, …). The lemma is checked by brute force (section B) and the theorem on nine composites (section T). With it, Ex. 2.17, 2.18, 2.19, 2.21, 2.24 b, 2.25 b iii, 2.25 c and 2.28 b iii no longer rest on a deferred proof.
+
+**Extension.** Reduced orders computed to n = 6: 130 023 labelled orders (agreeing with an independent check of Red(x) = Ord(x/(1 + x)) on coefficients), 50 673 labelled reduced orders, 150 types of reduced orders. Not compared with any external table.
+
+**Witness.** research/structural-operations/substitution-exercises-second-reading/witness.py: 183 906 checks, 0 failures, about 27 s. Sections T (Thm 2.15 c by fixed points for E(E₊), L(E₊), E(C), C(L₊), S(A), Cha(E₊), E₂(L₊), L(C), E(G₊), degree 4–6; composite transport is an action), B (block-cycle lemma for G = L, E, C, A and eight (k, m)), U (Ex. 2.14 b ii, 2.25 a), R (Ex. 2.28 to n = 6, collapse natural n ≤ 4), H (Ex. 2.25 c iso n ≤ 6, natural n ≤ 5, Z_Cha), O (Ex. 2.24, 2.25 b), S (Ex. 2.15, 2.16, 2.18, 2.20–2.22), P (Ex. 2.29). Mutations, run once, each detected: `no-adams` (ordinary substitution instead of plethysm, 122 failures), `red-sign` (x/(1 − x) for x/(1 + x), 16), `cha-x2` (x₂ terms dropped, 5), `moebius` (μ replaced by 1, 1), `succ` (∗_U sent to itself, 288). The first witness re-runs green.
+
+**Not done.** `bll-1998` remains unread, so whether it states these exercises with the missing hypotheses is still unknown. General-n proofs are checked only on the stated finite ranges.
