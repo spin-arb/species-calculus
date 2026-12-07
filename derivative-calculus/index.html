@@ -1,0 +1,1851 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="One definition (add a fixed point ∗ of sort i, transport by σ⁺) carries one combinatorial argument (∗ lies in exactly one block) that proves every derivative law recorded in the library. With commutative weights it gives the multisort chain rule ∂i F(G₁, …, Gm) ≅ Σr Fr(G₁, …, Gm)·∂i Gr for every …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/derivative-calculus/">
+      
+      
+      
+        <link rel="prev" href="../derivative-as-restriction/">
+      
+      
+        <link rel="next" href="../dissymmetry-trees/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>The derivative calculus, condensed - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              The derivative calculus, condensed
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-newton-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort combinatorial Newton iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-axioms-and-cycle-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species as S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Substitution of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sum-and-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Sum and product of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative calculus, condensed
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative calculus, condensed
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-one-definition" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. One definition
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-master-law-a-the-multisort-chain-rule-with-commutative-weights" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Master law A: the multisort chain rule with commutative weights
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Master law A: the multisort chain rule with commutative weights">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-specialisations-each-derived-from-the-theorem" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2.1 Specialisations, each derived from the theorem
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-master-law-b-the-two-sided-chain-rule-for-naturally-ordered-outer-species" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Master law B: the two-sided chain rule for naturally ordered outer species
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-polynomial-closure-the-operator-calculus" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Polynomial closure: the operator calculus
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-where-the-unity-breaks" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Where the unity breaks
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-index-of-recorded-derivative-laws" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Index of recorded derivative laws
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-open-from-here" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Open from here
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dissymmetry-trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The dissymmetry identity for trees
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../series-invariant-hierarchy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The three series as invariants of isomorphism (bll-2013 §1.2)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-function-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species, further notes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-species-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted species in practice
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-one-definition" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. One definition
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-master-law-a-the-multisort-chain-rule-with-commutative-weights" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Master law A: the multisort chain rule with commutative weights
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Master law A: the multisort chain rule with commutative weights">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-specialisations-each-derived-from-the-theorem" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2.1 Specialisations, each derived from the theorem
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-master-law-b-the-two-sided-chain-rule-for-naturally-ordered-outer-species" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Master law B: the two-sided chain rule for naturally ordered outer species
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-polynomial-closure-the-operator-calculus" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Polynomial closure: the operator calculus
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-where-the-unity-breaks" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Where the unity breaks
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-index-of-recorded-derivative-laws" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Index of recorded derivative laws
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-open-from-here" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Open from here
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>derivative-calculus</code></div>
+
+<h1 id="the-derivative-calculus-condensed">The derivative calculus, condensed<a class="headerlink" href="#the-derivative-calculus-condensed" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>One definition (add a fixed point ∗ of sort i, transport by σ⁺) carries one combinatorial argument (∗ lies in exactly one block) that proves every derivative law recorded in the library. With commutative weights it gives the multisort chain rule ∂_i F(G₁, …, G_m) ≅ Σ_r F_r(G₁, …, G_m)·∂_i G_r for every outer F, by an explicit natural, weight-preserving isomorphism (§2), here written out and exhaustively checked for the first time in this library; the sum rule and the Leibniz rule are its instances F = Z₁ + Z₂ and F = Z₁·Z₂, and the classical single-sort rules are its case k = m = 1. With noncommutative weights the same map is weight-preserving exactly when the outer species is naturally ordered, provided the derivative keeps the hole's two-sided context in C(R): ∂_i F(G) ≅ Σ_r (∂_{Z_r}F)(G) ∗ ∂_i G_r (§3). On the overlap (naturally ordered F, commutative R) the two masters are the same isomorphism and μ sends the second to the first. The unity breaks in six located places (§5): symmetric outer species with noncommutative weights, the one-sided form, min-ordered and cyclic substitution, functorial composition, and type series.</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked on each assertion. The two master statements (§2, §3) are independently proved here or in the cited records; every specialisation is derived here by a written argument. Nothing has had a second reader. Finite checks: <a href="https://github.com/spin-arb/species-calculus/blob/0a12b74c62ed725acaf8abee320c749cd79f32a8/research/structural-identities/derivative-calculus/witness.py">witness.py</a>, 30 097 checks, 0 failures, about 1.3 s.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> Sorts X₁, …, X_k; a <em>k-set</em> U = (U₁, …, U_k); ∂_i = ∂/∂X_i. Outer species F(Z₁, …, Z_m) in sorts Z_r; inner species G₁, …, G_m in the sorts X_i, with G_r(0) = 0; F(G₁, …, G_m) the multisort substitution (each Z_r-point of F is a G_r-structure, blocks partitioning U). F_r = ∂F/∂Z_r. One sort: F′, F∘G. R the weight ring; R^op its opposite; C(R) = R ⊗ R^op acting on R by ρ(u ⊗ v)(z) = uzv (the context monoid of <a href="../one-hole-word-contexts/">one-hole-word-contexts</a> §4). μ : C(R) → R, u ⊗ v ↦ uv, defined when R is commutative. A species is <em>naturally ordered</em> when it carries a natural transformation α : F → L to linear orders of its points.</p>
+<p><strong>Hypotheses.</strong> species of finite structures (finite sets and bijections); G_r(0) = 0 for substitution; weights in an associative unital ring R, commutative in §2, arbitrary in §3; x central in generating series.</p>
+<p><strong>Source locators.</strong> No source is read directly here; every locator is as recorded in the cited record, and says so. <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9): Definition 2.22 (p. 43), Example 2.24 (pp. 43–44), Proposition 2.25 (p. 44), Example 2.27 (p. 45), Remark 2.29 (p. 46), Exercise 2.32 (p. 67), §3.1 Definitions 3.2–3.9 and Proposition 3.11 (pp. 76–80), §3.2.2 (p. 89), Exercises 3.21–3.22 (p. 106), 3.31–3.32 (pp. 108–109). <a href="../literature/#bll-1998"><code>bll-1998</code></a> (Cambridge University Press 1998, consulted printing "transferred to digital printing 2004"; edition-pinned, no bytes): Definition 1.4.5 (pp. 47–48), eq. 1.4.28 (p. 49), Proposition 1.4.8 (p. 49), eq. 1.4.37 (p. 50), Remark 1.4.10 (p. 52, eq. 1.4.42).</p>
+<p><strong>Dependencies.</strong> <a href="../derivative-as-restriction/">derivative-as-restriction</a>, <a href="../differentiation-and-forgetting/">differentiation-and-forgetting</a>, <a href="../one-hole-word-contexts/">one-hole-word-contexts</a>, <a href="../multisort-species/">multisort-species</a>, <a href="../two-sort-species/">two-sort-species</a>, <a href="../noncommutative-weights/">noncommutative-weights</a>, <a href="../noncommutative-evaluation/">noncommutative-evaluation</a>, <a href="../noncommutative-newton-strahler/">noncommutative-newton-strahler</a> §1.2, <a href="../species-differential-operators/">species-differential-operators</a>, <a href="../functorial-composition/">functorial-composition</a>, <a href="../functorial-composition-as-restriction/">functorial-composition-as-restriction</a>, <a href="../newton-iteration-virtual-species/">newton-iteration-virtual-species</a>. Attempts and frozen rules: <a href="https://github.com/spin-arb/species-calculus/blob/0a12b74c62ed725acaf8abee320c749cd79f32a8/research/structural-identities/derivative-calculus/log.md">log.md</a>.</p>
+<p><strong>Record type.</strong> law (a condensation: two master chain rules with their specialisations, an explicit natural isomorphism, and the boundaries where the unity breaks)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/0a12b74c62ed725acaf8abee320c749cd79f32a8/library/laws/derivative-calculus.md">library/laws/derivative-calculus.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-one-definition">1. One definition<a class="headerlink" href="#1-one-definition" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated.</em> An F′-structure on U is an F-structure on U + {∗}, ∗ ∉ U, transported along σ : U → V by σ⁺, which extends σ by ∗ ↦ ∗ (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Def. 2.22, p. 43; <a href="../literature/#bll-1998"><code>bll-1998</code></a> Def. 1.4.5, pp. 47–48; both as recorded in <a href="../one-hole-word-contexts/">one-hole-word-contexts</a> §1). In k sorts, ∂_i F adds a point ∗_i of sort i (<a href="../literature/#bll-2013"><code>bll-2013</code></a> §3.2.2, p. 89, as recorded in <a href="../multisort-species/">multisort-species</a> §2 and <a href="../species-differential-operators/">species-differential-operators</a>). A weighted structure keeps its weight (<a href="../literature/#bll-2013"><code>bll-2013</code></a> §3.1, as recorded in <a href="../noncommutative-weights/">noncommutative-weights</a> §2, where it is shown to need no commutativity).</p>
+<p>Four readings of this one definition are already proved in the library; they are the same object seen four ways.</p>
+<table>
+<thead>
+<tr>
+<th>reading</th>
+<th>statement</th>
+<th>where proved (standing there)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>functor</td>
+<td>α : F → G natural gives α′ : F′ → G′ natural; (βα)′ = β′α′</td>
+<td><a href="../differentiation-and-forgetting/">differentiation-and-forgetting</a> §2 (independently proved)</td>
+</tr>
+<tr>
+<td>restriction</td>
+<td>F′[n − 1] is the S_n-set F[n] restricted to the stabiliser S_{n−1} of n; (X^n/H)′ ≅ Σ over H-orbits O of X^{n−1}/K_O</td>
+<td><a href="../derivative-as-restriction/">derivative-as-restriction</a> §1 (independently proved)</td>
+</tr>
+<tr>
+<td>operator</td>
+<td>X(D)G ≅ G′ and X^n(D)G ≅ G^{(n)}, inside the operator calculus F(D)</td>
+<td><a href="../species-differential-operators/">species-differential-operators</a> §2 (independently proved)</td>
+</tr>
+<tr>
+<td>series</td>
+<td>F′(x) = dF(x)/dx, Z_{F′} = ∂Z_F/∂x₁ (<a href="../literature/#bll-1998"><code>bll-1998</code></a> Prop. 1.4.8, p. 49; <a href="../literature/#bll-2013"><code>bll-2013</code></a> Prop. 2.25, p. 44); not on type series</td>
+<td><a href="../differentiation-and-forgetting/">differentiation-and-forgetting</a> §1, §3 (source-stated; the type-series failure independently proved)</td>
+</tr>
+</tbody>
+</table>
+<p><em>Independently proved, from the definition.</em> <strong>Higher and mixed derivatives.</strong> ∂_i∂_j F[U] = F[U + {∗_j} + {∗_i}] with both points fixed by transport, so ∂_i∂_j F = ∂_j∂_i F as species (same sets, same transports), the equality recorded in <a href="../multisort-species/">multisort-species</a> §2. In one sort F^{(k)} restricts S_n to the pointwise stabiliser of k points (<a href="../derivative-as-restriction/">derivative-as-restriction</a> §1, "Higher derivatives").</p>
+<h2 id="2-master-law-a-the-multisort-chain-rule-with-commutative-weights">2. Master law A: the multisort chain rule with commutative weights<a class="headerlink" href="#2-master-law-a-the-multisort-chain-rule-with-commutative-weights" title="Permanent link">&para;</a></h2>
+<p><strong>Theorem.</strong> <em>Independently proved.</em> Let R be commutative, F(Z₁, …, Z_m) an R-weighted species in m sorts and G₁, …, G_m R-weighted species in the sorts X₁, …, X_k with G_r(0) = 0. Then, for each i,</p>
+<p>∂_i F(G₁, …, G_m) ≅ Σ_{r=1}^{m} F_r(G₁, …, G_m) · ∂_i G_r,</p>
+<p>by a natural, weight-preserving isomorphism φ.</p>
+<ul>
+<li><strong>A structure.</strong> An F(G)-structure on U + {∗_i} is (π, κ, f, (γ_B)): a partition π of the k-set U + {∗_i} into nonempty blocks, a kind κ(B) ∈ {1, …, m} for each block, γ_B ∈ G_{κ(B)}[B], and an F-structure f whose Z_r-points are the blocks of kind r. Its weight is w(f)·∏_B w(γ_B).</li>
+<li><strong>Forward φ.</strong> ∗_i lies in exactly one block B; let r = κ(B). Then γ_B ∈ G_r[(B − {∗_i}) + {∗_i}] is a ∂_i G_r-structure on B − {∗_i}. Rename the Z_r-point B of f to the fixed point ∗_{Z_r} of F_r; the result f̂ is an F_r-structure whose remaining points are the other blocks, so (π − {B}, κ, f̂, (γ_{B′})_{B′ ≠ B}) is an F_r(G)-structure on U − (B − {∗_i}). The pair is a structure of the r-th summand, the product being split as (U − (B − {∗_i})) + (B − {∗_i}).</li>
+<li><strong>Inverse ψ.</strong> From the r-th summand, a split U = U′ + W, an F_r(G)-structure on U′ and a ∂_i G_r-structure γ on W: put the block B = W + {∗_i} with structure γ and kind r, and rename ∗_{Z_r} in the outer structure to B. W may be empty (B = {∗_i}); then γ is a G_r-structure on the one-point k-set {∗_i}, which ∂_i G_r(0) counts.</li>
+<li><strong>Inverse checks.</strong> ψφ = id: B is recovered as the hole block and ∗_{Z_r} is renamed back to it. φψ = id: in ψ's output ∗_i lies in B, so φ selects B and renames it to ∗_{Z_r}.</li>
+<li><strong>Naturality.</strong> For a multibijection σ of U, σ⁺ fixes ∗_i, so the block containing ∗_i in σ⁺·s is σ⁺(B), of the same kind, with the transported structures; renaming commutes with transport because ∗_{Z_r} is fixed by every transport of F_r.</li>
+<li><strong>Weights.</strong> w(f) = w(f̂) (renaming a point is a transport, and transports preserve weights) and the block weights are carried unchanged; the right-hand weight is w(f̂)·∏_{B′≠B} w(γ_{B′})·w(γ_B), equal to the left-hand one because R is commutative.</li>
+</ul>
+<p><em>Relation to the records.</em> For m = 2, k = 2 and trivial weights this is <a href="../literature/#bll-2013"><code>bll-2013</code></a> Exercise 3.21 b (p. 106, as recorded in <a href="../multisort-species/">multisort-species</a> §2), whose record proved the bijection in words and checked it at cycle-index level only, noting "the explicit bijection is not implemented". The surface row for 2013 ch. 3 listed "the explicit multisort chain-rule bijection" as open. <em>Computational evidence:</em> φ implemented literally (witness <code>chain_map</code>), well defined, injective, onto the enumerated right-hand side, natural under every multibijection, and weight-preserving with commutative weights, for F ∈ {Z₁ + Z₂, Z₁·Z₂, Φ (functions Z₁ → Z₂), C(Z₁ + Z₂), E(Z₁)·L(Z₂), E₂(Z₁)·Z₂}, G = X_a + X·Y_b, H = Y_c + (X²)_d, on every (U, V) with |U| + |V| ≤ 4 (witness W1, 1 905 structures); a deliberately wrong map (the hole block not split off) is rejected on all 58 structures tried (W5).</p>
+<h3 id="21-specialisations-each-derived-from-the-theorem">2.1 Specialisations, each derived from the theorem<a class="headerlink" href="#21-specialisations-each-derived-from-the-theorem" title="Permanent link">&para;</a></h3>
+<p><em>Independently proved, by evaluating the theorem.</em></p>
+<ol>
+<li><strong>Sum rule.</strong> F = Z₁ + Z₂: F₁ = 1, F₂ = 1, so ∂_i(G + H) ≅ ∂_i G + ∂_i H. φ is here the identity on structures up to the bookkeeping of the outer point: an equality of species, as recorded (<a href="../multisort-species/">multisort-species</a> §2).</li>
+<li><strong>Leibniz rule.</strong> F = Z₁·Z₂: F₁ = 1·Z₂ (the Z₁-slot is the fixed point) and F₂ = Z₁·1, so ∂_i(G·H) ≅ H·∂_i G + G·∂_i H, which is ∂_i G·H + G·∂_i H after the commutativity isomorphism of the product. It is the multisort Leibniz rule of <a href="../multisort-species/">multisort-species</a> §2 and, in one sort, (F·G)′ = F′·G + F·G′ (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Remark 2.29, p. 46, and Exercise 2.32, p. 67, as recorded in <a href="../newton-iteration-virtual-species/">newton-iteration-virtual-species</a>; <a href="../literature/#bll-1998"><code>bll-1998</code></a> Remark 1.4.10, p. 52, as recorded in <a href="../one-hole-word-contexts/">one-hole-word-contexts</a> §1). The witness runs the Leibniz and sum rules through the same <code>chain_map</code> (W2).</li>
+<li><strong>One sort.</strong> k = m = 1 gives (F∘G)′ ≅ (F′∘G)·G′ for G(0) = 0 (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Remark 2.29, p. 46; <a href="../literature/#bll-1998"><code>bll-1998</code></a> Remark 1.4.10, p. 52, eq. 1.4.42; as recorded in <a href="../one-hole-word-contexts/">one-hole-word-contexts</a> §1). <em>Computational evidence:</em> (E∘(X + E₂))′ on [n] has the I(n + 1) structures of involutions, (C∘X)′ has n!, (L∘(X + L₂))′ matches an independent recurrence, n ≤ 4, and φ passes all of W1's checks on them (W3).</li>
+<li><strong>Base cases are not chain-rule instances.</strong> E′ = E, C′ = L (<a href="../literature/#bll-1998"><code>bll-1998</code></a> eq. 1.4.28, p. 49; <a href="../literature/#bll-2013"><code>bll-2013</code></a> Example 2.24, pp. 43–44) and L′ = L·L (<a href="../literature/#bll-1998"><code>bll-1998</code></a> eq. 1.4.37, p. 50; <a href="../literature/#bll-2013"><code>bll-2013</code></a> Example 2.27, p. 45), as recorded in <a href="../differentiation-and-forgetting/">differentiation-and-forgetting</a> and <a href="../one-hole-word-contexts/">one-hole-word-contexts</a> §2, are computed from §1 (restriction to S_{n−1}; <a href="../derivative-as-restriction/">derivative-as-restriction</a> §1 "Instances" derives all three from the molecular formula). The chain rule then carries them through substitution: (E∘G)′ ≅ (E∘G)·G′, (L∘G)′ ≅ (L∘G)²·G′ in the commutative case.</li>
+<li><strong>Pointing and the Euler operator.</strong> F^• = X·F′ in one sort (as recorded in <a href="../functorial-composition/">functorial-composition</a> §2.1 and, with its explicit map and the pointing product and chain rules of <a href="../literature/#bll-2013"><code>bll-2013</code></a> Ex. 2.38, in <a href="../pointing/">pointing</a> §2, §3). In k sorts Σ_i X_i ∂_i F is total pointing, and X_j ∂_i F recolours one element (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Ex. 3.22, as recorded and proved in <a href="../multisort-species/">multisort-species</a> §2). These are uses of §1 together with Leibniz for X_i·(−), not separate laws.</li>
+<li><strong>Two-sort substitution in Newton iteration.</strong> The chain rule ∂_Y F(G) = F′(G)·∂_Y G closes the contact induction of <a href="../newton-iteration-virtual-species/">newton-iteration-virtual-species</a> (case k = 2, m = 1); the Schur-complement step of <a href="../block-newton-substitution/">block-newton-substitution</a> applies it to vectors of sorts. Both use it, extended to virtual species by bilinearity, as those records state; the extension is theirs and is not re-proved here.</li>
+</ol>
+<h2 id="3-master-law-b-the-two-sided-chain-rule-for-naturally-ordered-outer-species">3. Master law B: the two-sided chain rule for naturally ordered outer species<a class="headerlink" href="#3-master-law-b-the-two-sided-chain-rule-for-naturally-ordered-outer-species" title="Permanent link">&para;</a></h2>
+<p><strong>Theorem.</strong> <em>Independently proved, assembling <a href="../noncommutative-weights/">noncommutative-weights</a> §5, <a href="../noncommutative-evaluation/">noncommutative-evaluation</a> §4 and <a href="../noncommutative-newton-strahler/">noncommutative-newton-strahler</a> §1.2.</em> Let R be an associative unital ring, F naturally ordered (α : F → L), and G₁, …, G_m R-weighted with G_r(0) = 0. Weight an F(G)-structure by w(f)·∏ w(γ_B), the blocks taken in α(f)-order. Then the map φ of §2 is a natural bijection</p>
+<p>∂_i F(G₁, …, G_m) ≅ Σ_r (∂_{Z_r}F)(G₁, …, G_m) ∗ ∂_i G_r,</p>
+<p>in which an element of the r-th summand carries the two-sided weight left ⊗ right^op ∈ C(R), with left = w(f̂) times the ordered product of the block weights before the outer point ∗_{Z_r} in α(f̂), and right the ordered product of those after it, and ∗ is the action z ↦ ρ(left ⊗ right^op)(z) = left·z·right on the weight z of the ∂_i G_r-structure. φ preserves weights in this sense: w(s) = left·w(γ_B)·right.</p>
+<p><em>Argument.</em> φ and ψ are those of §2, which used no commutativity in their construction or naturality. By naturality of α, the order α(f̂) is α(f) with B renamed ∗_{Z_r}, so the blocks before and after ∗_{Z_r} are exactly those before and after B; with w(f̂) = w(f), the weight w(f)·∏ splits as left·w(γ_B)·right. No centrality is needed because w(f) stays leftmost. (The one-sided rule of §5.3 does need central outer weights, because there the hole's block is moved in front of w(f).) ∎</p>
+<ul>
+<li><strong>Specialisations.</strong> <em>Independently proved, by evaluation.</em> (a) F = Z₁·Z₂ gives the ordered Leibniz rule ∂(F·G) ≅ (1 ⊗ G^op) ∗ ∂F + (F ⊗ 1^op) ∗ ∂G (<a href="../noncommutative-newton-strahler/">noncommutative-newton-strahler</a> §1.2 rule 2; <a href="../noncommutative-weights/">noncommutative-weights</a> §2 in one sort; on words, ∂_a(pq) = (1, q) ∗ ∂_a p + (p, 1) ∗ ∂_a q, <a href="../one-hole-word-contexts/">one-hole-word-contexts</a> §5). (b) F = L in one sort: (L∘G)′ ≅ (L∘G)·G′·(L∘G), series d/dx (1 − G)⁻¹ = (1 − G)⁻¹G′(1 − G)⁻¹ (<a href="../noncommutative-weights/">noncommutative-weights</a> §5; <a href="../noncommutative-evaluation/">noncommutative-evaluation</a> §4). (c) F = Σ_k Φ_k L_k (every naturally ordered species, <a href="../noncommutative-weights/">noncommutative-weights</a> §3): rule 3 of <a href="../noncommutative-newton-strahler/">noncommutative-newton-strahler</a> §1.2. (d) Word morphisms h : A* → B*: the chain rule ∂_b h(w) = Σ C(h)(c) ∗ d of <a href="../one-hole-word-contexts/">one-hole-word-contexts</a> §5 is the case in which every structure is a word and the outer species is L.</li>
+<li><strong>Overlap with master A.</strong> <em>Independently proved.</em> If R is commutative, ρ(u ⊗ v)(z) = uvz, so applying μ to the context recovers §2's weight w(f̂)·∏_{B′≠B} w(γ_{B′})·w(γ_B). On naturally ordered F with commutative weights, A and B are the same isomorphism φ with the same weights. <em>Computational evidence:</em> for F ∈ {L(Z₁ + Z₂), L(Z₁)·L(Z₂), Z₁·Z₂}, word weights over {a, b, c, d}, G = X_a + (X²)_b, H = Y_c + X_d·Y, |U| + |V| ≤ 3: the same <code>chain_map</code> is two-sided weight-preserving on all 542 structures, and its abelianisation equals the commutative weight (W4).</li>
+</ul>
+<h2 id="4-polynomial-closure-the-operator-calculus">4. Polynomial closure: the operator calculus<a class="headerlink" href="#4-polynomial-closure-the-operator-calculus" title="Permanent link">&para;</a></h2>
+<p><em>As recorded, independently proved in <a href="../species-differential-operators/">species-differential-operators</a>.</em> For F of bounded degree, F(D)G[U] = ⊔_n (F[n] × G[U + [n]])/S_n. X^n(D) = d^n/dX^n (§2 there), (F·K)(D) ≅ F(D)∘K(D) (§3), the Weyl relation F(D)(X·G) ≅ X·F(D)G + F′(D)G (§4), the Leibniz rule F(D)(G·K) ≅ F(Y₁ + Y₂)(D₁, D₂)(G, K) (§5) and the molecular formula (§6).</p>
+<p><em>Independently proved here, by evaluation.</em> At F = X the Weyl relation is (X·G)′ ≅ G + X·G′, the Leibniz rule of §2.1 with one factor X. At F = X the operator Leibniz rule is X(Y₁ + Y₂) = Y₁ + Y₂, giving G′·K + G·K′: §2.1 again. At F = X^n it is the binomial rule for (G·K)^{(n)}, which §2.1 gives by induction. At k = 1 the molecular formula is the restriction formula of §1 (the record says so). So the operator calculus extends the derivative from X to every F of bounded degree, and its laws restrict to §2.1 at F = X. Beyond F = X^n the extension is not a chain rule: E₂(E₂)(Y₁ + Y₂) already has a component whose group is not a product (<a href="../species-differential-operators/">species-differential-operators</a> §5).</p>
+<h2 id="5-where-the-unity-breaks">5. Where the unity breaks<a class="headerlink" href="#5-where-the-unity-breaks" title="Permanent link">&para;</a></h2>
+<p>Each item is a located failure or a different law, not a specialisation.</p>
+<ol>
+<li><strong>Symmetric outer species, noncommutative weights.</strong> <em>As recorded, independently proved in <a href="../noncommutative-weights/">noncommutative-weights</a> §3.</em> No transport-invariant ordered weighting of E∘(X_a + X_b) reproduces the exponential formula; a natural block order exists only when every F-structure is asymmetric. So neither master covers (symmetric F, noncommutative R). Averaging over block orders restores the series law but the weight is no longer an ordered product.</li>
+<li><strong>The one-sided form, noncommutative weights.</strong> <em>As recorded.</em> (F′∘G)·G′ has the right underlying species but the wrong weights: d(G²)/dx at G = ax + bx²/2 (<a href="../noncommutative-weights/">noncommutative-weights</a> §5); (L∘G)′ against (L∘G)²·G′ on a 2-set (<a href="../noncommutative-evaluation/">noncommutative-evaluation</a> §4). <em>Computational evidence here:</em> the one-sided order differs from the true weight for each of the three ordered outer species of W4, while their abelianisations agree.</li>
+<li><strong>Min-ordered substitution on totally ordered labels.</strong> <em>As recorded, independently proved in <a href="../noncommutative-weights/">noncommutative-weights</a> §4.</em> (F ∘_min G)′ = G′·(F′ ∘_min G) for central outer weights: one-sided, because the hole's block has the least minimum and always comes first. It is not an instance of master B (the order is that of labels, not a natural order of F), and it needs transport only along increasing bijections. With commutative weights its series identity is that of the one-sort case of master A. How it matches <a href="../literature/#bll-1998"><code>bll-1998</code></a> ch. 5 is <em>unknown</em> (that record did not read it, and neither does this one).</li>
+<li><strong>Cyclic outer species.</strong> <em>As recorded, independently proved in <a href="../noncommutative-evaluation/">noncommutative-evaluation</a> §4.</em> C is not naturally ordered, but C′ ≅ L is, so trace values lift: (C∘G)′ ≅ G′·(L∘G), an equality of words. There is no natural C∘C → 1 + C: traces of traces do not compose.</li>
+<li><strong>Functorial composition.</strong> <em>As recorded, independently proved in <a href="../functorial-composition/">functorial-composition</a> §2.1 and <a href="../functorial-composition-as-restriction/">functorial-composition-as-restriction</a> §3.</em> (F□G)′ = F□G′ and F′□G = F□(G + E): no chain rule, because the added point enlarges the set of inner structures rather than landing in one block.</li>
+<li><strong>Type series.</strong> <em>As recorded, independently proved in <a href="../differentiation-and-forgetting/">differentiation-and-forgetting</a> §3.</em> X² and E₂ have equal type series and derivatives with different ones, so no derivative law holds on type series; the coarsest series that carries all derivative type series is Z_F(y, x², x³, …) (§4 there).</li>
+</ol>
+<h2 id="6-index-of-recorded-derivative-laws">6. Index of recorded derivative laws<a class="headerlink" href="#6-index-of-recorded-derivative-laws" title="Permanent link">&para;</a></h2>
+<p>The frozen completeness rule (log.md) took every match of "chain rule", "Leibniz" or "product rule" in library/ at master 97c0a48, plus the derivative laws of functorial composition and of the operator calculus. Each is condensed below.</p>
+<table>
+<thead>
+<tr>
+<th>record, place</th>
+<th>statement there</th>
+<th>condensed as</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>multisort-species §2</td>
+<td>sum, Leibniz, mixed partials; chain rule (Ex. 3.21 b), cycle-index check only</td>
+<td>§1; §2 theorem and §2.1.1–2, now with explicit φ</td>
+</tr>
+<tr>
+<td>multisort-species §2</td>
+<td>Euler operator, recolouring (Ex. 3.22)</td>
+<td>§2.1.5</td>
+</tr>
+<tr>
+<td>two-sort-species "Not examined"</td>
+<td>partial derivatives and chain rule of §3.3 not examined there</td>
+<td>§2 (the chain rule); the other items stay with that record</td>
+</tr>
+<tr>
+<td>one-hole-word-contexts §1</td>
+<td>sum, product, chain rules (source anchors)</td>
+<td>§2.1.2–3</td>
+</tr>
+<tr>
+<td>one-hole-word-contexts §5</td>
+<td>ordered product rule, chain rule for word morphisms</td>
+<td>§3 (a), (d)</td>
+</tr>
+<tr>
+<td>noncommutative-weights §2</td>
+<td>ordered Leibniz rule</td>
+<td>§3 (a)</td>
+</tr>
+<tr>
+<td>noncommutative-weights §4</td>
+<td>one-sided chain rule for ∘_min</td>
+<td>§5.3</td>
+</tr>
+<tr>
+<td>noncommutative-weights §5</td>
+<td>two-sided chain rule for ∘_α; one-sided failure</td>
+<td>§3 (b), (c); §5.2</td>
+</tr>
+<tr>
+<td>noncommutative-evaluation §4</td>
+<td>two-sided chain rule; cyclic lift; C∘C obstruction</td>
+<td>§3 (b); §5.4</td>
+</tr>
+<tr>
+<td>noncommutative-newton-strahler §1.2</td>
+<td>rules 1–4 for ∂^nc</td>
+<td>§3 theorem and (a), (c)</td>
+</tr>
+<tr>
+<td>noncommutative-newton-strahler §8</td>
+<td>min-ordered Newton step unknown</td>
+<td>§5.3 (left unknown)</td>
+</tr>
+<tr>
+<td>newton-iteration-virtual-species, newton-iteration-strahler, molecular-algebra</td>
+<td>product and chain rules used, extended to virtual species by bilinearity</td>
+<td>§2.1.2–3, §2.1.6 (extension theirs)</td>
+</tr>
+<tr>
+<td>block-newton-substitution §5</td>
+<td>matrix chain rule in the Schur step</td>
+<td>§2.1.6</td>
+</tr>
+<tr>
+<td>species-differential-operators §2–§6</td>
+<td>X^n(D), Weyl relation, Leibniz via F(Y₁ + Y₂), molecular formula</td>
+<td>§4</td>
+</tr>
+<tr>
+<td>derivative-as-restriction §1, §4</td>
+<td>restriction formula; product rule used for (X·E₄)′</td>
+<td>§1; §2.1.2</td>
+</tr>
+<tr>
+<td>differentiation-and-forgetting §2–§3</td>
+<td>functoriality; product rule for (X²)′; type-series failure</td>
+<td>§1; §2.1.2; §5.6</td>
+</tr>
+<tr>
+<td>functorial-composition §2.1; functorial-composition-as-restriction §3</td>
+<td>(F□G)′ = F□G′</td>
+<td>§5.5</td>
+</tr>
+<tr>
+<td>pointing §3 (integrated after this index was frozen, master b4a1f83)</td>
+<td>product and chain rules for pointing, (F∘G)• ≅ (F′∘G)·G• (Ex. 2.38)</td>
+<td>§2.1.5: F• = X·F′ turns master A's one-sort case into the pointing rules</td>
+</tr>
+<tr>
+<td>substitution-exercises §11 (likewise)</td>
+<td>F′[σ] := F[σ⁺] well defined without choosing ∗ (Ex. 2.29)</td>
+<td>§1 (the one definition)</td>
+</tr>
+<tr>
+<td>multisort-newton-strahler §7 (likewise)</td>
+<td>multisort product and partial chain rules extended to virtual species</td>
+<td>§2.1.6 (extension theirs)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="7-open-from-here">7. Open from here<a class="headerlink" href="#7-open-from-here" title="Permanent link">&para;</a></h2>
+<ul>
+<li><em>Unknown.</em> A single statement containing both masters: a context-valued derivative for symmetric outer species would need a natural block order, which §5.1 excludes; whether a partially commutative weight ring (commuting exactly the weights that symmetries exchange) admits one is open, as in <a href="../noncommutative-evaluation/">noncommutative-evaluation</a> §6.</li>
+<li><em>Unknown.</em> The multisort cycle-index form of master A (Z of ∂_i F as a derivative of Z_F in the sort-i variables) is not recorded in the library; this record does not supply it.</li>
+<li><em>Unknown.</em> Whether master A holds, with the same φ, for weights in a commutative semiring without subtraction (nothing in the argument subtracts; not checked).</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../block-newton-substitution/">Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems</a> — cited in the argument</li>
+<li><a href="../differentiation-and-forgetting/">Differentiation under forgetting</a> — declared dependency; cited in the argument</li>
+<li><a href="../functorial-composition-as-restriction/">Functorial composition as restriction</a> — declared dependency; cited in the argument</li>
+<li><a href="../functorial-composition/">Functorial composition as restriction along a homomorphism</a> — declared dependency; cited in the argument</li>
+<li><a href="../multisort-species/">Multisort species: equivalence of definitions, partial-derivative calculus, types by a sort, polynomiality, and exhaustive naturality checks</a> — declared dependency; cited in the argument</li>
+<li><a href="../newton-iteration-virtual-species/">Newton iteration for implicit species: Strahler classes and exact contact</a> — declared dependency; cited in the argument</li>
+<li><a href="../noncommutative-newton-strahler/">Noncommutative and valuation-graded multisort Newton–Strahler iteration</a> — declared dependency; cited in the argument</li>
+<li><a href="../noncommutative-evaluation/">Noncommutative evaluation along species structures</a> — declared dependency; cited in the argument</li>
+<li><a href="../one-hole-word-contexts/">One-hole word contexts and their composition</a> — declared dependency; cited in the record's fields; cited in the argument</li>
+<li><a href="../pointing/">Pointing: the operator X·D and what it counts</a> — cited in the argument</li>
+<li><a href="../species-differential-operators/">Species differential operators</a> — declared dependency; cited in the argument</li>
+<li><a href="../derivative-as-restriction/">The derivative as restriction</a> — declared dependency; cited in the argument</li>
+<li><a href="../two-sort-species/">Two-sort species: functions, octopuses, mixed permutations, graphs, cutting cycles and types according to a sort</a> — declared dependency</li>
+<li><a href="../noncommutative-weights/">Weights that do not commute</a> — declared dependency; cited in the argument</li>
+</ul>
+<p><strong>Used by</strong></p>
+<ul>
+<li><a href="../differentiation-and-forgetting/">Differentiation under forgetting</a> — cited in the record's fields</li>
+<li><a href="../multisort-species/">Multisort species: equivalence of definitions, partial-derivative calculus, types by a sort, polynomiality, and exhaustive naturality checks</a> — cited in the record's fields; cited in the argument</li>
+<li><a href="../noncommutative-evaluation/">Noncommutative evaluation along species structures</a> — cited in the record's fields</li>
+<li><a href="../one-hole-word-contexts/">One-hole word contexts and their composition</a> — cited in the record's fields</li>
+<li><a href="../species-differential-operators/">Species differential operators</a> — cited in the record's fields</li>
+<li><a href="../derivative-as-restriction/">The derivative as restriction</a> — cited in the record's fields</li>
+<li><a href="../noncommutative-weights/">Weights that do not commute</a> — cited in the record's fields</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/0a12b74c62ed725acaf8abee320c749cd79f32a8/research/structural-identities/derivative-calculus/witness.py"><code>research/structural-identities/derivative-calculus/witness.py</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/0a12b74c62ed725acaf8abee320c749cd79f32a8/research/structural-identities/derivative-calculus/log.md"><code>research/structural-identities/derivative-calculus/log.md</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>

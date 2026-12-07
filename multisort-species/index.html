@@ -919,6 +919,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../derivative-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative calculus, condensed
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../dissymmetry-trees/" class="md-nav__link">
         
   
@@ -1471,7 +1498,8 @@
 <p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9; extracted text, figures not seen; printed page = PDF leaf − 4): §3.2.1 pp. 84–87 (Definitions 3.18–3.20, 3.22, Remarks 3.21, 3.23); §3.2.2 p. 89 (partial derivatives, chain rule), p. 90 (Definition 3.27, (3.13), (3.14)), pp. 92–94 (Definitions 3.30, 3.31, (3.15)); Exercises 3.13 (pp. 102–103), 3.18 (p. 105, for B), 3.19 (p. 105), 3.20–3.22 (p. 106), 3.27 (p. 107). <a href="../literature/#bll-1998"><code>bll-1998</code></a> not read; locators there unknown.</p>
 <p><strong>Dependencies.</strong> <a href="../two-sort-species/">two-sort-species</a> (Ex. 3.14–3.17, 3.23–3.26, with proofs), <a href="../species-axioms-and-cycle-types/">species-axioms-and-cycle-types</a> (unisort S_n-sets, Burnside form), <a href="../functorial-composition/">functorial-composition</a>.</p>
 <p><strong>Record type.</strong> law (complement to <a href="../two-sort-species/">two-sort-species</a>: the parts of bll-2013 §3.2 and its exercises that record does not treat, plus an independent exhaustive witness for its natural isomorphisms)</p>
-<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/3c00545a0a2dfad845c8f9249bad8ee1859e7e43/library/laws/multisort-species.md">library/laws/multisort-species.md</a> at the revision that last changed it.</p>
+<p><strong>Condensed in.</strong> <a href="../derivative-calculus/">derivative-calculus</a> §1, §2 (sum, Leibniz, mixed partials and the chain rule of §2 here, as instances of one multisort weighted chain rule with an explicit natural isomorphism; added 7 December 2026).</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/0a12b74c62ed725acaf8abee320c749cd79f32a8/library/laws/multisort-species.md">library/laws/multisort-species.md</a> at the revision that last changed it.</p>
 </div>
 <p>Exercise statements are source-stated; solutions and readings are this record's, with the standing given.</p>
 <h2 id="1-two-descriptions-of-a-multisort-species-remark-321-ex-319">1. Two descriptions of a multisort species (Remark 3.21, Ex. 3.19)<a class="headerlink" href="#1-two-descriptions-of-a-multisort-species-remark-321-ex-319" title="Permanent link">&para;</a></h2>
@@ -1479,7 +1507,7 @@
 <p><em>Independently proved, used throughout the witness.</em> (a) A k-sort species is a family of finite S_{n₁} × … × S_{n_k}-sets; types are orbits. (b) Equal cycle types in every sort give conjugate multibijections, so |Fix F[σ, θ]| depends only on the pair of cycle types and Z_F is well defined. (c) If both transports are homomorphisms, φ∘F[t] = G[t]∘φ for adjacent transpositions t of each sort implies naturality for every multibijection (induction on word length); and functoriality itself follows from F[Id] = Id and F[t∘g] = F[t]∘F[g] for all g and all such t. The witness checks exactly these, for every species it builds.</p>
 <h2 id="2-partial-derivative-calculus-322-p-89-ex-321-322">2. Partial-derivative calculus (§3.2.2 p. 89, Ex. 3.21, 3.22)<a class="headerlink" href="#2-partial-derivative-calculus-322-p-89-ex-321-322" title="Permanent link">&para;</a></h2>
 <p><em>Independently proved; natural isomorphisms witnessed n, k ≤ 2 for (Φ, Sur), (Inj, X·Y), (C_alt, Bij).</em> ∂(F+G)/∂X = ∂F/∂X + ∂G/∂X and ∂²F/∂X∂Y = ∂²F/∂Y∂X are equalities of species (same structures, same transport). Leibniz: in an (F·G)-structure on (U + {∗_X}, V), ∗_X lies in the F-part or the G-part, giving ∂F/∂X·G + F·∂G/∂X.</p>
-<p><em>Chain rule (Ex. 3.21 b; independently proved, finite witness at cycle-index level only).</em> ∂F(G,H)/∂X = F_X(G,H)·∂G/∂X + F_Y(G,H)·∂H/∂X. In an F(G,H)-structure on (U + {∗_X}, V) the point ∗_X lies in exactly one block B. If B is a G-block, then B with ∗_X is a ∂G/∂X-structure, and the remaining blocks, with B's slot as the distinguished X-point, form an F_X(G,H)-structure; an H-block gives the second term. This is a natural bijection. The witness compares cycle indices for F = Φ, G = X + X·Y, H = Y + X², n, k ≤ 3 (structures exist at every n, k checked); the explicit bijection is not implemented.</p>
+<p><em>Chain rule (Ex. 3.21 b; independently proved, finite witness at cycle-index level only).</em> ∂F(G,H)/∂X = F_X(G,H)·∂G/∂X + F_Y(G,H)·∂H/∂X. In an F(G,H)-structure on (U + {∗_X}, V) the point ∗_X lies in exactly one block B. If B is a G-block, then B with ∗_X is a ∂G/∂X-structure, and the remaining blocks, with B's slot as the distinguished X-point, form an F_X(G,H)-structure; an H-block gives the second term. This is a natural bijection. The witness compares cycle indices for F = Φ, G = X + X·Y, H = Y + X², n, k ≤ 3 (structures exist at every n, k checked); the explicit bijection is not implemented. (Implemented and checked exhaustively, natural under every multibijection and weight-preserving, in <a href="../derivative-calculus/">derivative-calculus</a> §2, 7 December 2026.)</p>
 <p><em>Ex. 3.22 (interpretation, independently proved; counts witnessed in two sorts, n, k ≤ 3 for Φ, Sur, C_alt).</em> (a) Σ_i X_i ∂F/∂X_i is total pointing: an F-structure with one distinguished element of any sort, so it multiplies |F[U]| by ‖U‖. (b) X₂ ∂F/∂X₁: an element v of sort 2 together with an F-structure on (U₁ + {v}, U₂ − {v}) — v is used as an element of sort 1. (c) Σ_{i≠j} X_i ∂F/∂X_j: F-structures with one distinguished element whose own sort i differs from the sort j it occupies. (c) is not checked.</p>
 <h2 id="3-types-according-to-a-sort-formula-315-a-in-general-ex-320-c-d">3. Types according to a sort: formula (3.15 a) in general (Ex. 3.20 c, d)<a class="headerlink" href="#3-types-according-to-a-sort-formula-315-a-in-general-ex-320-c-d" title="Permanent link">&para;</a></h2>
 <p><em>Independently proved.</em> σ ∈ S(U) fixes the Y-type (S(V)-orbit) O of s iff F[σ, θ](s) = s for some θ. For a σ-fixed orbit, the pairs (θ, s ∈ O) with F[σ, θ](s) = s number exactly k!: for each s the admissible θ form a coset of its stabiliser in S(V), of size k!/|O|. A non-fixed orbit contributes no pair. So the number of σ-fixed Y-types with |V| = k is (1/k!) Σ_θ |Fix F[σ, θ]|, and summing gives Z_{τ_{Y;y}F}(x₁, x₂, …) = Z_F(x₁, x₂, …; y, y², …); (3.15 b, c) follow by (3.13), (3.14). <a href="../two-sort-species/">two-sort-species</a> §0 checks instances; this is the general argument. <em>Finite witness:</em> direct orbit computation against Z_F for Φ, Sur, Γ, Γ_mult, S(X+Y) (boxes up to n, k ≤ 4). <em>Ex. 3.20 c (finite witness only):</em> (3.13) and (3.14) against direct counts and union-find orbit counts for Φ, Sur, S^mix, C_alt, C(X+Y), n, k ≤ 3.</p>
@@ -1505,11 +1533,13 @@
 <ul>
 <li><a href="../functorial-composition/">Functorial composition as restriction along a homomorphism</a> — declared dependency</li>
 <li><a href="../species-axioms-and-cycle-types/">Species as S_n-sets: functoriality, isomorphism types, cycle types of transport</a> — declared dependency</li>
+<li><a href="../derivative-calculus/">The derivative calculus, condensed</a> — cited in the record's fields; cited in the argument</li>
 <li><a href="../two-sort-species/">Two-sort species: functions, octopuses, mixed permutations, graphs, cutting cycles and types according to a sort</a> — declared dependency; cited in the record's fields; cited in the argument</li>
 <li><a href="../weighted-species-exercises/">Weighted species in practice: summability, first-return bijections, plethysm convention, Hermite and Laguerre models</a> — cited in the argument</li>
 </ul>
 <p><strong>Used by</strong></p>
 <ul>
+<li><a href="../derivative-calculus/">The derivative calculus, condensed</a> — declared dependency; cited in the argument</li>
 <li><a href="../two-sort-function-species/">Two-sort species, further notes: when types forget nothing, the literal reading of Ex. 3.17 b, the degree reading of Ex. 3.27, and a third derivation</a> — declared dependency; cited in the record's fields; cited in the argument</li>
 </ul>
 <p><strong>Evidence in the public repository</strong></p>
