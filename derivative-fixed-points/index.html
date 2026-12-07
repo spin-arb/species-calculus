@@ -1,0 +1,1845 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="(1) Ω[U] is a two-element set for every finite U, including ∅, on which σ acts by its sign; Ω′ ≅ Ω by appending ∗ last. (2) G′ ≅ G iff G ≅ aE + bΩ for unique a, b ≥ 0. More generally G^{(k)} ≅ G iff G ≅ Σ{r mod k} (ar E{≡r} + br Ω{≡r}). (3) For species, the series condition already suffices: …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/derivative-fixed-points/">
+      
+      
+      
+        <link rel="prev" href="../species-differential-operators/">
+      
+      
+        <link rel="next" href="../species-powers/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Species fixed by differentiation - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Species fixed by differentiation
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../associated-series/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associated series from transport
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-newton-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Derivative exercises of the 2013 manuscript
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort combinatorial Newton iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-axioms-and-cycle-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species as S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species fixed by differentiation
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species fixed by differentiation
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-the-species-ω-of-signed-orientations" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. The species Ω of signed orientations
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. The species Ω of signed orientations">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-derivative-of-ω" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The derivative of Ω
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-classification-of-g--g-and-gk--g" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Classification of G′ ≅ G and G^{(k)} ≅ G
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-the-cycle-index-equation-already-forces-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. The cycle-index equation already forces it
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-several-sorts-gx--g" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Several sorts: ∂G/∂X ≅ G
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-weighted-species" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Weighted species
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-the-exponential-intertwiner-and-its-converse" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. The exponential intertwiner and its converse
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-g--mg-what-is-known" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. G′ ≅ m·G: what is known
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-unknowns" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        8. Unknowns
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../structured-words-and-relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structured words, structured relations and pure complexes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Substitution of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sum-and-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Sum and product of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative calculus, condensed
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dissymmetry-trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The dissymmetry identity for trees
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../series-invariant-hierarchy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The three series as invariants of isomorphism (bll-2013 §1.2)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-function-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species, further notes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-species-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted species in practice
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-the-species-ω-of-signed-orientations" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. The species Ω of signed orientations
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. The species Ω of signed orientations">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-derivative-of-ω" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The derivative of Ω
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-classification-of-g--g-and-gk--g" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Classification of G′ ≅ G and G^{(k)} ≅ G
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-the-cycle-index-equation-already-forces-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. The cycle-index equation already forces it
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-several-sorts-gx--g" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Several sorts: ∂G/∂X ≅ G
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-weighted-species" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Weighted species
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-the-exponential-intertwiner-and-its-converse" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. The exponential intertwiner and its converse
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-g--mg-what-is-known" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. G′ ≅ m·G: what is known
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-unknowns" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        8. Unknowns
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>derivative-fixed-points</code></div>
+
+<h1 id="species-fixed-by-differentiation">Species fixed by differentiation<a class="headerlink" href="#species-fixed-by-differentiation" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>(1) Ω[U] is a two-element set for every finite U, including ∅, on which σ acts by its sign; Ω′ ≅ Ω by appending ∗ last. (2) <strong>G′ ≅ G iff G ≅ aE + bΩ</strong> for unique a, b ≥ 0. More generally G^{(k)} ≅ G iff G ≅ Σ_{r mod k} (a_r E_{≡r} + b_r Ω_{≡r}). (3) For species, the series condition already suffices: ∂Z_G/∂x₁ = Z_G iff G′ ≅ G, although many series satisfy the differential equation, and the exponential generating series alone does not suffice. (4) In several sorts, ∂G/∂X ≅ G iff G ≅ Θ(T), for a species T in the other sorts with a natural involution, where Θ(T)[U; V] = (Ω[U] × T[V])/C₂. The solutions are not all of the form E(X)·A(Y) + Ω(X)·B(Y): Ω(X + Y) is one that is not. (5) Weighted: G ≅ Σ_w (a_w E + b_w Ω) with structures of weight w. (6) The regrouping (G(H)·F)′ ≅ G(H)·(F′ + H′·F), for all F and all H with H(0) = 0, holds exactly when G ≅ aE + bΩ. This settles the unknown of <a href="../derivative-exercises/">derivative-exercises</a> §6: Ω is a species other than a multiple of E with Ω′ ≅ Ω.</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked on each assertion. Nothing here has had a second reader.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> F′ is the derivative, F′[U] = F[U + {∗}], F′[σ] = F[σ + id_∗] (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Definition 2.22, p. 43); F^{(k)} the k-th derivative; ∂/∂X the partial derivative of a species in several sorts (<a href="../literature/#bll-2013"><code>bll-2013</code></a> §3.2, Ex. 3.21, p. 106). G_n is the degree-n part of G, an S_n-set. For a residue r mod k, F_{≡r} = Σ_{n ≡ r (mod k)} F_n. E is the species of sets, E_n its degree-n part. sgn is the sign of a permutation. <strong>Ω</strong>, the species of <em>signed orientations</em>, is defined in §1. "Restriction" of an S_{n+k}-set to S_n is along σ ↦ σ + id on the k extra points.</p>
+<p><strong>Hypotheses.</strong> species of structures (finite sets and bijections, F[U] finite). No hypothesis on G[∅]. Substitution G(H) needs H[∅] = ∅ (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Definition 2.14, p. 37).</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9), read in extracted text, not image-checked: Definition 2.14 (p. 37), Definition 2.22 (p. 43), Exercise 2.36 (p. 68), §3.2 and Exercise 3.21 (pp. 84–88, 106). The question itself comes from <a href="../derivative-exercises/">derivative-exercises</a> §6 and §9, not from the source. Neither the species Ω nor any statement below is located in <a href="../literature/#bll-2013"><code>bll-2013</code></a>. <a href="../literature/#bll-1998"><code>bll-1998</code></a> was not consulted: whether it treats this question is <em>unknown</em>. One standard fact of group theory is used: for N ≥ 5 the normal subgroups of S_N are 1, A_N and S_N.</p>
+<p><strong>Dependencies.</strong> <a href="../derivative-as-restriction/">derivative-as-restriction</a> §1 (a species is, degree by degree, an S_n-set; the derivative is restriction to S_{n−1}); <a href="../derivative-exercises/">derivative-exercises</a> §6 (the regrouping and the open question); <a href="../multisort-species/">multisort-species</a> (two-sort species and partial derivatives); <a href="../cartesian-product/">cartesian-product</a> (marks; the cycle index is not a complete invariant from degree 3); finite checks in <a href="https://github.com/spin-arb/species-calculus/blob/ddbbdc884a11147596151cbeca686e918db09be7/research/structural-operations/derivative-fixed-points/witness.py">witness.py</a> (76 255 checks, 0 failures).</p>
+<p><strong>Record type.</strong> law (a classification with a completeness proof, its multisort and weighted forms, a cycle-index characterisation, and a consequence for the exponential intertwiner)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/ddbbdc884a11147596151cbeca686e918db09be7/library/laws/derivative-fixed-points.md">library/laws/derivative-fixed-points.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-the-species-ω-of-signed-orientations">1. The species Ω of signed orientations<a class="headerlink" href="#1-the-species-ω-of-signed-orientations" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> For a finite set U with n elements, let S_n act on Bij([n], U) × {+1, −1} by π·(f, ε) = (f∘π⁻¹, sgn(π)·ε), and let Ω[U] be the set of orbits. Transport along a bijection σ : U → V is [f, ε] ↦ [σ∘f, ε]. This is well defined because σ acts on the left and π on the right. It is functorial because composing on the left is.</p>
+<ul>
+<li><strong>Two structures on every set.</strong> S_n acts freely on Bij([n], U), so each orbit has n! elements. There are 2·n! pairs, hence two orbits, including n = 0 (the empty bijection with ε = ±1) and n = 1.</li>
+<li><strong>The action is the sign.</strong> For σ ∈ S(U) and any f, σ∘f = f∘(f⁻¹σf), so σ·[f, ε] = [f, sgn(f⁻¹σf)·ε] = [f, sgn(σ)·ε]. So in degree n ≥ 2, Ω_n is the transitive S_n-set S_n/A_n, that is X^n/A_n. In degrees 0 and 1, Ω_n = 2E_n.</li>
+<li><strong>Interpretation.</strong> Ω[U] is the set of orientations of the real vector space ℝ^U, with the usual convention that the zero space has two orientations, and permutation matrices act by their determinant.</li>
+<li><strong>Series.</strong> fix Ω[σ] = 2 if σ is even and 0 if odd. Hence Z_Ω = exp(Σ_{k≥1} x_k/k) + exp(Σ_{k≥1} (−1)^{k−1} x_k/k) = Z_E + Σ_n (1/n!) Σ_{σ∈S_n} sgn(σ) x^σ. The generating series is Ω(x) = 2e^x and the type series is Ω̃(x) = 1/(1 − x) + 1 + x: two types in degrees 0 and 1, one from degree 2 on.</li>
+</ul>
+<p><em>Computational evidence.</em> Functoriality on all pairs of permutations of [n], n ≤ 5, and along composable bijections between three distinct label sets, n ≤ 4. The orbit definition and the count of two structures, n ≤ 5. Z_Ω against brute-force fixed-point counts, degree ≤ 7. Number of types, degree ≤ 6. (witness §1)</p>
+<h3 id="the-derivative-of-ω">The derivative of Ω<a class="headerlink" href="#the-derivative-of-ω" title="Permanent link">&para;</a></h3>
+<p><em>Independently proved.</em> φ_U : Ω[U] → Ω[U + {∗}], [f, ε] ↦ [f ⊕ ∗, ε], where f ⊕ ∗ : [n + 1] → U + {∗} extends f by n + 1 ↦ ∗.</p>
+<ul>
+<li><strong>Well defined.</strong> For π ∈ S_n, (f∘π⁻¹) ⊕ ∗ = (f ⊕ ∗)∘(π + id)⁻¹ and sgn(π + id) = sgn(π).</li>
+<li><strong>Inverse.</strong> Every g : [n + 1] → U + {∗} is (f ⊕ ∗)∘π for a unique π ∈ S_{n+1} moving the position of ∗ to n + 1 and a bijection f : [n] → U; send [g, ε] to [f, sgn(π)·ε]. Both composites are identities by the orbit relation.</li>
+<li><strong>Naturality.</strong> (σ + id_∗)∘(f ⊕ ∗) = (σ∘f) ⊕ ∗, so φ_V ∘ Ω[σ] = Ω′[σ] ∘ φ_U for every bijection σ : U → V.</li>
+<li><strong>Boundary.</strong> U = ∅: φ sends [∅, ε] to the orientation of the singleton {∗} with sign ε.</li>
+<li><strong>Higher derivatives.</strong> Appending ∗₁, …, ∗_k in a fixed order gives Ω ≅ Ω^{(k)} by the same argument. Appending ∗ first instead of last is also a natural isomorphism. It differs from φ by the sign (−1)^n, so Ω′ ≅ Ω has two natural isomorphisms.</li>
+</ul>
+<p>E′ ≅ E by the unique map E[U] → E[U + {∗}], so (aE + bΩ)′ ≅ aE + bΩ for all a, b.</p>
+<p><em>Computational evidence.</em> φ bijective with both inverse composites, n ≤ 5. Naturality for every bijection from [n] onto three label sets, n ≤ 5. The k-fold map is natural, k ≤ 3, n ≤ 4. A negative control that flips the sign when the least label is odd fails naturality, as it must. (witness §2)</p>
+<h2 id="2-classification-of-g--g-and-gk--g">2. Classification of G′ ≅ G and G^{(k)} ≅ G<a class="headerlink" href="#2-classification-of-g--g-and-gk--g" title="Permanent link">&para;</a></h2>
+<p><strong>Lemma A (small index).</strong> <em>Standard, with proof.</em> Let N ≥ 5 and let H ≤ S_N have index m &lt; N. Then H = S_N or H = A_N. <em>Proof.</em> The action on the m cosets of H is a homomorphism ρ : S_N → S_m with ker ρ ⊆ H. ker ρ is normal, so it is 1, A_N or S_N. It is not 1, because |S_N| = N! &gt; m! ≥ |ρ(S_N)|. So A_N ⊆ ker ρ ⊆ H. <em>Computational evidence:</em> every homomorphism S_N → S_m enumerated through the Coxeter presentation has image of order at most 2, for (N, m) with N = 5, m ≤ 4; N = 6, m ≤ 5; N = 7, m ≤ 4 (2, 10 and 26 homomorphisms at (5, 2), (5, 4) and (6, 5)). As a control, S₄ → S₄ admits an isomorphism. (witness §3)</p>
+<p><strong>Theorem 1.</strong> <em>Independently proved.</em> Let k ≥ 1. A species G satisfies G^{(k)} ≅ G if and only if</p>
+<p>G ≅ Σ_{r=0}^{k−1} (a_r E_{≡r} + b_r Ω_{≡r})</p>
+<p>for non-negative integers a_r, b_r, and these are unique. For k = 1: G′ ≅ G iff G ≅ aE + bΩ.</p>
+<ul>
+<li><strong>Sufficiency.</strong> E_{≡r}^{(k)} = E_{≡r}, because E_{n}^{(k)} ≅ E_{n−k}. Likewise Ω_{≡r}^{(k)} ≅ Ω_{≡r} by the k-fold map of §1, which preserves degree residues.</li>
+<li><strong>Restriction.</strong> G^{(k)} ≅ G says that, for every n, the S_n-set G_n is isomorphic to the restriction of G_{n+k} to S_n (<a href="../derivative-as-restriction/">derivative-as-restriction</a> §1). By induction G_n is isomorphic to the restriction of G_{n+jk}, for every j ≥ 0.</li>
+<li><strong>Bounded size.</strong> In particular |G_{n+k}| = |G_n|, so |G_n| ≤ M := max_{r&lt;k} |G_r| for all n.</li>
+<li><strong>Large degrees.</strong> Fix N ≥ max(5, M + 1). Every orbit of G_N has size at most M &lt; N, so by Lemma A its stabiliser is S_N or A_N. The orbit is therefore E_N or Ω_N, and G_N ≅ α_N E_N + β_N Ω_N, and likewise for every larger degree.</li>
+<li><strong>Constancy.</strong> E_{n+k} restricts to E_n and Ω_{n+k} to Ω_n (the sign of σ + id is the sign of σ). For n ≥ 2, E_n and Ω_n are non-isomorphic transitive S_n-sets, so the decomposition into them is unique. Hence α_n = α_{n+k} and β_n = β_{n+k} for n ≥ N. Call the common values along the residue class of r: a_r and b_r.</li>
+<li><strong>Low degrees.</strong> For n &lt; N with n ≡ r, choose j with n + jk ≥ N. Then G_n is isomorphic to the restriction of a_r E_{n+jk} + b_r Ω_{n+jk}, which is a_r E_n + b_r Ω_n.</li>
+<li><strong>Assembly.</strong> A family of S_n-equivariant bijections G_n ≅ (a_r E + b_r Ω)_n, one for each n, determines an isomorphism of species, by transport along the bijections U ≅ [n] (<a href="../derivative-as-restriction/">derivative-as-restriction</a> §1). The isomorphism is not canonical. Each degree-n bijection is chosen.</li>
+<li><strong>Uniqueness.</strong> a_r and b_r are read off any degree n ≡ r with n ≥ 2, as the multiplicities of E_n and Ω_n.</li>
+</ul>
+<p><em>Observation.</em> The proof determines G from its large-degree parts by restriction, so there are no "exotic" low-degree solutions. Ω_0 = 2·1 and Ω_1 = 2X, so G(0) = a_0 + 2b_0 in the k = 1 case. The constant term does not separate a from b; the degree-2 part does.</p>
+<h2 id="3-the-cycle-index-equation-already-forces-it">3. The cycle-index equation already forces it<a class="headerlink" href="#3-the-cycle-index-equation-already-forces-it" title="Permanent link">&para;</a></h2>
+<p><strong>Lemma C.</strong> <em>Independently proved.</em> If an S_n-set A has the cycle index of aE_n + bΩ_n, then A ≅ aE_n + bΩ_n. <em>Proof.</em> The cycle index gives fix_A(σ) = a + 2b = |A| for every even σ, so A_n fixes every point. Every stabiliser therefore contains A_n, and every orbit is E_n or Ω_n. For n ≥ 2 the number of E_n orbits is fix_A of a transposition, which is a. For n ≤ 1 both sides are a + 2b trivial points.</p>
+<p><strong>Theorem 2.</strong> <em>Independently proved.</em> For a species G and k ≥ 1, the following are equivalent: (i) G^{(k)} ≅ G; (ii) Z_{G^{(k)}} = Z_G, that is ∂^k Z_G/∂x₁^k = Z_G; (iii) G has the form of Theorem 1.</p>
+<ul>
+<li>(i) ⇒ (ii) holds always. (iii) ⇒ (i) is Theorem 1.</li>
+<li>(ii) ⇒ (iii). Z_{F′} = ∂Z_F/∂x₁ (<a href="../derivative-exercises/">derivative-exercises</a> §2), and the degree-n part of Z_{G^{(k)}} is the cycle index of the restriction of G_{n+k}. Comparing coefficients of x₁^n gives |G_{n+k}| = |G_n|, so sizes are bounded. The large-degree step of Theorem 1 then uses sizes only, giving G_N ≅ α_N E_N + β_N Ω_N for N large. Equality of the cycle indices of G_N and of the restriction of G_{N+k} forces α and β to be constant along residues, because Z_{E_N} and Z_{Ω_N} are linearly independent for N ≥ 2. For lower n, Z_{G_n} equals the cycle index of a_r E_n + b_r Ω_n, so Lemma C gives the isomorphism.</li>
+</ul>
+<p><em>Why this is not automatic.</em> As series, ∂Z/∂x₁ = Z has the solutions e^{x₁}·Φ(x₂, x₃, …) for every Φ. Species realise only the two-parameter cone a·Z_E + b·Z_Ω. The cycle index is not a complete invariant in general: among S₄-sets of size at most 12 there are 32 pairs with equal cycle index that are not isomorphic, for instance 2·X⁴/D₄ + X⁴/A₄ and X⁴/V₄ + 2E₄, with V₄ the normal Klein group. Lemma C says that the particular sets aE_n + bΩ_n have no such twin. <em>Computational evidence:</em> no S₄-set of size at most 8 shares the cycle index of aE₄ + bΩ₄ without being isomorphic to it. Lemma C's mechanism checked on the 11 transitive S₄-sets. The 32 twin pairs, as a control that the search can find twins. (witness §6)</p>
+<p><em>Independently proved.</em> The generating series is not enough. Any species with |G_n| = 2 for all n has G(x) = 2e^x, and each G_n with n ≥ 2 may independently be 2E_n or Ω_n, because A_n is the only subgroup of index 2. For example, 2E_{≡0} + Ω_{≡1} (residues mod 2) has G(x) = 2e^x, but G′ ≅ 2E_{≡1} + Ω_{≡0} ≇ G. So ∂_x G(x) = G(x) does not imply G′ ≅ G. The type series separates this example, since G̃ counts 2 types in degree 2 and G̃′ one.</p>
+<h2 id="4-several-sorts-gx--g">4. Several sorts: ∂G/∂X ≅ G<a class="headerlink" href="#4-several-sorts-gx--g" title="Permanent link">&para;</a></h2>
+<p>Let Y = (Y₁, …, Y_s) be further sorts, s ≥ 0, and let T be a species in Y with a natural involution ι, meaning ι_V : T[V] → T[V] with ι² = id and ι T[τ] = T[τ] ι. Define</p>
+<p>Θ(T)[U; V] = (Ω[U] × T[V]) / C₂,</p>
+<p>where C₂ acts by (o, t) ↦ (−o, ι t), and transport is componentwise. <em>Independently proved.</em> This is well defined because ι commutes with transport and negation of the orientation commutes with Ω[σ]. |Θ(T)[U; V]| = |T[V]|, since the action of C₂ is free. Choosing the + orientation of U as representative, (σ, τ) acts on T[V] by t ↦ ι^{[σ odd]} T[τ] t.</p>
+<p><strong>Theorem 3.</strong> <em>Independently proved.</em> Let G = G(X; Y) and k ≥ 1. Then ∂^k G/∂X^k ≅ G iff G ≅ Σ_{r mod k} Θ(T_r)_{≡r}, where Θ(T)_{≡r} keeps the X-degrees n ≡ r. The species-with-involution (T_r, ι_r) are unique up to isomorphism. For k = 1: ∂G/∂X ≅ G iff G ≅ Θ(T).</p>
+<ul>
+<li><strong>Sufficiency.</strong> [o, t] ↦ [o ⊕ ∗, t], with the map φ of §1 on the orientation, is natural in (σ, τ) and well defined because φ commutes with negation.</li>
+<li><strong>Necessity.</strong> Fix the Y-sizes m. The S_n × S_m-sets G_{n,m} have constant size along X-degree residues, as in Theorem 1. For n ≥ max(5, |G_{n,m}| + 1), let H be the stabiliser of a point. Then H ∩ (S_n × 1) has index at most |S_n × S_m : H| &lt; n in S_n. So by Lemma A it contains A_n × 1. Hence the S_n × S_m-set is inflated along sgn × id from a C₂ × S_m-set, that is, from a set T_{r,m} with an S_m-action and a commuting involution, the image of an odd σ. Restriction from S_{n+k} to S_n commutes with this inflation, so T_{r,m} is constant along residues. Inflation along a surjective homomorphism is injective on isomorphism classes, so T_{r,m} is unique. The family (T_{r,m})_m is a species in Y with a natural involution, and lower X-degrees follow by restriction, as in Theorem 1.</li>
+<li><strong>Recovery of the single-sort case.</strong> With no Y, T is a finite set with an involution, a fixed points and b two-element orbits. A fixed point contributes E and a free orbit contributes Ω, which recovers Theorem 1.</li>
+<li><strong>Familiar solutions.</strong> ι = id gives Θ(A) ≅ E(X)·A(Y). T = 2B with the swap gives Ω(X)·B(Y). T = Ω(Y) with negation gives Ω(X + Y), the orientations of ℝ^{U+V}. The sign of (σ, τ) acting on U + V is sgn σ · sgn τ, which is the action on Θ(Ω(Y)).</li>
+<li><strong>Not every solution splits.</strong> Ω(X + Y) is not isomorphic to any E(X)·A(Y) + Ω(X)·B(Y). In bidegree (2, 2), Ω(X + Y) has no point fixed by ((1 2), id) and two fixed by ((1 2), (1 2)). In E(X)·A(Y) + Ω(X)·B(Y), the fixed points of ((1 2), id) number |A[2]|, so that would force A[2] = ∅. The Ω(X)·B(Y) part has no point fixed by any ((1 2), τ), because the orientation changes sign. This would leave zero points fixed by ((1 2), (1 2)), not two. So the involution of T carries information that a sum decomposition cannot.</li>
+</ul>
+<p><em>Computational evidence.</em> Functoriality of Θ and naturality of ∂Θ/∂X ≅ Θ, for T = Ω(Y) with negation and T = 2L(Y) with the swap, n, m ≤ 3. Θ(Ω(Y), −) agrees with the joint sign, n, m ≤ 3. The fixed-point counts (0, 2) in bidegree (2, 2). (witness §4)</p>
+<p><em>Unknown.</em> The multisort analogue of Theorem 2, whether ∂Z_G/∂x₁ = Z_G in the X-variables already forces ∂G/∂X ≅ G, is not settled here. The analogue of Lemma C for Θ(T) needs a separate argument.</p>
+<h2 id="5-weighted-species">5. Weighted species<a class="headerlink" href="#5-weighted-species" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> Let G be weighted with weights in a commutative ring, with transport preserving weights, and take the derivative to keep the weight of the structure on U + {∗} (the convention adopted here; its source locator is <em>unknown</em>). A weight-preserving G′ ≅ G restricts to each weight fibre G^{(w)} := {s : w(s) = w}, which is a subspecies. Each fibre therefore satisfies Theorem 1, and G ≅ Σ_w (a_w E + b_w Ω)·w, meaning the structures of that summand all have weight w. The sizes |G_n| are constant, so only finitely many w occur. The inventory is |G[U]|_w = Σ_w (a_w + 2b_w)·w, independent of U. Fibres are taken over the weight value, not over a monomial decomposition, so no hypothesis on the ring is needed.</p>
+<h2 id="6-the-exponential-intertwiner-and-its-converse">6. The exponential intertwiner and its converse<a class="headerlink" href="#6-the-exponential-intertwiner-and-its-converse" title="Permanent link">&para;</a></h2>
+<p><a href="../derivative-exercises/">derivative-exercises</a> §6 proves (E(H)·F)′ ≅ E(H)·(F′ + H′·F) (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Ex. 2.36, p. 68, with the omitted hypothesis H(0) = 0). It notes that the general rule (G(H)·F)′ ≅ G′(H)·H′·F + G(H)·F′ regroups in this way once G′ ≅ G.</p>
+<p><strong>Theorem 4.</strong> <em>Independently proved.</em> The following are equivalent for a species G: (i) (G(H)·F)′ ≅ G(H)·(F′ + H′·F) for every F and every H with H(0) = 0; (ii) G′ ≅ G; (iii) G ≅ aE + bΩ.</p>
+<ul>
+<li>(ii) ⇒ (i): the Leibniz and chain rules give (G(H)·F)′ ≅ G′(H)·H′·F + G(H)·F′, and G′(H) ≅ G(H) because substitution respects isomorphism in its outer argument.</li>
+<li>(i) ⇒ (ii): take F = 1 and H = X.</li>
+<li>(ii) ⇔ (iii) is Theorem 1.</li>
+</ul>
+<p><em>Explicit map for Ω.</em> An (Ω(H)·F)-structure on U + {∗} is a partition of a subset of U + {∗} into H-blocks, an orientation of the set of blocks, and an F-structure on the rest. If ∗ is in the F-part, keep everything. If ∗ is in a block B₀, use the inverse of φ (§1) on the block set: reorder so that B₀ is last, correcting the sign, and drop B₀. The result is an orientation of the remaining blocks, together with B₀ ∖ {∗} carrying an H′-structure and the F-structure. <em>Computational evidence:</em> injective, with inverse, and natural, for H ∈ {E₊, X + X²} and F ∈ {E, L}, n ≤ 4 (naturality n ≤ 3). (witness §5)</p>
+<p>So the operator identity behind Ex. 2.36 has exactly a two-parameter family of combinatorial lifts. Taking generating series, both E and Ω give e^{h}, because Ω(x) = 2e^x. Only the cycle index, or the degree-2 part, sees the difference.</p>
+<h2 id="7-g--mg-what-is-known">7. G′ ≅ m·G: what is known<a class="headerlink" href="#7-g--mg-what-is-known" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Necessary.</strong> <em>Independently proved.</em> |G_n| = m^n |G_0|, and the restriction of G_{n+1} is m copies of G_n.</li>
+<li><strong>Products and sums.</strong> <em>Independently proved.</em> If G₁′ ≅ aG₁ and G₂′ ≅ bG₂, then (G₁·G₂)′ ≅ (a + b)G₁G₂ (Leibniz), and solutions for the same m are closed under sums. Since E′ ≅ E and Ω′ ≅ Ω, every product E^i·Ω^j with i + j = m is a solution, and so is G(mX) for G ∈ {E, Ω}, by the chain rule. In general, for an m-sort species G fixed by every ∂/∂X_i (Theorem 3 in each sort), the diagonal G(X, …, X) satisfies G′ ≅ mG.</li>
+<li><em>Unknown.</em> Whether every solution of G′ ≅ mG, m ≥ 2, arises as such a diagonal. Lemma A no longer applies, because the sizes grow exponentially.</li>
+</ul>
+<h2 id="8-unknowns">8. Unknowns<a class="headerlink" href="#8-unknowns" title="Permanent link">&para;</a></h2>
+<ul>
+<li><em>Unknown.</em> The multisort cycle-index analogue (§4).</li>
+<li><em>Unknown.</em> The classification of G′ ≅ mG for m ≥ 2 (§7).</li>
+<li><em>Unknown.</em> Whether <a href="../literature/#bll-1998"><code>bll-1998</code></a> mentions Ω or this classification.</li>
+<li><em>Unknown.</em> Virtual species: Lemma A is applied to orbits of actual sets, so the proof does not cover virtual species. Whether G′ = G has virtual solutions other than aE + bΩ with a, b ∈ ℤ is not settled.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../derivative-exercises/">Derivative exercises of the 2013 manuscript: series transfer, ballots, octopuses, trees, higher derivatives, an exponential intertwiner</a> — declared dependency; cited in the record's fields; cited in the argument</li>
+<li><a href="../multisort-species/">Multisort species: equivalence of definitions, partial-derivative calculus, types by a sort, polynomiality, and exhaustive naturality checks</a> — declared dependency</li>
+<li><a href="../cartesian-product/">The Cartesian product as a product of S_n-sets</a> — declared dependency</li>
+<li><a href="../derivative-as-restriction/">The derivative as restriction</a> — declared dependency; cited in the argument</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/ddbbdc884a11147596151cbeca686e918db09be7/research/structural-operations/derivative-fixed-points/witness.py"><code>research/structural-operations/derivative-fixed-points/witness.py</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>
