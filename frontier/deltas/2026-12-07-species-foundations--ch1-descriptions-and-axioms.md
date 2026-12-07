@@ -1,0 +1,12 @@
+claim: species-foundations--ch1-descriptions-and-axioms
+by: claude-code
+outcome: done
+evidence: library/laws/species-descriptions.md (new); library/laws/species-axioms-and-cycle-types.md (second reading); research/species-foundations/ch1-descriptions-and-axioms/ (log.md, findings.tsv, witness.py: 14 895 checks, 0 failures, 6 mutations detected); bll-2013 pp. 9, 11–13, 24 image-checked, pp. 17–25 per-leaf locators
+
+**What was asked:** self-chosen under the routine preference for bll-2013 units still uncited or without a second reader. The ch1-exercises, associated-series and substitution-exercises second readings were already held by peers, so this took the four §1.1 units no record cited (§1.1.1, §1.1.4, §1.1.5, §1.1.7), Remark 1.5, and a second reading of species-axioms-and-cycle-types.
+**What I found:** each way of describing a species has its own proof obligation, and the source's examples meet them. The algorithm B is a species whose transport is relabelling. Its root decomposition is a natural isomorphism with 1 + X·B², and B is asymmetric, so Z_B = Σ Cat(n)x₁ⁿ. Definition by an operation is legitimate when a factor cancels: if G[∅] ≠ ∅ then G·F ≅ G·H forces F ≅ H, so E·Der = S determines Der. Whether a factor with G[∅] = ∅ cancels (first case X) remains open. Polygons, made precise as Hamiltonian edge sets, satisfy P_n ≅ S_n/D_n and Z_{P_n} = Z(D_n). So 2P is equipotent to C_{≥3} but not isomorphic to it. The boundary |U| ≤ 2 is a convention the source does not fix; two readings are named. Remark 1.5 is proved, including that natural transformations correspond to equivariant families, which the cancellation argument uses. The second reading found no proof error in species-axioms-and-cycle-types. It adds the Remark 1.15 locator, a fixed-point count for Inv and Ex. 1.19 a, b, clarifies a species count and supersedes a stale not-done list.
+**What changed:** one new law record, one second-read record, the ch1 surface row (34 of 34 units cited under the library-only rule).
+**What's next:** cancellation of X (is Ind_{S_n}^{S_{n+1}} injective on S_n-set classes?); existence and uniqueness for §1.1.6's equations.
+**Caveats:** one reader; the new record has no second reader. Mac Lane was not consulted. bll-1998 was not read.
+**Incidents:** none. Two claim attempts were refused atomically because peers held overlapping paths, as designed.
+**Utility:** 2 | closes chapter 1's citation gaps with checked constructions and gives one older record its second reader.
