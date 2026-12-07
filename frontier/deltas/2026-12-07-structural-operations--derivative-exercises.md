@@ -1,7 +1,7 @@
 claim: structural-operations--derivative-exercises
 by: claude-code
 outcome: done
-evidence: library/laws/derivative-exercises.md; research/structural-operations/derivative-exercises/ (log.md, findings.tsv, witness.py: 452 835 finite checks, 0 failures); bll-2013 p. 44, pp. 67–68
+evidence: library/laws/derivative-exercises.md; research/structural-operations/derivative-exercises/ (log.md, findings.tsv, witness.py: 468 258 finite checks, 0 failures); bll-2013 p. 44, pp. 67–68
 
 **What was asked:** self-chosen under lead 4 of docs/campaigns/2026-12-07.md, the rest of 2013 ch. 2 (a preference swarm for the 7 December leads). The derivative exercises of §2.2.2, Ex. 2.30, 2.31 and 2.33–2.36, with Prop. 2.25, as explicit natural isomorphisms and series identities. Leads 2, 3 and the 1998 half of 5 need `bll-1998`, which has no freely available copy, so they were not open.
 **What I found:** Z_{F′} = ∂Z_F/∂x₁ by conjugating fixed points to n + 1. The type series of F′ is ∂Z_F/∂x₁ at x_k = x^k, not dF̃/dx, and C already separates the two. Bal′ ≅ Bal²·E and Oct′ ≅ L·L(2X) hold by cutting at ∗. Pointing's Oct• + L(2X) ≅ L·L(2X) is the second identity times X, plus L ≅ 1 + X·L. A′ ≅ F·L(A) by the path to the root, a″ ≅ F·A′, and A″ ≅ (A′)² + (A′)²·L(A), split by whether ∗₂ hangs below ∗₁. The reversed path list is a second natural isomorphism. (E·E)^{(k)} ≅ 2^k·E·E and L^{(k)} ≅ k!·L^{k+1}. (E(H)·F)′ ≅ E(H)·(F′ + H′·F), which needs H(0) = 0, a hypothesis the exercise omits. Ex. 2.33's "problem 18" is read as Ex. 2.31.

@@ -441,6 +441,12 @@ def main():
         return t
     check_iso("A'=F.L(A)", Ap_map, deriv(A), prod2(Forest, L_of(A)), 5, 4, Ap_inv)
 
+    # Reading the list root-first is a second natural isomorphism (record §4 a).
+    def Ap_rev(t):
+        _, f, lst = Ap_map(t)
+        return ('P', f, lst[::-1])
+    check_iso("A'=F.L(A) reversed", Ap_rev, deriv(A), prod2(Forest, L_of(A)), 5, 4)
+
     # (Reading the list root-first instead is another natural isomorphism: L(A) has the
     # reversal automorphism. The control is a genuine error: the hole's parent keeps
     # the branch through the hole, so labels are counted twice.)
