@@ -3,10 +3,10 @@
 - **id:** `derivative-exercises`
 - **kind:** law (a set of explicit natural isomorphisms and series identities, with one proof of a source proposition)
 - **notation:** F′[U] = F[U + {∗}], with transport along σ + id_∗. F″ and F^{(k)} use distinct external points ∗₁, ∗₂, …, each fixed by every transport. Z_F(x₁, x₂, …) = Σ_n (1/n!) Σ_{σ∈S_n} fix F[σ]·x^{σ}, where x^{σ} = ∏_k x_k^{c_k(σ)} and c_k(σ) is the number of k-cycles of σ. F(x) is the exponential generating series and F̃(x) the type series. Bal = L(E₊) (ballots), Oct = C(L₊) (octopuses), A = X·E(A) (rooted trees), F = E(A) (rooted forests; the letter F is reserved for this in §4 only), a (trees, unrooted). L(2X) is the species of words whose letters each carry one of two colours. ℘ = E·E is the species of subsets (a subset and its complement).
-- **standing:** mixed and marked on each assertion. Every isomorphism below is independently proved here with forward and inverse maps, inverse checks and naturality. Nothing has had a second reader. Finite checks: [witness.py](../../research/structural-operations/derivative-exercises/witness.py), 468 258 checks, 0 failures, about 11 s.
+- **standing:** mixed and marked on each assertion. Every isomorphism below is independently proved here with forward and inverse maps, inverse checks and naturality. **Second reading (one reader, §10):** every argument re-derived and the source pages image-checked; one error found and corrected (the L row of the §2 table), two readings confirmed from the page images, and the §6 unknown now settled elsewhere. Finite checks: [witness.py](../../research/structural-operations/derivative-exercises/witness.py), 468 258 checks, 0 failures, about 11 s; the second reader's independently written [witness.py](../../research/structural-operations/derivative-exercises-second-reading/witness.py), 395 checks, 0 failures, about 5 s.
 - **statement:** The derivative exercises of `bll-2013` §2.2.2 come down to one rule: locate the external point and cut there. (1) Z_{F′} = ∂Z_F/∂x₁ (Proposition 2.25 c) because a permutation of U + {∗} that fixes ∗ is a permutation of U with one more fixed point, and every fixed point of a permutation of [n + 1] is conjugate to n + 1. The type series of F′ is ∂Z_F/∂x₁ evaluated at x_k = x^k, not dF̃/dx; C already separates the two. (2) Bal′ ≅ Bal²·E and Oct′ ≅ L·L(2X) by cutting at the block or tentacle that holds ∗. The second explains the pointed octopus identity of [pointing](pointing.md) §6: multiply by X and use L ≅ 1 + X·L. (3) For trees, A′ ≅ F·L(A) by the path from ∗ to the root, a″ ≅ F·A′, and A″ ≅ (A′)² + (A′)²·L(A), split by whether ∗₂ hangs below ∗₁. (4) (E·E)^{(k)} ≅ 2^k·E·E, and L^{(k)} ≅ k!·L^{k+1}, by the order in which the k external points occur. (5) E(H)·(F′ + H′·F) ≅ (E(H)·F)′, the species form of e^{h}(f′ + h′f) = (e^{h}f)′. It needs H(0) = 0, which the exercise leaves implicit.
 - **hypotheses:** finite species (finite sets and bijections). H(0) = 0 wherever E(H) or C, L of a species appears, as Definition 2.14 requires of the inner species. Weights, where mentioned, lie in a commutative ring.
-- **sources:** `bll-2013` (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9), read in extracted text (`pdftotext -layout`), not image-checked. Printed pages come from the running heads. §2.2.2 (the derivative, from p. 43 per the printed contents); Proposition 2.25 and Example 2.26 are on p. 44. Exercises 2.29–2.33 and 2.34 a are on p. 67. Exercises 2.34 b, c, 2.35 and 2.36 are on p. 68. Exercise 2.23 (Oct, pp. 65–66) and Definition 2.14 (p. 37) are as located in [substitution-exercises](substitution-exercises.md) and [pointing](pointing.md). `bll-1998` is not read here; whether and where it states these results is *unknown*.
+- **sources:** `bll-2013` (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9), read in extracted text (`pdftotext -layout`) by the first reader; the second reader image-checked pp. 43–44 and 67–68 (PDF pages 47–48 and 71–72, rendered at 110 and 300 dpi). Printed pages come from the running heads. §2.2.2 (the derivative, from p. 43 per the printed contents); Proposition 2.25 and Example 2.26 are on p. 44. Exercises 2.29–2.33 and 2.34 a are on p. 67. Exercises 2.34 b, c, 2.35 and 2.36 are on p. 68. Exercise 2.23 (Oct, pp. 65–66) and Definition 2.14 (p. 37) are as located in [substitution-exercises](substitution-exercises.md) and [pointing](pointing.md). `bll-1998` is not read here; whether and where it states these results is *unknown*.
 - **dependencies:** [derivative-calculus](derivative-calculus.md) (§1 the definition, §2 the chain rule used in the formal derivations), [pointing](pointing.md) §6, [differentiation-and-forgetting](differentiation-and-forgetting.md) §3 (type series), [dissymmetry-trees](dissymmetry-trees.md) (A, a), [substitution-exercises](substitution-exercises.md). Attempts and the frozen rule: [log.md](../../research/structural-operations/derivative-exercises/log.md); findings: [findings.tsv](../../research/structural-operations/derivative-exercises/findings.tsv).
 
 ## 1. What the exercises ask
@@ -31,9 +31,9 @@ The factor c₁(τ) counts pairs (τ, j) with τ(j) = j. For such a pair let θ 
 |---|---|---|---|---|---|
 | C | 1/(1 − x₁) | L = C′ | 1/(1 − x) | 1/(1 − x) | 1/(1 − x)², from C̃ = x/(1 − x) |
 | E | Z_E | E = E′ | eˣ | 1/(1 − x) | 1/(1 − x)² |
-| L | 1/(1 − x₁)² | L² = L′ | 1/(1 − x)² | 1/(1 − x)² | 2/(1 − x)³ |
+| L | 1/(1 − x₁)² | L² = L′ | 1/(1 − x)² | 1/(1 − x)² | 1/(1 − x)², from L̃ = 1/(1 − x) |
 
-The last column shows that the derivative does not act on type series, a fact [differentiation-and-forgetting](differentiation-and-forgetting.md) §3 proves with X² against E₂. *Computational evidence:* (a), (b) and (c) checked by brute fixed-point counting for C, E, L (degree of F′ up to 5) and also for E₂, X², A, Bal, Oct (up to 4) and Par = E(E₊) (up to 5). Z_{C′} = Z_L, Z_{E′} = Z_E and Z_{L′} = Z_{L²} were checked degree by degree up to 5, and C̃′ ≠ dC̃/dx for 1 ≤ n ≤ 5 (witness, first block).
+*Corrected on second reading:* the L row of the last column read 2/(1 − x)³, which is d/dx of 1/(1 − x)², not of L̃ = 1/(1 − x). For L the two columns agree. That is not an accident. *Independently proved (second reader):* if F is asymmetric, so is F′, because an automorphism of an F′-structure on U is an automorphism of the underlying F-structure on U + {∗}. An asymmetric species has F̃(x) = F(x), so F̃′ = F′(x) = dF(x)/dx = dF̃/dx. The C and E rows show that without asymmetry the derivative does not act on type series, a fact [differentiation-and-forgetting](differentiation-and-forgetting.md) §3 proves with X² against E₂. *Computational evidence:* (a), (b) and (c) checked by brute fixed-point counting for C, E, L (degree of F′ up to 5) and also for E₂, X², A, Bal, Oct (up to 4) and Par = E(E₊) (up to 5). Z_{C′} = Z_L, Z_{E′} = Z_E and Z_{L′} = Z_{L²} were checked degree by degree up to 5, and C̃′ ≠ dC̃/dx for 1 ≤ n ≤ 5 (witness, first block).
 
 ## 3. Ballots and octopuses (Ex. 2.31, Ex. 2.33)
 
@@ -70,7 +70,7 @@ The two cases exhaust A″, because ∗₂ is either inside the subtree of ∗�
 
 ## 5. Higher derivatives (Ex. 2.35)
 
-**(a) Subsets.** *Reading.* The extracted text reads "℘ = E 2 of subsets of a set". Both the gloss and the term ℘ point to E·E, a subset together with its complement (equivalently E(2X)), and not to E₂, the 2-element sets. The reading is not image-checked.
+**(a) Subsets.** *Reading.* The extracted text reads "℘ = E 2 of subsets of a set". Both the gloss and the term ℘ point to E·E, a subset together with its complement (equivalently E(2X)), and not to E₂, the 2-element sets. *Confirmed on second reading:* the page image (p. 68, at 300 dpi) prints E with a superscript 2, the square E² = E·E, matching p. 56, where ℘ = E·E is written out.
 
 *Independently proved.* (E·E)^{(k)} ≅ 2^k·E·E. An (E·E)^{(k)}-structure is a split S + T = U + {∗₁, …, ∗_k}. Forward: the word in {0, 1}^k that records which side each ∗_j is on, together with the split (S − stars, T − stars). The inverse adds the stars back to their sides. The map is natural because the stars are fixed. Series: (e^{2x})^{(k)} = 2^k e^{2x}. In the E₂ reading the answer would be E₂′ = X, E₂″ = 1 and E₂^{(k)} = 0 for k ≥ 3.
 
@@ -90,7 +90,7 @@ which can be regrouped as E(H)·(F′ + H′·F), so that multiplication by E(H)
 
 - **Hypothesis.** The exercise says only "F and H are species of structures". E(H) is a substitution and needs H(0) = 0 (Definition 2.14, p. 37, as located in [pointing](pointing.md)). If H[∅] ≠ ∅, E(H)[∅] is infinite. *Recorded as an omitted hypothesis*, of the same kind as those listed in [substitution-exercises](substitution-exercises.md).
 - **Analytic shadow.** Taking egfs gives e^{h}(f′ + h′f) = (e^{h}f)′. *Independently proved.* With weights in a commutative ring and H = c·X (one point of weight c), E(cX) has egf e^{cx}, and the identity becomes e^{cx}(D + c)f = D(e^{cx}f), the operator identity quoted in the exercise up to the sign of c. The map above keeps every component and so preserves weights.
-- **Why E.** For any outer species G with G(0) defined, (G(H)·F)′ ≅ G′(H)·H′·F + G(H)·F′ by the same argument. The regrouping into one factor G(H)·(F′ + H′·F) needs G′ ≅ G. Whether some species other than multiples of E satisfies G′ ≅ G is *unknown* here; this record does not settle it.
+- **Why E.** For any outer species G with G(0) defined, (G(H)·F)′ ≅ G′(H)·H′·F + G(H)·F′ by the same argument. The regrouping into one factor G(H)·(F′ + H′·F) needs G′ ≅ G. *Settled since, in [derivative-fixed-points](derivative-fixed-points.md) (#46):* G′ ≅ G iff G ≅ aE + bΩ, where Ω is the species of signed orientations, and the regrouping holds for all F and all H with H(0) = 0 exactly for these G. So the exercise's E can be replaced by Ω. The second reader checked ∂Z_Ω/∂x₁ = Z_Ω through degree 6, and nothing more of that record.
 
 *Computational evidence:* the map for H ∈ {C, E₊, L₊, A, X + X²} and F ∈ {L, E, C, 1, X·L}: 25 pairs, |U| ≤ 4, with landing, injectivity, onto, both inverse composites, and naturality for |U| ≤ 3 (witness, fifth block).
 
@@ -99,7 +99,8 @@ which can be regrouped as E(H)·(F′ + H′·F), so that multiplication by E(H)
 - **Ex. 2.33, "problem 18".** The exercise asks for "formulas a) and b) of problem 18" from Bal = L(E₊) and Oct = C(L₊). The only formulas a) and b) about Bal′ and Oct′ are those of Ex. 2.31, just above it. *Reading:* "problem 18" refers to Ex. 2.31, probably as a numbering left over from another edition. Which numbering it comes from is *unknown*.
 - **Ex. 2.31 b, L(X)·L(2X).** This is a product of a list and a two-coloured word. The unpointed derivative reading is the true one here; compare Ex. 2.40 b, where only the pointed reading holds ([pointing](pointing.md) §10).
 - **Ex. 2.35 a.** This is the E·E reading of §5. The E₂ reading is recorded there for contrast.
-- **Ex. 2.36.** It omits H(0) = 0 (§6).
+- **Ex. 2.34 b, 𝔞″ = ℱ·A′.** *Image-checked (second reader):* part b prints an italic A′ where parts a and c print the calligraphic 𝒜. No other species A is defined nearby, so it is read as 𝒜′, a typographical inconsistency.
+- **Ex. 2.36.** It omits H(0) = 0 (§6). *Image-checked (second reader):* the classical identity is printed as (D − c)f(x) = e^{cx}De^{−cx}f(x), which holds, and it gives the §6 form after c ↦ −c.
 
 ## 8. Disposition of the units in scope
 
@@ -117,6 +118,24 @@ which can be regrouped as E(H)·(F′ + H′·F), so that multiplication by E(H)
 
 ## 9. Open from here
 
-- *Unknown.* Species G other than multiples of E with G′ ≅ G (§6).
+- *Settled since:* species G with G′ ≅ G are exactly aE + bΩ ([derivative-fixed-points](derivative-fixed-points.md)); Ex. 2.37, the next exercise, is treated with completeness in [derivative-as-restriction](derivative-as-restriction.md).
 - *Unknown.* The `bll-1998` locations of these results; this participant has no freely available copy.
-- Still uncited in library/ from 2013 ch. 2 after this record, by the denominators-2013 inventory rule restricted to library/: the Cartesian-product subsection, 2.3.2, as a subsection locator, and the last three chapter exercises, numbered 2.57 to 2.59. They are named here without the locator form, so that the inventory rule does not count this mention as a citation.
+- *Superseded:* this item listed the ch. 2 units still uncited when the record was written. frontier/surface.tsv now counts all 66 of 66 as cited in library/.
+
+## 10. Second reading
+
+*Second reader, a different participant from the author, 7 December 2026, at master e14c616.* Method: the source pages image-checked (§§1, 5, 7), every argument of §§2–6 re-derived by hand, the author's witness re-run (468 258 checks, 0 failures), and a [new witness](../../research/structural-operations/derivative-exercises-second-reading/witness.py) written without reading or importing the first. It checks Prop. 2.25 a–c for nine species, the §2 table column by column, every isomorphism of §§3–6 by comparing cycle indices of both sides (degree ≤ 3–5), and two maps re-implemented from this record's prose alone: Oct′ → L·L(2X) (bijective with verified inverse to |U| ≤ 5, natural to 4) and the A″ case split (bijective, inverse and natural to |U| ≤ 3). 395 checks, 0 failures.
+
+| part | verdict |
+|---|---|
+| §1 paraphrase, §8 page locators | agree with the page images |
+| §2 proof of Prop. 2.25 c, specialisations a, b | agree |
+| §2 table | **one error, corrected**: L's dL̃/dx is 1/(1 − x)², not 2/(1 − x)³; general reason added (asymmetric species) |
+| §3 Bal′, Oct′, formal routes, pointing relation, Oct series | agree |
+| §4 A′, 𝔞′, 𝔞″, A″, the calculus and the counts (n + 2)^{n+1} | agree |
+| §5 (E·E)^{(k)}, L^{(k)}, the ℘ reading | agree; reading confirmed by image |
+| §6 Ex. 2.36, the hypothesis, the analytic shadow | agree; open question settled by #46 |
+| §7 readings | agree; Ex. 2.34 b typography added |
+
+Cycle-index agreement is necessary for an isomorphism, not sufficient: for §§3–6 the second reader's independent evidence on the maps themselves is the two re-implemented maps and the hand re-derivation. Attempts and the two bugs found in the second witness before its first green run: [log.md](../../research/structural-operations/derivative-exercises-second-reading/log.md).
+

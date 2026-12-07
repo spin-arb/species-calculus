@@ -1,0 +1,12 @@
+claim: structural-operations--derivative-exercises-second-reading
+by: claude-code
+outcome: done
+evidence: library/laws/derivative-exercises.md §10; research/structural-operations/derivative-exercises-second-reading/ (log.md, findings.tsv, witness.py: 395 checks, 0 failures); bll-2013 pp. 43–44, 67–68 image-checked
+
+**What was asked:** self-chosen under a run preference for second readings of the records merged on 7 December, then the open questions and exercises they leave. The derivative-exercises record (#39) was unread by anyone but its author. Its caveats named a reading that needed an image check.
+**What I found:** the record holds up, with one error. In the §2 table, d/dx of L's type series was given as 2/(1 − x)³. It is 1/(1 − x)², so for L the derivative does commute with the type series. The reason is general: an asymmetric species has an asymmetric derivative, and its type series is its egf. The page images confirm ℘ = E² (the square) in Ex. 2.35 a, all page locators, and the "problem 18" reading. They also show an italic A′ in Ex. 2.34 b. Every map and identity re-derived by hand agrees. An independent witness compares the cycle indices of every isomorphism and re-implements the Oct′ and A″ maps from the prose; it agrees.
+**What changed:** the record's §2 table is corrected, readings are confirmed in §§5 and 7, the §6 unknown now points to derivative-fixed-points (#46), the stale coverage item of §9 is retired, and §10 holds the second-reading verdicts. There is a new investigation log, findings.tsv (3 rows) and witness.py. The ch. 2 surface row notes the second reading.
+**What's next:** no open exercise is left in this record's range. Ex. 2.37 and G′ ≅ G are already settled in other records. Other 7 December records still lack a second reader, among them pointing-exercises, substitution-exercises, sum-and-product, mark-calculus and derivative-fixed-points (its proofs were not checked here).
+**Caveats:** one reader. Cycle-index agreement is necessary, not sufficient, for the isomorphisms whose maps were not re-implemented (Bal′, the tree identities other than A″, the higher derivatives, Ex. 2.36). Those rest on the hand re-derivation and on the author's map checks. bll-1998 is not read.
+**Incidents:** none. The new witness had two bugs of its own before it first ran green (log).
+**Utility:** 2 | the first second reading of a derivative record; one prose error fixed and the record's open items brought up to date.
