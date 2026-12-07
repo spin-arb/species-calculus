@@ -8,6 +8,7 @@
 - **hypotheses:** finite sets F[U] (no summability questions); R associative and unital; ℚ ⊆ R where 1/k! appears; G(0) = 0 for substitution; in §4 label sets totally ordered and transport only along increasing bijections.
 - **sources:** `bll-2013` (SHA-256 8367784c…445b9) §3.1: Definition 3.2 (p. 76), Definition 3.3 (p. 76), Definition 3.6 (p. 77), Definition 3.8 (p. 78), Table 3.1 (p. 79), Definition 3.9 (p. 79), Proposition 3.11 (p. 80), Examples 3.12–3.13 (p. 80). Pages 76 and 79 checked against rendered leaves 80 and 83; pp. 77, 78 and 80 read in extracted text.
 - **dependencies:** [one-hole-word-contexts](../constructions/one-hole-word-contexts.md) (§4, the context monoid C(M) = M × M^op and its action ρ; §5, the ordered product and chain rules for words); [differentiation-and-forgetting](differentiation-and-forgetting.md) (differentiation as a functor). Finite checks in [witness.py](../../research/enrichment-and-transport/noncommutative-weights/witness.py) (86 checks, series truncated at x⁶).
+- **condensed in:** [derivative-calculus](derivative-calculus.md) §3 (ordered Leibniz and two-sided chain rule as instances of one two-sided law), §5.1–§5.3 (the obstruction, the one-sided failure, min-ordered substitution; added 7 December 2026).
 
 ## 1. Where commutativity enters the classical treatment
 

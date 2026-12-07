@@ -8,6 +8,7 @@
 - **hypotheses:** species of structures (finite sets and bijections, F[U] finite); n ≥ 1 for derivatives of X^n/H; Y[∅] = ∅ for antiderivatives.
 - **sources:** `bll-2013` (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9) Definition 2.22 (p. 43), Example 2.24 (pp. 43–44), Remark 2.29 (p. 46), Definition 2.35 (p. 51), Exercise 2.37 (p. 68), read in extracted text, not image-checked. `bll-1998` locators appear only as already recorded in the dependencies; none is newly read here.
 - **dependencies:** [differentiation-and-forgetting](differentiation-and-forgetting.md) (§5 regular case, §6 invariant, §7 open items this record settles in part); [one-hole-word-contexts](../constructions/one-hole-word-contexts.md) §2 (L′ ≅ L·L); finite checks in [witness.py](../../research/structural-operations/derivative-as-restriction/witness.py) (all subgroup classes of S_n for n ≤ 5; 0 failures).
+- **condensed in:** [derivative-calculus](derivative-calculus.md) §1 (the restriction reading of the derivative, beside its functor, operator and series readings; added 7 December 2026).
 
 ## 1. Derivative of a molecular species
 

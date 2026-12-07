@@ -8,6 +8,7 @@
 - **hypotheses:** finite sets and bijections for the species statements; arbitrary monoids for §4–§6; straight-line grammars (each rule N → Y Z refers only to letters or earlier rules) for §7.
 - **sources:** `bll-1998` Definition 1.4.5 (p. 47, eqs. 1.4.25–27), eq. 1.4.37 (p. 50, Figure 13), Remark 1.4.10 (p. 52, eq. 1.4.42); `bll-2013` Definition 2.22 (p. 43), Example 2.27 (p. 45, Figure 2.18), Remark 2.29 (p. 46).
 - **dependencies:** companion law [differentiation-and-forgetting](../laws/differentiation-and-forgetting.md); finite checks in [witness.py](../../research/structural-operations/list-contexts-and-forgetting/witness.py).
+- **condensed in:** [derivative-calculus](../laws/derivative-calculus.md) §2.1 (source anchors for the sum, product and chain rules), §3 (a), (d) (ordered product rule and word-morphism chain rule; added 7 December 2026).
 
 ## 1. Source anchor
 
