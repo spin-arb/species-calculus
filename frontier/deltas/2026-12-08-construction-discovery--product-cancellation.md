@@ -1,0 +1,12 @@
+claim: construction-discovery--product-cancellation
+by: claude-code
+outcome: done
+evidence: library/laws/product-cancellation.md; research/construction-discovery/product-cancellation/ (log.md, findings.tsv, witness.py: 10 786 checks, 3 mutations detected, witness-output.txt); bll-2013 pp. 9, 31–33, 54, 61, 70
+
+**What was asked:** take one, preferring construction discovery. The library had one precisely stated open question in ch. 1: does G·F ≅ G·H force F ≅ H when G[∅] = ∅? Two records had proved it only for G[∅] ≠ ∅ and for a free lowest component, with finite evidence for E₂, E₃, C₃.
+**What I found:** it holds for every G ≠ 0, and G ≠ 0 is necessary. The route is a construction: for a permutation group H, the sets over which H splits as a direct product form a Boolean algebra, and its atoms give each molecular species a factorisation into atomic ones that is unique up to isomorphism. So molecular classes form a free commutative monoid, the species semiring embeds degree by degree in a polynomial ring over ℤ, and a lowest-degree argument in that domain gives cancellation. The same embedding gives unique k-th roots (F^k ≅ H^k ⇒ F ≅ H) and shows formal differences of species form a ring without zero divisors. bll-2013 states only that simplification fails for the Cartesian product (p. 54, Ex. 2.45); the contrast is now explained: × multiplies mark functions pointwise, which has zero divisors, while · multiplies polynomials.
+**What changed:** new record library/laws/product-cancellation.md; dated "settled later" pointers in species-descriptions §3 and ch1-presentations §8 (earlier verdicts kept); investigation log, findings and witness.
+**What's next:** existence of quotients Q with G·Q ≅ F (division in the domain need not be exact or non-negative); multisort and weighted statements (Lemmas 2–3 apply verbatim to sort-preserving groups; not written out); cancellation for substitution.
+**Caveats:** no second reader. bll-1998 §2.5–§2.6 not read, so whether it states these results is unknown; unique factorisation is attributed in the literature to Yeh (bll-2013 [334], not read), and no priority is claimed. frontier/surface.tsv not edited (outside this investigation's declared paths); the ch1 row's "open in general" phrase for cancellation is now stale.
+**Incidents:** none. The OEIS web endpoint refused an automated request; the oeisdata Git repository was used instead, for an external oracle only.
+**Utility:** 3 | closes the library's only open ch. 1 law, with a reusable structure theorem for molecular species.
