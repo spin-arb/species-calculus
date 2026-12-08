@@ -1,0 +1,1942 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="(1) A species, as §0.1 phrases it, is a functor 𝔹 → 𝔹; as objects these coincide with Remark 1.5's functors 𝔹 → 𝔼, because functoriality forces every F[σ] to be a bijection, but natural transformations between functors 𝔹 → 𝔹 are only the isomorphisms, so the two functor categories differ. (2) A …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/introduction-survey/">
+      
+      
+      
+        <link rel="prev" href="../substitution-flow/">
+      
+      
+        <link rel="next" href="../mark-calculus/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>The introduction's mathematics: rooted trees, the dissymmetry identities, series correspondences and the Laguerre model (bll-2013 §0.1) - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              The introduction's mathematics: rooted trees, the dissymmetry identities, series correspondences and the Laguerre model (bll-2013 §0.1)
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../associated-series/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associated series from transport
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-newton-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Chapter 1's open exercises
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Derivative exercises of the 2013 manuscript
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort combinatorial Newton iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-descriptions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Six ways to give a species, and what each must deliver
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-axioms-and-cycle-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species as S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-fixed-points/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species fixed by differentiation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../structured-words-and-relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structured words, structured relations and pure complexes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Substitution of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sum-and-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Sum and product of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative calculus, condensed
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dissymmetry-trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The dissymmetry identity for trees
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The introduction's mathematics
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The introduction's mathematics
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-species-as-functors-𝔹--𝔹-p-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Species as functors 𝔹 → 𝔹 (p. 2)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-a--xea-the-labelled-series-and-cayleys-formula-p-23" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. A = X·E(A), the labelled series and Cayley's formula (p. 2–3)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-the-type-series-t-and-its-recurrence-p-23-with-a-misprint" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. The type series T and its recurrence (p. 2–3), with a misprint
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-two-consequences-of-the-dissymmetry-theorem-p-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Two consequences of the dissymmetry theorem (p. 3)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-pointing-is-a-combinatorial-analogue-of-x-ddx-p-3-on-which-series" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. "Pointing is a combinatorial analogue of x d/dx" (p. 3): on which series
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-the-cartesian-product--corresponds-to-the-hadamard-product-p-3-on-which-series" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. "The Cartesian product … corresponds to the Hadamard product" (p. 3): on which series
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-the-laguerre-series-and-its-model-p-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. The Laguerre series and its model (p. 4)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-claims-about-the-manuscript-itself-pp-34" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        8. Claims about the manuscript itself (pp. 3–4)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-this-record-adds" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What this record adds
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mark-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The mark calculus
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../series-invariant-hierarchy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The three series as invariants of isomorphism (bll-2013 §1.2)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-function-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species, further notes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multisort-operations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted multisort operations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-species-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted species in practice
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-presentations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ways of presenting a species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-species-as-functors-𝔹--𝔹-p-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Species as functors 𝔹 → 𝔹 (p. 2)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-a--xea-the-labelled-series-and-cayleys-formula-p-23" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. A = X·E(A), the labelled series and Cayley's formula (p. 2–3)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-the-type-series-t-and-its-recurrence-p-23-with-a-misprint" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. The type series T and its recurrence (p. 2–3), with a misprint
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-two-consequences-of-the-dissymmetry-theorem-p-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Two consequences of the dissymmetry theorem (p. 3)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-pointing-is-a-combinatorial-analogue-of-x-ddx-p-3-on-which-series" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. "Pointing is a combinatorial analogue of x d/dx" (p. 3): on which series
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-the-cartesian-product--corresponds-to-the-hadamard-product-p-3-on-which-series" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. "The Cartesian product … corresponds to the Hadamard product" (p. 3): on which series
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-the-laguerre-series-and-its-model-p-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. The Laguerre series and its model (p. 4)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-claims-about-the-manuscript-itself-pp-34" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        8. Claims about the manuscript itself (pp. 3–4)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-this-record-adds" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What this record adds
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>introduction-survey</code></div>
+
+<h1 id="the-introductions-mathematics-rooted-trees-the-dissymmetry-identities-series-correspondences-and-the-laguerre-model-bll-2013-01">The introduction's mathematics: rooted trees, the dissymmetry identities, series correspondences and the Laguerre model (bll-2013 §0.1)<a class="headerlink" href="#the-introductions-mathematics-rooted-trees-the-dissymmetry-identities-series-correspondences-and-the-laguerre-model-bll-2013-01" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>(1) A species, as §0.1 phrases it, is a functor 𝔹 → 𝔹; as objects these coincide with Remark 1.5's functors 𝔹 → 𝔼, because functoriality forces every F[σ] to be a bijection, but natural transformations between functors 𝔹 → 𝔹 are only the isomorphisms, so the two functor categories differ. (2) A ≅ X·E(A) naturally (cut at the root); hence A(x) = x e^{A(x)} and, by Lagrange inversion, aₙ = n^{n−1}. (3) The type series satisfies T(x) = x exp(Σ_{k≥1} T(x^k)/k); the display on p. 2 sums over k ≥ 0, whose k = 0 term is undefined, and the intended range is k ≥ 1. The "recurrence formula" the source mentions without displaying is n T_{n+1} = Σ_{k=1}^{n} (Σ_{d|k} d T_d) T_{n−k+1}. (4) From the dissymmetry theorem A + E₂(A) ≅ 𝔞 + A², counting labelled structures gives 2(n−1)n^{n−2} = Σ_{k=1}^{n−1} C(n,k) k^{k−1}(n−k)^{n−k−1} (n ≥ 1), and counting types gives Otter's formula t = T + ½(T(x²) − T(x)²). (5) Pointing corresponds to x d/dx on labelled series and to x₁ ∂/∂x₁ on the cycle index, not to x d/dx on type series. (6) The Cartesian product corresponds to the coefficientwise product of labelled counts and of aut(n)-normalised cycle-index coefficients, not of type counts. (7) The Laguerre display holds when L_n^{(α)} in it denotes n! times the classical polynomial, and the stated model (permutations with cycle counter α+1, times sets of oriented chains each of weight −t) realises it exactly. (8) The chapter map of pp. 3–4 does not match this manuscript's contents, and of the four polynomial families it says the text treats, only Hermite and Laguerre are treated.</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked per assertion. Finite checks in research/species-foundations/introduction-survey/witness.py (W1–W9; 78 085 checks, 0 failures; six mutations, all detected; output in witness-output.txt). No second reader.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> 𝔹 the category of finite sets and bijections; F[U], F[σ] as in Definition 1.3. 𝔞 the species of trees (acyclic connected simple graphs), A the species of rooted trees, E the species of sets, E₂ sets of size 2, X the singleton species. A(x) = Σ aₙ xⁿ/n! (labelled), T(x) = Σ Tₙ xⁿ the type series of A, t(x) = Σ tₙ xⁿ the type series of 𝔞 (the source's names in §0.1; the main text writes Ã for T). F• pointing (F•[U] = F[U] × U), F × G Cartesian product. Z_F the cycle index. a = α a formal parameter; L⁺ non-empty linear orders ("oriented chains"); S permutations; for a polynomial p, p^⟨m⟩ = p(p+1)…(p+m−1). L_n^{(α)}(t) the classical Laguerre polynomial Σ_k C(n+α, n−k)(−t)^k/k!.</p>
+<p><strong>Hypotheses.</strong> finite sets throughout; in (2)–(4) Tₙ, tₙ, aₙ count structures on n ≥ 1 points (A[∅] = 𝔞[∅] = ∅ is the convention used; the source does not state the n = 0 value of 𝔞, and with 𝔞[∅] = ∅ the labelled identity holds at n = 1 as 0 = 0). (7) is an identity of polynomials in α and t (α a formal parameter).</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9; printed page = PDF leaf − 4), §0.1: p. 1 read in extracted text; pp. 2, 3, 4 image-checked at 90 dpi. Cross-references located in extracted text: Figure 2.9 (p. 40), Remark 1.5 (p. 13), Definition 2.31 and Proposition 2.33 (pp. 47–48), Definition 2.35 and Proposition 2.38 (pp. 51–52), Example 3.16 (p. 83), Exercises 3.8 (p. 97) and 3.9 (p. 99); the table of contents (PDF leaves 3–4). Historical and bibliographic statements of §0.1 (Dirichlet, Ehresmann, Mullin–Rota, Cayley, Pólya, Otter, Norman, Robinson, the list of theories and authors) are source-stated and not checked: the cited works are not admitted sources. <a href="../literature/#bll-1998"><code>bll-1998</code></a> is not accessible here; whether its introduction states any of this, and where, is <em>unknown</em>.</p>
+<p><strong>Dependencies.</strong> <a href="../species-descriptions/">species-descriptions</a> §5 (Remark 1.5, species as functors 𝔹 → 𝔼); <a href="../dissymmetry-trees/">dissymmetry-trees</a> (the natural isomorphism behind (4)); <a href="../pointing/">pointing</a> §4 (Proposition 2.33); <a href="../cartesian-product/">cartesian-product</a> (Proposition 2.38, marks); <a href="../weighted-species-exercises/">weighted-species-exercises</a> §6 (Laguerre configurations, Exercise 3.9); <a href="../molecular-algebra/">molecular-algebra</a> §2 (a second realisation of the dissymmetry bijection).</p>
+<p><strong>Record type.</strong> law (every mathematical assertion of <a href="../literature/#bll-2013"><code>bll-2013</code></a> §0.1 located, with its hypotheses, a proof or a finite check, and two corrections)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/8d9e229662d2db3446a618fce47b0b35e6bde2a5/library/laws/introduction-survey.md">library/laws/introduction-survey.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-species-as-functors-𝔹--𝔹-p-2">1. Species as functors 𝔹 → 𝔹 (p. 2)<a class="headerlink" href="#1-species-as-functors-𝔹--𝔹-p-2" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated (p. 2).</em> Informally a species is a rule F giving a finite set F[U] for each finite U and a bijection F[σ] : F[U] → F[V] for each bijection σ : U → V, compatibly with composition; "in categorical terms, a species of structures is simply a functor from the category 𝔹 of finite sets and bijections to itself". Every class of discrete structures closed under isomorphism gives one; the graphs G are the example.</p>
+<p><em>Independently proved.</em> Definition 1.3 (p. 9) and Remark 1.5 (p. 13) ask only for functions F[σ] with F[τ∘σ] = F[τ]∘F[σ] and F[Id] = Id, i.e. a functor 𝔹 → 𝔼 (finite sets and functions). Such an F automatically takes values in bijections: F[σ⁻¹]∘F[σ] = F[Id_U] = Id and F[σ]∘F[σ⁻¹] = Id. So, as <em>objects</em>, functors 𝔹 → 𝔹 and functors 𝔹 → 𝔼 are the same thing. As <em>categories</em> they differ: a natural transformation between functors 𝔹 → 𝔹 has components in 𝔹, i.e. bijections, so the functor category [𝔹, 𝔹] is a groupoid whose morphisms are exactly the natural isomorphisms of species, whereas [𝔹, 𝔼] (Remark 1.5) also contains the non-invertible species morphisms the manuscript uses, such as the inclusion of a subspecies (E₊ ⊆ E) or the unique map F → E to the terminal species E (one structure on each set), which is not a bijection as soon as some F[U] has other than one element. The §0.1 phrasing is therefore exact for species and their isomorphisms, and Remark 1.5's is the one to use whenever non-invertible morphisms appear. <em>Computational evidence:</em> graph transport is bijective with inverse transport by σ⁻¹ for n ≤ 4, functorial for n ≤ 3 (W1).</p>
+<h2 id="2-a--xea-the-labelled-series-and-cayleys-formula-p-23">2. A = X·E(A), the labelled series and Cayley's formula (p. 2–3)<a class="headerlink" href="#2-a--xea-the-labelled-series-and-cayleys-formula-p-23" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated (p. 2).</em> Equation (1), A = X·E(A): a rooted tree on U is a root x ∈ U with a set of disjoint rooted trees on U ∖ {x} attached (Figure 2.9, p. 40). It "yields immediately" A(x) = x e^{A(x)}, and via Lagrange inversion aₙ = n^{n−1} (p. 3).</p>
+<p><em>Independently proved.</em> Send a rooted tree to (its root r, the set of subtrees hanging from the children of r, each rooted at that child). The vertex sets of the subtrees partition U ∖ {r}; the inverse joins each subtree's root to r. Transport by σ relabels root, children and subtrees alike, so the map is natural: A ≅ X·E(A). Passing to labelled series (product and substitution rules of §2.1–2.2), A(x) = x·exp(A(x)). Lagrange inversion for A = x φ(A) with φ = exp gives [xⁿ]A = (1/n)[u^{n−1}] e^{nu} = n^{n−1}/n!, so aₙ = n^{n−1}. <em>Observation:</em> the manuscript does not develop Lagrange inversion (it occurs only in titles of the bibliography); a combinatorial proof of aₙ = n^{n−1} inside the manuscript is Joyal's vertebrate argument, Example 2.34 (see <a href="../pointing/">pointing</a> §5). <em>Computational evidence (W2):</em> the root decomposition is injective onto a set of size |X·E(A)[n]| (counted independently from set partitions) for n ≤ 6 and commutes with every permutation for n ≤ 5; labelled rooted trees enumerated as endofunctions with a single fixed point and no other cycle number n^{n−1} for n ≤ 7; iterating A ← x e^{A} and the Lagrange coefficient agree with n^{n−1}/n! to degree 20.</p>
+<h2 id="3-the-type-series-t-and-its-recurrence-p-23-with-a-misprint">3. The type series T and its recurrence (p. 2–3), with a misprint<a class="headerlink" href="#3-the-type-series-t-and-its-recurrence-p-23-with-a-misprint" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated (p. 2, image).</em> The second series is displayed as T(x) = x exp(Σ T(x^k)/k) with the summation index printed <strong>k ≥ 0</strong>; p. 3 says it refers to the ordinary series of isomorphism types of rooted trees and "yields a recurrence formula for these numbers", without displaying one.</p>
+<p><em>Correction (independently proved).</em> The k = 0 term would be T(x⁰)/0 = T(1)/0, undefined (and T(1) = Σ Tₙ diverges). The type-series rule for E(F) (Ẽ(F)(x) = exp Σ_{k≥1} F̃(x^k)/k, from Z_E = exp Σ_{k≥1} x_k/k) gives T(x) = x exp(Σ_{k≥1} T(x^k)/k). Taking the logarithmic derivative of T/x and comparing coefficients gives the recurrence</p>
+<p>n T_{n+1} = Σ_{k=1}^{n} s_k T_{n−k+1},  s_k = Σ_{d|k} d T_d,  T₁ = 1.</p>
+<p><em>Computational evidence (W3).</em> T from the corrected display equals a canonical-form enumeration of unlabelled rooted trees for n ≤ 10 (1, 1, 2, 4, 9, 20, 48, 115, 286, 719) and the recurrence to degree 20 (…, T₂₀ = 12 826 228). Dropping the k = 1 term (mutation M3) or replacing s_k by T_k (M5) is detected.</p>
+<h2 id="4-two-consequences-of-the-dissymmetry-theorem-p-3">4. Two consequences of the dissymmetry theorem (p. 3)<a class="headerlink" href="#4-two-consequences-of-the-dissymmetry-theorem-p-3" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated (p. 3).</em> Both 2(n−1)n^{n−2} = Σ_{k=1}^{n−1} C(n,k) k^{k−1}(n−k)^{n−k−1} and Otter's formula t(x) = T(x) + ½(T(x²) − T²(x)) "follow from the species isomorphism" A + E₂(A) = 𝔞 + A², called the dissymmetry theorem for trees.</p>
+<p>The isomorphism itself, with an explicit natural bijection built from the centre, is proved in <a href="../dissymmetry-trees/">dissymmetry-trees</a> (written there as A + A^→ ≅ A^• + A^-, with A^→ ≅ R², A^- ≅ E₂(R)); it is realised again in <a href="../molecular-algebra/">molecular-algebra</a> §2. What follows derives the two displayed consequences from it.</p>
+<p><em>Independently proved (labelled identity).</em> For n ≥ 1, |A²[n]| = Σ_{k=1}^{n−1} C(n,k) k^{k−1}(n−k)^{n−k−1} =: Σₙ (A[∅] = ∅ removes k = 0, n). An E₂(A)-structure is an unordered pair of rooted trees on complementary non-empty blocks; the blocks are distinct sets, so each such pair arises from exactly two ordered pairs, and |E₂(A)[n]| = Σₙ/2. Isomorphic species are equipotent, so n^{n−1} + Σₙ/2 = |𝔞[n]| + Σₙ, and with Cayley's |𝔞[n]| = n^{n−2} (n ≥ 2; |𝔞[1]| = 1): Σₙ = 2(n^{n−1} − n^{n−2}) = 2(n−1)n^{n−2}. At n = 1 both sides are 0 (empty sum; 2·0·1^{−1} = 0). <em>Computational evidence (W4):</em> the identity for n ≤ 30; labelled trees counted as distinct edge sets of labelled rooted trees, n^{n−2} for 2 ≤ n ≤ 7, and the labelled count of both sides of the dissymmetry theorem agrees for n ≤ 7. Counting E₂(A) as ordered pairs (mutation M6) is detected.</p>
+<p><em>Independently proved (Otter).</em> Isomorphic species have equal type series. T̃ of E₂(A) is ½(T(x)² + T(x²)) (from Z_{E₂} = ½(x₁² + x₂)), of A² is T², so T + ½(T² + T(x²)) = t + T², i.e. t = T + ½(T(x²) − T²). <em>Computational evidence (W5):</em> the formula equals the number of unlabelled free trees, enumerated as canonical forms at the centre from all unlabelled rooted trees, for n ≤ 10 (1, 1, 1, 2, 3, 6, 11, 23, 47, 106), and is integral to degree 20 (t₂₀ = 823 065). Flipping the sign of T² (M1) is detected.</p>
+<h2 id="5-pointing-is-a-combinatorial-analogue-of-x-ddx-p-3-on-which-series">5. "Pointing is a combinatorial analogue of x d/dx" (p. 3): on which series<a class="headerlink" href="#5-pointing-is-a-combinatorial-analogue-of-x-ddx-p-3-on-which-series" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated (p. 3).</em> As quoted. The manuscript's own Proposition 2.33 (p. 48) states the three precise forms: F•(x) = x F′(x), F̃•(x) = x (∂Z_F/∂x₁)(x, x², …), Z_{F•} = x₁ ∂Z_F/∂x₁.</p>
+<p><em>Independently proved / computational evidence (W6).</em> σ fixes (s, u) ∈ F•[U] iff it fixes s and u, so fix F•[σ] = c₁(σ)·fix F[σ]; this is x d/dx on labelled counts (|F•[n]| = n|F[n]|) and x₁ ∂/∂x₁ on Z_F, checked for E, L, C, S and n ≤ 5. On type series the analogy fails: E• ≅ X·E has exactly one type in each degree n ≥ 1, while x d/dx (1/(1 − x)) has coefficient n (W6, n ≤ 5). The introduction's phrase is therefore exact for labelled series and cycle indices, and on type series only through Proposition 2.33 b.</p>
+<h2 id="6-the-cartesian-product--corresponds-to-the-hadamard-product-p-3-on-which-series">6. "The Cartesian product … corresponds to the Hadamard product" (p. 3): on which series<a class="headerlink" href="#6-the-cartesian-product--corresponds-to-the-hadamard-product-p-3-on-which-series" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated (p. 3; §2.3.2 p. 51; Proposition 2.38 p. 52).</em> As quoted; Proposition 2.38 gives (F × G)(x) = F(x) × G(x) for exponential series (coefficientwise in the counts fₙgₙ, i.e. fₙgₙ xⁿ/n!), Z_{F×G} = Z_F × Z_G with coefficients normalised by aut(n), and the type series as (Z_F × Z_G)(x, x², …).</p>
+<p><em>Independently proved / computational evidence (W7).</em> σ fixes (f, g) iff it fixes both, so fix (F × G)[σ] = fix F[σ]·fix G[σ] (checked for all 16 products of E, L, C, S, n ≤ 4). Type counts are not multiplicative: L × L has n! types on n points (the action is free and there are n!² structures), against 1 · 1 for the Hadamard product of L̃ with itself (n = 2, 3, 4: 2, 6, 24 against 1); C × C has 2 and 3 types at n = 3, 4 against 1. The correspondence of p. 3 holds for labelled series and (normalised) cycle indices, not for type series; see <a href="../cartesian-product/">cartesian-product</a> §3 for why (marks multiply, orbit counts do not).</p>
+<h2 id="7-the-laguerre-series-and-its-model-p-4">7. The Laguerre series and its model (p. 4)<a class="headerlink" href="#7-the-laguerre-series-and-its-model-p-4" title="Permanent link">&para;</a></h2>
+<p><em>Source-stated (p. 4, image).</em> Σ_{n≥0} ℒ_n^{(α)}(t) xⁿ/n! = (1/(1 − x))^{α+1} exp(−t x/(1 − x)) "suggests" a model of permutations with cycle counter α + 1 and oriented chains each of weight −t; the text says a combinatorial theory of Laguerre polynomials follows.</p>
+<p><em>Independently proved.</em> Let Lag = S_{(α+1)} · E(L⁺_{(−t)}), with S weighted (α+1)^{cycles} and each non-empty linear order weighted −t. The weighted exponential series of S_{(α+1)} is Σ (α+1)^⟨m⟩ x^m/m! = (1 − x)^{−(α+1)}; that of L⁺_{(−t)} is −t x/(1 − x), so E(L⁺_{(−t)}) has exp(−t x/(1 − x)); the product rule gives the display. Expanding, n![xⁿ] = n! Σ_k C(n+α, n−k)(−t)^k/k! = n!·L_n^{(α)}(t), so the source's ℒ_n^{(α)} is n! times the classical polynomial, the normalisation already noted for Exercise 3.9 in <a href="../weighted-species-exercises/">weighted-species-exercises</a> (notation, Lag^{(α)}). <em>Computational evidence (W8):</em> for n ≤ 6 the weighted enumeration of Lag-structures on [n], the coefficient of the display and n!·L_n^{(α)}(t) are equal as polynomials in α and t. Using cycle counter α instead of α + 1 (M4) is detected.</p>
+<h2 id="8-claims-about-the-manuscript-itself-pp-34">8. Claims about the manuscript itself (pp. 3–4)<a class="headerlink" href="#8-claims-about-the-manuscript-itself-pp-34" title="Permanent link">&para;</a></h2>
+<p><em>Observation (table of contents and full extracted text).</em> (i) p. 3 says chapter 1 "finally" introduces addition, multiplication, substitution and derivation, and that chapter 2 "begins with" pointing, Cartesian product and functorial composition. In this manuscript chapter 1 (§1.1–1.3) contains no operations; addition and multiplication are §2.1, substitution and derivative §2.2, pointing and Cartesian product §2.3 and functorial composition §2.4. The chapter-3 sentence (weighted and multisort species) matches. (ii) p. 4 says "the tex[t] contains a combinatorial treatment of Eulerian, Hermite, Laguerre, and Jacobi polynomials". The manuscript treats Hermite polynomials (Example 3.16, p. 83; Exercise 3.8, p. 97) and Laguerre polynomials (Exercise 3.9, p. 99); "Eulerian" and "Jacobi" polynomials occur nowhere outside §0.1 and the bibliography. Whether both statements describe <a href="../literature/#bll-1998"><code>bll-1998</code></a>, from which the introduction may have been carried over, is <em>unknown</em> here. Neither observation affects any mathematical record; locators into chapters should come from the table of contents, not from §0.1.</p>
+<h2 id="what-this-record-adds">What this record adds<a class="headerlink" href="#what-this-record-adds" title="Permanent link">&para;</a></h2>
+<p>The surface row for §0.1 had citation without argument. Every mathematical sentence of §0.1 now has a located statement and a standing, with one misprint (k ≥ 0 for k ≥ 1 on p. 2), one unstated normalisation (ℒ_n = n!·L_n), two correspondences sharpened to the series on which they hold (pointing, Cartesian product), the recurrence the source alludes to written out, and two descriptive mismatches between the introduction and the manuscript it introduces.</p>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../molecular-algebra/">Exact molecular algebra of virtual species, and the dissymmetry isomorphism</a> — declared dependency; cited in the argument</li>
+<li><a href="../pointing/">Pointing: the operator X·D and what it counts</a> — declared dependency; cited in the argument</li>
+<li><a href="../species-descriptions/">Six ways to give a species, and what each must deliver: algorithms, operations, figures, functors</a> — declared dependency</li>
+<li><a href="../cartesian-product/">The Cartesian product as a product of S_n-sets</a> — declared dependency; cited in the argument</li>
+<li><a href="../dissymmetry-trees/">The dissymmetry identity for trees</a> — declared dependency; cited in the argument</li>
+<li><a href="../weighted-species-exercises/">Weighted species in practice: summability, first-return bijections, plethysm convention, Hermite and Laguerre models</a> — declared dependency; cited in the argument</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/8d9e229662d2db3446a618fce47b0b35e6bde2a5/research/species-foundations/introduction-survey/witness.py"><code>research/species-foundations/introduction-survey/witness.py</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>
