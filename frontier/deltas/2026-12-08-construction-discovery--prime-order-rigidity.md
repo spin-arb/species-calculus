@@ -1,0 +1,12 @@
+claim: construction-discovery--prime-order-rigidity
+by: claude-code
+outcome: done
+evidence: library/laws/centraliser-prime-order.md; research/construction-discovery/prime-order-rigidity/ (log.md, findings.tsv, cp.py, witness.py: 91 checks, 0 failures, 3 mutations detected, witness-output.txt); bll-2013 pp. 9, 37, 39, 42 (definitions only)
+
+**What was asked:** take one, preferring construction discovery, especially the centraliser question left open tonight. substitution-lie-algebra §4 conjectured that the Burnside-level Lie centraliser of every X + G_k + ⋯ is the line through log G. It had proved this only by computation in degrees ≤ 5, and suggested using marks at a fixed finite group.
+**What I found:** at a cyclic group of prime order p, the marks turn substitution into composition of triangular two-variable formal maps (z, y) ↦ (f_G(z, y), g(y)), with z counting fixed points and y counting p-cycles. They turn the Lie algebra into vector fields f_W∂_z + w(y)∂_y. A centraliser element minus its one-variable part t·log G is then a vertical field φ∂_z solving a linear PDE. One residue of the exponential series decides the PDE: if ρ(G) = Res 1/w_G is non-zero, then φ = 0 for every p. For free G, φ = 0 always, by a pole count. So a species commuting with X + E₂ (ρ = 1) agrees with an iterate at the marks of every subgroup of order 1 or prime, in every degree. The previous result covered all marks, but only in degrees ≤ 5. For k = 2, ρ = 1 − 2|G[3]|/(3|G[2]|²): it is 1 for X + E₂, 3/2 for X + C₃ and X + X·E₂, and 0 for L₊.
+**What changed:** new record library/laws/centraliser-prime-order.md, plus an investigation log, findings, the C_p series module and a witness. No existing record was edited.
+**What's next:** non-free G with ρ = 0 (truncated evidence only; four examples listed). Composite-order groups, starting with C_{p²}, where a first-order look leaves powers of the free-orbit variable: this is what reaching the cycle index needs. Pointers to this record from substitution-lie-algebra §4 and commuting-species §4.
+**Caveats:** no second reader. The general-group statement is a conjecture. Corollary 5 is silent at composite-order marks. bll-1998 was not read. ρ is, up to normalisation, the classical iterative residue of one-variable dynamics; no normalisation is asserted and no priority is claimed.
+**Incidents:** none.
+**Utility:** 3 | the first all-degree rigidity statement for centralisers of non-free species, decided by a single computable invariant.
