@@ -1,0 +1,12 @@
+claim: structural-operations--group-action-quotients
+by: claude-code
+outcome: done
+evidence: library/laws/group-action-quotients.md; research/structural-operations/group-action-quotients/ (log.md, findings.tsv, witness.py: 33 336 finite checks, 0 failures, 3 mutation classes detected; witness-output.txt); bll-2013 pp. 9, 14–19, 29–52 (definitions only)
+
+**What was asked:** self-chosen, with preference for structural operations not yet recorded. Every 2013 unit is cited and the 1998 book has no free copy, so the choice was an operation neither source defines: the quotient F/Γ of a species by a finite group Γ of natural automorphisms (a Γ-species).
+**What I found:** F/Γ is a species, and a Burnside lemma for commuting actions gives Z_{F/Γ} as the Γ-average of Γ-cycle indices Z^γ_F. Z^γ obeys the ch. 2 rules for sum, product, Cartesian product, derivative and pointing; for substitution the k-th slot takes Z^{γ^k}_G, not Z^γ_G (the mutation is detected). The quotient commutes with every operation in which Γ acts on one factor, by explicit natural maps, but not with diagonal products or substitutions: (L·L)/C₂ has 60 structures on 4 points against 54 for (L/C₂)². Worked quotients: C/C₂ ≅ X + E₂ + P, so polygons are a quotient with Z(D_n); L/C₂ has one type in every degree. For graphs under complementation, fix(κσ) is 2^{c₂(σ)} exactly when every cycle of σ has length divisible by 4 except one fixed point at most, which gives the self-complementary type counts and their n ≡ 0, 1 (mod 4) condition. Unordered powers have Z_{F^k/H} = Z_H[Z_F] for every F, including F[∅] ≠ ∅, where E_k∘F is undefined; F^k/S_k decomposes as Σ_j multichoose(c, k − j)·E_j(F₊).
+**What changed:** one library record; investigation log, findings.tsv (7 rows), witness.py, witness-output.txt.
+**What's next:** the marks-level (Burnside ring) version of Γ-species; a criterion for the diagonal epimorphisms to be isomorphisms; weighted and multisort Γ-species; Γ and functorial composition; second reading.
+**Caveats:** no second reader; the Γ-species literature outside the admitted sources was not read, so priority of any result is unknown; bll-1998 not consulted; Corollary 7 (a) is witnessed only for H = S_k.
+**Incidents:** none (three witness or draft corrections, logged).
+**Utility:** 2 | adds an operation the calculus lacked (quotients by automorphisms), with a Γ-cycle-index calculus that recovers polygons, self-complementary graphs and plethysm by any permutation group as instances.
