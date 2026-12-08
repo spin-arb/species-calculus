@@ -41,3 +41,17 @@ x⁴ − t² = (x² − t)(x² + t), and x² − t is the characteristic polynom
 **Diagonal pruning (exact).** The loops of B sum to c₁ = 3 + t + t², and e₂(B) = Σ_{i<j}(b_ii b_jj − b_ij b_ji) must equal c₂ + t = 2 + 2t + 3t², so e₂(diagonal) − (c₂ + t) ∈ ℕ[t]. Enumerating all splittings of c₁ into n non-negative parts, up to order, leaves 5 diagonals for n = 4 and 6 for n = 5 (and 7 for the 6 × 6 'full' target with c₂).
 
 **Solver searches (exploratory; `solver_search.py`, z3 5.5.0, outside the witness).** For each admissible diagonal, every e_k(B) is constrained coefficientwise to its target, entries of t-degree ≤ D and coefficients ≤ C.
+
+Results (per run in `solver-runs.tsv`):
+- n = 4, D = 3, C = 3: all five diagonals unsat. D = 5, C = 4: all five unsat.
+- n = 5, D = 3, C = 3: four of six unsat; the diagonals (1, 1, 1, t + t², 0) and (1, 1, 1, t, t²) timed out at 2 300 s (unknown). Longer re-runs were stopped at 15:02Z to free cores for the complete 4 × 4 runs below.
+
+## 2026-12-08 15:02Z — a complete box for size 4
+
+The bounded runs above are not complete. But tr B^ℓ = π_ℓ (the target's power sums) is a cancellation-free sum over closed walks. An edge on no cycle can be deleted without changing the characteristic polynomial. Every other edge lies on a simple cycle of length ℓ ≤ n, whose ℓ rotations are distinct closed walks. So every coefficient c·t^e of such an entry has ℓc ≤ max coef π_ℓ and e ≤ deg π_ℓ. For n = 4, (deg, max coef) of π₁…π₄ = (2, 3), (4, 5), (6, 12), (8, 32), so D = 8, C = 8 is complete (record Lemma 4.2). All five diagonals are unsat at D = 8, C = 8, in 1 to 131 s each. Positive control first: the same script with survivor #1's target P₁(x)(x² − t²) and Corollary 4's diagonal returns sat, with a 4 × 4 certificate different from Corollary 4's; the second witness checks that matrix exactly.
+
+**Verdict on the attempt (frozen).** No 4 × 4 certificate of P₁₀(x)(x² + t) (exhaustive by solver; z3's unsat answers are not independently certified). Size 5 is searched only in a box that Lemma 4.2 does not make complete (it would need D = 10, C = 16). #10 remains *unknown*.
+
+**Handoff.** (i) Size 5 for x·P₁₀(x)(x² + t), complete box D = 10, C = 16, six diagonals; two of them did not finish even at D = 3, C = 3, so a better encoding (layer by layer in t, or fixing the degree-0 skeleton first, as the first reader's method does) is probably needed. (ii) The 6 × 6 'full' target at n = 6 has the same kind of finite box (deg π_ℓ, max coef π_ℓ/ℓ for ℓ ≤ 6) and is not searched here. (iii) The first reader's T₂ ≤ 1, T₃ = 0, T₄ ≤ 2 conditions (log of that investigation, attempt 4) re-derive correctly from [t²]p_k: [t²]p₂(E₁₀) = 1, [t²]p₃(E₁₀) = 0, [t²]p₄ = 0 plus 4 from x⁴ − t². For the 4 × 4 target the same computation gives T₂ ≤ 1, T₃ = 0, T₄ ≤ 1.
+
+Witness final: 2 498 checks, 0 failures, 4 controls rejected (about 2 s).

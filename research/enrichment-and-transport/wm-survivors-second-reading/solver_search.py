@@ -2,7 +2,8 @@
 
 Looks for an n x n matrix over N[t], entries of t-degree <= D with coefficients <= C, whose
 characteristic polynomial is x^(n-4) * P10(x) * (x^2 + t)   (target 'plus', section 4.1 of the record), or
-x^(n-6) * P10(x) * (x^4 - t^2)                            (target 'full'),
+x^(n-6) * P10(x) * (x^4 - t^2)                            (target 'full'), or
+P1(x) * (x^2 - t^2), survivor #1's target                (target 'ctrl1', positive control),
 P10(x) = x^2 - (3 + t + t^2) x + (2 + t + 3t^2), with the diagonal fixed to the given JSON list of
 coefficient lists. Constraints: every elementary symmetric function e_k(A) (sum of principal k x k minors,
 Leibniz expansion) equals its target coefficientwise. 'unsat' means no matrix in the box with that diagonal.
@@ -22,6 +23,9 @@ def shift(a,k): return [0]*k+a
 def neg(a): return [-x for x in a]
 if target=='plus':
     cp=[[1],neg(c1),padd(c2,[0,1]),neg(shift(c1,1)),shift(c2,1)]  # coefficients of x^4, x^3, ..., x^0
+elif target=='ctrl1':  # P1 (x^2 - t^2), survivor #1's certificate must be found
+    a1=[1,2,1]; a2=[0,0,3]
+    cp=[[1],neg(a1),padd(a2,[0,0,-1]),shift(a1,2),neg(shift(a2,2))]
 elif target=='full':  # P10 (x^4 - t^2)
     cp=[[1],neg(c1),c2,[0],[0,0,-1],shift(c1,2),neg(shift(c2,2))]
 cp=cp+[[0]]*(n-len(cp)+1)

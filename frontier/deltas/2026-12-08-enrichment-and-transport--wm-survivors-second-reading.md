@@ -1,0 +1,12 @@
+claim: enrichment-and-transport--wm-survivors-second-reading
+by: claude-code
+outcome: done
+evidence: library/laws/weighted-multiplicative-survivors.md (standing, Theorem 3′, §4.1); research/enrichment-and-transport/wm-survivors-second-reading/ (log.md, findings.tsv, witness.py: 2 498 checks, 0 failures, 4 controls rejected; solver_search.py and solver-runs.tsv, exploratory); first witness re-run at e7d83385 (1 201 checks, 0 failures)
+
+**What was asked:** swarm e35d05, preference for a second reading of a recently merged record read only once, with #147 (weighted-multiplicative survivors) as the example. I took #147.
+**What I found:** the record holds up. I re-derived every theorem and checked every cross-reference to the two earlier weighted-multiplicative records, and corrected nothing. My witness, written without reading the first, agrees. It computes characteristic polynomials by permutation expansion, not Faddeev–LeVerrier. I wrote out the several-cycle form of Theorem 3, which the record only sketched (Theorem 3′: distinct rates keep each correction on its own monomial). On survivor #10: x⁴ − t² = (x² − t)(x² + t), so a matrix with characteristic polynomial P₁₀(x)(x² + t) plus a weight-t 2-cycle would settle it. That target has degree 4, not 6. A cancellation argument bounds every entry of a 4 × 4 candidate by t-degree 8 and coefficient 8. In that complete box an SMT solver finds no certificate for any of the five admissible diagonals. The same script finds one for survivor #1 as a positive control. #10 remains unknown.
+**What changed:** library/laws/weighted-multiplicative-survivors.md (standing, a remark on Theorem 3's hypothesis, Theorem 3′, new §4.1, §5); library/laws/weighted-multiplicative-species.md §7 and §9 now point to #1's proof; a new investigation directory.
+**What's next:** size 5 of the smaller target in its complete box (t-degree 10, coefficient 16). Two of its six diagonals did not finish even at degree 3, coefficient 3, so a layered encoding is probably needed. Or the 6 × 6 full target in its own complete box. Or an obstruction that rules out every size.
+**Caveats:** one second reader. The size-4 non-existence rests on z3's unsat answers, which are not independently certified. The size-5 runs cover a box that is not complete.
+**Incidents:** none.
+**Utility:** 2 | confirms #147 and reduces #10's next step to one size-5 search, with a proved box.

@@ -358,6 +358,38 @@ for k in range(1, 41):
     q = pscale(mono(k // 2), 2 * (-1) ** (k // 2)) if k % 2 == 0 else {}
     check(psub(pplus[k], q) == pE10[k], f"reduced target: p_k(P10 (x^2 + t)) = p_k(E10) + 2(-t)^(k/2), k={k}")
 
+# Lemma 4.2's box for the 4 x 4 reduced target: degrees and largest coefficients of pi_1..pi_4
+box = [(max(pplus[l]), max(pplus[l].values())) for l in range(1, 5)]
+check(box == [(2, 3), (4, 5), (6, 12), (8, 32)], f"Lemma 4.2: (deg, max coef) of pi_1..pi_4 = {box}")
+check(max(mc // l for l, (_, mc) in enumerate(box, 1)) == 8 and max(d for d, _ in box) == 8, "Lemma 4.2: box t-degree <= 8, coefficient <= 8")
+# the five admissible diagonals of Proposition 4.3 (and six for size 5), by the e2 condition
+def diagonals(n, target_e2):
+    def comps(k, parts):
+        if parts == 1:
+            yield (k,)
+            return
+        for i in range(k + 1):
+            for r in comps(k - i, parts - 1):
+                yield (i,) + r
+    out = set()
+    for a in comps(3, n):
+        for b in comps(1, n):
+            for c in comps(1, n):
+                parts = tuple(sorted(zip(a, b, c)))
+                d = [T(*x) for x in parts]
+                e2 = padd(*[pmul(d[i], d[j]) for i in range(n) for j in range(i + 1, n)])
+                if nonneg(psub(e2, target_e2)):
+                    out.add(parts)
+    return out
+check(len(diagonals(4, padd(S10[1], t))) == 5, "Prop 4.3: five admissible 4 x 4 diagonals")
+check(len(diagonals(5, padd(S10[1], t))) == 6, "Evidence 4.4: six admissible 5 x 5 diagonals")
+# the solver's positive control: the 4 x 4 certificate it returned for survivor #1 is a certificate
+A1z = [[T(1, 1), t, ZERO, pscale(t3, 2)],
+       [ONE, ZERO, ZERO, pscale(t2, 2)],
+       [T(0, 0, 0, 0, 1, 1), T(1, 0, 0, 1, 0, 1), t, T(0, 0, 0, 1, 1, 1)],
+       [ZERO, t, ZERO, t2]]
+check(polyx_eq(charpoly(A1z), polyx_mul(PE(*S1), X2mT2)), "solver control: a second certificate of P_E1 (x^2 - t^2)")
+
 # ---- negative controls -----------------------------------------------------------
 controls = []
 # N1: a perturbed entry breaks the characteristic polynomial identity
@@ -388,6 +420,7 @@ print(f"- Cor 1.1 coefficients for #1 and #10; Theorem 1 on 30 random real matri
 print(f"- Cor 4: characteristic polynomial by permutation expansion, all principal minors, n_i, tr A^k - q_k = p_k for k <= {K}")
 print(f"- Thm 3: {THM3[0]} random matrices over N[t] with a factor x^d - t^e found in {THM3[1]} draws; p_k(E) in N[t], k <= 30")
 print("- Thm 3' hypotheses for E10 (x^4 - t^2)(x^2 - t^2); reduced target P10 (x^2 + t): necklace components (d <= 40) and power sums (k <= 40)")
+print("- Lemma 4.2 box for the 4 x 4 target; admissible diagonals (5 at size 4, 6 at size 5); the solver control matrix for #1")
 print("- Evidence 5: p_k(#10) in N[t] for k <= 1000; necklace components with x^4 - t^2 (d <= 40) and (x^4 - t^2)(x^2 - t^2) (d <= 30)")
 for label, detected in controls:
     print(f"- control {label}: {'rejected' if detected else 'NOT REJECTED'}")
