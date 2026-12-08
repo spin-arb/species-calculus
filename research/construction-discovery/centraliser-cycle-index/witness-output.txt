@@ -1,0 +1,44 @@
+PASS W1 exp(log Phi) = Phi, X+E2, D=Div(12), size<=23
+PASS W1 xi_d = psi_d xi_1, X+E2
+PASS W1 exp(log Phi) = Phi, X+C3, D=Div(12), size<=24
+PASS W1 xi_d = psi_d xi_1, X+C3
+PASS W1 exp(log Phi) = Phi, X+E2+E3, D=Div(12), size<=23
+PASS W1 xi_d = psi_d xi_1, X+E2+E3
+PASS W2 [x_q]Z_xi = [x_q]Z_G, q in 2,3,5,7,11, X+E2
+PASS W2 [x_q]Z_xi = [x_q]Z_G, q in 2,3,5,7,11, X+C3
+PASS W2 [x_q]Z_xi = [x_q]Z_G, q in 2,3,5,7,11, X+3E3
+PASS W2 [x_q]Z_xi = [x_q]Z_G, q in 2,3,5,7,11, X+E2+E3
+PASS W2 [x_q]Z_xi = [x_q]Z_G, q in 2,3,5,7,11, X+E2+E4
+PASS W2 composite: [x_4]Z_xi = -1/8 != 0 = [x_4]Z_G for X+E2 (Dirichlet log of 1 + 2^-s/2)
+PASS W3 decoupled at q=3: phi = w(z) solves the PDE, X+E2
+PASS W3 decoupled at q=5: phi = w(z) solves the PDE, X+E2
+PASS W3 decoupled at q=2: phi = w(z) solves the PDE, X+C3
+PASS W3 decoupled at q=3: phi = w(z) solves the PDE, X+XE2
+PASS W3 decoupled at q=2: phi = w(z) solves the PDE, L+
+PASS W3 decoupled at q=3: phi = w(z) solves the PDE, L+
+PASS W4 Lemma A, S_q = 0 evidence, X+E2, q=2 | lowest weights at Dw 14, 20: [14, 20]
+PASS W4 Lemma A, S_q = 0 evidence, X+C3, q=3 | lowest weights at Dw 14, 20: [12, 18]
+PASS W4 Lemma A, S_q = 0 evidence, X+XE2, q=2 | lowest weights at Dw 14, 20: [13, 19]
+PASS W4 Lemma A, S_q = 0 evidence, X+3E3, q=2 | lowest weights at Dw 14, 20: [13, 19]
+PASS W4 Lemma A, S_q = 0 evidence, X+3E3, q=3 | lowest weights at Dw 14, 20: [12, 18]
+PASS W4 Lemma A, S_q = 0 evidence, X+E2+E3, q=2 | lowest weights at Dw 14, 20: [14, 20]
+PASS W4 Lemma A, S_q = 0 evidence, X+E2+E3, q=3 | lowest weights at Dw 14, 20: [14, 20]
+PASS W5 K_m truncation rise, X+E2, m=4 | lowest weights at Dw 16, 22: [16, 22]
+PASS W5 K_m truncation rise, X+E2, m=6 | lowest weights at Dw 16, 22: [16, 22]
+PASS W5 K_m truncation rise, X+E2, m=8 | lowest weights at Dw 14, 20: [14, 20]
+PASS W5 K_m truncation rise, X+E2, m=9 | lowest weights at Dw 16, 22: [11, 20]
+PASS W5 K_m truncation rise, X+E2, m=12 | lowest weights at Dw 14, 20: [14, 20]
+PASS W5 K_m truncation rise, X+C3, m=4 | lowest weights at Dw 16, 22: [11, 15]
+PASS W5 K_m truncation rise, X+C3, m=6 | lowest weights at Dw 16, 22: [15, 21]
+PASS W5 K_m truncation rise, X+C3, m=9 | lowest weights at Dw 16, 22: [15, 21]
+PASS W5 K_m truncation rise, X+XE2, m=6 | lowest weights at Dw 16, 22: [15, 21]
+PASS W5 K_m truncation rise, X+3E3, m=6 | lowest weights at Dw 16, 22: [15, 21]
+PASS W5 K_m truncation rise, X+E2+E3, m=6 | lowest weights at Dw 16, 22: [16, 22]
+PASS W5 K_m truncation rise, X+X2, m=6 | lowest weights at Dw 16, 22: [14, 20]
+PASS W5 K_m truncation rise, L+, m=4 | lowest weights at Dw 16, 22: [10, 14]
+PASS M1 detected: non-plethystic map makes w(z) a solution at q=2 for X+E2
+PASS M1 control: with plethysm w(z) is not a solution at q=2 for X+E2
+PASS M2 detected: unconstrained decoupled kernel at Div(6) has a solution of weight k = 2 | lowest [2, 13, 13, 13]
+PASS M3 detected: [x_4]Z_xi != [x_4]Z_G for X+E2
+42 checks, 0 failures
+exit 0
