@@ -1,0 +1,6 @@
+kind	statement	evidence	assumptions
+recheck	site-pointing Theorem 1 (R(Y).d/dY Gamma_{R,Q} = R'(Y).(Q x Gamma_{R,Q})), Proposition 5 (cycle index) and Corollary 6 (Ex. 3.30 b) agree with an independent implementation; Q = X.E gives Ex. 3.14 b i, ii and Y dBij/dY = X dBij/dX	library/laws/graph-edge-equations.md §1, §4; witness.py §A, §B	a second computation, not a second reading
+law	If R' = K.R then d/dY Gamma_{R,Q} = K(Y).(Q x Gamma_{R,Q}) (R = L, S give K = L); for R = 1 + Y no such K exists	library/laws/graph-edge-equations.md §1 Cor 1	
+counterexample	d/dY F = wp[2] x F with F(X,0) = E(X) has the solution sum_k wp[2]^{xk}(X) E_k(Y), not isomorphic to Gamma_mult (q_3 = 3 >= 2); in general F_triv = Gamma_{E,Q} iff every q_n <= 1	library/laws/graph-edge-equations.md §2 Thm 3; witness.py §C	
+law	A solution of (1+Y) dF/dY = Q x F with F(X,0) = E(X) has |F_{n,k}| = q^(k), free action of the edge symmetric group, top component Inj([q], Q[n]), and Gamma's marks wherever fix_Q - fix_V is outside [0, q-k-1]	library/laws/graph-edge-equations.md §2 Prop 4	
+conjecture	Gamma_{1+Y,Q} is the only solution of (1+Y) dF/dY = Q x F with F(X,0) = E(X); exhaustive Burnside search agrees for wp[2] n <= 3, X.E n <= 3, E n <= 4, ordered pairs n = 2, wp n <= 2	library/laws/graph-edge-equations.md §2 Conj 5; witness.py §C	
