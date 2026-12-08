@@ -1,0 +1,14 @@
+count a=1: 1 labelled solutions (0.0s; vars 14, clauses 31)
+count a=2: 3 labelled solutions (0.0s; vars 208, clauses 736)
+count a=3: 19 labelled solutions (0.0s; vars 1026, clauses 5985)
+count a=4: 529 labelled solutions (1.5s; vars 3200, clauses 28384)
+refute C1 a=4 braid=False solver=cadical195 assume=(): SAT (0.0s); model braided+involutive=False; stats={'C1': False, 'D1': False, 'D2': False, 'F': False, 'T': False}
+  beta = [((0, 0), (0, 0)), ((0, 1), (0, 1)), ((0, 2), (0, 2)), ((0, 3), (0, 3)), ((1, 0), (3, 2)), ((1, 1), (2, 2)), ((1, 2), (2, 0)), ((1, 3), (2, 3)), ((2, 0), (1, 2)), ((2, 1), (3, 1)), ((2, 2), (1, 1)), ((2, 3), (1, 3)), ((3, 0), (3, 0)), ((3, 1), (2, 1)), ((3, 2), (1, 0)), ((3, 3), (3, 3))]
+refute MUT-noarc01 a=4 braid=True solver=cadical195 assume=(): SAT (0.0s); model braided+involutive=True; stats={'C1': True, 'D1': True, 'D2': True, 'F': True, 'T': True}
+  beta = [((0, 0), (0, 0)), ((0, 1), (1, 0)), ((0, 2), (2, 0)), ((0, 3), (3, 1)), ((1, 0), (0, 1)), ((1, 1), (1, 1)), ((1, 2), (2, 1)), ((1, 3), (3, 0)), ((2, 0), (0, 2)), ((2, 1), (1, 2)), ((2, 2), (2, 2)), ((2, 3), (3, 2)), ((3, 0), (1, 3)), ((3, 1), (0, 3)), ((3, 2), (2, 3)), ((3, 3), (3, 3))]
+refute MUT-d2 a=4 braid=True solver=cadical195 assume=(): SAT (0.0s); model braided+involutive=True; stats={'C1': True, 'D1': True, 'D2': True, 'F': True, 'T': True}
+  beta = [((0, 0), (0, 0)), ((0, 1), (0, 1)), ((0, 2), (2, 1)), ((0, 3), (3, 1)), ((1, 0), (1, 0)), ((1, 1), (1, 1)), ((1, 2), (2, 0)), ((1, 3), (3, 0)), ((2, 0), (1, 2)), ((2, 1), (0, 2)), ((2, 2), (2, 2)), ((2, 3), (3, 2)), ((3, 0), (1, 3)), ((3, 1), (0, 3)), ((3, 2), (2, 3)), ((3, 3), (3, 3))]
+refute MUT-d2 a=4 braid=True solver=cadical195 assume=('F',): SAT (0.0s); model braided+involutive=True; stats={'C1': True, 'D1': True, 'D2': True, 'F': True, 'T': True}
+  beta = [((0, 0), (0, 0)), ((0, 1), (0, 1)), ((0, 2), (3, 1)), ((0, 3), (2, 1)), ((1, 0), (1, 0)), ((1, 1), (1, 1)), ((1, 2), (3, 0)), ((1, 3), (2, 0)), ((2, 0), (1, 3)), ((2, 1), (0, 3)), ((2, 2), (2, 2)), ((2, 3), (3, 2)), ((3, 0), (1, 2)), ((3, 1), (0, 2)), ((3, 2), (2, 3)), ((3, 3), (3, 3))]
+refute C1 a=4 braid=True solver=cadical195 assume=(): UNSAT (0.1s; vars 3235, clauses 28495)
+refute D2 a=5 braid=True solver=cadical195 assume=('F',): UNSAT (11.3s; vars 7797, clauses 97878)
