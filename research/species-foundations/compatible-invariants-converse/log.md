@@ -15,3 +15,14 @@ Investigation `species-foundations--compatible-invariants-converse`. Append-only
 **Decision rules.** (1) A theorem is claimed only with a proof written in the record; checks corroborate. (2) A closure mismatch in (A) refutes H2 as stated unless it is a truncation artefact explained by an explicit route through degree > 6, which must then be named. (3) The counterexample H3 needs a proof of compatibility and an explicit pair separated by □, computed from structures. (4) What is not reached is recorded as unknown; non-linear invariants are not claimed beyond what is proved.
 
 **Budget.** One session, about two hours of work; degrees ≤ 6 for subgroup computations, composites of degree ≤ 6 for brute force; one integrated PR.
+
+## 2026-12-08 — results against the frozen rule
+
+`witness.py`: 2383 checks, 0 failures, about 45 s (transcript witness-output.txt). One failure on the first run was a witness error, not a mathematical one: section F used E₃ as the outer species, whose structures on a set exist only when the set has 3 elements, where the 3-subset species E₃·E was meant; corrected before the transcript was written.
+
+- H1 proved (record Lemma 1.1), via the mark isomorphism and the ideals of a product of fields.
+- H2 proved in the form of Theorem 1, needing only ×, ∘ and □ (not ·, ′, •, +). (A): truncated closure inside degree ≤ 6 never leaves the section set (decision rule 2: no refutation); it is incomplete for five degree-4 classes (S₄: 34 of 57), a truncation artefact named by rule 2: step (a) passes through the regular action of degree |K| ≤ 24 and step (b) through coset blocks of that action. (C) carries out (a)–(c) on explicit groups with those intermediates and reaches exactly the predicted classes for all 18 classes of degree ≤ 4.
+- H3 confirmed and proved (record Theorem 3): Young subgroups closed under the rules for +, ·, ×, ′, •, ∘ (invariant partitions of S_λ: singletons of shattered parts and unions of whole parts); not under □ (143 exits in degrees ≤ 6, first one S₂ acting on 2X²[2] as a double transposition). Two explicit pairs, computed from structures.
+- H4 confirmed for q = 3. The general integral case and non-linear invariants remain unknown (record §5); stated, not claimed.
+
+Budget: within one session.

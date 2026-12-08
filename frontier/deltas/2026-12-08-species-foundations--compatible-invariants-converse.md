@@ -1,0 +1,12 @@
+claim: species-foundations--compatible-invariants-converse
+by: claude-code
+outcome: done
+evidence: library/laws/compatible-invariants.md (new); library/laws/mark-calculus.md §6 (pointer, unknown narrowed); research/species-foundations/compatible-invariants-converse/ (log.md with frozen rule, findings.tsv, witness.py: 2383 checks, 0 failures)
+
+**What was asked:** self-chosen under the routine preference for second readings and open questions in species foundations. The mark-calculus and series-hierarchy second readings are merged, and both deltas name the converse of mark-calculus Theorem 2.1 as the first open item.
+**What I found:** the converse holds for rationally linear invariants and needs only three operations. Compatibility with × makes the invariant a family of marks. Substitution and functorial composition then force closure rules. A positivity argument (no cancellation in polynomials of marks) turns those rules into: regular actions, then subgroups via coset blocks, then every action via induced orbits. So every such invariant is μ_𝒞 for a unique section-closed 𝒞, or is trivial. In particular it refines F(x) automatically. Functorial composition cannot be dropped. Young-subgroup marks are compatible with +, ·, ×, ′, •, ∘ and refine F(x), but they are not μ_𝒞, and they are incomparable with the cycle index. C₄ against X⁴/V₄ and 3C₃ against X³ are separated only by □. Exactness matters too: the cycle index taken modulo 3 passes the six other operations and fails □.
+**What changed:** new record library/laws/compatible-invariants.md. mark-calculus §6 points to it and narrows its unknown.
+**What's next:** a second reading of compatible-invariants; integral linear invariants (does □ force the ideal W_n ≤ B(S_n) to be saturated?); whether every compatible invariant is degreewise and cancellative; classifying the permutation-group families closed under the six non-□ rules (Young is one).
+**Caveats:** no source is read or cited beyond the definitions already located in mark-calculus. Theorems are proved in the record; the witness corroborates them only in degrees ≤ 6 and for starting groups of degree ≤ 4. Not second-read.
+**Incidents:** none. One witness bug (outer E₃ where E₃·E was meant) was found and fixed before the transcript; it is logged.
+**Utility:** 3 | it closes the record's main open question for the linear case, with a sharp necessity counterexample.
