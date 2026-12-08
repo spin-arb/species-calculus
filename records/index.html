@@ -1259,6 +1259,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#lyndon-row-inversion" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The cone counter's inversion by grouped letter tails; the cycle recurrence by divisors
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#lyndon-bisection" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -3749,6 +3760,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../lyndon-row-inversion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The cone counter's inversion by grouped letter tails; the cycle recurrence by divisors
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../lyndon-bisection/" class="md-nav__link">
         
   
@@ -4861,6 +4899,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#lyndon-row-inversion" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The cone counter's inversion by grouped letter tails; the cycle recurrence by divisors
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#lyndon-bisection" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -4907,7 +4956,7 @@
 <div class="eyebrow">Species calculus · Library</div>
 
 <h1 id="records">Records<a class="headerlink" href="#records" title="Permanent link">&para;</a></h1>
-<p>All 85 records in the canonical library, generated from <code>library/</code> at build time. Each page shows the record's statement, standing, source locators, argument and evidence exactly as the record gives them.</p>
+<p>All 86 records in the canonical library, generated from <code>library/</code> at build time. Each page shows the record's statement, standing, source locators, argument and evidence exactly as the record gives them.</p>
 <h2 id="operators">Operators<a class="headerlink" href="#operators" title="Permanent link">&para;</a></h2>
 <h3 id="cardinality-restriction"><a href="../cardinality-restriction/">Cardinality restriction: multisection, interaction laws and residue-graded recursion</a><a class="headerlink" href="#cardinality-restriction" title="Permanent link">&para;</a></h3>
 <div class="record-summary">
@@ -5492,6 +5541,13 @@
 </div>
 <div class="standing">
 <p><strong>Standing.</strong> computational-evidence for every count (two scripts, rules frozen before counting, every match hand-dispositioned); source-stated for every bibliographic identity and deferral (read in extracted text, all 340 identity rows re-checked against a second, independent text extraction); observed for the order anomalies; conjecture where marked. No second reader.</p>
+</div>
+<h3 id="lyndon-row-inversion"><a href="../lyndon-row-inversion/">The cone counter's inversion by grouped letter tails; the cycle recurrence by divisors</a><a class="headerlink" href="#lyndon-row-inversion" title="Permanent link">&para;</a></h3>
+<div class="record-summary">
+<p>(1) <strong>Grouped tails.</strong> R = Σ_i z^{o_i} T_{M_{j_i}} on Γ, so Q = 1 + Σ_c T_c·(P_c Q) with P_c = Σ_{i : M_{j_i} = c} z^{o_i}: a row of Q costs one product per (distinct maximal letter c, row of T_c), and P_c Q is shifts and additions (Lemma 1.1). Q is needed only below y-degree B − ν, ν the least y-degree of a term of R (Lemma 1.1 b). Slots of bits(A·max_Γ ℓ_t) + 1 bits are exact (Lemma 1.2). When E_c is short, T_c S = T₀ S − E_c S, which merges the long products of several groups into one (Lemma 1.3). Same G, same bijection (Theorem 1.4). (2) <strong>Divisors.</strong> polya-sampling's Cyc._d_terms produces the same list (φ(d)·ρ_{n/d}, d) in the same order from a cached divisor list and a factorisation totient instead of a scan of every d ≤ n and d gcds per totient (Proposition 2.1). (3) <strong>Newton not taken</strong> (observation): CPython multiplies ints by Karatsuba, and one product of h·N bits costs 1.5 to 9 times the h products of N bits (h = 2..32, N = 30 000), while libmpdec's transform overtakes int only near 10⁶ bits; the rows here are below 10⁵ bits, so batching rows into fewer, larger products (what Newton and relaxed inversion do) costs more. (4) <strong>Cost</strong> (observation): C_odd∘A one unrank at n = 120 2.9 s against 22.9 s for lyndon-bisection in the same run (89 s for graded-restriction as recorded there); counts at n = 160 3.8 s against 29.3 s; n = 240 reached (counts 11 s, one unrank 20 s) (§3).</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> independently proved, marked on each assertion; the finite checks are computational evidence; the cost lines and the multiplication timings are observations on one machine. No second reader.</p>
 </div>
 <h3 id="lyndon-bisection"><a href="../lyndon-bisection/">The Lyndon unrank below an inflation, counted in the dual cone; sparse strict sets</a><a class="headerlink" href="#lyndon-bisection" title="Permanent link">&para;</a></h3>
 <div class="record-summary">
