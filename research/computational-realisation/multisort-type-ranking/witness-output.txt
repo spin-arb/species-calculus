@@ -1,0 +1,59 @@
+multisort-type-ranking witness
+== Q1-Q4 on the frozen zoo (16 builders)
+  E(t.C(X))                S=1 W=1  Q1   25 grades  Q2   15 bijections  Q3    4 ranks  Q4   65 grades (|v|<=10)  0.2s
+  E(X).L(Y)                S=2 W=0  Q1   20 grades  Q2   20 bijections  Q3   14 ranks  Q4   65 grades (|v|<=10)  0.1s
+  A=X+Y.E(A)               S=2 W=0  Q1   20 grades  Q2   16 bijections  Q3   22 ranks  Q4   65 grades (|v|<=10)  1.5s
+  B=tX+X.B.L(B)            S=1 W=1  Q1   25 grades  Q2   11 bijections  Q3    3 ranks  Q4   65 grades (|v|<=10)  1.7s
+  E(t.X.E(X))              S=1 W=1  Q1   25 grades  Q2   15 bijections  Q3    4 ranks  Q4   65 grades (|v|<=10)  0.3s
+  C(X+Y)                   S=2 W=0  Q1   20 grades  Q2   20 bijections  Q3   15 ranks  Q4   65 grades (|v|<=10)  0.1s
+  C(X+Y.Y)                 S=2 W=0  Q1   20 grades  Q2   11 bijections  Q3    8 ranks  Q4   65 grades (|v|<=10)  0.1s
+  E(X).C(Y+Z)              S=3 W=0  Q1   55 grades  Q2   50 bijections  Q3   31 ranks  Q4  164 grades (|v|<=8)  0.4s
+  E(tX+tYY)                S=2 W=1  Q1  110 grades  Q2   11 bijections  Q3    3 ranks  Q4  164 grades (|v|<=8)  0.4s
+  E(t1.C(X)+t2.XX.L(XX))   S=1 W=2  Q1  135 grades  Q2   25 bijections  Q3    5 ranks  Q4  164 grades (|v|<=8)  6.9s
+  P=X+Y.E2(P)              S=2 W=0  Q1   20 grades  Q2    3 bijections  Q3    2 ranks  Q4   65 grades (|v|<=10)  0.0s
+  A=X.E(B),B=Y.E(A)        S=2 W=0  Q1   20 grades  Q2   11 bijections  Q3    8 ranks  Q4   65 grades (|v|<=10)  0.1s
+  S(X+tY)                  S=2 W=1  Q1  110 grades  Q2   20 bijections  Q3   20 ranks  Q4  164 grades (|v|<=8)  1.4s
+  L(X.C(Y)).E2(X)          S=2 W=0  Q1   20 grades  Q2    3 bijections  Q3    2 ranks  Q4   65 grades (|v|<=10)  0.0s
+  E3(X+Y)                  S=2 W=0  Q1   20 grades  Q2    4 bijections  Q3    4 ranks  Q4   65 grades (|v|<=10)  0.0s
+  E(C(X.L(Y)))             S=2 W=0  Q1   20 grades  Q2   15 bijections  Q3   24 ranks  Q4   65 grades (|v|<=10)  0.5s
+== Q5 wrong rules (each must be detected)
+  base-digits  detected by 56 failing checks
+  M-equal      detected by 6 failing checks
+  swap-decode  detected by 90 failing checks
+  reach-drop   detected by 30 failing checks
+== Q9 sparse counting = dense code
+  E(t.C(X))                   37 grades/ranks compared  0.0s
+  E(X).L(Y)                   54 grades/ranks compared  0.0s
+  A=X+Y.E(A)                 194 grades/ranks compared  0.1s
+  B=tX+X.B.L(B)               36 grades/ranks compared  0.0s
+  E(t.X.E(X))                 37 grades/ranks compared  0.0s
+  C(X+Y)                      64 grades/ranks compared  0.0s
+  C(X+Y.Y)                    43 grades/ranks compared  0.0s
+  E(X).C(Y+Z)                109 grades/ranks compared  9.8s
+  E(tX+tYY)                   59 grades/ranks compared  5.3s
+  E(t1.C(X)+t2.XX.L(XX))      64 grades/ranks compared  6.4s
+  P=X+Y.E2(P)                 30 grades/ranks compared  0.0s
+  A=X.E(B),B=Y.E(A)           64 grades/ranks compared  0.0s
+  S(X+tY)                     93 grades/ranks compared  9.6s
+  L(X.C(Y)).E2(X)             32 grades/ranks compared  0.0s
+  E3(X+Y)                     31 grades/ranks compared  0.0s
+  E(C(X.L(Y)))               138 grades/ranks compared  0.1s
+== Q6 pointwise-collective Cor. 2 (c): type series of F o (X + X^M + ... + X^(M^(n-1))) at sum alpha_i M^(i-1)
+  F=E                    n=2 M=3: 2 of 3 contents disagree; e.g. alpha=(0, 2) at order 6: series 3, o_F 1
+  F=E                    n=3 M=4: 9 of 10 contents disagree; e.g. alpha=(0, 0, 3) at order 48: series 28, o_F 1
+  F=C                    n=2 M=3: 2 of 3 contents disagree; e.g. alpha=(0, 2) at order 6: series 3, o_F 1
+  F=C                    n=3 M=4: 9 of 10 contents disagree; e.g. alpha=(0, 0, 3) at order 48: series 125976, o_F 1
+  F=S                    n=2 M=3: 2 of 3 contents disagree; e.g. alpha=(0, 2) at order 6: series 20, o_F 2
+  F=S                    n=3 M=4: 9 of 10 contents disagree; e.g. alpha=(0, 0, 3) at order 48: series 38242525, o_F 3
+  F=L                    n=2 M=3: 2 of 3 contents disagree; e.g. alpha=(0, 2) at order 6: series 6, o_F 1
+  F=L                    n=3 M=4: 9 of 10 contents disagree; e.g. alpha=(0, 0, 3) at order 48: series 3182706, o_F 1
+  F=E2 (degree 2 only)   n=2 M=3: 0 of 3 contents disagree
+  F=E3 (degree 3 only)   n=3 M=4: 0 of 10 contents disagree
+== Q7 refusals
+  derivative at base               refused=True
+  pointing at base                 refused=True
+  cartesian at base                refused=True
+  univariate X at base             refused=True
+  E applied to nothing at base     refused=True
+  sort atom in an outer operand    refused=True
+checks 6138, failures 0, 46 s
