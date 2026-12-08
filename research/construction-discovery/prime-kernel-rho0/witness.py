@@ -29,8 +29,8 @@ from cert import certificate             # noqa: E402
 from genuine import cyclic_cycle_types   # noqa: E402
 
 def inv_y(R, A):
-    """1/A for A a series with constant term 1."""
-    u = R.add(R.one(), A, -1); r = R.one(); t = R.one()
+    """1/A for A a series with constant term 1 (run 1 had u = 1 - A here, which gives 1/(2 - A))."""
+    u = R.add(A, R.one(), -1); r = R.one(); t = R.one()
     for _ in range(R.N + 1):
         t = R.scale(R.mul(t, u), -1)
         if not t: break
