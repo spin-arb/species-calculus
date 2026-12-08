@@ -834,6 +834,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../centraliser-prime-kernel-rho0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Fibrewise Möbius mark maps
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../functorial-composition-as-restriction/" class="md-nav__link">
         
   
@@ -3133,7 +3160,7 @@
 <p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9), extracted text, used only for definitions that the drawn-on records have already located: Definition 1.3 (p. 9), Definition 2.14 (p. 37), Theorem 2.15 a (p. 39), unit and associativity of substitution (p. 42); the second reading adds Definition 1.11 (cycle index series, p. 17) and Theorem 2.15 c (Z_{F∘G} = Z_F ∘ Z_G, p. 39), for the remark after Lemma 1 and for Lemma 1′. All locators were checked against the pinned text by the second reader. <a href="../literature/#bll-2013"><code>bll-2013</code></a> does not discuss centralisers (see <a href="../commuting-species/">commuting-species</a>, sources). <a href="../literature/#bll-1998"><code>bll-1998</code></a> was <em>not read</em> (no freely available copy), so whether it states any of this is <code>unknown</code>. The one-variable facts used are written out: the centraliser of a formal vector field, and residues of Laurent series. The residue of dx/w is the classical invariant of formal one-variable dynamics usually called the iterative residue, up to normalisation; no normalisation is asserted here. No priority is claimed.</p>
 <p><strong>Dependencies.</strong> <a href="../substitution-lie-algebra/">substitution-lie-algebra</a> (Proposition 1, the mark formula and persistence of laws for virtual ℚ-species; Proposition 2 and Theorem 4, δ_W and the logarithm; Theorem 5 a, the commutation criterion; §4, which asked for this route), <a href="../commuting-species/">commuting-species</a> (Theorem 1: H = 0 or H₁ = X, and H_j = 0 for 1 &lt; j &lt; k), <a href="../iteration-times/">iteration-times</a> (the rational iterates G^⟨t⟩ and the time set T(G)).</p>
 <p><strong>Record type.</strong> construction and law. The construction is the C_p mark series of a species, which turns substitution into composition of two-variable formal maps (z, y) ↦ (f_G(z, y), g(y)) and the Lie algebra of substitution into triangular vector fields. The law is rigidity of the substitution Lie centraliser at every subgroup of prime order, in every degree, when one residue of the exponential series does not vanish, and for every free species.</p>
-<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/7ca2a05ee40fa11067bd1cc3b7e50b528fc7e5b4/library/laws/centraliser-prime-order.md">library/laws/centraliser-prime-order.md</a> at the revision that last changed it.</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/e2af5c10d3cbb75f5c02032ba111d29b754bbd43/library/laws/centraliser-prime-order.md">library/laws/centraliser-prime-order.md</a> at the revision that last changed it.</p>
 </div>
 <h2 id="1-the-cp-mark-series">1. The C_p mark series<a class="headerlink" href="#1-the-cp-mark-series" title="Permanent link">&para;</a></h2>
 <p><strong>Lemma 1 (composition at C_p).</strong> For virtual ℚ-species F and G with G[∅] = ∅, f_{F∘G}(z, y) = f_F(f_G(z, y), g(y)).</p>
@@ -3225,7 +3252,7 @@
 <ul>
 <li><strong>Truncated computation (computational evidence).</strong> W5 solves the PDE of Theorem 3 (b) exactly over ℚ, with weights z = 1 and y = p, unknowns of weight ≤ D, and equations of weight ≤ D + k − 1. For X + E₂, X + X², X + C₃, X + X·E₂, X + 3E₃ and X + E₂ + E₃ at p = 2, 3, 5 (D = 20 or 21), every solution starts above weight D − p(k − 1). That is where the proof's obstruction leaves the truncation: it sits p(k − 1) + k − 1 above the lowest weight of φ. Applying the same bound to L₊ (ρ = 0) fails at p = 5 (<em>mutation M3</em>, detected), so the bound genuinely uses ρ ≠ 0. Dropping the y-dynamics leaves the leading kernel c(y)·f_ξ at weight 4 (<em>mutation M2</em>, detected).</li>
 <li><strong>ρ = 0, non-free (not proved).</strong> For X + X² + 6E₃, X + 2E₂ + 6E₃, X + X² + 3C₃ and X + 2E₂ + 2X·E₂ (all ρ = 0), the surviving solutions of the truncated system rise with the truncation (p = 2, 3; D up to 29). This is consistent with φ = 0, but it is evidence, not proof (research log, attempt 3). The pole count of Theorem 4 fails here. The terms y^i a_i(z) of f_ξ can raise the pole order by up to k per power of y, and they cancel in genuine solutions. A triangular formal change of coordinates reducing to the free case does not exist when a₁(0) ≠ 0 (log, attempt 5).</li>
-<li><strong>Conjecture (supported, not proved).</strong> For every finite group Γ, and every G = X + G_k + ⋯, the vertical problem at Γ has only the zero solution. A possible route: induct on |Γ|. The marks of U at proper subgroups and proper quotients of Γ then vanish, so U's Γ-image is vertical along the fixed-point variable and lies in the span of faithful Γ-sets. When ρ ≠ 0, a first-order look along the lines of Theorem 3 (c) suggests that the lowest part of φ/f_ξ must be a first integral of the lowest-weight part of the field on the other variables. For Γ = C_{p²}, this appears to leave powers of the free-orbit variable, which higher orders would have to remove. Neither step is written out or checked. Marks at all finite groups determine a virtual species, so this conjecture, applied group by group, would imply the conjecture of <a href="../substitution-lie-algebra/">substitution-lie-algebra</a> §4 for species G. The converse is not claimed.</li>
+<li><strong>Conjecture (supported, not proved; false at Γ = C_q, see below).</strong> For every finite group Γ, and every G = X + G_k + ⋯, the vertical problem at Γ has only the zero solution. <em>Later result:</em> <a href="../centraliser-prime-kernel-rho0/">centraliser-prime-kernel-rho0</a> Theorem 4 gives, at every prime q, genuine species with ρ = 0 (not free) whose vertical problem at C_q has a non-zero solution, so the conjecture is false as stated already for Γ = C_q. What remains open is whether such solutions come from species, that is, rigidity itself. A possible route: induct on |Γ|. The marks of U at proper subgroups and proper quotients of Γ then vanish, so U's Γ-image is vertical along the fixed-point variable and lies in the span of faithful Γ-sets. When ρ ≠ 0, a first-order look along the lines of Theorem 3 (c) suggests that the lowest part of φ/f_ξ must be a first integral of the lowest-weight part of the field on the other variables. For Γ = C_{p²}, this appears to leave powers of the free-orbit variable, which higher orders would have to remove. Neither step is written out or checked. Marks at all finite groups determine a virtual species, so this conjecture, applied group by group, would imply the conjecture of <a href="../substitution-lie-algebra/">substitution-lie-algebra</a> §4 for species G. The converse is not claimed.</li>
 <li><strong>Composite cyclic groups (second reading; computational evidence only).</strong> By Lemma 1′, if U = V − tW_G has zero marks at every proper divisor m′ of m (for m′ prime this is Theorem 3 or 4), then ν^{(m)}_U = φ∂_{z₁}, where φ = f^{(m)}_U vanishes on every restriction to a proper divisor and solves ν^{(m)}_ξ(φ) = φ ∂_{z₁}f^{(m)}_ξ. Rigidity at C_m is the statement that this linear system has only φ = 0; by induction on m it would reach every cyclic subgroup, and so the cycle index of U. Truncated exact solutions (second-reading witness S11): for X + E₂ and X + C₃ at m = 4, 6, 8, 9 and D = 16, 20, every survivor has lowest weight &gt; D − m(k − 1), and for X + E₂ at m = 4, 6, 8 the survivors sit at the top weight and rise with D. For X + C₃ at m = 8, 9 the window is too narrow to say much. For L₊ (ρ = 0) at C₆ a survivor at weight 8 persists to D = 20, consistent with an obstruction beyond the window, as for Theorem 4. The C_p proof does not carry over directly: A_d = f^{(m/d)}_ξ(z_{d·}) has terms linear in the z_{d′} (for X + E₂ at m = 4, A₂ ∋ ½z₄), so there is no gap of k − 1 in degree between φ and the right-hand side. Grading by total degree in the z_d with d &gt; 1, the lowest part Ψ_{r₀} of Ψ = φ/f^{(m)}_ξ solves w(z₁)∂_{z₁}Ψ_{r₀} = −NΨ_{r₀}, N being that linear part, so Ψ_{r₀} = exp(−T N)C with T′ = 1/w and C free of z₁. T contains ρ log z₁ and N is nilpotent, so when ρ ≠ 0 a Laurent solution needs NC = 0 and Ψ_{r₀} = C. The higher orders, where the obstruction would have to appear, are not worked out. Not proved.</li>
 <li>Not done: a proof at any composite m, so the cycle index is not reached; G₁ = aX with a ≥ 2; multisort and weighted versions. Lemma 1 and Lemma 1′ are sort-blind in their proofs, but the multisort versions are not written out.</li>
 <li>Second reader: one (2026-12-08, research/construction-discovery/centraliser-prime-order-second-reading/); everything above §4 agreed. <a href="../literature/#bll-2013"><code>bll-2013</code></a> is used only for located definitions and Theorem 2.15; <a href="../literature/#bll-1998"><code>bll-1998</code></a> was not read.</li>
@@ -3235,12 +3262,14 @@
 <p><strong>Draws on</strong></p>
 <ul>
 <li><a href="../iteration-times/">Compositional roots and fractional iteration times</a> — declared dependency; cited in the argument</li>
+<li><a href="../centraliser-prime-kernel-rho0/">Fibrewise Möbius mark maps: genuine species with ρ = 0 and a y-divisible prime kernel</a> — cited in the argument</li>
 <li><a href="../commuting-species/">Species that commute under substitution</a> — declared dependency; cited in the record's fields; cited in the argument</li>
 <li><a href="../substitution-lie-algebra/">The Lie algebra of species substitution, and centralisers of non-free species</a> — declared dependency; cited in the record's fields; cited in the argument</li>
 </ul>
 <p><strong>Used by</strong></p>
 <ul>
 <li><a href="../centraliser-cycle-index/">Centralisers at the cycle index: composite orders by descent to one prime</a> — declared dependency; cited in the record's fields; cited in the argument</li>
+<li><a href="../centraliser-prime-kernel-rho0/">Fibrewise Möbius mark maps: genuine species with ρ = 0 and a y-divisible prime kernel</a> — declared dependency; cited in the record's fields</li>
 <li><a href="../centraliser-prime-kernel-genuine/">Genuine species can have a non-zero prime kernel: a fibred translation, realised exactly</a> — declared dependency</li>
 <li><a href="../centraliser-prime-kernel/">The prime kernel is a normal-form question: exact certificates, and a virtual counterexample</a> — declared dependency</li>
 </ul>
