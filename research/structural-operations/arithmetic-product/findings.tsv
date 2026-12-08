@@ -1,0 +1,9 @@
+kind	statement	evidence	assumptions
+construction	Arithmetic product F ⊡ G: rectangle (π, ρ) on U (every row meets every column once), F on rows, G on columns; (F⊡G)_0 = F_0 × G_0; n!/(a!b!) rectangles of shape (a, b)	library/laws/arithmetic-product.md §1; witness.py sec1_transport	none
+law	F⊡G ≅ G⊡F; (F⊡G)⊡H ≅ Box(F,G,H) ≅ F⊡(G⊡H); (F+G)⊡H ≅ F⊡H + G⊡H; 1⊡F ≅ |F[∅]|·1; X⊡F ≅ F_+ (X is a unit only where F[∅] = ∅)	library/laws/arithmetic-product.md §2; witness.py sec3_laws, sec4_assoc	none
+law	(F⊡G)_n ≅ Σ_{ab=n} Ind_{S_a×S_b}^{S_n}(F_a ⊠ G_b) in the product action; (X^a/H)⊡(X^b/K) = X^{ab}/(H×K); E2⊡E2 = X^4/V4; L⊡L ≅ 1 + Σ d(n) X^n	library/laws/arithmetic-product.md §3; witness.py sec5_molecular	none
+law	Z_{F⊡G} = Z_F ⊡ Z_G with p_λ⊡p_μ = Π p_{[λi,μj]}^{(λi,μj)}, p_∅⊡p_∅ = p_∅, p_∅⊡p_μ = 0; labelled and type series are Dirichlet products	library/laws/arithmetic-product.md §4; witness.py sec2_series (2 mutations detected)	none
+law	(F⊡G)• ≅ F•⊡G•; X(F⊡G)′ ≅ (XF′)⊡(XG′); natural monomorphism (F×G)⊡(H×K) → (F⊡H)×(G⊡K), not onto	library/laws/arithmetic-product.md §5–6; witness.py sec3_laws	none
+law	Cancellation: F[1] ≠ ∅ and F⊡G ≅ F⊡H imply G_+ ≅ H_+; in general reduces to injectivity of Y ↦ Ind(F_a ⊠ Y); labelled and type series cancel	library/laws/arithmetic-product.md §7	none
+conjecture	Cancellation for all F with F_+ ≠ 0; injectivity verified for (a,b) in {(2,2),(2,3),(3,2),(2,4),(4,2),(3,3)}, multiplicity one	witness.py sec6_cancellation	coarse conjugation invariant separates
+observation	Z_{F⊡G} depends only on Z_F, Z_G, but E2⊡(X³+2E3) ≇ E2⊡(2X·E2+C3)	library/laws/arithmetic-product.md §7; witness.py sec7_cycle_index_blind	none
