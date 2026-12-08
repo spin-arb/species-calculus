@@ -1,0 +1,44 @@
+Q1  same Lyndon bijection: row-inversion unrank = lb.py unrank; rank o unrank = id
+Q2  the grouped-tail G equals lb.py's cone G on every call made during Q1
+ok   Q1 C_odd(A): same bijection n <= 9 (all ranks where t_n <= 20000) and 200 ranks at n = (12, 16, 20); round trip
+ok   Q1 L_>=2(C_odd(X+X)): same bijection n <= 9 (all ranks where t_n <= 20000) and 200 ranks at n = (12, 16, 20); round trip
+ok   Q1 (C(A))_even: same bijection n <= 9 (all ranks where t_n <= 20000) and 200 ranks at n = (12, 16, 20); round trip
+ok   Q1 C_>=2(E2+X): same bijection n <= 9 (all ranks where t_n <= 20000) and 200 ranks at n = (12, 16, 20); round trip
+ok   Q1 (E(C))_odd(X+X.X): same bijection n <= 9 (all ranks where t_n <= 20000) and 200 ranks at n = (12, 16, 20); round trip
+ok   Q1 C_odd(A) n=40: same type at 20 random ranks, round trip (46880 row products)
+ok   Q1 C_odd(A) n=60: same type at 10 random ranks, round trip (15440 row products)
+ok   Q2 grouped-tail G = cone G on 415116 calls (0 differ)
+     156.8 s
+Q2b both routes (T_0 with E_c, and T_c directly) exercised, each alone also equal
+ok   Q2b EFRAC route 'mixed': 1060 groups routed through T_0 - E_c
+ok   Q2b EFRAC route 'all-E-where-possible': 1840 groups routed through T_0 - E_c
+ok   Q2b EFRAC route 'direct': 0 groups routed through T_0 - E_c
+ok   Q2b C_odd(A) n=50, EFRAC route 'mixed': same 5 types as lb.py
+ok   Q2b C_odd(A) n=50, EFRAC route 'all-E-where-possible': same 5 types as lb.py
+ok   Q2b C_odd(A) n=50, EFRAC route 'direct': same 5 types as lb.py
+     159.8 s
+Q3  divisor lists: Cyc._d_terms identical (same list, same order) on every call; counts equal
+ok   Q3 C: counts equal to n = 30 (t_30 = 1)
+ok   Q3 C(X+X): counts equal to n = 30 (t_30 = 35792568)
+ok   Q3 S = E(C): counts equal to n = 30 (t_30 = 5604)
+ok   Q3 C(A): counts equal to n = 30 (t_30 = 2079012341822)
+ok   Q3 C_odd(A): counts equal to n = 40 (t_40 = 42937633859026345)
+ok   Q3 L_>=2(C_odd(X+X)): counts equal to n = 40 (t_40 = 203065919961232480)
+ok   Q3 (C(A))_even: counts equal to n = 40 (t_40 = 79977522155608887)
+ok   Q3 C_>=2(E2+X): counts equal to n = 40 (t_40 = 5721045)
+ok   Q3 (E(C))_odd(X+X.X): counts equal to n = 40 (t_40 = 384241090)
+ok   Q3 _d_terms lists identical on 6330 calls (0 differ)
+     165.2 s
+Q4  deliberately wrong rules are detected
+ok   Q4 wrong rule 'nu-plus-one' detected
+ok   Q4 wrong rule 'group-merge' detected
+ok   Q4 wrong rule 'shift-drop' detected
+ok   Q4 wrong rule 'val-cut-short' detected
+ok   Q4 wrong rule 'slot-short' detected
+ok   Q4 wrong rule 'E-sign' detected
+ok   Q4 wrong rule 'div-drop-last' detected
+ok   Q4 wrong rule 'phi-off' detected
+     167.5 s
+
+227 checks, 0 failures, 167 s
+EXIT 0

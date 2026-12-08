@@ -1,0 +1,14 @@
+bits       int product   decimal product
+    10000       0.076 ms       0.223 ms
+    30000       0.472 ms       0.528 ms
+   100000       3.104 ms       4.586 ms
+   300000      12.952 ms      13.262 ms
+  1000000     129.243 ms      49.492 ms
+  3000000     622.958 ms     123.656 ms
+
+h products of N = 30 000 bits against one product of h*N bits (int)
+h=  2  separate     0.657 ms   batched     1.004 ms   ratio  1.53
+h=  4  separate     1.313 ms   batched     3.051 ms   ratio  2.32
+h=  8  separate     2.653 ms   batched     9.153 ms   ratio  3.45
+h= 16  separate     5.329 ms   batched    27.616 ms   ratio  5.18
+h= 32  separate    10.556 ms   batched    97.598 ms   ratio  9.25
