@@ -1,0 +1,27 @@
+Q1  same Lyndon bijection: cone unrank = graded.py unrank; rank o unrank = id
+Q2  the cone G equals graded.py's G on every call made during Q1
+ok   Q1 C_odd(A): same bijection n <= 9 (all ranks where t_n <= 20000) and 200 ranks at n = (12, 16, 20); round trip
+ok   Q1 L_>=2(C_odd(X+X)): same bijection n <= 9 (all ranks where t_n <= 20000) and 200 ranks at n = (12, 16, 20); round trip
+ok   Q1 (C(A))_even: same bijection n <= 9 (all ranks where t_n <= 20000) and 200 ranks at n = (12, 16, 20); round trip
+ok   Q1 C_>=2(E2+X): same bijection n <= 9 (all ranks where t_n <= 20000) and 200 ranks at n = (12, 16, 20); round trip
+ok   Q1 (E(C))_odd(X+X.X): same bijection n <= 9 (all ranks where t_n <= 20000) and 200 ranks at n = (12, 16, 20); round trip
+ok   Q2 cone G = graded G on 413106 calls (0 differ)
+     120.8 s
+Q3  sparse strict sets: asymmetric types; counts = dense (n <= 14), = typegen |Aut| = 1 (n <= limit), same type, round trip
+ok   Q3 asym E_even(A): counts to 14, typegen to 6, same bijection and round trip to 10
+ok   Q3 asym E_even(C): counts to 14, typegen to 6, same bijection and round trip to 10
+ok   Q3 asym E_=1(3)(X.E): counts to 14, typegen to 6, same bijection and round trip to 10
+ok   Q3 asym B = X.E_even(B): counts to 14, typegen to 6, same bijection and round trip to 10
+ok   Q3 asym E_>=2(L+): counts to 14, typegen to 6, same bijection and round trip to 10
+ok   Q3 asym E_odd(X+X): counts to 14, typegen to 6, same bijection and round trip to 10
+ok   Q3 asym E_odd(E_even+(A)): counts to 14, typegen to 5, same bijection and round trip to 10
+     121.4 s
+Q4  deliberately wrong rules are detected
+ok   Q4 wrong rule 'cone-r-short' detected
+ok   Q4 wrong rule 'cone-b-short' detected
+ok   Q4 wrong rule 'sub-cand-drop' detected
+ok   Q4 wrong rule 'sub-multichoose' detected
+     122.4 s
+
+380 checks, 0 failures, 122 s
+EXIT 0
