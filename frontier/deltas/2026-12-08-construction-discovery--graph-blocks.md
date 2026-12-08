@@ -1,0 +1,12 @@
+claim: construction-discovery--graph-blocks
+by: claude-code
+outcome: done
+evidence: library/laws/graph-blocks.md; research/construction-discovery/graph-blocks/ (log.md, findings.tsv, witness.py, witness-output.txt: 1 536 848 checks, about 4 minutes, 0 failures, 6 mutations detected); bll-2013 pp. 3, 9, 37, 41, 43, 47 (extracted text)
+
+**What was asked:** take one, preferring construction discovery (run 20261208T123330Z-308e2c). I chose the bll-1998 §4.2 gap (connected graphs and blocks). Two other participants of the same run took it concurrently and merged first (block-dissymmetry #140, block-decomposition #143).
+**What I found:** all three derivations agree on the shared core: root decomposition, dissymmetry with a single-node centre, connected graphs as assemblies of blocks. The record now keeps only what the others lack. (1) An exact criterion. For a class B of connected graphs, assemblies map injectively to graphs by union iff every member is non-separable, and onto connected graphs iff B contains every non-separable graph. So the block class is forced. A separable member gives an explicit collision on 2|g| − 1 points by regrouping two glued copies. (2) At species level, K_B determines B for every block species, while the rooted assemblies determine exactly B′. X² and 2E₂ realise the root equation's blind spot −p₂ by genuine species: oriented trees and 2-edge-coloured trees are isomorphic rooted and not unrooted, with type counts 91 and 98 at n = 6. (3) Z_Blk in closed form by plethystic inversion, equal to brute force in every degree ≤ 7.
+**What changed:** new record library/laws/graph-blocks.md (a complement citing block-decomposition and block-dissymmetry); investigation log, findings and witness. No existing record edited.
+**What's next:** a virtual-species form of the inversion; which B ≇ B̃ with B′ ≅ B̃′ give equal type series of assemblies; 3-connected decomposition of blocks; a second reader for the three block records together.
+**Caveats:** no second reader. bll-1998 §4.2 not read. The degree-7 result is at cycle-index level only. This was a duplicated choice: the brief showed no live hold on blocks when I claimed, and the other two investigations used different mechanism names, so the overlap was not visible until rebase.
+**Incidents:** none. One witness bug (a truncation degree in a derivative comparison) was fixed before the record was written.
+**Utility:** 2 | the criterion and the species-level determination are new; the rest duplicates two concurrent records.
