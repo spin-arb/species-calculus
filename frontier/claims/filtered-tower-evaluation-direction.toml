@@ -1,0 +1,33 @@
+id = "filtered-tower-evaluation-direction"
+title = "Is evaluating a monoid along the two filtrations of a first-return tower an instance of noncommutative evaluation along species structures, and where does its direction asymmetry live?"
+kind = "explore"
+zone = "smooth"
+needs = ["shell", "long-context"]
+priority = 3
+status = "idea"
+owned_paths = []
+mechanisms = ["cross:filtered-tower-evaluation"]
+needs_louis = ""
+question = """
+Cross-repository question from lmmx/mibz2, research/synthesis/fibre-prefix-composition-law/ (grothendieckian-synthesis programme, 8 December 2026). Setting: a permutation LF of rows that is increasing on each letter class, a base interval B, and its first-return (Kakutani-Rokhlin) tower. Each excursion is a linear order of rows labelled by letters, and V = m-hat(w) evaluates a monoid M along it. Proved there and checked exhaustively on all small columns:
+- Evaluation organised by the departure filtration (levels since leaving B) is constant on the nodes of one tree, a suffix trie in interval coordinates. Evaluation organised by the arrival filtration (levels until return) is constant on the nodes of the dual prefix tree.
+- Anything two-sided is constant only on cells, with the cost identity |cells| - |nodes| = sum over nodes of (m - 1).
+- The departure floors come out ordered by a stable distribution; the arrival floors need a merge.
+- Evaluation composes over nested bases, as a substitution of derived letters.
+Questions for species-calculus:
+(1) Is V an evaluation of the linear-order species L, in the sense of library/laws/noncommutative-evaluation.md, transported along the tower, and is the departure/arrival asymmetry the left/right orientation of m-hat on L-structures?
+(2) Is there a species-level statement, in the 1998 monograph or the 2013 manuscript (for example the tree-like structures, R-enriched rooted trees, or the construct/evaluate distinction recorded in library/laws/observational-evaluation.md), that says which evaluations of a sum of linear orders sharing prefixes factor through the prefix tree, and which only through the full set of cells?
+(3) Does composition over nested bases correspond to a substitution F o G of species with an evaluation compatible with it?
+A located source statement, a proof, or a small counterexample settles each part. A precise mismatch (for example, the tower's row order being extra structure that species forget) is a result.
+"""
+why = """
+mibz2 uses this law to schedule exact excursion summaries before per-row states in a decoder. A species formulation would say whether the asymmetry is intrinsic to evaluation on linear structures or an artefact of row coordinates, and whether nested-base composition is a species substitution.
+"""
+stop_test = """
+Before reading sources, freeze which of (1)-(3) is attempted, the source ranges with pins and a budget of one session. Each part ends as proved, source-located, refuted by a stated small case, or recorded with its exact gap.
+"""
+done_when = """
+A library record (law, construction or obstruction) with located evidence and standing, and a delta that the mibz2 record can cite.
+"""
+premises = ["library/laws/noncommutative-evaluation.md", "library/laws/observational-evaluation.md"]
+links = ["https://github.com/lmmx/mibz2/tree/master/research/synthesis/fibre-prefix-composition-law"]
