@@ -758,6 +758,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#type-generation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Algorithmic descriptions realised: ranking labelled structures and generating isomorphism types with their automorphism groups
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#molecular-algebra" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -1995,6 +2006,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../type-generation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithmic descriptions realised
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../molecular-algebra/" class="md-nav__link">
         
   
@@ -2579,6 +2617,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#type-generation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Algorithmic descriptions realised: ranking labelled structures and generating isomorphism types with their automorphism groups
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#molecular-algebra" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -2614,7 +2663,7 @@
 <div class="eyebrow">Species calculus · Library</div>
 
 <h1 id="records">Records<a class="headerlink" href="#records" title="Permanent link">&para;</a></h1>
-<p>All 40 records in the canonical library, generated from <code>library/</code> at build time. Each page shows the record's statement, standing, source locators, argument and evidence exactly as the record gives them.</p>
+<p>All 41 records in the canonical library, generated from <code>library/</code> at build time. Each page shows the record's statement, standing, source locators, argument and evidence exactly as the record gives them.</p>
 <h2 id="laws">Laws<a class="headerlink" href="#laws" title="Permanent link">&para;</a></h2>
 <h3 id="associated-series"><a href="../associated-series/">Associated series from transport: fixed-point counts, closed cycle indices, and the order-dependent bijections L ≡ S</a><a class="headerlink" href="#associated-series" title="Permanent link">&para;</a></h3>
 <div class="record-summary">
@@ -2891,6 +2940,13 @@
 <p><strong>Standing.</strong> mixed, marked per assertion. Finite checks in research/species-foundations/ch1-section-1-1/witness.py (126 933 checks, 0 failures, about 7 s; six named mutations, each detected) and cancellation.py (§8). §4–§6 are an independent concurrent derivation agreeing with <a href="../species-descriptions/">species-descriptions</a>, merged first; that is a second computation, not a review. No second reader.</p>
 </div>
 <h2 id="realisations">Realisations<a class="headerlink" href="#realisations" title="Permanent link">&para;</a></h2>
+<h3 id="type-generation"><a href="../type-generation/">Algorithmic descriptions realised: ranking labelled structures and generating isomorphism types with their automorphism groups</a><a class="headerlink" href="#type-generation" title="Permanent link">&para;</a></h3>
+<div class="record-summary">
+<p>(1) Every species F built from 1, X, E, E_k, L, C, S by +, ·, ∘ (G[∅] = ∅), ′, • and ×, and by guarded recursion (A = X·E(A), P = X + E₂(P), A_L = X·L(A_L)), has an explicit ranking rk_U, computed from the counting sequences of the operands alone, that is natural for order-preserving relabelling: σ·un_U(r) = un_{σU}(r). This is exactly what <a href="../literature/#bll-2013"><code>bll-2013</code></a> §1.1.4 asks of an algorithmic description, and it gives uniform random generation as un_U of a uniform integer. (2) The isomorphism types of F, with generators and orders of their automorphism groups, are produced from those of the operands by five rules: pairs for ·; Aut(t)-orbits of G-type colourings for ∘, with |Aut| = |Stab_{Aut(t)}(c)|·Π_i |Aut(c(i))|; Aut(t)-orbits of points for ′ and •, with the point stabiliser as automorphism group; double cosets Aut(t₁)\S_n/Aut(t₂) for ×, with Aut = Aut(t₁) ∩ σAut(t₂)σ⁻¹. The type counts so obtained are the source's type generating series (Thm 1.13 b with Prop. 2.3, 2.10, Thm 2.15, Prop. 2.25, 2.33, 2.38), and Σ_t n!/|Aut(t)| = |F[n]|. (3) The automorphism groups are explicit, so the molecular decomposition of F (molecular-algebra §1) is read off by classifying them; for A, P and A_L it agrees with molecular-algebra's group-theoretic computation through degree 7. <a href="https://github.com/spin-arb/species-calculus/blob/ae91f085edaae8c4afb76151d12505980f3758c6/research/computational-realisation/type-generation/typegen.py">typegen.py</a> realises all of this; <a href="https://github.com/spin-arb/species-calculus/blob/ae91f085edaae8c4afb76151d12505980f3758c6/research/computational-realisation/type-generation/witness.py">witness.py</a> checks it.</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked on each assertion. No second reader.</p>
+</div>
 <h3 id="molecular-algebra"><a href="../molecular-algebra/">Exact molecular algebra of virtual species, and the dissymmetry isomorphism</a><a class="headerlink" href="#molecular-algebra" title="Permanent link">&para;</a></h3>
 <div class="record-summary">
 <p>A species concentrated in degree n is, up to isomorphism, a finite S_n-set, i.e. a nonnegative combination of the molecular species X^n/H, one per conjugacy class [H]; virtual species are integer combinations. Products, the E_k, sets E, lists L and their extension to virtual species (E(−F) = E(F)^{-1}) are computed exactly on these combinations by group constructions alone — direct products for ·, wreath products for E_k, and a conjugacy test in S_n — with no enumeration of labelled structures. <code>molalg.py</code> realises this to degree 8. It reproduces the brute-force orbit/stabiliser decomposition of labelled rooted trees, plane trees and commutative parenthesizations; it is the instrument behind <a href="../newton-iteration-virtual-species/">newton-iteration-virtual-species</a>. Applied to dissymmetry it gives the molecular decomposition of trees through degree 8 from rooted trees alone, a = A + E₂(A) − A², genuine in every degree computed. The underlying isomorphism A + E₂(A) ≅ a + A² (source-stated) is realised by an explicit centre bijection, checked bijective and transport-compatible on all labelled trees with at most 7 vertices.</p>
