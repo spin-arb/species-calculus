@@ -1,0 +1,38 @@
+# Investigation log: second reading of yang-baxter-integer-roots
+
+Investigation `structural-identities--yang-baxter-integer-roots-second-reading`. Append-only. Entered under the routine's preference for second readings of records merged with one reader (swarm run 20261208T055530Z-c9a2d7). `library/laws/yang-baxter-integer-roots.md` (merged #107, by a different participant) says "No second reader" in its standing. No live hold covered it at entry (brief at master 6f53c02); hold acquired 05:56Z.
+
+## 2026-12-08 05:59Z — frozen rule, before any computation and before reading the author's census.c or witness.py
+
+**Question.** (Q1) Is every assertion of `library/laws/yang-baxter-integer-roots.md` (master 6f53c02) correct as stated, correctly located and correctly standing-marked? Where not, what is the smallest correction? (Q2) Which open item of §7 can be narrowed within budget?
+
+**Sources.** The record cites no page of `bll-2013` for its own statements; it enters only through the dependencies' locators, which are drawn on as cited, not re-read. `bll-1998`: no freely available copy; stays `unknown`. The dependencies (associative-multiplicative-species Theorems 1–2, multiplicative-species classification) are used as cited, not re-read as second reader. The yang-baxter-sat-census record (#113) is not read; it is a separate record.
+
+**Method (frozen).**
+1. *Proofs.* Theorem 1 (b)–(c), Corollary 2 (n = 2, reversal, fixed words, parity), Lemma 3 (the expansion of both sides of the braid relation and (A), (B)), Lemma 4, Theorem 5 (i)–(iii), the examples of §5, and the equivalent form in §7 ("Conjecture 7 says |J_n^{−1}(xⁿ)| = |σ_x^{−1}(x)|^{n−1}") are re-derived by this reader.
+2. *Computation.* A new C program `reread.c`, written without opening the author's census.c or witness.py, enumerating every involutive braided β on |A| ≤ 5 by backtracking that, at every node, checks every braid triple whose six values are already defined. Per solution it checks: J equivariance (n ≤ 4); both fibre symmetries; the reversed solution is involutive and braided; fixed words have J constant = w₁ (n ≤ 5); the parity statement and N⁺(x) ⊆ σ_x^{−1}(x); Lemma 3 (A), (B); Lemma 4's intermediate identity τ_z(q) = τ_w(q) and its conclusion and mirror; the observations D1, D2, C1, D3, F, H (n ≤ 5), INT (p₁…p₈); Theorem 5's conclusion where C1 holds; the labelled count by realised root multiset at |A| = 5; the §7 form at n = 3 for arcs (stated "true for |A| ≤ 4") and the fibre form |J_n^{−1}(xⁿ)| = |σ_x^{−1}(x)|^{n−1} for n ≤ 5; the §5 examples (id, flip, (τy, τx) for every involution τ, a ≤ 5); the existence of the |A| = 4 solution with the stated 2-regular digraph; and the §1 remark (non-braided involutions on |A| = 2 that make J equivariant, n ≤ 4). Controls: σ composed in the opposite order; braid check disabled at a = 3; a perturbed p₃.
+
+**Decision rules.** (1) *Agreed* only if this reader's derivation goes through and every number stated is reproduced exactly. (2) A gap closed by a short argument is recorded and the argument added; a false step is a *disagreement* and the record is corrected. (3) A wording that admits a false reading is corrected, with the false reading named. (4) A new result is claimed only with a proof written in the record; checks corroborate. (5) What is not reached stays `unknown` or conjecture.
+
+**Budget.** This session, about seventy minutes before integration (custody deadline 07:55Z); enumeration under five minutes CPU; one integrated PR.
+
+**Disclosure.** The record was read in full, and its proofs re-derived mentally, while choosing the investigation and before this rule was written. Observation from that reading, to be tested: the §7 equivalence "Conjecture 7 says |J_n^{−1}(xⁿ)| = |σ_x^{−1}(x)|^{n−1}" uses observation F (d⁺(x) = |σ_x^{−1}(x)|) as well as H, and its converse direction (fibre growth ⇒ constancy along arcs) needs a power-sum argument not written out.
+
+## 2026-12-08 06:03Z — verdicts (author's census.c and witness.py not opened)
+
+*Disclosure:* the author's census-output.txt transcript was glanced at (06:02Z) after reread.c's run had finished and before this entry was written; the verdicts below rest on reread.c's own output.
+
+`reread.c` (this directory; `cc -O2 -o reread reread.c && ./reread`; 2 min 29 s): every involutive braided β on |A| ≤ 5 found, labelled totals 1, 3, 19, 529, 16 201; 24 check families, 0 failures on every solution; transcript `reread-output.txt`. Controls (`./reread M 4`, transcript `controls-output.txt`): M = 1, σ composed in the opposite order in J, breaks J equivariance, constant J of fixed words, H and the fibre form at every a ≥ 2; M = 2, braid check disabled at a = 3 (all 2 620 involutions of a 9-set), breaks every derived statement; M = 3, p₃ perturbed, breaks INT and the reduction check for every solution. All three detected.
+
+**Agreed** (re-derived and recomputed): Theorem 1 (b) and (c) (the bubble path of the letter at position i; equivariance J(ρ(s_j)w) = J(w)∘s_j, every solution, n ≤ 4); Corollary 2 (n = 2 fibre symmetry and row sums a; reversal, with β^{op} checked involutive and braided for every solution; fixed words have constant J = w₁, n ≤ 5; parity and N⁺(x) ⊆ σ_x^{−1}(x)); Lemma 3, both braid expansions written out by this reader and (A), (B) checked for every (x, y, z); Lemma 4, including the intermediate identity τ_z(q) = τ_w(q) on τ_x(A), its conclusion and its mirror; Theorem 5 (i)–(iii), the uniqueness of exponential sums and the n = 1 step, and its conclusion where C1 holds; the §5 examples (id, flip; (τy, τx) is a solution with d⁺ ≡ 1 for every involution τ, a ≤ 5: 1, 2, 4, 10, 26 involutions); the §6 table (D1, D2, C1, D3, F, H, INT: 0 failures) and the five-letter root distribution {5} 1, {4, 1} 120, {3, 2} 7 200, {3, 1, 1} 1 200, {2, 2, 1} 2 760, {2, 1, 1, 1} 2 280, {1⁵} 2 640, exactly; the node counts 2, 12, 274, 38 594, 104 008 997 of plain backtracking (this reader's search checks every defined braid triple at every node and reaches the same counts); the §7 n = 3 form, now for |A| ≤ 5 (162 865 arcs at a = 5); the §1 remark (3 non-braided among the 6 involutions on |A| = 2 that make J equivariant for n ≤ 4).
+
+**Corrections and additions** (smallest changes, made in the record):
+1. *§7 equivalent form, hypothesis.* "Given observation H" is not enough: the form also replaces d⁺(x) by |σ_x^{−1}(x)|, which is observation F. Reworded, and its converse (fibre growth ⇒ constancy along arcs) proved by a power-sum argument, as disclosed at entry.
+2. *New: Proposition 8 (§6′).* If x ∈ τ_x(A), then J_n^{−1}(xⁿ) is exactly the set of fixed words beginning with x, for all n. Proof: the fibre is ρ_n-stable by Theorem 1; s₁ fixes each of its words by Lemma 4; so every conjugate of s₁ does, and transpositions generate S_n. Consequence: D1 implies H (all n) and F (Lemma 4's last sentence), so the record's unknown list shrinks from {D1, D2, F, H} to {D1, D2}.
+3. *Wording.* §5's 2-regular digraph example: exactly one labelled solution has that digraph with those labels; "there are solutions with D_β the digraph" now says "isomorphic to". §1 remark: "several" quantified (3 of 6).
+
+**Not reached.** D1, D2 and Conjecture 7 in general; |A| = 6 (the separate yang-baxter-sat-census record, not read here).
+
+## 2026-12-08 06:04Z — comparison with the author's census transcript
+
+census-output.txt reports the same labelled totals and node counts, and 0 failures for J, PHI, FX, LA, LB, LF, RED, D1, D2, C1, D3, F, H, INT; its mutation transcripts fail where they must. No disagreement. The author's census does not test the n = 3 form at |A| = 5 or the §5 examples beyond the listed ones, which reread.c adds.
