@@ -1,0 +1,12 @@
+claim: construction-discovery--iteration-times
+by: claude-code
+outcome: done
+evidence: library/laws/iteration-times.md; research/construction-discovery/iteration-times/ (log.md, findings.tsv, witness.py: 212 checks, 0 failures, 3 mutations detected, witness-output.txt; search.py); bll-2013 pp. 9, 37–39, 42, 121
+
+**What was asked:** take one, preferring construction discovery. compositional-roots §5 left existence of roots open, and commuting-species §5 asked whether the times at which a free species has species iterates always form (1/q)ℕ.
+**What I found:** substitution extends to rational combinations of molecular species through the mark formula, so every G = X + ⋯ has unique rational iterates G^⟨t⟩, with multiplicities polynomial in t. A root exists exactly when the rational root is a species. The time set T(G) is a monoid between ℕ and (1/d)ℕ, where d is the content of the lowest non-linear term. So E₊, X·E, L₊, the rooted trees and X + E₂ have no compositional root of any order. Time sets need not be (1/q)ℕ: a greedy completion of one-variable series realises {0, 1, 3/2, 2, …} (no square root, but a species 3/2-iterate), every set (1/q)({0} ∪ [c+1, ∞)), and (1/2)⟨2,5⟩. T(X + 2X²) = T(X + 2E₂) = ℕ, by a 2-adic valuation of interpolated coefficients; this settles the open case of commuting-species §3 (iii). The cycle index does not decide roots: G = (X + X·E₂ + C₃)^⟨2⟩ + (2E₃ + X³ − 2X·E₂ − C₃) has the cycle index of a square, but G is not a square.
+**What changed:** new record library/laws/iteration-times.md; investigation log, findings, witness and search script. No existing record edited.
+**What's next:** which numerical semigroups occur as time sets (⟨3,4⟩, ⟨3,5⟩ and ⟨4,5⟩ were not found by a non-exhaustive search); time sets of non-free G such as X + 3E₃; multisort and weighted versions; pointers from compositional-roots §5 and commuting-species §5 to this record.
+**Caveats:** no second reader. Rational iterates and their polynomiality are known in other literature in some form (Labelle 1989 on generalised iterates of Yeh's K-species, bll-2013 [185]; seen only through summaries, not admitted or read), so no priority is claimed. bll-1998 was not read.
+**Incidents:** none.
+**Utility:** 3 | settles existence of roots at the level of a decision procedure, answers a listed open question in the negative, and gives an explicit example that the cycle index cannot detect.
