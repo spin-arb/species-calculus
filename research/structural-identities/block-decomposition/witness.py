@@ -760,6 +760,38 @@ def main():
     check(derived == brute, f"blocks from connected graphs {derived} vs {brute}")
     print("  labelled blocks k=2..6 from log C'(x) = B'(x C'(x)):", [int(d) for d in derived], "brute:", brute)
 
+    # W4c: the derivative readings of the instance table (cycle indices, k <= 5)
+    Nd = 5
+
+    def Zpoly_from(fn):
+        return {lam: Fraction(fn(lam), zee(lam)) for k in range(1, Nd + 1) for lam in partitions(k) if fn(lam)}
+
+    def path_fix(lam):  # undirected paths on k >= 2 points fixed by type lam
+        k = sum(lam)
+        if k < 2:
+            return 0
+        if all(x == 1 for x in lam):
+            return factorial(k) // 2
+        twos, ones = lam.count(2), lam.count(1)
+        if twos + ones == len(lam) and twos == k // 2 and ones == k % 2:
+            # sigma reverses the path: order the 2-cycles and orient each, halve for reversal
+            return 2 ** (twos - 1) * factorial(twos)
+        return 0
+
+    readings = {
+        "E>=2": lambda lam: 1,  # E - 1
+        "E3": lambda lam: 1 if sum(lam) == 2 else 0,  # E2
+        "cactus": lambda lam: (1 if lam == (1,) else 0) + path_fix(lam),  # X + Q
+        "L>=2": lambda lam: (sum(lam) + 1) * factorial(sum(lam)) if all(x == 1 for x in lam) else 0,  # L.L - 1
+    }
+    for name, fn in readings.items():
+        B = Ks[name][0]
+        got = dp1(Z_brute_B(B, Nd + 1))
+        got = {k: v for k, v in got.items() if 1 <= sum(k) <= Nd}
+        want = Zpoly_from(fn)
+        check(got == want, f"derivative reading {name}")
+        print(f"  derivative reading {name}: Z_(B') agrees through degree {Nd}: {got == want}")
+
     print("W5 mutations")
     detected = 0
     # M1 drop flag term

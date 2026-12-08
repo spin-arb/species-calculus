@@ -3,7 +3,7 @@
 - **id:** `block-decomposition`
 - **kind:** law (two natural isomorphisms with explicit forward and inverse maps, naturality and boundaries, stated for an arbitrary species of blocks; a graph-theoretic realisation theorem identifying connected graphs with tree-like assemblies of their blocks; series consequences and five instances)
 - **notation:** B is a *block species*: any species with B[U] = ∅ whenever |U| ≤ 1. K_B is the species of *B-assemblies* (§1). For a species F, F^• = X·F′ is F pointed at a point; R = K_B^• throughout. K_B^{blk} is K_B pointed at a block, K_B^{flag} pointed at a *flag* (a pair v ∈ S of a point and a block containing it). B_G is the species of *biconnected graphs*: graphs g on S with |S| ≥ 2 that are connected and stay connected after deleting any one vertex (for |S| = 2, the single edge). C is the species of connected graphs (C[∅] = ∅). E, E₂, E₃, E_{≥2}, L_{≥2} as usual; P the species of polygons (undirected cycles on ≥ 3 points). Z_F is the cycle index in power sums p₁, p₂, …; Z_F∘Z_G is plethysm.
-- **standing:** Theorems 1–4 and Corollaries 5–7 independently proved (§§2–5). Computational evidence in [witness.py](../../research/structural-identities/block-decomposition/witness.py): 3 167 832 checks, 0 failures, about 3.5 minutes; four mutation families (six instances), all detected ([witness-output.txt](../../research/structural-identities/block-decomposition/witness-output.txt)). No second reader.
+- **standing:** Theorems 1–3, Lemmas A–D and Corollaries 5, 6 independently proved (§§2–4). Computational evidence in [witness.py](../../research/structural-identities/block-decomposition/witness.py): 3 167 836 checks, 0 failures, about 3.5 minutes; four mutation families (six instances), all detected ([witness-output.txt](../../research/structural-identities/block-decomposition/witness-output.txt)). No second reader.
 - **statement:** For every block species B:
   1. K_B^• ≅ X·E(B′(K_B^•)), by cutting at the root (Theorem 1); K_B^• is the unique solution of R ≅ X·E(B′(R)).
   2. K_B + K_B^{flag} ≅ K_B^• + K_B^{blk}, by the centre of the block–point incidence tree (Theorem 2). Moreover K_B^{flag} ≅ R·B′(R) and K_B^{blk} ≅ B(R), so
@@ -111,7 +111,7 @@ Fix a graph g on U. Call S ⊆ U *biconnected* if g[S] ∈ B_G[S] (|S| ≥ 2, g[
 | L_{≥2} | assemblies of linearly ordered blocks | X·E(L(R)² − 1) | 1, 2, 18, 296, 7220 (n ≤ 5) | 1, 1, 4, 15, 75 (n ≤ 5) |
 | B_G | connected graphs (Theorem 3) | rooted connected graphs | 1, 1, 4, 38, 728, 26 704 | 1, 1, 2, 6, 21, 112 |
 
-All values in the table are computational evidence: both the formula of Corollary 5 and direct enumeration, with fixed points per cycle type, as in §3. The R column reads off B′ by the derivative, and was not separately checked: E_{≥2}′ = E − 1; P′ is the species Q of undirected paths on ≥ 2 points (delete ∗ from a polygon through ∗); E₃′ = E₂; L_{≥2}′ ≅ L·L − 1 (cut a linear order of S + {∗}, |S| ≥ 1, at ∗ into a prefix and a suffix, not both empty).
+All values in the table are computational evidence: both the formula of Corollary 5 and direct enumeration, with fixed points per cycle type, as in §3. The R column reads off B′ by the derivative; each reading is checked as an equality of cycle indices through degree 5 (witness W4c): E_{≥2}′ = E − 1; P′ is the species Q of undirected paths on ≥ 2 points (delete ∗ from a polygon through ∗); E₃′ = E₂; L_{≥2}′ ≅ L·L − 1 (cut a linear order of S + {∗}, |S| ≥ 1, at ∗ into a prefix and a suffix, not both empty).
 
 - **E₂ and dissymmetry-trees.** A flag (v, {v, w}) is the arc v → w. So K_{E₂}^{flag} is A^→, K_{E₂}^{blk} is A^-, and Theorem 2 is the dissymmetry theorem A + A^→ ≅ A^• + A^- of [dissymmetry-trees](dissymmetry-trees.md). The centre there is a vertex or an edge of the tree, which is the centre here, a point node or a block node of the subdivided tree. So Theorem 2 needs no central-arc case. With B′ = X, Corollary 5 reads A + R² ≅ R + E₂(R) (`bll-2013` p. 3), and the labelled counts are Cayley's n^{n−2} (checked n ≤ 6).
 - **E_{≥2}.** An E_{≥2}-assembly is a set system whose incidence graph is a tree. Replacing each set by the complete graph on it is Corollary 6 (d) for B = complete graphs ≅ E_{≥2}: hypertrees ≅ block graphs.
@@ -129,14 +129,14 @@ All values in the table are computational evidence: both the formula of Corollar
 [witness.py](../../research/structural-identities/block-decomposition/witness.py) uses the standard library only and was written without reading earlier witnesses. Full output is in [witness-output.txt](../../research/structural-identities/block-decomposition/witness-output.txt). Its parts:
 - W1, W2: the maps of §§2–3 and their naturality.
 - W3: the graph theorem.
-- W4: labelled counts, fixed points by cycle type, type counts and the inversion for blocks.
+- W4: labelled counts, fixed points by cycle type, type counts, the inversion for blocks, and the derivative readings of §5 (W4c).
 - W5, mutations, each detected:
   - dropping −R·B′(R) (for E₂ and B_G);
   - sending every flag to its point in the centre map (not injective);
   - computing "blocks" as 2-edge-connected components (15 connected graphs on ≤ 5 points fail: the labelled bowties, two triangles sharing a point, which are the only 2-edge-connected graphs with a cut vertex on ≤ 5 points);
   - B in place of B′ in the rooted equation (for E₂ and E_{≥2}).
 
-Final run: 3 167 832 checks, 0 failures.
+Final run: 3 167 836 checks, 0 failures.
 
 ## 8. Open
 

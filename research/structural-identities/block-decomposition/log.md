@@ -21,3 +21,7 @@
 **Witness runs.** Quick run: two harness bugs fixed before any check could pass (a transposition given as a partial map; the labelled coefficient read without n!), no statement affected. W4b (inverting log C′(x) = B′(xC′(x)) for blocks) added after the first full run, before the final run. Final run: 3 167 832 checks, 0 failures, 3 min 24 s; all six mutation instances detected (witness-output.txt).
 
 **Verdict (frozen).** Theorems 1–3, Lemmas A–D, Corollaries 5, 6 and the weight remark: written proofs. Instance tables, type counts and the block inversion: computational evidence, n ≤ 6 (L_{≥2} n ≤ 5, E₃ n ≤ 7). What bll-1998 §4.2 states: unknown. No second reader.
+
+## 2026-12-08 13:00Z: addendum, the instance table's derivative readings
+
+The record's R column (E_{≥2}′ = E − 1, P′ = undirected paths, E₃′ = E₂, L_{≥2}′ ≅ L·L − 1) was stated as unchecked; W4c now compares Z_{B′} = ∂Z_B/∂p₁ (brute-force Z_B) with the cycle index of each reading through degree 5. The first quick run failed for cacti because the witness's own fixed-point count for undirected paths under a reversing involution omitted the halving for reversal (2^t·t! for 2^{t−1}·t!); corrected in the witness, no statement affected. Final run: 3 167 836 checks, 0 failures. Earlier verdicts unchanged.
