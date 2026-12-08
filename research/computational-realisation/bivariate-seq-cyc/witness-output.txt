@@ -1,0 +1,74 @@
+Q1  counts: biv = lri (oracle) to n = 30 (60 s budget); new species = typegen to n = 6
+ok   E_even(C): counts equal to n = 30 (t_30 = 2811); tables 11, served 225
+ok   C_odd(A): counts equal to n = 30 (t_30 = 1129049544788); tables 12, served 240
+ok   L_>=2(E2+X): counts equal to n = 30 (t_30 = 1346269); tables 11, served 435
+ok   E_=1(3)(X.E): counts equal to n = 30 (t_30 = 1867); tables 12, served 165
+ok   (C(A))_even: counts equal to n = 30 (t_30 = 2079012341822); tables 0, served 0
+ok   L_>=2(C_odd(X+X)): counts equal to n = 30 (t_30 = 8254220693696); tables 23, served 691
+ok   E_odd(E_even+(C)): counts equal to n = 30 (t_30 = 616306); tables 23, served 480
+ok   (C_odd)': counts equal to n = 30 (t_30 = 1); tables 0, served 0
+ok   (S_even)*: counts equal to n = 30 (t_30 = 23025); tables 0, served 0
+ok   S_odd(C_>=2): counts equal to n = 30 (t_30 = 377723); tables 40, served 891
+ok   B = X.E_even(B): counts equal to n = 30 (t_30 = 0); tables 0, served 0
+ok   (E(C))_odd(X+X.X): counts equal to n = 30 (t_30 = 3106205); tables 40, served 891
+ok   C_>=2(E2+X): counts equal to n = 30 (t_30 = 62075); tables 11, served 435
+ok   (L(C))_odd(A): counts equal to n = 30 (t_30 = 235922050611975); tables 40, served 891
+ok   (L(C))_odd(A): counts = typegen's definitional types to n = 6: [0, 1, 1, 6, 12, 49, 132]
+ok   (C(X.L))_even(A): counts equal to n = 30 (t_30 = 307782998706109); tables 36, served 819
+ok   (C(X.L))_even(A): counts = typegen's definitional types to n = 6: [0, 0, 2, 3, 13, 33, 113]
+Q2  every served coefficient satisfies the earlier code's one-step recurrence (counts to n = 24)
+ok   E_even(C): 144 served entries, 0 differ
+ok   C_odd(A): 156 served entries, 0 differ
+ok   L_>=2(E2+X): 276 served entries, 0 differ
+ok   E_=1(3)(X.E): 108 served entries, 0 differ
+ok   (C(A))_even: 0 served entries, 0 differ
+ok   L_>=2(C_odd(X+X)): 432 served entries, 0 differ
+ok   E_odd(E_even+(C)): 300 served entries, 0 differ
+ok   (C_odd)': 0 served entries, 0 differ
+ok   (S_even)*: 0 served entries, 0 differ
+ok   S_odd(C_>=2): 611 served entries, 0 differ
+ok   B = X.E_even(B): 0 served entries, 0 differ
+ok   (E(C))_odd(X+X.X): 611 served entries, 0 differ
+ok   C_>=2(E2+X): 276 served entries, 0 differ
+ok   (L(C))_odd(A): 611 served entries, 0 differ
+ok   (C(X.L))_even(A): 549 served entries, 0 differ
+FAIL Q2 total entries checked 4074 >= 10000
+Q3  same bijection: unrank biv = oracle (M erased), rank o unrank = id
+ok   E_even(C): same type at every rank to n = 9, at random ranks n = 12, 16, 20
+ok   C_odd(A): same type at every rank to n = 9, at random ranks n = 12, 16, 20
+ok   L_>=2(E2+X): same type at every rank to n = 9, at random ranks n = 12, 16, 20
+ok   E_=1(3)(X.E): same type at every rank to n = 9, at random ranks n = 12, 16, 20
+ok   (C(A))_even: same type at every rank to n = 9, at random ranks n = 12, 16, 20
+ok   L_>=2(C_odd(X+X)): same type at every rank to n = 9, at random ranks n = 12, 16, 20
+ok   E_odd(E_even+(C)): same type at every rank to n = 9, at random ranks n = 12, 16, 20
+ok   (C_odd)': same type at every rank to n = 9, at random ranks n = 12, 16, 20
+ok   (S_even)*: same type at every rank to n = 9, at random ranks n = 12, 16, 20
+ok   S_odd(C_>=2): same type at every rank to n = 9, at random ranks n = 12, 16, 20
+ok   B = X.E_even(B): same type at every rank to n = 9, at random ranks n = 12, 16, 20
+ok   (E(C))_odd(X+X.X): same type at every rank to n = 9, at random ranks n = 12, 16, 20
+ok   C_>=2(E2+X): same type at every rank to n = 9, at random ranks n = 12, 16, 20
+ok   (L(C))_odd(A): same type at every rank to n = 9, at random ranks n = 12, 16, 20
+ok   (C(X.L))_even(A): same type at every rank to n = 9, at random ranks n = 12, 16, 20
+ok   C_odd(A): same type at 10 random ranks at n = 60
+Q4  the repair of lri.py's T_0 route: G = lb.py's G with it; a difference or a raise without it
+ok   (C(X.L))_even(A): with the repair, 82773 graded G calls, 0 differ from lb.py
+ok   (L(C))_odd(A): with the repair, 43532 graded G calls, 0 differ from lb.py
+ok   (C(X.L))_even(A) without the repair: 0 of 2514 G calls differ; raised (7, 'necklace count not integral')
+ok   C_odd(A): the repair never triggers (direct inflation): 0 triggers
+ok   L_>=2(C_odd(X+X)): the repair never triggers (direct inflation): 0 triggers
+ok   (C(A))_even: the repair never triggers (direct inflation): 0 triggers
+ok   C_>=2(E2+X): the repair never triggers (direct inflation): 0 triggers
+ok   (E(C))_odd(X+X.X): the repair never triggers (direct inflation): 0 triggers
+Q5  wrong rules detected (count differs from the oracle at n <= 20, or a raise)
+ok   wrong rule width-half: E_even(C) raised AssertionError: E row not integral
+ok   wrong rule cut-short: C_odd(A) raised AssertionError: cycle count not integral
+ok   wrong rule rho-no-j: (C(X.L))_even(A) raised AssertionError: cycle count not integral
+ok   wrong rule phi-one: C_odd(A) raised AssertionError: cycle count not integral
+ok   wrong rule cyc-div-q: C_odd(A) raised AssertionError: cycle count not integral
+ok   wrong rule set-H-no-r: S_odd(C_>=2) raised AssertionError: E row not integral
+ok   wrong rule set-H-l1: E_even(C) raised AssertionError: E row not integral
+ok   wrong rule gather-one-row: S_odd(C_>=2) counts differ
+ok   wrong rule ignore-rec: B = X.E_even(B) raised RecursionError: unguarded recursion at Rec(B)
+
+66 checks, 1 failures, 200 s
+FAILED: Q2 total entries checked 4074 >= 10000
