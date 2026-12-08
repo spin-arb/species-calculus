@@ -1,0 +1,93 @@
+== T1: parent-map trees vs recursive A = X·R(A)
+  E: counts n<=N [0, 1, 2, 9, 64, 625]
+  E012: counts n<=N [0, 1, 2, 9, 60, 540]
+  (1+X): counts n<=N [0, 1, 2, 6, 24, 120]
+  L: counts n<=N [0, 1, 2, 12, 120, 1680]
+  (1+C): counts n<=N [0, 1, 2, 9, 68, 730]
+  (1+E2): counts n<=N [0, 1, 0, 3, 0, 60]
+  (2+X): counts n<=N [0, 2, 4, 12, 48, 240]
+  E12: counts n<=N [0, 0, 0, 0, 0, 0]
+  (1+X·X): counts n<=N [0, 1, 0, 6, 0, 240]
+== T2: spine (F∘A)' ≅ F'(A)·R(A)·L(X·R'(A))
+  F=X R=E: |(F∘A)'[m]| m<N = [1, 2, 9, 64, 625]
+  F=E R=E: |(F∘A)'[m]| m<N = [1, 3, 16, 125, 1296]
+  F=E2 R=E: |(F∘A)'[m]| m<N = [0, 1, 6, 48, 500]
+  F=C R=E: |(F∘A)'[m]| m<N = [1, 3, 17, 142, 1569]
+  F=L R=(1+X): |(F∘A)'[m]| m<N = [1, 4, 24, 192, 1920]
+  F=X R=L: |(F∘A)'[m]| m<N = [1, 2, 12, 120, 1680]
+  F=E R=(1+C): |(F∘A)'[m]| m<N = [1, 3, 16, 129, 1421]
+  F=X R=(2+X): |(F∘A)'[m]| m<N = [2, 4, 12, 48, 240]
+  F=E2 R=(1+E2): |(F∘A)'[m]| m<N = [0, 1, 0, 12, 0]
+  F=(1+X) R=E12: |(F∘A)'[m]| m<N = [0, 0, 0, 0, 0]
+  F=1 R=E: |(F∘A)'[m]| m<N = [0, 0, 0, 0, 0]
+  F=X R=1: |(F∘A)'[m]| m<N = [1, 0, 0, 0, 0]
+  F=L R=2: |(F∘A)'[m]| m<N = [2, 8, 48, 384, 3840]
+  F=X R=(1+X·X): |(F∘A)'[m]| m<N = [1, 0, 6, 0, 240]
+== T3: Lagrange configurations Λ ≅ F'(A)·R(A)·S(X·R'(A))
+  F=X R=E: |Λ[m]| m<N = [1, 2, 9, 64, 625]
+  F=E R=E: |Λ[m]| m<N = [1, 3, 16, 125, 1296]
+  F=E2 R=E: |Λ[m]| m<N = [0, 1, 6, 48, 500]
+  F=C R=E: |Λ[m]| m<N = [1, 3, 17, 142, 1569]
+  F=L R=(1+X): |Λ[m]| m<N = [1, 4, 24, 192, 1920]
+  F=X R=L: |Λ[m]| m<N = [1, 2, 12, 120, 1680]
+  F=E R=(1+C): |Λ[m]| m<N = [1, 3, 16, 129, 1421]
+  F=X R=(2+X): |Λ[m]| m<N = [2, 4, 12, 48, 240]
+  F=E2 R=(1+E2): |Λ[m]| m<N = [0, 1, 0, 12, 0]
+  F=(1+X) R=E12: |Λ[m]| m<N = [0, 0, 0, 0, 0]
+  F=1 R=E: |Λ[m]| m<N = [0, 0, 0, 0, 0]
+  F=X R=1: |Λ[m]| m<N = [1, 0, 0, 0, 0]
+  F=L R=2: |Λ[m]| m<N = [2, 8, 48, 384, 3840]
+  F=X R=(1+X·X): |Λ[m]| m<N = [1, 0, 6, 0, 240]
+== T4: Foata on ordered labels; explicit Lagrange bijection (F∘A)' -> Λ
+  F=X R=E: ok up to m=4
+  F=E R=E: ok up to m=4
+  F=E2 R=E: ok up to m=4
+  F=C R=E: ok up to m=4
+  F=L R=(1+X): ok up to m=4
+  F=X R=L: ok up to m=4
+  F=E R=(1+C): ok up to m=4
+  F=X R=(2+X): ok up to m=4
+  F=E2 R=(1+E2): ok up to m=4
+  F=(1+X) R=E12: ok up to m=4
+  F=1 R=E: ok up to m=4
+  F=X R=1: ok up to m=4
+  F=L R=2: ok up to m=4
+  F=X R=(1+X·X): ok up to m=4
+== T4b: the Foata map is not natural for all bijections
+  structures where (1 2) breaks commutation: 2
+== T5: isomorphism types of (F∘A)' and Λ; predicted first difference
+  F=X R=E: types (F∘A)' [1, 2, 5, 13, 35]  Λ [1, 2, 6, 16, 45]; first difference at m=2, Λ exceeds by 1
+  F=E R=E: types (F∘A)' [1, 3, 9, 26, 75]  Λ [1, 3, 10, 30, 90]; first difference at m=2, Λ exceeds by 1
+  F=E2 R=E: types (F∘A)' [0, 1, 3, 9, 26]  Λ [0, 1, 3, 10, 30]; first difference at m=3, Λ exceeds by 1
+  F=C R=E: types (F∘A)' [1, 3, 9, 27, 81]  Λ [1, 3, 10, 31, 96]; first difference at m=2, Λ exceeds by 1
+  F=L R=(1+X): types (F∘A)' [1, 4, 12, 32, 80]  Λ [1, 4, 13, 37, 98]; first difference at m=2, Λ exceeds by 1
+  F=X R=L: types (F∘A)' [1, 2, 6, 20, 70]  Λ [1, 2, 7, 23, 82]; first difference at m=2, Λ exceeds by 1
+  F=E R=(1+C): types (F∘A)' [1, 3, 9, 26, 76]  Λ [1, 3, 10, 30, 91]; first difference at m=2, Λ exceeds by 1
+  F=X R=(2+X): types (F∘A)' [2, 4, 6, 8, 10]  Λ [2, 4, 8, 14, 24]; first difference at m=2, Λ exceeds by 2
+  F=E2 R=(1+E2): types (F∘A)' [0, 1, 0, 3, 0]  Λ [0, 1, 0, 3, 0]; first difference at m=5, Λ exceeds by 1
+  F=(1+X) R=E12: types (F∘A)' [0, 0, 0, 0, 0]  Λ [0, 0, 0, 0, 0]; equal (degenerate)
+  F=1 R=E: types (F∘A)' [0, 0, 0, 0, 0]  Λ [0, 0, 0, 0, 0]; equal (degenerate)
+  F=X R=1: types (F∘A)' [1, 0, 0, 0, 0]  Λ [1, 0, 0, 0, 0]; equal (degenerate)
+  F=L R=2: types (F∘A)' [2, 8, 24, 64, 160]  Λ [2, 8, 24, 64, 160]; equal (degenerate)
+  F=X R=(1+X·X): types (F∘A)' [1, 0, 3, 0, 10]  Λ [1, 0, 3, 0, 12]; first difference at m=4, Λ exceeds by 2
+== T6: cycle index of A_R: Burnside (explicit trees) vs plethystic iteration vs x1-Lagrange
+  R=E: 30 monomials to weight 7; Burnside agrees to degree 6
+  R=L: 7 monomials to weight 7; Burnside agrees to degree 6
+  R=(1+X): 7 monomials to weight 7; Burnside agrees to degree 6
+  R=(1+C): 28 monomials to weight 7; Burnside agrees to degree 6
+  R=E02: 10 monomials to weight 7; Burnside agrees to degree 6
+  R=(2+X): 7 monomials to weight 7; Burnside agrees to degree 6
+== T6F: Z_{F(A)} by x1-Lagrange vs Burnside on explicit F∘A
+  F=E R=E: agree (plethysm to weight 7, Burnside to degree 5)
+  F=C R=E: agree (plethysm to weight 7, Burnside to degree 5)
+  F=E2 R=L: agree (plethysm to weight 7, Burnside to degree 5)
+  F=L R=(1+X): agree (plethysm to weight 7, Burnside to degree 5)
+== mutations (each must be detected)
+  M1 Lagrange with R^(n-1): detected
+  M2 Foata without cycles: detected
+  M3 x1-Lagrange without plethystic terms: detected
+  M4 'Lagrange identity is an isomorphism' (F=X, R=E, m=2): detected
+  C5 control: reversed spine is also natural (expected True): True
+
+checks: 2269, failures: 0
+elapsed 487 s (single run, 8 December 2026)

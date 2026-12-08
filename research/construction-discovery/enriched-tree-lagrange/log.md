@@ -22,3 +22,18 @@ Written before any proof, record or witness.
 **Budget.** One working session (about three hours), one integrated PR. Anything not settled in that time (for instance a closed form for fix A_R[σ] for general R) is recorded as open, not guessed.
 
 ## Exploration and attempts
+1. Plan (before computing). The spine of a pointed R-enriched tree is already in newton-iteration-strahler (L(X·R′(B)) in the Newton step). Counting the right side of Lagrange's formula directly suggested R-enriched functional digraphs with sinks W ∪ {★}; decomposing them by components gives F′(A)·R(A)·S(X·R′(A)), the same P as the spine. So the whole question reduces to L(G) against S(G) under a common factor, which type series decide.
+2. First witness run: the representation of derivative structures inside substitutions omitted the wrapper level of Deriv (the label set) in the spine and decomposition maps; the maps' images were then not in the independently enumerated targets. Fixed in the maps (not in the target enumeration) before any record text; the helper that rebuilt Λ from P·S(G) was removed, the composite being checked through the decomposition instead. No verdict depended on the faulty version (it never ran to completion).
+3. The type-count prediction of Theorem 4 was written before T5 ran; it matched on all 9 non-degenerate pairs with d ≤ 4, including the excess 2 for R = 1 + X² (t(R′₁) = t(2X) = 2) and 2 for R = 2 + X (r₀ = 2).
+
+## Results against the frozen rule
+
+**Outcome.** Record library/laws/enriched-tree-lagrange.md: Theorems 1–5 and Corollary 3a independently proved; every bijection checked as a map (bijective onto an independently enumerated target, inverse both ways, naturality under every permutation for |V| ≤ 4); the non-isomorphism verified by orbit counts of explicit structures through two routes; the cycle-index formula against Burnside counts of explicit trees, per the frozen decision rule.
+
+**Witness.** witness.py, 2 269 checks, 0 failures, 487 s (witness-output.txt). Mutations M1–M4 each detected; control C5 (the reversed spine is another natural isomorphism) holds.
+
+**Questions answered.** (1) yes, for every R. (2) The spine and configuration forms are natural; the Lagrange equipotence is an isomorphism of L-species, and of species exactly in the degenerate cases. (3) yes, Theorem 5.
+
+**Open, recorded in the record §7.** fix A_R[σ] in closed form; natural virtual form; weighted/multisort Lagrange–Good; bll-1998 §3.1.
+
+**Budget.** Within the frozen bound.
