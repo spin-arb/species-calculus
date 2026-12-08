@@ -1,0 +1,40 @@
+Q1  repaired route: G = lb.py's G on every graded call (exhaustive unranks, n <= 9)
+ok   (C(X.L))_even(A): to n = 9, 87906 calls, 0 differ, 0 raise; repaired terms 274804
+FAIL (L(C))_odd(A): to n = 9, 64641 calls, 0 differ, 0 raise; repaired terms 0
+Q1b every group forced through T_0
+ok   (C(X.L))_even(A) (forced): to n = 8, 22839 calls, 0 differ, 0 raise; repaired terms 123235
+ok   (L(C))_odd(A) (forced): to n = 8, 17586 calls, 0 differ, 0 raise; repaired terms 0
+ok   C_odd(A) (forced): to n = 8, 2564 calls, 0 differ, 0 raise; repaired terms 0
+Q1c (added after the quick run, not part of the frozen rule): two more species with C below a deeper context
+ok   (C(C))_odd(A): to n = 9, 62393 calls, 0 differ, 0 raise; repaired terms 87545
+ok   (C(C))_odd(A) with e-rows-only: to n = 9, 12377 of 62393 calls differ (12372 raise)
+ok   (C(X+X.X))_even(A): to n = 9, 37966 calls, 0 differ, 0 raise; repaired terms 46679
+ok   (C(X+X.X))_even(A) with e-rows-only: to n = 9, 11922 of 37966 calls differ (11807 raise)
+Q2  lri.py's rule (e-rows-only) reproduces the defect
+ok   (C(X.L))_even(A) with e-rows-only: to n = 7, 981 of 5803 calls differ or raise (981 raise)
+Q3  directly at an inflation nothing changes: t0 = lri.py's _G_rows, same products, no repaired term
+ok   C_odd(A): to n = 8, 2564 calls, 0 differ; repaired terms 0; products 5407 = 5407
+ok   L_>=2(C_odd(X+X)): to n = 8, 50224 calls, 0 differ; repaired terms 0; products 63516 = 63516
+FAIL (C(A))_even: to n = 8, 0 calls, 0 differ; repaired terms 0; products 0 = 0
+ok   C_>=2(E2+X): to n = 8, 115 calls, 0 differ; repaired terms 0; products 138 = 138
+ok   (E(C))_odd(X+X.X): to n = 8, 809 calls, 0 differ; repaired terms 0; products 119 = 119
+Q4  composed with biv.py (switch off): same unrank as biv as integrated
+ok   (C(X.L))_even(A): same type at every rank to n = 9, at random ranks n = 12, 16, 20; rank o unrank = id
+ok   (L(C))_odd(A): same type at every rank to n = 9, at random ranks n = 12, 16, 20; rank o unrank = id
+Q5  cost (observation): one unrank at the same random ranks; biv's direct-route switch vs repaired T_0 route
+     (C(X.L))_even(A) n = 20: direct 0.22 s, 20144 products; repaired T_0 0.24 s, 19767 products (238 of 593 groups routed); same types True
+     (C(X.L))_even(A) n = 30: direct 1.08 s, 70921 products; repaired T_0 1.15 s, 74946 products (354 of 1362 groups routed); same types True
+     (C(X.L))_even(A) n = 40: direct 3.42 s, 171144 products; repaired T_0 3.17 s, 149200 products (941 of 2368 groups routed); same types True
+     (L(C))_odd(A) n = 20: direct 0.02 s, 277 products; repaired T_0 0.01 s, 277 products (21 of 129 groups routed); same types True
+     (L(C))_odd(A) n = 30: direct 0.02 s, 344 products; repaired T_0 0.02 s, 344 products (27 of 169 groups routed); same types True
+     (L(C))_odd(A) n = 40: direct 0.02 s, 283 products; repaired T_0 0.02 s, 283 products (51 of 169 groups routed); same types True
+     (C(C))_odd(A) n = 20: direct 0.15 s, 3809 products; repaired T_0 0.14 s, 4393 products (228 of 637 groups routed); same types True
+     (C(C))_odd(A) n = 30: direct 0.98 s, 42873 products; repaired T_0 0.97 s, 45213 products (547 of 1410 groups routed); same types True
+     (C(C))_odd(A) n = 40: direct 1.86 s, 54523 products; repaired T_0 1.92 s, 48489 products (597 of 1641 groups routed); same types True
+     (C(X+X.X))_even(A) n = 20: direct 0.07 s, 3142 products; repaired T_0 0.08 s, 3793 products (176 of 457 groups routed); same types True
+     (C(X+X.X))_even(A) n = 30: direct 0.17 s, 3652 products; repaired T_0 0.18 s, 5331 products (217 of 535 groups routed); same types True
+     (C(X+X.X))_even(A) n = 40: direct 0.61 s, 17745 products; repaired T_0 0.77 s, 19966 products (608 of 1159 groups routed); same types True
+
+17 checks, 2 failures, 264 s
+FAILED: (L(C))_odd(A): to n = 9, 64641 calls, 0 differ, 0 raise; repaired terms 0
+FAILED: (C(A))_even: to n = 8, 0 calls, 0 differ; repaired terms 0; products 0 = 0
