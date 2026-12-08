@@ -69,7 +69,7 @@ So positivity and integrality of the C_q series are not enough for genuineness. 
 
 ## 4. What remains
 
-- ρ = 0 for genuine species: realise some ν_r (Proposition 4) by a genuine species, or show that integrality of marks at all cyclic and dihedral subgroups excludes it. Proposition 5 (d) shows that the obstruction has to come from the Burnside ring, not from coefficient signs.
+- ρ = 0 for genuine species: realise some ν_r (Proposition 4) by a genuine species, or show that integrality of marks at all cyclic and dihedral subgroups excludes it. Proposition 5 (d) shows that the obstruction has to come from the Burnside ring, not from coefficient signs. *Later result:* realised for every r ≥ 1 at every prime by [centraliser-prime-kernel-rho0](centraliser-prime-kernel-rho0.md) Theorem 4, with C_q series (1 + (r + 2)ay)·z/(1 − az); whether ν* itself is realised stays open.
 - Cycle-index rigidity for the G of Theorem 3. The descent no longer applies. The question is whether a species commuting with G has the cycle index of an iterate.
 - Whether every λ = 0 element comes from a ν_r (a converse to Proposition 4).
 - Non-cyclic marks, multisort and weighted versions: not considered. No second reader.
