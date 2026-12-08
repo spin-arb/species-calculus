@@ -23,3 +23,16 @@ Finite checks are evidence; the proofs establish. A failure is recorded, not ret
 **Budget.** About 2 hours of session time; witness under 5 minutes.
 
 ## Attempts
+
+### Attempt 1 (2026-12-08): □ as one new node over fixrank, induced cycle types by (2.28)
+
+`funct.py` adds `FComp(F, G)` to typegen's expressions (labelled count, enumeration, transport along the lazily computed bijection G[σ], unrank/rank of F on G[U] listed in G's natural rank order) and wraps fixrank's two dispatch functions `_fc`, `_fu` (fixrank and typegen loaded unchanged): fix (F□G)[λ] = fix F[induced(G, λ)], induced by (2.28) with σ^d's cycle type from λ (an ℓ-cycle splits into gcd(ℓ, d) cycles of length ℓ/gcd(ℓ, d)); Fix (F□G)[σ] ranked as Fix F[G[σ]] on the listed G[U].
+
+- First timing: graph weights at n = 15 took 2.2 s and n = 20 did not finish in two minutes. Cause: ℘ = E·E counted by fixrank's product rule sums over all sub-multisets of the induced cycle type (Π(m_ℓ + 1) terms over C(n, 2) points). Rescue (a specialisation, not a change of method): a subclass `Pset` of typegen's E·E with identical structures and labelled ranking whose fixed points are counted as 2^{c(β)} (source p. 58) and ranked by the bits of r over the cycles of β in U-order. The generic E·E path is kept in the zoo as a cross-check. Graph weights then take 0.16 s at n = 20 and 3.1 s at n = 30.
+- The first witness run with |F[G[n]]| up to 65 536 (digraphs and hypergraphs at n = 4) exceeded the five-minute budget; the zoo limits were lowered to digraphs n ≤ 3, hypergraphs n ≤ 3, graphs n ≤ 5 (F1/F2/F4). That run had already printed, before being stopped, the brute-force orbit counts 3044 (digraphs with loops, n = 4) and 3984 (℘□℘, n = 4), each equal to the realisation's Burnside total; they are not in the final transcript. Deviation from the frozen rule (F1 limit 70 000): recorded here, not hidden. F3's (2.28)-against-direct check ran for |G[n]| ≤ 20 000 rather than "n ≤ 7 where enumerable" (324 cycle types over 11 inner species).
+- A vacuous F4 failure on species with no structure in degree 0 (empty set of types) was a witness bug, fixed by requiring the received weights to be ⊆ {n!}.
+- Mutation `mobius-swapped` first hung (the induced-type loop never covered |G[n]|); the loop is now bounded by k ≤ |G[n]| and the mutation is detected by the covering assertion.
+- Composites as operands: (℘□℘^[2])∘(X·E) and C∘(℘^[2]□℘), E∘(℘^[2]□℘) needed the support of an F□G-structure, which cannot be read off the F-structure when G[U] = ∅ (℘^[2] on one point). Structures are now ("□", U, f), carrying the underlying set.
+- Final witness: 208 071 checks, 0 failures, 73 s (witness-output.txt). Every one of the five mutations is detected (by F4-burnside, the covering assertion, F2-natural twice, F4-uniform).
+
+**Verdict.** (a)–(d) of the question: realised and checked; (b) is the source's route (Prop. 2.42, Def. 2.43, Prop. 2.44) made executable for every expression of the library and nested □; (c) and (d) are new here. *Not done:* listing types with automorphism groups (type-generation's `types`) for F□G; only brute-force orbits serve as the oracle. Bijective ranking of types of F□G: not attempted.

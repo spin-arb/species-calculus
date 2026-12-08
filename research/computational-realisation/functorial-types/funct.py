@@ -89,7 +89,11 @@ class LazyMap:
         return self.memo[g]
 
 class FComp(T.Species):
-    """F □ G: an F-structure on the set G[U] of all G-structures on U."""
+    """F □ G: an F-structure on the set G[U] of all G-structures on U.
+
+    A structure is ("□", U, f) with U the sorted label set: the underlying set
+    cannot be read off f when G[U] is empty (e.g. ℘^[2] on one point), and
+    substitution needs supports."""
     def __init__(self, F, G):
         super().__init__(); self.F, self.G = F, G
     def glist(self, lab):
@@ -99,12 +103,13 @@ class FComp(T.Species):
         if "glist-by-label" in MUT: gs = sorted(gs, key=lk)
         return tuple(gs)
     def _cnt(self, n): return self.F.count(self.G.count(n))
-    def enum(self, U): return [("□", f) for f in self.F.enum(self.glist(U))]
-    def support(self, s): raise NotImplementedError   # not needed: F□G is not an operand of substitution here
-    def transport(self, s, sig): return ("□", self.F.transport(s[1], LazyMap(self.G, sig)))
-    def unrank(self, lab, r): return ("□", self.F.unrank(self.glist(lab), r))
-    def rank(self, lab, s): return self.F.rank(self.glist(lab), s[1])
-    def _typ(self, n): raise NotImplementedError
+    def enum(self, U): return [("□", T.srt(U), f) for f in self.F.enum(self.glist(U))]
+    def support(self, s): return frozenset(s[1])
+    def transport(self, s, sig):
+        return ("□", T.srt(sig[x] for x in s[1]), self.F.transport(s[2], LazyMap(self.G, sig)))
+    def unrank(self, lab, r): return ("□", T.srt(lab), self.F.unrank(self.glist(lab), r))
+    def rank(self, lab, s): return self.F.rank(self.glist(lab), s[2])
+    def _typ(self, n): raise NotImplementedError   # type listing with Aut: not realised (record §6)
 
 class Pset(T.Prod):
     """℘ = E·E (bll-2013 (2.27)), structures and labelled ranking exactly those of
@@ -149,7 +154,7 @@ def _fu(F, U, sig, r):
         return (".", T.E.unrank(tuple(A), 0), T.E.unrank(tuple(B), 0))
     if isinstance(F, FComp):
         gs, gsig = induced_perm(F, U, sig)
-        return ("□", _fu(F.F, gs, gsig, r))
+        return ("□", T.srt(U), _fu(F.F, gs, gsig, r))
     return _fu0(F, U, sig, r)
 
 def install():
