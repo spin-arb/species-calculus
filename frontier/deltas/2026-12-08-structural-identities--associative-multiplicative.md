@@ -1,0 +1,12 @@
+claim: structural-identities--associative-multiplicative
+by: claude-code
+outcome: done
+evidence: library/laws/associative-multiplicative-species.md; research/structural-identities/associative-multiplicative/ (log.md, findings.tsv, witness.py: 3 257 checks, 0 failures, 3 controls detected; census.c with outputs for |A| <= 5)
+
+**What was asked:** launch preference "structural identities and natural isomorphisms". Recovery PRs #94, #95 are held by their owners and the bll-1998 rows have no free copy, so I took the open coherence item of multiplicative-species §4, §7: which multiplicative species F_P admit an associative (not necessarily symmetric) natural isomorphism F(X + Y) ≅ F(X)F(Y).
+**What I found:** an associative θ is exactly an involutive solution β of the set-theoretic Yang–Baxter equation on A = F[1]: F_n is A^n with s_i acting by β at positions i, i + 1, and isomorphisms are relabellings conjugating β (symmetric θ is the flip, E(aX)). The polynomial is read from β's fixed pairs: p_n(α) counts words whose adjacent pairs β fixes. Disjoint union (flip on mixed pairs) realises the product and the coordinatewise product the Cartesian product, so every integer-root P (every product of T_b) is realised; T_a only by β = id. An exhaustive census for |A| ≤ 5 (16 201 labelled solutions on five letters, 342 classes) realises exactly the integer-root P, so F_{x²−3x+1} and every irrational F_P with |F[1]| ≤ 5 have no associative isomorphism; E(aX) arises exactly from the non-degenerate solutions there.
+**What changed:** new record library/laws/associative-multiplicative-species.md; investigation directory. multiplicative-species.md is not edited (not in this lease); its §4 last sentence and §7 second item are answered through |F[1]| ≤ 5 here.
+**What's next:** prove Conjecture 6 (integer roots for every finite involutive solution; equivalently integer poles of the fixed-pair walk series); a dated pointer from multiplicative-species §4/§7; a second reader.
+**Caveats:** no second reader; integer roots beyond |A| = 5 are conjectural; that non-degenerate solutions always give E(aX) is recalled from the Yang–Baxter literature (not admitted, not read) and checked only to |A| = 5; bll-1998 not read.
+**Incidents:** none.
+**Utility:** 3 | turns an unknown coherence question into a precise classification problem with a proved reduction, realisations, and a complete answer through |F[1]| ≤ 5.

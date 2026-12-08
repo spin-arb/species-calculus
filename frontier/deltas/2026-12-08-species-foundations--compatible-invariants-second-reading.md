@@ -1,0 +1,12 @@
+claim: species-foundations--compatible-invariants-second-reading
+by: claude-code
+outcome: done
+evidence: library/laws/compatible-invariants.md (corrections; new §6); library/laws/mark-calculus.md §6 (via species-foundations--mark-calculus-converse-pointer); research/species-foundations/compatible-invariants-second-reading/ (log.md with frozen rule, findings.tsv, witness.py: 709 checks, 0 failures)
+
+**What was asked:** self-chosen under the routine preference for second readings and open questions in species foundations. The compatible-invariants delta named its own second reading first and the integral (saturation) question second.
+**What I found:** the record holds up. Every proof re-derived, every number recomputed by a witness written without reading the first. Two proof steps needed a sentence each (W_n is spanned by realised differences; the translation vector in Lemma 1.2 must be a virtual species), and two counts needed their range (57 classes is degrees 1 to 6; the 14 outer-□ cases are set–subgroup pairs). The open question has a negative answer. "Labelled counts exactly, and marks at subgroups of order 2 modulo 4" is compatible with all seven operations and is not μ_𝒞. It identifies 2X² with 4E₂ and separates X² from 2E₂. So the converse of the mark theorem needs rational linearity, and □ does not force saturation. The key fact is that, for involutions σ in S_m, |Y^σ| mod 4 depends only on fix(σ) mod 4. It comes from Burnside's lemma on Klein four-subgroups. The same works above every section-closed class without C₂.
+**What changed:** compatible-invariants: four small corrections, a §5 qualification, new §6 (Lemma 6.1, Theorem 4, Corollary 5). mark-calculus §6: the non-linear unknown replaced by a pointer.
+**What's next:** a second reading of compatible-invariants §6; mod 2^k (k ≥ 3) and odd-prime analogues of Lemma 6.1 (no counterexample in samples: 481 for mod 8, 233 for mod 9), which would give an infinite chain of compatible invariants; classification of compatible integral lattices.
+**Caveats:** §6 has no second reader. The second argument of □ is tested directly on explicit structures for one pair only; Lemma 6.1 is checked on 559 transitive sets.
+**Incidents:** none. One guessed, unregistered control (that mod 8 fails) did not fail and became an observation; two slow witness runs were stopped and bounded.
+**Utility:** 3 | it closes the record's integral question and shows the classification really needs rational linearity.

@@ -1,0 +1,11 @@
+kind	statement	evidence	assumptions
+construction	Cartesian exponential G^F: G^F[U] = all functions F[U] -> G[U], transport σ·φ = G[σ]∘φ∘F[σ⁻¹]; |G^F[n]| = g_n^{f_n} (0^0 = 1)	library/laws/cartesian-exponential.md §1; witness.py sec1	none
+law	Species are Cartesian closed: Nat(H × F, G) ≅ Nat(H, G^F) naturally (curry/uncurry, evaluation natural); E terminal; pointwise because 𝔹 is a groupoid	library/laws/cartesian-exponential.md §2; witness.py sec2	none
+law	G^E ≅ G, E^F ≅ E, G^0 ≅ E, G^{F+H} ≅ G^F × G^H, (G × K)^F ≅ G^F × K^F, (G^F)^H ≅ G^{F×H}; no law for the ordinary product: 2E^{E•·E•} has 4096 structures on a 3-set, (2E^{E•})² has 64	library/laws/cartesian-exponential.md §3; witness.py sec3	none
+law	End ≅ E•^{E•}; ℘ ≅ E·E ≅ (2E)^{E•}; E^k ≅ (kE)^{E•}; (kE)^F ≅ E^k □ F, so simple graphs ℘□℘[2] ≅ (2E)^{℘[2]}	library/laws/cartesian-exponential.md §4; witness.py sec4	none
+law	(G^F)□H = (G□H)^{F□H} and (G^F)′ = (G′)^{F′} as species (same structures and transport); restriction G_A^{F_A} = (G^F)_A + E_{∉A}	library/laws/cartesian-exponential.md §5; witness.py sec5	none
+law	fix G^F[σ] = Π_k fix G[σ^k]^{c_k(F[σ])}, c_k by Prop. 2.42; so Z_{G^F} is determined by Z_F, Z_G; End fixed points Π_k(Σ_{d|k} d σ_d)^{σ_k}	library/laws/cartesian-exponential.md §6; witness.py sec6 (2 mutations detected)	none
+counterexample	Type series do not determine: (2E)^{X²} and (2E)^{E₂} have 3 and 2 types in degree 2; (X²)^{E•} and E₂^{E•} have 3 and 1	library/laws/cartesian-exponential.md §6; witness.py sec7	none
+obstruction	Z_A = Z_B (A = X³+2E₃, B = 2X·E₂+C₃) yet |Nat(A,A)| = 32, |Nat(B,A)| = 8, |Nat(A,B)| = 0, |Nat(B,B)| = 8; so A^A ≇ A^B and B^A ≇ B^B although their cycle indices agree, and the cycle index does not count natural transformations	library/laws/cartesian-exponential.md §7; witness.py sec7	none
+law	2E is the subobject classifier: subspecies of F ↔ natural maps F -> 2E; F_n has 2^{f̃_n} subspecies; ℘□F ≅ (2E)^F is the power object	library/laws/cartesian-exponential.md §7; witness.py sec7	none
+law	Every section-closed marks invariant μ_𝒞 is compatible with exponentiation (φ_K(G^F) = |Hom_K(Res_K F, Res_K G)|): G^F is an eighth operation for the mark-calculus compatibility theorem; the cycle index is the cyclic case	library/laws/cartesian-exponential.md §6 (proof via mark-calculus Cor. 2.2)	none

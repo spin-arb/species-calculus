@@ -1,0 +1,12 @@
+claim: construction-discovery--centraliser-lie-algebra
+by: claude-code
+outcome: done
+evidence: library/laws/substitution-lie-algebra.md; research/construction-discovery/centraliser-lie-algebra/ (log.md, findings.tsv, engine.py, witness.py: 65 checks, 0 failures, 3 mutations detected, witness-output.txt); bll-2013 pp. 9, 37, 39, 42, 43, 46 (definitions only)
+
+**What was asked:** take one, preferring construction discovery. commuting-species §4 left the centraliser of non-free species (X + E₂, X + C₃, X + X·E₂) open and said a Burnside-level argument was needed, beyond cycle indices.
+**What I found:** the construction is the Lie algebra of species substitution at marks. The infinitesimal substitution δ_W(F) = d/dt F∘(X + tW) is the mark formula restricted to partitions whose non-singleton blocks form one orbit (not F′·W); the logarithm of F ↦ F∘H is δ_{W_H}, the rational iterates are its one-parameter subgroups, and G∘H = H∘G iff {W_G, W_H} = δ_{W_G}W_H − δ_{W_H}W_G vanishes, also degree by degree. So centralisers are linear: exp of a Lie centraliser. Its leading order is commuting-species' linearisation, whose kernel G_k·ker(d/dX) grows with degree; but an exact computation over all subgroup classes of S_n, n ≤ 7, shows the second order kills it: the Lie centraliser of log(X + E₂) is the line through it in degrees ≤ 5 (X + C₃, X + X·E₂, X + X² in degrees ≤ 4). Hence a species commuting with X + E₂ through degree 7 *is* an iterate through degree 5, not just up to cycle index.
+**What changed:** new record library/laws/substitution-lie-algebra.md; investigation log, findings, engine and witness. No existing record edited.
+**What's next:** prove the conjecture (Lie centraliser = line through log G for every X + G_k + ⋯); a route via marks at a fixed finite group Γ, giving finite-dimensional formal maps with a Jordan-block linear part, is noted in §4; degree 8 needs a faster subgroup classifier; pointer from commuting-species §4–§5 to this record.
+**Caveats:** no second reader. The general rigidity is a conjecture; Theorem 6 is an exact finite computation, not a proof for all degrees. bll-2013 used only for definitions already located; bll-1998 not read, so whether it states any of this is unknown; no priority is claimed. Logarithms of unipotent automorphisms over ℚ used as standard.
+**Incidents:** none.
+**Utility:** 3 | turns commutation of species into linear algebra at the Burnside level and settles the Burnside-level lift for X + E₂ in the computable range.
