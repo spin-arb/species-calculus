@@ -110,7 +110,7 @@ Specialisations: Γ_{R,Q}(x, y) = Σ_n R(y)^{q_n} xⁿ/n!, with q_n = |Q[n]| (al
 ## 6. Open and unknown
 
 - *Unknown:* what [155] states, and whether `bll-1998` contains Exercise 3.30 or its cross-reference "Exercise 4".
-- *Unknown:* whether E(Y) can be cancelled multiplicatively in general for two-sort species; it is not needed (Corollary 2 ii).
+- *Unknown:* whether E(Y) can be cancelled multiplicatively in general for two-sort species; it is not needed (Corollary 2 ii). The unisort cancellation question is the subject of the investigation `construction-discovery--product-cancellation`, unmerged when this record was written; nothing here relies on it.
 - *Not attempted:* weighted R or Q, virtual R, and a version for sites whose bundles interact (for instance, Q-structures on subsets carrying further constraints).
 
 ## 7. Evidence
