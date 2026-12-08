@@ -350,6 +350,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../product-cancellation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cancellation for the product of species, through unique factorisation of molecular species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../ch1-exercises/" class="md-nav__link">
         
   
@@ -1746,7 +1773,7 @@
 <p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9; printed page = PDF leaf − 4), pp. 9, 11, 12, 13 image-checked at 90 dpi: §1.1.1 Definition 1.3 with (1.3), (1.4), the list of description modes, Figure 1.6, Definition 1.4 (p. 9); §1.1.4 the algorithm B (pp. 11–12), its sample structure and transport by capitals, Figure 1.7 (p. 12); §1.1.5 E³, E₊, H = L(A), E·Der = S, Bal (p. 12); §1.1.6 the functional equations (pp. 12–13, recorded elsewhere, cited here for B = 1 + X·B²); §1.1.7 polygons, Figure 1.8 (p. 13); Remark 1.5 with reference [229], Mac Lane (p. 13, not consulted). Definitions 1.16, 1.17 (pp. 20–21). Bal = L(E₊) is Example 2.12, pp. 35–36, as located in <a href="../pointing/">pointing</a>; V = L₊(A) with ν_n = nⁿ is Example 2.34, pp. 49–50, as located there. <a href="../literature/#bll-1998"><code>bll-1998</code></a> not read (no accessible copy); any correspondence with it is unknown.</p>
 <p><strong>Dependencies.</strong> <a href="../species-axioms-and-cycle-types/">species-axioms-and-cycle-types</a> (Ex. 1.2, 1.6, the fixed-point form of Z_F); <a href="../ch1-exercises/">ch1-exercises</a> (axiom species, the explicit species of §1.1.3, chains); <a href="../pointing/">pointing</a> (vertebrates, ballots); <a href="../series-invariant-hierarchy/">series-invariant-hierarchy</a> (equipotence against isomorphism).</p>
 <p><strong>Record type.</strong> law (the description modes of <a href="../literature/#bll-2013"><code>bll-2013</code></a> §1.1, each with its transport obligation discharged for the source's examples; Remark 1.5 made precise)</p>
-<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/ed14244a08a5899328556a672736a4c9fe94b06b/library/laws/species-descriptions.md">library/laws/species-descriptions.md</a> at the revision that last changed it.</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/714feb38278431529f85ac5c68b14108941c3b59/library/laws/species-descriptions.md">library/laws/species-descriptions.md</a> at the revision that last changed it.</p>
 </div>
 <h2 id="1-what-every-description-must-deliver-111">1. What every description must deliver (§1.1.1)<a class="headerlink" href="#1-what-every-description-must-deliver-111" title="Permanent link">&para;</a></h2>
 <p><em>Source-stated (p. 9).</em> Definition 1.3: a rule giving a finite set F[U] for each finite U and a function F[σ] for each bijection, with F[τ∘σ] = F[τ]∘F[σ] (1.3) and F[Id_U] = Id (1.4). The rule "can be described in any fashion provided that" (1.3) and (1.4) hold: axioms, explicit constructions, algorithms, combinatorial operations, functional equations or figures. Definition 1.4: σ is an isomorphism s₁ → s₂ when s₂ = F[σ](s₁); an automorphism when s₁ = s₂.</p>
@@ -1761,7 +1788,7 @@
 <p><strong>Cancellation.</strong> <em>Independently proved.</em> Let G[∅] ≠ ∅. If G·F ≅ G·H then F ≅ H. Write Fₙ for F[[n]] as an S_n-set (a species is, up to isomorphism, this family: <a href="../species-axioms-and-cycle-types/">species-axioms-and-cycle-types</a> §2, and §5 below). As an S_n-set,</p>
 <p>(G·F)ₙ = (G₀ × Fₙ) ⊔ Rₙ, Rₙ = ⊔_{0 ≤ k &lt; n} Ind_{S_{n−k} × S_k}^{S_n}(G_{n−k} × F_k),</p>
 <p>where Rₙ depends, up to isomorphism, only on the isomorphism classes of F₀, …, F_{n−1}. Induct on n: if F_k ≅ H_k for k &lt; n, then Rₙ(F) ≅ Rₙ(H), and (G₀ × Fₙ) ⊔ R ≅ (G₀ × Hₙ) ⊔ R. A finite S_n-set is determined up to isomorphism by the multiplicity of each orbit type S_n/K (K up to conjugacy), and these multiplicities add under ⊔ and are multiplied by g₀ = |G₀| ≥ 1 under G₀ × −. So Fₙ ≅ Hₙ. Isomorphisms of S_n-sets at each n assemble into a species isomorphism (§5). The same argument with + in place of · gives F + G ≅ F + H ⇒ G ≅ H.</p>
-<p><em>Consequences.</em> 1 + E₊ = E determines E₊ (one structure on each non-empty set) and E·Der = S determines Der up to isomorphism, so "the species Der with E·Der = S" is a legitimate definition by an operation. <em>Unknown:</em> whether the hypothesis G[∅] ≠ ∅ can be dropped; the first case is G = X, where (X·F)_{n+1} = Ind_{S_n}^{S_{n+1}} Fₙ, and the question is whether this induction is injective on isomorphism classes of S_n-sets. Not settled here.</p>
+<p><em>Consequences.</em> 1 + E₊ = E determines E₊ (one structure on each non-empty set) and E·Der = S determines Der up to isomorphism, so "the species Der with E·Der = S" is a legitimate definition by an operation. <em>Unknown:</em> whether the hypothesis G[∅] ≠ ∅ can be dropped; the first case is G = X, where (X·F)_{n+1} = Ind_{S_n}^{S_{n+1}} Fₙ, and the question is whether this induction is injective on isomorphism classes of S_n-sets. Not settled here. <em>Settled later (8 December 2026):</em> the hypothesis can be dropped; G ≠ 0 suffices and is necessary (<a href="../product-cancellation/">product-cancellation</a> Theorem 3, through unique factorisation of molecular species; the case G = X was settled first in <a href="../ch1-presentations/">ch1-presentations</a> §8).</p>
 <p><strong>Der explicitly.</strong> <em>Independently proved.</em> With Der[U] the permutations of U without fixed points, (K, δ) ↦ δ ∪ Id_K, for K ⊆ U and δ ∈ Der[U ∖ K], is a bijection (E·Der)[U] → S[U] (inverse: K = the fixed points, δ the restriction to the rest), natural because σ carries the fixed points of π to those of σπσ⁻¹. So Der(x) = e^{−x}/(1 − x). <em>Computational evidence (W3):</em> bijectivity and naturality for n ≤ 5; |Der[n]| the derangement numbers n ≤ 6; fix(E·Der)[σ] = fix S[σ] = z_λ for every cycle type, n ≤ 5. <em>Mutation (W6 e):</em> dropping the fixed set loses surjectivity.</p>
 <p><strong>E³, H, Bal.</strong> <em>Independently proved.</em> An E³-structure is an ordered triple (U₁, U₂, U₃) with U = U₁ + U₂ + U₃, i.e. a map U → {1, 2, 3}; σ fixes it iff the map is constant on the cycles of σ, so fix E³[σ] = 3^{c(σ)} and Z_{E³} = exp(3 Σ x_k/k) = Z_E³. H = L(A) = 1 + L₊(A) and L₊(A) is the species V of vertebrates, with ν_n = nⁿ (Example 2.34, pp. 49–50, source-stated, recorded in <a href="../pointing/">pointing</a>); hence |H[n]| = nⁿ for n ≥ 1 and |H[0]| = 1. Bal = L(E₊) (Example 2.12, pp. 35–36), so |Bal[n]| = Σ_k k! S(n, k). <em>Computational evidence (W3):</em> |E³[n]| = 3ⁿ and fix E³[σ] = 3^{c(σ)} for n ≤ 6; |H[n]| = nⁿ by building hedges as lists of rooted trees, n ≤ 5; Fubini numbers for Bal, n ≤ 5.</p>
 <h2 id="4-geometric-description-polygons-117">4. Geometric description: polygons (§1.1.7)<a class="headerlink" href="#4-geometric-description-polygons-117" title="Permanent link">&para;</a></h2>
@@ -1776,18 +1803,21 @@
 <p><em>Independently proved (standard; Mac Lane [229] not consulted).</em> (a) Definition 1.3 is the definition of a functor 𝔹 → 𝔼: U ↦ F[U] on objects, σ ↦ F[σ] on arrows, (1.3) and (1.4) the functor laws. (b) Every arrow of 𝔹 is invertible, and functors preserve inverses, so each F[σ] is a bijection with inverse F[σ⁻¹] (this is Exercise 1.2): a species is equally a functor 𝔹 → 𝔹, and the choice of 𝔼 as codomain is immaterial. (c) An isomorphism of species (Def. 1.17, p. 21) is precisely a natural isomorphism F ⇒ G: the naturality square is the diagram printed there. An equipotence (Def. 1.16, p. 20) is a family of bijections with no naturality condition, so it is not in general a natural transformation; L and S are equipotent and not isomorphic (<a href="../series-invariant-hierarchy/">series-invariant-hierarchy</a>). (d) 𝔹 is not small, but it is equivalent to its skeleton, the groupoid with objects [n] and automorphism groups S_n. Restriction along this equivalence gives an equivalence between species (with natural transformations) and families (Fₙ)_{n≥0} of finite S_n-sets (with families of equivariant maps). On objects this is Exercise 1.6 (<a href="../species-axioms-and-cycle-types/">species-axioms-and-cycle-types</a> §2). On arrows, a natural transformation α : F ⇒ G is determined by its components at the [n], because naturality along a bijection β : [n] → U forces α_U = G[β]∘α_{[n]}∘F[β]⁻¹, and any equivariant family defines α_U this way, independently of β. This is the form in which §3's cancellation turns isomorphisms of S_n-sets into an isomorphism of species.</p>
 <p><em>Observation.</em> Chapter 1 names isomorphisms of species but not morphisms. Where the source first uses non-invertible natural transformations between species is not located here (unknown).</p>
 <h2 id="6-not-done">6. Not done<a class="headerlink" href="#6-not-done" title="Permanent link">&para;</a></h2>
-<p><em>Unknown / open.</em> Cancellation of a factor G with G[∅] = ∅ (§3). Existence and uniqueness for the functional equations of §1.1.6, which this record cites but does not prove. The other figures of chapter 1 (1.6, 1.12, 1.13) are treated, if at all, in <a href="../ch1-exercises/">ch1-exercises</a>. No second reader.</p>
+<p><em>Unknown / open.</em> Cancellation of a factor G with G[∅] = ∅ (§3). (Settled 8 December 2026 in <a href="../product-cancellation/">product-cancellation</a>: cancellation holds for every G ≠ 0.) Existence and uniqueness for the functional equations of §1.1.6, which this record cites but does not prove. The other figures of chapter 1 (1.6, 1.12, 1.13) are treated, if at all, in <a href="../ch1-exercises/">ch1-exercises</a>. No second reader.</p>
 <div class="record-connections">
 <h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
 <p><strong>Draws on</strong></p>
 <ul>
+<li><a href="../product-cancellation/">Cancellation for the product of species, through unique factorisation of molecular species</a> — cited in the argument</li>
 <li><a href="../ch1-exercises/">Chapter 1's open exercises: transport by image, species by axioms, chains, octopuses, small trees, coefficient extraction as an operator image, limits</a> — declared dependency; cited in the argument</li>
 <li><a href="../pointing/">Pointing: the operator X·D and what it counts</a> — declared dependency; cited in the record's fields; cited in the argument</li>
 <li><a href="../species-axioms-and-cycle-types/">Species as S_n-sets: functoriality, isomorphism types, cycle types of transport</a> — declared dependency; cited in the argument</li>
 <li><a href="../series-invariant-hierarchy/">The three series as invariants of isomorphism (bll-2013 §1.2): a strict hierarchy</a> — declared dependency; cited in the argument</li>
+<li><a href="../ch1-presentations/">Ways of presenting a species: the general definition, algorithms, operations, functional equations, figures (bll-2013 §1.1.1, §1.1.4–§1.1.7, Remark 1.5)</a> — cited in the argument</li>
 </ul>
 <p><strong>Used by</strong></p>
 <ul>
+<li><a href="../product-cancellation/">Cancellation for the product of species, through unique factorisation of molecular species</a> — declared dependency; cited in the record's fields; cited in the argument</li>
 <li><a href="../species-axioms-and-cycle-types/">Species as S_n-sets: functoriality, isomorphism types, cycle types of transport</a> — cited in the argument</li>
 <li><a href="../introduction-survey/">The introduction's mathematics: rooted trees, the dissymmetry identities, series correspondences and the Laguerre model (bll-2013 §0.1)</a> — declared dependency</li>
 <li><a href="../ch1-presentations/">Ways of presenting a species: the general definition, algorithms, operations, functional equations, figures (bll-2013 §1.1.1, §1.1.4–§1.1.7, Remark 1.5)</a> — declared dependency; cited in the record's fields; cited in the argument</li>

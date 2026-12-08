@@ -1,0 +1,1939 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="(1) Splitting algebra. For H ≤ SA, the H-invariant sets U with H = H|U ⊕ H|{A∖U} form a Boolean subalgebra Σ(H) of the subsets of A; H is the internal direct product of its restrictions to the atoms of Σ(H), and each such restriction has trivial splitting algebra. (2) Unique factorisation. Every …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/product-cancellation/">
+      
+      
+      
+        <link rel="prev" href="../block-newton-substitution/">
+      
+      
+        <link rel="next" href="../ch1-exercises/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Cancellation for the product of species, through unique factorisation of molecular species - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Cancellation for the product of species, through unique factorisation of molecular species
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../associated-series/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associated series from transport
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-newton-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cancellation for the product of species, through unique factorisation of molecular species
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cancellation for the product of species, through unique factorisation of molecular species
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-molecular-species-and-their-products" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Molecular species and their products
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-the-splitting-algebra" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. The splitting algebra
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-unique-factorisation-of-molecular-species" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Unique factorisation of molecular species
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-cancellation-without-a-constant-term" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Cancellation without a constant term
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-unique-roots" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Unique roots
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-virtual-species" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Virtual species
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-not-done" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Not done
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Chapter 1's open exercises
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Derivative exercises of the 2013 manuscript
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort combinatorial Newton iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-descriptions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Six ways to give a species, and what each must deliver
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-axioms-and-cycle-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species as S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-fixed-points/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species fixed by differentiation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../structured-words-and-relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structured words, structured relations and pure complexes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Substitution of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sum-and-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Sum and product of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative calculus, condensed
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dissymmetry-trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The dissymmetry identity for trees
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../introduction-survey/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The introduction's mathematics
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mark-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The mark calculus
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../series-invariant-hierarchy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The three series as invariants of isomorphism (bll-2013 §1.2)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-function-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species, further notes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multisort-operations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted multisort operations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-species-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted species in practice
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-presentations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ways of presenting a species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-molecular-species-and-their-products" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Molecular species and their products
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-the-splitting-algebra" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. The splitting algebra
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-unique-factorisation-of-molecular-species" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Unique factorisation of molecular species
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-cancellation-without-a-constant-term" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Cancellation without a constant term
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-unique-roots" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Unique roots
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-virtual-species" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Virtual species
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-not-done" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Not done
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>product-cancellation</code></div>
+
+<h1 id="cancellation-for-the-product-of-species-through-unique-factorisation-of-molecular-species">Cancellation for the product of species, through unique factorisation of molecular species<a class="headerlink" href="#cancellation-for-the-product-of-species-through-unique-factorisation-of-molecular-species" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>(1) <strong>Splitting algebra.</strong> For H ≤ S_A, the H-invariant sets U with H = H|_U ⊕ H|_{A∖U} form a Boolean subalgebra Σ(H) of the subsets of A; H is the internal direct product of its restrictions to the atoms of Σ(H), and each such restriction has trivial splitting algebra. (2) <strong>Unique factorisation.</strong> Every molecular species of degree n ≥ 1 is a product of atomic ones (molecular species that are not a product of two molecular species of positive degree), and the multiset of isomorphism classes of the factors is determined by the species: isomorphism classes of molecular species form the free commutative monoid on the atomic classes. (3) <strong>Cancellation.</strong> For every species G ≠ 0 and all species F, H: G·F ≅ G·H ⇒ F ≅ H. The hypothesis G[∅] ≠ ∅ of <a href="../species-descriptions/">species-descriptions</a> §3, and the free-lowest-component hypothesis of <a href="../ch1-presentations/">ch1-presentations</a> §8, are unnecessary; G ≠ 0 is necessary, so a species is cancellable for the product exactly when it is not 0. (4) <strong>Roots.</strong> For k ≥ 1, F^k ≅ H^k ⇒ F ≅ H. (5) <strong>Virtual species.</strong> Formal differences of species, with F − G = F′ − G′ iff F + G′ ≅ F′ + G, form a commutative ring without zero divisors under the product.</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> independently proved throughout, except where marked. Finite checks in research/construction-discovery/product-cancellation/witness.py (10 786 checks, 0 failures, about 16 s; three named mutations, each detected). No second reader.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> F_n is the finite S_n-set F[[n]], with [n] = {1, …, n}. For H ≤ S_n, X^n/H is the <em>molecular species</em> whose structures on a set U are the bijections [n] → U modulo precomposition by H; σ : U → V acts by postcomposition. For K ≤ S_k and L ≤ S_m, K ⊕ L ≤ S_{k+m} lets K act on {1, …, k} and L on {k+1, …, k+m}. For a subgroup H of the permutations of a finite set A and U ⊆ A H-invariant, H|_U is the group of restrictions h|_U. "≅" is isomorphism of species (the source's combinatorial equality, <a href="../literature/#bll-2013"><code>bll-2013</code></a> Def. 1.17, p. 21).</p>
+<p><strong>Hypotheses.</strong> species in the sense of <a href="../literature/#bll-2013"><code>bll-2013</code></a> Definition 1.3 (p. 9): F[U] is a <em>finite</em> set for each finite U. Finiteness is used twice: orbit multiplicities are natural numbers, and each degree has finitely many molecular classes, so every coefficient below is a finite sum. Arbitrary (summable, <a href="../literature/#bll-2013"><code>bll-2013</code></a> Def. 2.5, p. 31) sums are allowed.</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9, re-fetched and verified 8 December 2026), read in extracted text, not image-checked: Definition 1.3 (p. 9); Definition 2.5 (p. 31); Definition 2.9, the product (p. 32), with associativity, commutativity, unit, absorbing 0 and distributivity left to the reader (p. 33; Exercise 2.4, p. 61, proved in <a href="../sum-and-product/">sum-and-product</a>); the remark that "the law of simplification (by a non-zero factor)" fails for the Cartesian product, with L × L = S × L (§2.3.2, p. 54) and Exercise 2.45 (p. 70). <a href="../literature/#bll-2013"><code>bll-2013</code></a> does not state whether simplification holds for the ordinary product (text search for "simplif" and "cancel": only the Cartesian remark); it does not treat molecular or atomic species (text search; agrees with <a href="../molecular-algebra/">molecular-algebra</a>). <a href="../literature/#bll-1998"><code>bll-1998</code></a> treats molecular and atomic species (§2.6, from p. 139, located from its printed contents only, per docs/journal/2026-12-05-algebra-of-computational-structures.md) and was <em>not read</em> (no freely available copy): whether it states (2)–(5), and in what form, is <code>unknown</code>. Unique factorisation of molecular species into atomic ones is attributed in the species literature to Yeh (<a href="../literature/#bll-2013"><code>bll-2013</code></a> bibliography [334], a lead only, not admitted, not read); no priority is claimed here, and the arguments below are independent.</p>
+<p><strong>Dependencies.</strong> <a href="../species-descriptions/">species-descriptions</a> (§3, the G[∅] ≠ ∅ case and the orbit-multiplicity argument; §5, species up to isomorphism are families of S_n-sets), <a href="../ch1-presentations/">ch1-presentations</a> (§8, the free-lowest-component case and its finite evidence for E₂, E₃, C₃, superseded as open questions by §4 here), <a href="../sum-and-product/">sum-and-product</a> (Exercise 2.4: the product is associative, commutative and distributive), <a href="../cartesian-product/">cartesian-product</a> (§4: the Cartesian product, by contrast, is cancellable only by species with an S_n-fixed structure in every degree), <a href="../functorial-composition-as-restriction/">functorial-composition-as-restriction</a> (§4: right cancellation for □), <a href="../molecular-algebra/">molecular-algebra</a> (a computational molecular algebra; the factorisation here explains its multiplicative basis).</p>
+<p><strong>Record type.</strong> law (a factorisation theorem with its construction, a cancellation theorem with its sharp hypothesis, uniqueness of roots, and an embedding of the species semiring in a graded integral domain)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/714feb38278431529f85ac5c68b14108941c3b59/library/laws/product-cancellation.md">library/laws/product-cancellation.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-molecular-species-and-their-products">1. Molecular species and their products<a class="headerlink" href="#1-molecular-species-and-their-products" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved (standard facts, recorded for local use).</em> (a) Through the equivalence of species with families of S_n-sets (<a href="../species-descriptions/">species-descriptions</a> §5), X^n/H corresponds to the transitive S_n-set S_n/H (the bijections [n] → [n] modulo H, with S_n acting on the left). Transitive S_n-sets are isomorphic iff their point stabilisers are conjugate, and the stabiliser of the class of the identity is H; so X^n/H ≅ X^n/H′ iff H and H′ are conjugate in S_n. Every finite S_n-set is uniquely, up to isomorphism, a disjoint union of transitive ones, with well-defined multiplicities. Hence every species F is a sum Σ_M f_M·M over isomorphism classes M of molecular species, with f_M ∈ ℕ uniquely determined by F, and F ≅ F′ iff f_M = f′_M for every M.</p>
+<p>(b) <strong>Lemma 1.</strong> (X^k/K)·(X^m/L) ≅ X^{k+m}/(K ⊕ L). <em>Proof.</em> A structure on U of the left side is (U₁, [f], [g]) with U₁ ⊆ U, |U₁| = k, f : [k] → U₁ modulo K and g : [m] → U ∖ U₁ modulo L (Definition 2.9, p. 32). Send it to the class of f ⊔ g : [k + m] → U (f on {1, …, k}, g shifted on {k+1, …, k+m}) modulo K ⊕ L. This is well defined, since (f∘κ) ⊔ (g∘λ) = (f ⊔ g)∘(κ ⊕ λ). The inverse sends the class of a bijection h : [k + m] → U to (h({1, …, k}), [h restricted to the first k points], [h restricted to the rest, shifted]); it is well defined because K ⊕ L preserves {1, …, k}, and the two composites are identities by inspection. Both maps commute with postcomposition by σ : U → V, so the bijection is natural. Boundary: k = 0 or m = 0 gives the unit 1 = X⁰/S₀. ∎</p>
+<p><em>Consequence.</em> A product of molecular species is molecular, and by distributivity (Exercise 2.4 a v, also for summable sums since each degree involves finitely many terms) the coefficients of a product are (F·G)_P = Σ_{M·N ≅ P} f_M g_N, a finite sum because each degree has finitely many molecular classes.</p>
+<p><em>Computational evidence (W3).</em> For every pair of subgroup classes K ≤ S_k, L ≤ S_m with k, m ≥ 1 and k + m ≤ 6 (153 pairs), the product species built from its structures is transitive with stabiliser conjugate to K ⊕ L. <em>Mutation M2:</em> letting L act on the first m points instead of the last is detected.</p>
+<h2 id="2-the-splitting-algebra">2. The splitting algebra<a class="headerlink" href="#2-the-splitting-algebra" title="Permanent link">&para;</a></h2>
+<p>Let H be a group of permutations of a finite set A. Call U ⊆ A <strong>splitting</strong> for H if U is H-invariant and, for all h, h′ ∈ H, the permutation h|_U ⊔ h′|_{A∖U} lies in H; equivalently H = H|_U ⊕ H|_{A∖U}. Write Σ(H) for the set of splitting sets.</p>
+<p><strong>Lemma 2.</strong> Σ(H) is a Boolean subalgebra of the power set of A. <em>Proof.</em> ∅ and A split, and the definition is symmetric in U and A ∖ U. For U ∈ Σ(H) and h ∈ H write h_U := h|_U ⊔ id_{A∖U}, which lies in H (take h′ = id). Let U, W ∈ Σ(H); U ∩ W is H-invariant. Since U splits, h_U ∈ H; since W splits, (h_U)_W ∈ H, and (h_U)_W equals h on U ∩ W and the identity elsewhere: call it h_{U∩W}. For h, h′ ∈ H, the element h′·(h′_{U∩W})⁻¹ ∈ H equals h′ off U ∩ W and the identity on U ∩ W (U ∩ W is h′-invariant), so h_{U∩W}·h′·(h′_{U∩W})⁻¹ = h|_{U∩W} ⊔ h′|_{A∖(U∩W)} lies in H. So U ∩ W splits; unions follow by complement. ∎</p>
+<p><strong>Lemma 3.</strong> (a) If U ⊆ V are both splitting for H then U is splitting for H|_V. (b) If V splits H and U ⊆ V splits H|_V, then U splits H. <em>Proof.</em> (a) Restrict h|_U ⊔ h′|_{A∖U} ∈ H to V. (b) U is H-invariant because it is H|_V-invariant and V is H-invariant. For h, h′ ∈ H, splitting of U in H|_V gives g ∈ H with g|_V = h|_U ⊔ h′|_{V∖U}; splitting of V gives g|_V ⊔ h′|_{A∖V} ∈ H, which is h|_U ⊔ h′|_{A∖U}. ∎</p>
+<p><strong>Theorem 1 (atomic decomposition).</strong> Let A ≠ ∅ and A₁, …, A_r the atoms of the finite Boolean algebra Σ(H); they partition A. Then H is the internal direct product of the H|_{A_i}, i.e. H = {⊔_i h_i|_{A_i} : h_i ∈ H}, and each H|_{A_i} has Σ(H|_{A_i}) = {∅, A_i}. <em>Proof.</em> Each (h_i)_{A_i} ∈ H (proof of Lemma 2); they have disjoint supports and their product is ⊔_i h_i|_{A_i}; conversely h = ⊔_i h|_{A_i}. If some ∅ ≠ W ⊊ A_i split H|_{A_i}, Lemma 3 b would make W a splitting set of H strictly inside the atom A_i. ∎</p>
+<p><em>Computational evidence (W2).</em> For every subgroup class of S_n, n ≤ 6 (1, 2, 4, 11, 19, 56 classes for n = 1, …, 6), Σ(H) is closed under complement and intersection, H equals the group generated by its restrictions to the atoms, and each restriction is indecomposable. <em>Mutation M1:</em> replacing "splitting" by "H-invariant" (so the atoms become the orbits) breaks the product equality (e.g. H = ⟨(12)(34)⟩), and is detected.</p>
+<h2 id="3-unique-factorisation-of-molecular-species">3. Unique factorisation of molecular species<a class="headerlink" href="#3-unique-factorisation-of-molecular-species" title="Permanent link">&para;</a></h2>
+<p>Call a molecular species M of degree n ≥ 1 <strong>atomic</strong> if M ≇ M₁·M₂ with M₁, M₂ molecular of positive degree. By Lemma 1 and §1 a, X^n/H is a product of positive-degree molecular species iff H is conjugate to some K ⊕ L with K ≤ S_k, L ≤ S_m, k, m ≥ 1, iff some conjugate of H has a splitting set other than ∅, [n]. Conjugation transports splitting sets, Σ(gHg⁻¹) = g·Σ(H), so: <strong>X^n/H is atomic iff Σ(H) = {∅, [n]}.</strong></p>
+<p><strong>Theorem 2.</strong> Every molecular species of positive degree is a product of atomic species, and any two such factorisations have the same multiset of isomorphism classes of factors. <em>Proof.</em> Existence: choose g ∈ S_n carrying the atoms of Σ(H) onto consecutive intervals I₁, …, I_r; then gHg⁻¹ = K₁ ⊕ ⋯ ⊕ K_r on those intervals, with K_i the restriction to I_i (renumbered increasingly) and atomic by Theorem 1, and Lemma 1 applied r − 1 times gives X^n/H ≅ X^{|I₁|}/K₁ ⋯ X^{|I_r|}/K_r. Uniqueness: suppose X^n/H ≅ B₁ ⋯ B_s with B_j = X^{n_j}/K_j atomic. By Lemma 1 and §1 a, H is conjugate to K = K₁ ⊕ ⋯ ⊕ K_s on consecutive intervals I_j. Each I_j splits K, directly from the direct-sum form. An atom W of Σ(K) with ∅ ≠ W ⊊ I_j would, by Lemma 3 a, split K|_{I_j} = K_j (renumbered), contradicting atomicity; since the I_j split, the atoms refine them, so the atoms of Σ(K) are exactly I₁, …, I_s. Conjugation by g with gHg⁻¹ = K carries the atoms of Σ(H) onto these, with restrictions conjugate to the K_j by the induced bijections. So the multiset {class of (|A_i|, H|_{A_i})} computed from H alone equals {class of B_j}: the factorisation is determined by the isomorphism class of X^n/H. ∎</p>
+<p>So isomorphism classes of molecular species, under ·, form the <strong>free commutative monoid on the atomic classes</strong>, graded by degree.</p>
+<p><em>Computational evidence (W4).</em> Atomic classes per degree n = 1, …, 6: 1, 1, 2, 6, 6, 27; molecular: 1, 1, 2, 4, 11, 19, 56 (n = 0, …, 6); Σ_n mol_n xⁿ = Π_k (1 − x^k)^{−atom_k} to degree 6; in each degree n ≤ 6 the map from multisets of atomic classes to the class of the direct-sum subgroup is a bijection and agrees with the atomic decomposition of Theorem 1. <em>External oracle (not evidence for the theorem):</em> the counts agree with OEIS A000638 (molecular species, conjugacy classes of subgroups of S_n) and A005226 (atomic species; "connected permutation groups"), read from the oeisdata Git repository on 8 December 2026. <em>Mutation M3:</em> counting subgroups instead of their conjugacy classes breaks the product identity, and is detected.</p>
+<h2 id="4-cancellation-without-a-constant-term">4. Cancellation without a constant term<a class="headerlink" href="#4-cancellation-without-a-constant-term" title="Permanent link">&para;</a></h2>
+<p>Let R = ℤ[x_A : A an atomic class], graded by deg x_A = deg A; R is a polynomial ring over ℤ, hence an integral domain. By Theorem 2, M ↦ x^M (the monomial of M's atomic factors, with multiplicity) is a degree-preserving bijection from molecular classes to monomials, multiplicative by Lemma 1. For a species F put Φ_n(F) = Σ_{deg M = n} f_M x^M ∈ R_n, a polynomial (finitely many M in degree n). By §1 a, F ≅ F′ iff Φ_n(F) = Φ_n(F′) for every n, and by the consequence of Lemma 1, Φ_n(F·G) = Σ_{i+j=n} Φ_i(F)Φ_j(G).</p>
+<p><strong>Theorem 3.</strong> If G ≠ 0 then G·F ≅ G·H implies F ≅ H, for all species F, H. <em>Proof.</em> Suppose F ≇ H, let m be least with Φ_m(F) ≠ Φ_m(H), and k least with Φ_k(G) ≠ 0. In Φ_{m+k}(G·F) − Φ_{m+k}(G·H) = Σ_{i+j=m+k} Φ_i(G)(Φ_j(F) − Φ_j(H)), every term with i &lt; k or j &lt; m vanishes, leaving Φ_k(G)(Φ_m(F) − Φ_m(H)) ≠ 0, because R has no zero divisors. So G·F ≇ G·H. ∎</p>
+<p><em>Boundaries.</em> G = 0 is genuinely excluded: 0·F ≅ 0 for every F (p. 33). F or H may be 0, and k = 0 recovers species-descriptions §3; nothing requires G[∅] = ∅ or ≠ ∅. The theorem is about isomorphism, not series: cancellation of cycle indices (or of generating series) is immediate in the domain ℚ[[x₁, x₂, …]], but does not give F ≅ H, since cycle indices do not determine species; the content is that the finer invariant, the Burnside-ring coefficients Φ, also lands in a domain.</p>
+<p><em>Contrast.</em> The Cartesian product is not cancellative (L × L ≅ S × L, <a href="../literature/#bll-2013"><code>bll-2013</code></a> p. 54, Exercise 2.45; <a href="../cartesian-product/">cartesian-product</a> §4 gives the exact criterion): there the marks of the factor can vanish at the whole group, i.e. × is pointwise multiplication of mark functions, which has zero divisors, whereas · corresponds, through Theorem 2, to multiplication of polynomials.</p>
+<p><em>Consequence for the source's open cases.</em> The cases left open in <a href="../ch1-presentations/">ch1-presentations</a> §8, G with lowest component E₂, E₃ or C₃ (not free), are covered: for example E₂·F ≅ E₂·H ⇒ F ≅ H. A "species Q with G·Q ≅ F" is therefore a legitimate definition by an operation for every G ≠ 0, whenever such Q exists (existence is a separate question, not treated here).</p>
+<p><em>Computational evidence (W5).</em> For every non-zero S_k-set G_k with at most two orbits (k ≥ 1; 435 cases with k + m ≤ 6), the ℤ-linear map M ↦ G_k·M from the Burnside group of S_m-sets to that of S_{k+m}-sets, computed through W3's products, has full column rank, which is the lowest-degree step of the proof. This includes the non-free single orbits E₂, E₃, C₃ of <a href="../ch1-presentations/">ch1-presentations</a> §8, and sums of two orbits, where injectivity on the molecular basis alone would not suffice.</p>
+<h2 id="5-unique-roots">5. Unique roots<a class="headerlink" href="#5-unique-roots" title="Permanent link">&para;</a></h2>
+<p><strong>Corollary 4.</strong> For k ≥ 1, F^k ≅ H^k implies F ≅ H. <em>Proof.</em> First, in R, if p and q have non-negative coefficients and p^k = q^k then p = q: otherwise p^k − q^k = (p − q)Σ_{i&lt;k} p^i q^{k−1−i} forces the sum to vanish, but it is a sum of products of polynomials with non-negative coefficients, and if p or q is non-zero, then p^{k−1} or q^{k−1} is a non-zero such product (R is a domain), so the sum is non-zero, as non-negative terms cannot cancel. Now suppose F ≇ H and let m be least with Φ_m(F) ≠ Φ_m(H). If Φ_j(F) = Φ_j(H) = 0 for all j &lt; m, then Φ_{km}(F^k) = Φ_m(F)^k and likewise for H, contradicting the first step. Otherwise let d &lt; m be least with P := Φ_d(F) = Φ_d(H) ≠ 0. In degree (k − 1)d + m, a k-tuple of degrees (j₁, …, j_k) with all j_i &lt; m contributes equally to F^k and H^k; a tuple with some j_i ≥ m has all others ≥ d, so its sum is at least m + (k − 1)d, with equality iff exactly one entry is m and the rest d (two entries ≥ m would give at least 2m + (k − 2)d &gt; m + (k − 1)d). The difference is therefore k·P^{k−1}(Φ_m(F) − Φ_m(H)) ≠ 0 (R is a torsion-free domain), contradicting F^k ≅ H^k. ∎</p>
+<p><em>Computational evidence (W6).</em> The 21 non-zero homogeneous species of degree m ≤ 3 with at most two orbits have pairwise distinct squares.</p>
+<h2 id="6-virtual-species">6. Virtual species<a class="headerlink" href="#6-virtual-species" title="Permanent link">&para;</a></h2>
+<p><strong>Corollary 5.</strong> Let V be the set of formal differences F − G of species modulo F − G ~ F′ − G′ iff F + G′ ≅ F′ + G (a congruence, since + is cancellative: <a href="../species-descriptions/">species-descriptions</a> §3, last line). With (F − G)(F′ − G′) = (FF′ + GG′) − (FG′ + GF′), V is a commutative ring with no zero divisors. <em>Proof.</em> Φ = (Φ_n)_n extends additively to an injective ring homomorphism from V into the graded completion R̂ = Π_n R_n (injective because F + G′ ≅ F′ + G iff Φ(F) − Φ(G) = Φ(F′) − Φ(G′), by §1 a). R̂ has no zero divisors: if a, b ≠ 0 have lowest non-zero homogeneous parts a_i, b_j, then (ab)_{i+j} = a_i b_j ≠ 0 in R. ∎ Whether V coincides with the ring of virtual species of <a href="../literature/#bll-1998"><code>bll-1998</code></a> §2.5 (from p. 120) is <code>unknown</code> (not read); the definition here is the standard Grothendieck construction and is self-contained.</p>
+<h2 id="7-not-done">7. Not done<a class="headerlink" href="#7-not-done" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Existence of quotients: for which F, G does G·Q ≅ F have a solution Q? Φ_n(Q) is then forced degree by degree (polynomial long division by Φ_k(G) in the domain R, which may fail to be exact or to have non-negative coefficients); a criterion is not developed.</li>
+<li>Weighted and multisort species (<a href="../multisort-species/">multisort-species</a>, <a href="../weighted-multisort-operations/">weighted-multisort-operations</a>): Lemmas 2–3 and Theorem 1 use only a group of permutations of a finite set, so they apply verbatim to sort-preserving groups, but the multisort statements of Theorems 2–3 have not been written out or checked here; for weights in a ring with zero divisors cancellation can fail and is not treated.</li>
+<li>Cancellation for substitution, F∘G ≅ F∘H ⇒ G ≅ H, and for the derivative (which forgets: <a href="../differentiation-and-forgetting/">differentiation-and-forgetting</a>) are not treated.</li>
+<li>No second reader; <a href="../literature/#bll-2013"><code>bll-2013</code></a> read in extracted text only.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../differentiation-and-forgetting/">Differentiation under forgetting</a> — cited in the argument</li>
+<li><a href="../molecular-algebra/">Exact molecular algebra of virtual species, and the dissymmetry isomorphism</a> — declared dependency; cited in the record's fields</li>
+<li><a href="../functorial-composition-as-restriction/">Functorial composition as restriction</a> — declared dependency</li>
+<li><a href="../multisort-species/">Multisort species: equivalence of definitions, partial-derivative calculus, types by a sort, polynomiality, and exhaustive naturality checks</a> — cited in the argument</li>
+<li><a href="../species-descriptions/">Six ways to give a species, and what each must deliver: algorithms, operations, figures, functors</a> — declared dependency; cited in the record's fields; cited in the argument</li>
+<li><a href="../sum-and-product/">Sum and product of species: laws, series, infinite families</a> — declared dependency; cited in the record's fields</li>
+<li><a href="../cartesian-product/">The Cartesian product as a product of S_n-sets</a> — declared dependency; cited in the argument</li>
+<li><a href="../ch1-presentations/">Ways of presenting a species: the general definition, algorithms, operations, functional equations, figures (bll-2013 §1.1.1, §1.1.4–§1.1.7, Remark 1.5)</a> — declared dependency; cited in the record's fields; cited in the argument</li>
+<li><a href="../weighted-multisort-operations/">Weighted multisort operations: definitions, the laws of chapter 2 in full generality, and where weights break them</a> — cited in the argument</li>
+</ul>
+<p><strong>Used by</strong></p>
+<ul>
+<li><a href="../species-descriptions/">Six ways to give a species, and what each must deliver: algorithms, operations, figures, functors</a> — cited in the argument</li>
+<li><a href="../ch1-presentations/">Ways of presenting a species: the general definition, algorithms, operations, functional equations, figures (bll-2013 §1.1.1, §1.1.4–§1.1.7, Remark 1.5)</a> — cited in the record's fields; cited in the argument</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/714feb38278431529f85ac5c68b14108941c3b59/research/construction-discovery/product-cancellation/witness.py"><code>research/construction-discovery/product-cancellation/witness.py</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>
