@@ -1,0 +1,3372 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="(1) In k sorts with weights, Fw × (G·H) ≅ (Fw × G)·(Fw × H) for all G, H iff Fw is weight-multiplicative, and unweighted transitive G, H already detect it; this settles the necessity left unknown in weighted-multisort-operations §5 (ii). (2) A weight-multiplicative k-sort species is the product …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/weighted-multiplicative-species/">
+      
+      
+      
+        <link rel="prev" href="../virtual-antiderivatives/">
+      
+      
+        <link rel="next" href="../weighted-multisort-operations/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Weighted multiplicative species: necessity for Ex. 2.44 b ii, reduction to one sort, and alphabets of weights - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Weighted multiplicative species: necessity for Ex. 2.44 b ii, reduction to one sort, and alphabets of weights
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Operators
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Operators
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cardinality-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cardinality restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../asymmetry-index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The asymmetric part of a species and its index series Γ_F
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../associated-series/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associated series from transport
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../associative-multiplicative-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associative multiplicative species are involutive Yang–Baxter solutions, and their polynomials have integer roots through |F[1]| ≤ 5
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-newton-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../product-cancellation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cancellation for the product of species, through unique factorisation of molecular species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-cancellation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cancellation for the substitution of species, through the shift S ↦ S(1 + X)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Chapter 1's open exercises
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../coloured-cycles-lyndon/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Coloured cycles and Lyndon words
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../colouring-identity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Colouring
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compatible-invariants/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compatible invariants of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../iteration-times/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compositional roots and fractional iteration times
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compositional-roots/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compositional roots are unique
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cut-and-glue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cutting a permutation's cycles and gluing them back
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Derivative exercises of the 2013 manuscript
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../graph-edge-equations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Do Knuth's graph equations characterise the graph species?
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../centraliser-prime-kernel-genuine/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Genuine species can have a non-zero prime kernel
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../induced-cycle-arithmetic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Induced cycle arithmetic
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../yang-baxter-sat-census/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Involutive Yang–Baxter solutions on six letters
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../yang-baxter-integer-roots/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Involutive Yang–Baxter solutions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mark-gaps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Least mark gaps
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multiplicative-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multiplicative species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort combinatorial Newton iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../polarization-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Polarization operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../preorder-quotients/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Preorders as orders of blocks
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../group-action-quotients/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Quotients of species by a group of natural automorphisms
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../site-pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Site pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-descriptions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Six ways to give a species, and what each must deliver
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-axioms-and-cycle-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species as S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-fixed-points/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species fixed by differentiation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../commuting-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species that commute under substitution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../structured-words-and-relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structured words, structured relations and pure complexes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Substitution of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sum-and-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Sum and product of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-with-cycles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Superposing a cycle
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../arithmetic-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The arithmetic product
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ordered-label-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The calculus on totally ordered label sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-exponential/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian exponential
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative calculus, condensed
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dissymmetry-trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The dissymmetry identity for trees
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../introduction-survey/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The introduction's mathematics
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lyndon-residue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Lyndon factorisation as a map of species, and the residue E(C̄(X_τ)) − L(X_τ)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mark-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The mark calculus
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../centraliser-prime-kernel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The prime kernel is a normal-form question
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../series-invariant-hierarchy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The three series as invariants of isomorphism (bll-2013 §1.2)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-cut-law/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The two-sort cut law G(X+Y) ≅ G(X)·G(Y·L(X))
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-plethysm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The weighted k-sort plethysm
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-function-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species, further notes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort through any substitution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types-functorial/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort through functorial composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../virtual-antiderivatives/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Virtual antiderivatives and the integrable monoid
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted multiplicative species
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted multiplicative species
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-marks-with-values-in-a-monoid-ring" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Marks with values in a monoid ring
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-necessity-in-exercise-244-b-ii-weighted-and-multisort" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Necessity in Exercise 2.44 b ii, weighted and multisort
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-several-sorts-reduce-to-one" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Several sorts reduce to one
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-one-sort-classification-by-polynomials-over-ℕm" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. One sort: classification by polynomials over ℕ[M]
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-deciding-positivity-fewer-parts-two-roots-matrices" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Deciding positivity: fewer parts, two roots, matrices
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-boundaries" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Boundaries
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-census-over-ℕt" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Census over ℕ[t]
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-reading" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        8. Reading
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-open" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        9. Open
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multisort-operations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted multisort operations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-species-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted species in practice
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../graph-equation-uniqueness/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  When does the edge-derivative equation determine its species?
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../centraliser-cycle-index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Centralisers at the cycle index
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../centraliser-prime-order/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Centralisers at the marks of prime-order subgroups
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-lie-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Lie algebra of species substitution, and centralisers of non-free species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-presentations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ways of presenting a species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_6">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../graded-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  A code graded by the number of pieces for restriction under substitution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../type-generation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithmic descriptions realised
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../polya-sampling/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exactly uniform isomorphism types from type-series recurrences
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composites realised
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../type-ranking/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ranking isomorphism types
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fixed-structures/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structures fixed by a permutation, ranked naturally; exact uniform generation of isomorphism types
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bll2013-citation-map/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The bibliography of `bll-2013`
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lyndon-row-inversion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The cone counter's inversion by grouped letter tails; the cycle recurrence by divisors
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lyndon-bisection/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Lyndon unrank below an inflation, counted in the dual cone; sparse strict sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../operation-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types of the asymmetric part, the arithmetic product and cardinality restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-marks-with-values-in-a-monoid-ring" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Marks with values in a monoid ring
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-necessity-in-exercise-244-b-ii-weighted-and-multisort" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Necessity in Exercise 2.44 b ii, weighted and multisort
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-several-sorts-reduce-to-one" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Several sorts reduce to one
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-one-sort-classification-by-polynomials-over-ℕm" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. One sort: classification by polynomials over ℕ[M]
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-deciding-positivity-fewer-parts-two-roots-matrices" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Deciding positivity: fewer parts, two roots, matrices
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-boundaries" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Boundaries
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-census-over-ℕt" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Census over ℕ[t]
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-reading" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        8. Reading
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-open" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        9. Open
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>weighted-multiplicative-species</code></div>
+
+<h1 id="weighted-multiplicative-species-necessity-for-ex-244-b-ii-reduction-to-one-sort-and-alphabets-of-weights">Weighted multiplicative species: necessity for Ex. 2.44 b ii, reduction to one sort, and alphabets of weights<a class="headerlink" href="#weighted-multiplicative-species-necessity-for-ex-244-b-ii-reduction-to-one-sort-and-alphabets-of-weights" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>(1) In k sorts with weights, F_w × (G·H) ≅ (F_w × G)·(F_w × H) for all G, H iff F_w is weight-multiplicative, and unweighted transitive G, H already detect it; this settles the necessity left <em>unknown</em> in weighted-multisort-operations §5 (ii). (2) A weight-multiplicative k-sort species is the product F⁽¹⁾(X₁)⋯F⁽ᵏ⁾(X_k) of its one-sort restrictions. (3) A one-sort weighted F ≠ 0 is weight-multiplicative iff either every structure has weight 0 and the underlying species is multiplicative, or F ≅ F_E := Σ_λ φ_E(m_λ)E_λ for a unique E(s) = 1 + c₁s + ⋯ + c_r s^r ∈ ℕ[M][s] whose homomorphism φ_E : Λ → ℤ[M], e_n ↦ c_n, takes every m_λ into ℕ[M]. (4) With two roots the condition is c₂ ∈ ℕ[M] and every power sum in ℕ[M], and a 2 × 2 matrix over ℕ[M] with trace c₁ and determinant c₂ proves it. (5) Weighting yields multiplicative species that are not weighted alphabets (products of T_B): E = 1 + (2 + t)s + ts² over ℕ[t], whose underlying species is the irrational F_{x²−3x+1} of <a href="../multiplicative-species/">multiplicative-species</a> and whose weight-1 part is T₂. (6) Positivity is coefficientwise, not pointwise: E = 1 + (1 + 2t²)s + ts² has positive real roots at every t &gt; 0 and is not weight-multiplicative.</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked per assertion. Theorems 2–4, 6, Propositions 5, 7, 9 and Example 8 have written proofs here. Finite checks: research/enrichment-and-transport/weighted-multiplicative/witness.py (38 523 checks, 0 failures, about 90 s; 5 named mutations, each detected). No second reader.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> R the weight ring of <a href="../literature/#bll-2013"><code>bll-2013</code></a> Definition 3.6 (polynomials or formal power series over an integral domain K ⊆ ℂ); M = (R, ·) as a commutative monoid; ℤ[M] its monoid ring, with basis [m] (m ∈ M) and [m][m′] = [mm′], so [2] ≠ 2[1]; ℕ[M] the elements with non-negative coefficients; π : ℤ[M] → R, [m] ↦ m; ε : ℤ[M] → ℤ, [m] ↦ 1. For n ∈ ℕ^k, S_n = S_{n₁} × ⋯ × S_{n_k}, F_n the weighted S_n-set F[[n₁], …, [n_k]]. The mark of a finite weighted G-set (A, w) at L ≤ G is φ_L(A) = Σ_{a ∈ Fix_L A} [w(a)] ∈ ℕ[M]. E_λ = X^n/S_λ; c·E_λ for c = Σ n_m[m] ∈ ℕ[M] is n_m copies of E_λ with every structure of weight m, over all m. Λ the symmetric functions, m_λ, p_k, e_k as usual. Weighted F is <strong>weight-multiplicative</strong> if F(X₁ + X₁′, …, X_k + X_k′) ≅ F(X)·F(X′) as weighted 2k-sort species (weight-preserving natural bijections; <a href="../weighted-multisort-operations/">weighted-multisort-operations</a> §5 (ii)).</p>
+<p><strong>Hypotheses.</strong> weighted species of finite sets (finite F[U]); isomorphism of weighted sets is a weight-preserving bijection (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Def. 3.3); multisort weighted species and their operations as in <a href="../weighted-multisort-operations/">weighted-multisort-operations</a> and <a href="../multisort-species/">multisort-species</a>.</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9, fetched and hash-checked 2026-12-08, extracted text via pdftotext; printed page = PDF leaf − 4): Definitions 3.2–3.4 (p. 76: weighted set, morphism, isomorphism of weighted sets, sum and product of weighted sets), Proposition 3.5 and Definition 3.6 (p. 77: weighted species, weight-preserving transport, R over an integral domain K ⊆ ℂ), Definition 3.8 (p. 78: weighted generating, cycle index and type series), Table 3.1 (p. 79: weights under ·, ×), p. 88 (multisort weighted notions "following analogous previous contexts"). Exercise 2.44 b (p. 70) through <a href="../cartesian-product/">cartesian-product</a> §5. <a href="../literature/#bll-1998"><code>bll-1998</code></a> not read (no freely available copy): whether it treats weighted multiplicative species is <em>unknown</em>. External, cited as standard: Burnside's theorem that marks determine a finite G-set; Newton's identities (valid over any commutative ring, so for matrices over ℤ[M]); Gauss's lemma over ℤ[t].</p>
+<p><strong>Dependencies.</strong> <a href="../cartesian-product/">cartesian-product</a> §5 Theorem 5.1 (the unweighted necessity argument re-run here); <a href="../multiplicative-species/">multiplicative-species</a> Lemma 1, Theorem 3, Theorem 4 (re-run with ℤ[M] coefficients; Theorem 3 used as stated); <a href="../weighted-multisort-operations/">weighted-multisort-operations</a> §5 (ii) (sufficiency, the definition, the E_a boundary).</p>
+<p><strong>Record type.</strong> law (a necessity theorem, a sort reduction, a classification by polynomials over a monoid semiring, a two-root criterion, an example beyond weighted alphabets, sharp boundaries)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/844ad4bc9b1f152e06cee50647ee42222133391d/library/laws/weighted-multiplicative-species.md">library/laws/weighted-multiplicative-species.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-marks-with-values-in-a-monoid-ring">1. Marks with values in a monoid ring<a class="headerlink" href="#1-marks-with-values-in-a-monoid-ring" title="Permanent link">&para;</a></h2>
+<p><strong>Lemma 1.</strong> <em>Independently proved.</em> Two finite weighted G-sets (A, w), (B, v) are isomorphic (G-equivariant weight-preserving bijection) iff φ_L(A) = φ_L(B) in ℤ[M] for every L ≤ G. Marks add under +, multiply under the product of weighted sets (weights multiply, Definition 3.4 ii), and for Y ≤ G and a weighted Y-set C, φ_L(Ind_Y^G C) = Σ φ_{g⁻¹Lg}(C) over the cosets gY fixed by L.</p>
+<p><em>Proof.</em> Transport preserves weights (Definition 3.6 ii), so A_m = w⁻¹(m) is a G-subset for each m ∈ M, and the coefficient of [m] in φ_L(A) is |Fix_L A_m|. Equal marks give, by Burnside's theorem for each of the finitely many m, isomorphisms A_m ≅ B_m, whose union is weight-preserving. The converse and the sum and product rules are immediate (a pair is fixed iff both entries are). For the induced set G ×_Y C, whose element [g, c] has weight w(c), the fixed points of L are the [g, c] with gY L-fixed and c fixed by g⁻¹Lg ∩ Y = g⁻¹Lg. ∎</p>
+<p><strong>Projection formula.</strong> <em>Independently proved.</em> For a weighted G-set A, A × Ind_Y C ≅ Ind_Y(Res_Y A × C) by (a, [g, c]) ↦ [g, (g⁻¹a, c)]; weights w(a)v(c) = w(g⁻¹a)v(c) because g⁻¹ preserves weights.</p>
+<h2 id="2-necessity-in-exercise-244-b-ii-weighted-and-multisort">2. Necessity in Exercise 2.44 b ii, weighted and multisort<a class="headerlink" href="#2-necessity-in-exercise-244-b-ii-weighted-and-multisort" title="Permanent link">&para;</a></h2>
+<p><strong>Theorem 2.</strong> <em>Independently proved.</em> For a weighted k-sort species F the following are equivalent:
+(a) F is weight-multiplicative;
+(b) F × (G·H) ≅ (F × G)·(F × H) for all weighted k-sort G, H;
+(c) the same for all unweighted transitive G, H concentrated in single degrees a, b ∈ ℕ^k.</p>
+<p><em>Proof.</em> (a ⇒ b) A weight-multiplicative F carries natural weight-preserving bijections θ_{V,W} : F[V + W] → F[V] × F[W] for every dissection of a k-set (this is what an isomorphism of 2k-sort species is). Send (f, (V, g, h)) ∈ (F × (G·H))[U] to (V, (θ(f)₁, g), (θ(f)₂, h)). It is bijective with inverse (V, (f₁, g), (f₂, h)) ↦ (θ⁻¹(f₁, f₂), (V, g, h)), natural because θ is, and weight-preserving because w(f)v(g)u(h) = w(f₁)v(g)·w(f₂)u(h) in the commutative R (Table 3.1). This is weighted-multisort-operations §5 (ii) with θ in place of restriction maps. (b ⇒ c) is a special case.
+(c ⇒ a) Fix a, b with a + b = n and put Y = S_a × S_b ≤ S_n. For G = X^a/A and H = X^b/B (A ≤ S_a, B ≤ S_b), G·H is concentrated in degree n with (G·H)_n = Ind_Y(S_a/A ⊠ S_b/B), so by the projection formula both sides of (c) are concentrated in degree n and are Ind_Y(Res_Y F_n × (S_a/A ⊠ S_b/B)) and Ind_Y((F_a ⊠ F_b) × (S_a/A ⊠ S_b/B)). Let L ≤ Y and write α(C) = φ_C(S_a/A), β(C) = φ_C(S_b/B) (integers) and, for each L-fixed coset gY, L^g = g⁻¹Lg ≤ Y with projections π₁L^g, π₂L^g. By Lemma 1 the marks at L are</p>
+<p>Σ_{gY} φ_L(F_n) α(π₁L^g) β(π₂L^g)   and   Σ_{gY} φ_{π₁L^g}(F_a) φ_{π₂L^g}(F_b) α(π₁L^g) β(π₂L^g),</p>
+<p>using φ_{L^g}(Res F_n) = φ_L(F_n) (g ∈ S_n) and Fix_{L^g}(F_a ⊠ F_b) = Fix_{π₁L^g}F_a × Fix_{π₂L^g}F_b. Group the cosets by the pair of classes (C₁, C₂) = ([π₁L^g], [π₂L^g]); with N_{C₁C₂} ≥ 1 cosets in each occurring pair, equality of the marks for all A, B reads Σ N_{C₁C₂}(φ_L(F_n) − φ_{C₁}(F_a)φ_{C₂}(F_b)) α(C₁)β(C₂) = 0 in ℚ[M]. The vectors (α(C₁)β(C₂))_{(C₁,C₂)}, as A and B range over subgroup classes, form the tensor product of the tables of marks of S_a and S_b, which is invertible over ℚ; so every bracket with N ≥ 1 vanishes (ℚ[M] is a ℚ-vector space). The coset gY = Y occurs, with L^g = L, giving φ_L(F_n) = φ_{π₁L}(F_a)φ_{π₂L}(F_b) = φ_L(F_a ⊠ F_b) for every L ≤ Y. Lemma 1 gives Res_Y F_n ≅ F_a ⊠ F_b as weighted Y-sets, for every (a, b), which is (a). ∎</p>
+<p>So "<em>unknown:</em> whether weight-multiplicativity is also necessary" in weighted-multisort-operations §5 (ii) is answered: yes, and weights add nothing to the test species needed. <em>Computational evidence (W1):</em> for seven one-sort weighted truncations through degree 3 (four weight-multiplicative, three mutated) and three two-sort ones through total degree 3, weight-multiplicativity at each split (a, b) agrees with distributivity over every pair of transitive G, H at that split, decided on explicit weighted sets by orbit decomposition into (weight, stabiliser class). A mutation that keeps the underlying species multiplicative but permutes weights in degree 2 is caught by distributivity (W4).</p>
+<h2 id="3-several-sorts-reduce-to-one">3. Several sorts reduce to one<a class="headerlink" href="#3-several-sorts-reduce-to-one" title="Permanent link">&para;</a></h2>
+<p><strong>Theorem 3.</strong> <em>Independently proved.</em> If F is weight-multiplicative in k sorts then F ≅ F⁽¹⁾(X₁)·F⁽²⁾(X₂)⋯F⁽ᵏ⁾(X_k), where F⁽ⁱ⁾(X) = F(0, …, X, …, 0) is weight-multiplicative in one sort. Conversely every such product is weight-multiplicative.</p>
+<p><em>Proof.</em> Split n = (n₁, 0, …, 0) + (0, n₂, …, n_k). Its Young subgroup S_{(n₁,0,…)} × S_{(0,n₂,…)} is all of S_n, so weight-multiplicativity at this split is an isomorphism of weighted S_n-sets F_n ≅ F_{(n₁,0,…)} ⊠ F_{(0,n₂,…)}, which is the degree-n part of F ≅ F⁽¹⁾(X₁)·F(0, X₂, …, X_k); iterate. F⁽ⁱ⁾ inherits weight-multiplicativity from the splits inside sort i. Conversely the product of weight-multiplicative species is weight-multiplicative ((FG)(X + X′) = F(X + X′)G(X + X′) ≅ F(X)F(X′)G(X)G(X′), with · commutative up to weighted isomorphism), and F⁽ⁱ⁾(X_i) is weight-multiplicative in k sorts because every split outside sort i is a split of the empty set. ∎</p>
+<p>So the multisort question is the one-sort question k times; the "F(X₁ + X₂, …) in several sorts" of multiplicative-species §7 is settled by Theorem 3 with trivial weights: F ≅ ∏_i F_{P_i}(X_i). <em>Computational evidence (W1):</em> the isomorphism F_n ≅ F_{(n₁,0)} ⊠ F_{(0,n₂)} for E(X + X_t)E(Y_t), total degree ≤ 3.</p>
+<h2 id="4-one-sort-classification-by-polynomials-over-ℕm">4. One sort: classification by polynomials over ℕ[M]<a class="headerlink" href="#4-one-sort-classification-by-polynomials-over-ℕm" title="Permanent link">&para;</a></h2>
+<p><strong>Theorem 4.</strong> <em>Independently proved.</em> Let F ≠ 0 be a weighted one-sort species.
+(i) If F is weight-multiplicative then F₀ is one structure of weight e with e² = e, so e ∈ {0, 1} (R is an integral domain). If e = 0, every structure has weight 0 and the underlying species is multiplicative; conversely every multiplicative species with all weights set to 0 is weight-multiplicative.
+(ii) If e = 1, F is weight-multiplicative iff F ≅ F_E for some E(s) = 1 + c₁s + ⋯ + c_r s^r ∈ ℕ[M][s] with φ_E(m_λ) ∈ ℕ[M] for every λ, where φ_E : Λ → ℤ[M] is the ring homomorphism e_n ↦ c_n (e_n ↦ 0 for n &gt; r). E is unique, c_r ≠ 0, and ε_*E is the E-polynomial ∏(1 + α_i s) of the underlying species F_P of multiplicative-species Theorem 4 (P(x) = x^r ε_*E(−1/x)).</p>
+<p><em>Proof.</em> (i) Restriction to S₀ × S₀ gives F₀ ≅ F₀ ⊠ F₀, so |F₀| ∈ {0, 1}; |F₀| = 0 would force F_n ≅ F₀ ⊠ F_n = ∅ for all n. With F₀ = {∗} of weight e, the weights must satisfy e = e², and F_n ≅ F₀ ⊠ F_n says the multiset of weights of F_n equals that of e·(weights of F_n); for e = 0 that multiset is all zeros. Conversely, giving every structure of an unweighted multiplicative species weight 0 keeps each isomorphism weight-preserving (0 = 0·0).
+(ii) <em>Product form.</em> As multiplicative-species Lemma 1, with marks in ℕ[M] and Lemma 1 above in place of Burnside's theorem: F (with F₀ = [1]) is weight-multiplicative iff φ_L(F_n) = ∏_{O ∈ L∖[n]} f(L|_O) for a function f from transitive groups to ℕ[M], f(T) = φ_T(F_{deg T}). (The proof there uses only that marks of a product over a product group are products of marks of the projections, and Burnside's theorem for the converse.)
+<em>Stabilisers.</em> Forgetting weights sends weight-preserving isomorphisms to isomorphisms, so the underlying species U(F) is multiplicative; by multiplicative-species Theorem 3 every stabiliser is a Young subgroup. Weights are constant on orbits, so F_n ≅ Σ_{λ ⊢ n} μ_λ E_λ with μ_λ ∈ ℕ[M] the multiset of weights of the orbits of type λ.
+<em>The homomorphism.</em> Let φ : Λ_ℚ → ℚ[M] be the ring homomorphism with φ(p_k) = μ_{(k)} = f(S_k). The S_ν-fixed points of S_n/S_λ number R_{νλ}, the coefficient of x^λ in p_ν, and each carries its orbit's weight, so φ_{S_ν}(F_n) = Σ_λ R_{νλ}μ_λ; by the product form it is ∏_j f(S_{ν_j}) = φ(p_ν) = Σ_λ R_{νλ}φ(m_λ). The matrix (R_{νλ}) is invertible over ℚ, so μ_λ = φ(m_λ) ∈ ℕ[M].
+<em>Finiteness.</em> ε∘φ is the homomorphism of U(F), which is evaluation at the roots α₁, …, α_r of P; so ε(φ(e_n)) = e_n(α) = 0 for n &gt; r. But φ(e_n) = μ_{1^n} ∈ ℕ[M], and an element of ℕ[M] with ε = 0 is 0. Hence E(s) := Σ φ(e_n)sⁿ ∈ ℕ[M][s] has degree r, ε(c_r) = α₁⋯α_r ≠ 0, and φ = φ_E (Λ_ℚ is generated by the e_n).
+<em>Converse.</em> For E with φ_E(m_λ) ∈ ℕ[M], F_E is a weighted species with finite F_n and F₀ = [1]. Its mark at L ≤ S_n is Σ_λ φ_E(m_λ)·#Fix_L(S_n/S_λ) = Σ_λ R_{ν(L)λ}φ_E(m_λ) = φ_E(p_{ν(L)}) = ∏_O φ_E(p_{|O|}), ν(L) the orbit sizes (an L-fixed ordered set partition has blocks that are unions of L-orbits), which is the product form with f(T) = φ_E(p_{deg T}). <em>Uniqueness:</em> c_n = μ_{1^n} is read off F. ∎</p>
+<p><strong>Corollary 4.1 (operations and series).</strong> <em>Independently proved.</em> (i) F_E·F_{E′} ≅ F_{EE′} (f adds, and p_k(EE′) = p_k(E) + p_k(E′)). (ii) F_E × F_{E′} is weight-multiplicative with f multiplied: φ(p_k) = φ_E(p_k)φ_{E′}(p_k). (iii) For m ∈ M and the weighted singleton X_m, F_E(X_m) ≅ F_{E(ms)} (each point contributes m; μ_λ is multiplied by m^{|λ|}). (iv) |F_E[n]|_w = π(c₁)ⁿ; Z_{F_E} = exp(Σ_k π(φ_E(p_k)) x_k/k) (Definition 3.8: |Fix F[σ]|_w = π of the mark at ⟨σ⟩ = ∏ over cycles of π(φ_E(p_{length}))); the type series is 1/π_*E(−x); the S_n-invariant structures have inventory π(φ_E(p_n)). (v) F_E is the sum over weights of an ℕ[M]-graded family, and ε gives the underlying F_P.</p>
+<p><em>Weighted alphabets.</em> For B ∈ ℕ[M], T_B := F_{1+Bs} has Bⁿ structures on every n-set, all S_n-invariant (words of length n in the multiset B, weight the product). Products ∏_i T_{B_i} = F_{∏(1+B_i s)} are always weight-multiplicative (φ(m_λ) = m_λ(B₁, …, B_r) is a sum of products of the B_i). Call these <strong>weighted alphabets</strong>. They are closed under ·, × (× multiplies letters pairwise: ∏_{i,j}(1 + B_iB′_j s)) and X ↦ X_m (letters times m). The weighted colourings E(Σ_c X_{s_c}) of weighted-multisort-operations §5 are the alphabets with monomial letters [s_c]; E_a (one structure of weight a on every set) is not of the form F_E for a ∉ {0, 1}, by (i).</p>
+<h2 id="5-deciding-positivity-fewer-parts-two-roots-matrices">5. Deciding positivity: fewer parts, two roots, matrices<a class="headerlink" href="#5-deciding-positivity-fewer-parts-two-roots-matrices" title="Permanent link">&para;</a></h2>
+<p><strong>Proposition 5.</strong> <em>Independently proved.</em> φ_E factors through the symmetric polynomials in r variables, where m_λ = 0 for ℓ(λ) &gt; r and m_λ = e_r^{λ_r} m_{λ − (λ_r^r)} for ℓ(λ) = r. Hence φ_E(m_λ) ∈ ℕ[M] for all λ iff c_r ∈ ℕ[M] and φ_E(m_λ) ∈ ℕ[M] for every λ with fewer than r parts.</p>
+<p><strong>Theorem 6 (two roots).</strong> <em>Independently proved.</em> For r = 2, F_E is weight-multiplicative iff c₂ ∈ ℕ[M] and φ_E(p_k) ∈ ℕ[M] for every k ≥ 1, where p₁ = c₁ and p_k = c₁p_{k−1} − c₂p_{k−2} (p₀ = 2). (By Proposition 5 the m_λ to check are the m_{(k)} = p_k.)</p>
+<p><strong>Proposition 7 (matrix certificates).</strong> <em>Independently proved.</em> If A is a square matrix over ℕ[M] whose characteristic polynomial is x^j·P_E(x), P_E(x) = x^r E(−1/x), then φ_E(p_k) = tr A^k ∈ ℕ[M] for every k (Newton's identities over the commutative ring ℤ[M]). For r = 2 a 2 × 2 certificate [[a, b], [c, d]] needs a + d = c₁ and ad − bc = c₂; one exists iff some a ≤ c₁ (coefficientwise) has a(c₁ − a) − c₂ ∈ ℕ[M] (take b = [1]). With M trivial this always holds for totally positive P (a = ⌊c₁/2⌋, since ⌊c₁²/4⌋ ≥ c₂), so it is a weighted phenomenon when it fails.</p>
+<p><strong>Example 8 (not a weighted alphabet).</strong> <em>Independently proved.</em> Over R = ℤ[t] with monomial weights (ℕ[M] = ℕ[t]), E = 1 + (2 + t)s + ts² has the certificate A = [[1 + t, 1], [1, 1]] (trace 2 + t, determinant t), so F_E is weight-multiplicative: F₁ = (2 + t)X (three structures, weights 1, 1, t), F₂ = (4 + 2t + t²)E₂ + tX², F₃ = (8 + 6t + 3t² + t³)E₃ + (2t + t²)E₂X. It is not a weighted alphabet: a factorisation (1 + B₁s)(1 + B₂s) over ℤ[t] would make the discriminant (2 + t)² − 4t = t² + 4 a square in ℤ[t] ((t + c)² = t² + 4 needs 2c = 0 and c² = 4); and alphabets are closed under ·, ×, X ↦ X_m, so no combination of alphabets gives it. At t = 1 (forgetting weights) it is F_{x²−3x+1}, the irrational multiplicative species of multiplicative-species Corollary 5; its weight-1 part (t = 0) is T₂. So F_{x²−3x+1} carries an ℕ-grading of its structures, with grade-0 part T₂, that is compatible with every restriction isomorphism; the S_n-invariant structures are graded by tr A^n. <em>Computational evidence (W2):</em> positivity of φ_E(m_λ) for |λ| ≤ 10, explicit weight-multiplicativity of the constructed weighted S_n-sets at every split, n ≤ 4, |F[n]|_w = (2 + t)ⁿ and the S_n-invariant inventory p_n, n ≤ 4; likewise for E(X + X_t), T_{1+t}, F_{x² − 3tx + t²} = F_{x²−3x+1}(X_t) and F_{x²−(3+t)x+(1+t)}.</p>
+<h2 id="6-boundaries">6. Boundaries<a class="headerlink" href="#6-boundaries" title="Permanent link">&para;</a></h2>
+<p><strong>Proposition 9 (specialisations are necessary, not sufficient).</strong> <em>Independently proved.</em> (a) For a monoid homomorphism χ : M → (ℕ, ·), replacing each structure of weight m by χ(m) copies (transported in parallel) is monoidal on weighted sets, so it sends a weight-multiplicative F_E to a multiplicative species with E-polynomial χ_*E; hence χ_*E = ∏(1 + α_i s) with every α_i a positive totally real algebraic integer (multiplicative-species Theorem 4). For monomial weights this covers t ↦ q ∈ ℕ_{≥1} and, since a product of non-units is a non-unit, the weight-1 part (t ↦ 0). (b) The converse fails, even pointwise over all real t &gt; 0: E = 1 + (1 + 2t²)s + ts² has discriminant (1 + 2t²)² − 4t = 4t⁴ + (2t − 1)² &gt; 0 and positive coefficients, so positive real roots at every t &gt; 0, yet p₂ = 1 − 2t + 4t² + 4t⁴ ∉ ℕ[t]: F_E would need −2 structures of weight t on E₂.</p>
+<p><strong>Finite filters mislead.</strong> <em>Computational evidence (W3).</em> E = 1 + (3 + 3t)s + (3 + 2t)s² + s³ is irreducible over ℤ[t] (Gauss's lemma: a factor would be 1 ± s, and neither is a root), is totally positive at t = 0 ((1 + s)³) and t = 1 (x³ − 6x² + 5x − 1), has φ_E(m_λ) ∈ ℕ[t] for every |λ| ≤ 11, and fails at λ = (6, 6): φ_E(m_{(6,6)}) = 3 − 18t + 63t² + 318t³ + 468t⁴ + 288t⁵ + 64t⁶. The census below therefore tests parts up to 25 (r = 3) and power sums to k = 40 (r = 2).</p>
+<p><strong>Coherence.</strong> <em>Sketch, not checked.</em> The argument of multiplicative-species §4 uses only bijections that preserve weights, so a natural, associative and symmetric weighted isomorphism forces F ≅ ∏_{u∈U} F[{u}] with S_U permuting factors, i.e. the alphabets with monomial letters E(Σ_j X_{w_j}).</p>
+<h2 id="7-census-over-ℕt">7. Census over ℕ[t]<a class="headerlink" href="#7-census-over-ℕt" title="Permanent link">&para;</a></h2>
+<p><em>Computational evidence (W3); "pass" means the stated finite test, not a proof.</em></p>
+<ul>
+<li>r = 2, c₁, c₂ ≠ 0 of t-degree ≤ 2 with coefficients ≤ 3: 3 969 pairs; 895 have p₁, …, p₄₀ ∈ ℕ[t]. Of these 68 are weighted alphabets and 827 are not. 885 have a 2 × 2 ℕ[t] certificate, so by Proposition 7 they are weight-multiplicative (proved). The remaining 10 have no 2 × 2 certificate (exhaustive by Proposition 7's criterion) and p_k ∈ ℕ[t] for k ≤ 200: (c₁, c₂) = ((1 + t)², 3t²), (2 + t + t², 1 + 2t²), (2 + t + 2t², 1 + 3t²), (2 + 2t + t², 3t + 3t²), (2 + 2t + t², 1 + 3t²), (2 + 2t + t², 1 + t + 3t²), (3 + t + t², 1 + 3t²), (3 + t + t², 1 + t + 3t²), (3 + t + t², 2 + 3t²), (3 + t + t², 2 + t + 3t²). For these, weight-multiplicativity is <em>conjectured</em> (finite evidence only).</li>
+<li>Every alphabet has a diagonal certificate, and every census survivor specialises to totally positive polynomials at t = 1, 2, 3 and has a multiplicative weight-1 part (Proposition 9 (a), checked).</li>
+<li>r = 3, c₁, c₂, c₃ ≠ 0 of t-degree ≤ 1 with coefficients ≤ 3: 3 375 triples; 12 pass (Proposition 5's reduction, parts ≤ 25): 4 alphabets, and 8 non-alphabets, each with a linear factor 1 + s or 1 + ts times a two-root factor. No irreducible cubic passes in this range; the irreducible one above fails at |λ| = 12.</li>
+</ul>
+<h2 id="8-reading">8. Reading<a class="headerlink" href="#8-reading" title="Permanent link">&para;</a></h2>
+<p>Weights change the arithmetic of multiplicative species and nothing else. Stabilisers stay Young, because forgetting weights is a functor; the free parameter is still a homomorphism Λ → (ground ring), now into the monoid ring ℤ[M]; the sorts split off completely. What weighting adds is in the positivity of that homomorphism. Unweighted, positivity pins the alphabet to the roots of a totally positive integer polynomial; with weights the alphabet's "letters" become roots of a polynomial over ℕ[M] whose power sums and monomial functions must be ℕ[M]-combinations of weights. A letter in ℕ[M] (an alphabet) always works; so does any spectrum of a non-negative matrix over ℕ[M] when r = 2. The first non-alphabet example deforms the irrational F_{x²−3x+1} through a one-parameter family that ends, at weight 1, in T₂.</p>
+<h2 id="9-open">9. Open<a class="headerlink" href="#9-open" title="Permanent link">&para;</a></h2>
+<ul>
+<li><em>Unknown.</em> Whether the ten r = 2 survivors without a 2 × 2 certificate are weight-multiplicative (p_k ∈ ℕ[t] for k ≤ 200 only), and whether a larger non-negative matrix over ℕ[t] certifies them.</li>
+<li><em>Unknown.</em> A certificate for r ≥ 3: for a matrix A over ℕ[M], p_k ∈ ℕ[M] but the two-part m_{(a,b)} = p_ap_b − p_{a+b} need not be; which matrices certify all m_λ. Whether any irreducible cubic over ℕ[t] gives a weight-multiplicative species.</li>
+<li><em>Unknown.</em> A natural combinatorial model of F_E (structures with transport) for Example 8, for instance from closed walks of A.</li>
+<li><em>Not attempted.</em> Weighted species over non-commutative weights (<a href="../noncommutative-weights/">noncommutative-weights</a>), virtual weights, and the coherent (associative) version beyond the sketch.</li>
+<li><a href="../literature/#bll-1998"><code>bll-1998</code></a> (§2.3 weighted species, §2.4 multisort species, by the 2013 text's description): not read; <em>unknown</em>.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../multiplicative-species/">Multiplicative species: F(X + Y) ≅ F(X)·F(Y) is classified by totally positive integer polynomials</a> — declared dependency; cited in the record's fields</li>
+<li><a href="../multisort-species/">Multisort species: equivalence of definitions, partial-derivative calculus, types by a sort, polynomiality, and exhaustive naturality checks</a> — cited in the record's fields</li>
+<li><a href="../cartesian-product/">The Cartesian product as a product of S_n-sets</a> — declared dependency; cited in the record's fields</li>
+<li><a href="../weighted-multisort-operations/">Weighted multisort operations: definitions, the laws of chapter 2 in full generality, and where weights break them</a> — declared dependency; cited in the record's fields</li>
+<li><a href="../noncommutative-weights/">Weights that do not commute</a> — cited in the argument</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/844ad4bc9b1f152e06cee50647ee42222133391d/research/enrichment-and-transport/weighted-multiplicative/witness.py"><code>research/enrichment-and-transport/weighted-multiplicative/witness.py</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>
