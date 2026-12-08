@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/home/user/species-calculus/research/enrichment-and-transport/sort-types-functorial/witness.py", line 877, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/user/species-calculus/research/enrichment-and-transport/sort-types-functorial/witness.py", line 842, in main
+    w1(allc)
+    ~~^^^^^^
+  File "/home/user/species-calculus/research/enrichment-and-transport/sort-types-functorial/witness.py", line 285, in w1
+    r = tau(F, Gs, u, n)
+  File "/home/user/species-calculus/research/enrichment-and-transport/sort-types-functorial/witness.py", line 278, in tau
+    lab, k = orbits_under(S, [lambda f, t=t: act(eu, t, f) for t in gens(n)])
+             ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/species-calculus/research/enrichment-and-transport/sort-types-functorial/witness.py", line 248, in orbits_under
+    a, b = find(idx[s]), find(idx[mv(s)])
+                              ~~~^^^^^^^
+KeyError: (frozenset({('x', 0), ('y', 2)}), frozenset({('y', 1), ('x', 0)}), frozenset({('y', 0), ('y', 1)}), frozenset({('y', 1), ('y', 2)}), frozenset({('y', 0), ('x', 0)}), frozenset({('y', 0), ('y', 2)}))
