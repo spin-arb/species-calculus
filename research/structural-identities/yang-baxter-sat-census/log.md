@@ -34,3 +34,7 @@
 - Proved: given F, x ∈ σ_x(A) ⇔ d⁺(x) ≥ 1 and x ∈ τ_x(A) ⇔ d⁻(x) ≥ 1, so T ⇔ D1; T at a = 6 follows from D1 and F.
 
 **Verdict (frozen).** At a = 6: C1, D1, D2, F, T hold for every involutive braided β, with standing "solver UNSAT, no checked certificate"; integer roots through a = 6 via the dependency's Theorem 5. a = 7 not attempted (C1 time factor ≈ 85 from a = 5 to 6). Glucose 4 cross-checks at a = 6 started 05:25Z; recorded below if they finish within budget.
+
+## 2026-12-08 05:25–05:42Z: second solver at six letters
+
+Glucose 4 on the same CNFs: ¬C1 UNSAT 464 s; ¬Fsig UNSAT 93 s; ¬Ftau UNSAT 170 s; ¬D2 with F UNSAT 726 s; ¬D1 out with F UNSAT 284 s. ¬D1 in not repeated with Glucose. All agree with CaDiCaL. Controls re-run and kept in controls.txt.
