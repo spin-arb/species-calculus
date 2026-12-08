@@ -458,6 +458,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../compatible-invariants/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compatible invariants of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../compositional-roots/" class="md-nav__link">
         
   
@@ -2335,7 +2362,7 @@
 <p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9, cached copy hash-verified 2026-12-07), read in extracted text, not image-checked: Theorem 1.13 (p. 18); Proposition 2.3 (p. 30); Proposition 2.10 (p. 33); Theorem 2.15 and Definition 2.16 (p. 39); Proposition 2.25 (p. 44); Proposition 2.33 (p. 48); Proposition 2.38 (p. 52); Propositions 2.42 (p. 56) and 2.44 (p. 57); §3.1: Table 3.1, Definition 3.9 and Remark 3.10 (p. 79), Proposition 3.11 (p. 80), image-checked by the second reader; definitions of the operations: Definitions 2.1 (p. 29), 2.9 (p. 32), 2.14 (p. 37), 2.22 (p. 43), 2.31 (p. 47), 2.35 (p. 51), 2.40 (p. 55). <a href="../literature/#bll-1998"><code>bll-1998</code></a> not accessible to this participant; whether it states any result below is <em>unknown</em>. Marks, Burnside's theorem and the triangularity of the table of marks are standard group theory, not located in an admitted source.</p>
 <p><strong>Dependencies.</strong> <a href="../cartesian-product/">cartesian-product</a> §3 (marks: multiplicativity for ×, completeness by triangularity, Z = cyclic marks); <a href="../series-invariant-hierarchy/">series-invariant-hierarchy</a> §4 and §7 (kernel of Z, the degree-3 and degree-4 pairs; the open question answered in §3 here); <a href="../functorial-composition-as-restriction/">functorial-composition-as-restriction</a> §1 and <a href="../functorial-composition/">functorial-composition</a> §5 (□ as restriction along ρ_n; marks of ℘□G); <a href="../derivative-as-restriction/">derivative-as-restriction</a> §1 (′ as restriction to S_{n−1}); <a href="../species-axioms-and-cycle-types/">species-axioms-and-cycle-types</a> §2, §4. Finite checks: <a href="https://github.com/spin-arb/species-calculus/blob/0c74af7428c5549342d0eb3ebb2e162953af4d59/research/species-foundations/mark-calculus/witness.py">witness.py</a> (5720 checks, 0 failures, about 8 s; transcript in witness-output.txt); second reader's independent <a href="https://github.com/spin-arb/species-calculus/blob/2ad38ea83c4b73694d1296567f44f0fbfa71fffa/research/species-foundations/mark-calculus-second-reading/witness.py">witness.py</a> (9343 checks, 0 failures, about 18 s); log and frozen rule in <a href="https://github.com/spin-arb/species-calculus/blob/0c74af7428c5549342d0eb3ebb2e162953af4d59/research/species-foundations/mark-calculus/log.md">log.md</a>.</p>
 <p><strong>Record type.</strong> law (a condensation: one formula per operation on the complete invariant of a species, and a classification-style theorem producing invariants compatible with all operations)</p>
-<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/2ad38ea83c4b73694d1296567f44f0fbfa71fffa/library/laws/mark-calculus.md">library/laws/mark-calculus.md</a> at the revision that last changed it.</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/85221059e626d8fb85e6394f7c4ac25ff828a86a/library/laws/mark-calculus.md">library/laws/mark-calculus.md</a> at the revision that last changed it.</p>
 </div>
 <h2 id="0-why-marks-and-what-this-record-condenses">0. Why marks, and what this record condenses<a class="headerlink" href="#0-why-marks-and-what-this-record-condenses" title="Permanent link">&para;</a></h2>
 <p>A species in degree n is a finite S_n-set (species-axioms-and-cycle-types §2), and a finite Q-set is determined up to isomorphism by its marks at all subgroups of Q (Burnside's theorem; proved by triangularity in cartesian-product §3). So the table of marks is the complete invariant, and the three series of <a href="../literature/#bll-2013"><code>bll-2013</code></a> ch. 1 are parts of it: F(x) is the mark at the trivial group, Z_F the marks at cyclic groups (fix F[σ] = φ_⟨σ⟩(F)), and F̃(x) the Burnside average of the cyclic marks. The library already used marks operation by operation: × in cartesian-product §3, □ in functorial-composition §5 and functorial-composition-as-restriction §4, Z as the cyclic part in series-invariant-hierarchy §4. This record states once how <em>every</em> operation acts on marks, why each formula only looks at sections of K, and what follows: an explicit family of invariants between Z_F and isomorphism that all operations respect. That closes the question left <em>unknown</em> in series-invariant-hierarchy §7 ("whether any such series fits the operations").</p>
@@ -2391,12 +2418,14 @@
 <li><strong>Use.</strong> To decide F op G ≅ F′ op G′, compare marks; to transport an invariant through a construction, check that the invariant is μ_𝒞 for a section-closed 𝒞. A claim "Z_F = Z_G, hence Z_{F op G} = Z_{G op H}" is an instance; so is the same claim for abelian or solvable marks, which are strictly sharper (§3).</li>
 <li><strong>The type series is not of this form.</strong> F̃ is the Burnside average of cyclic marks, not a family of marks, and is not compatible with differentiation (differentiation-and-forgetting, "Type series: no"); Theorem 2.1 does not apply to it.</li>
 <li><strong>℘□G again.</strong> The mark of ℘ at ρ_G(K) is 2^{|G[n]/K|}, which depends only on the cyclic marks of G through Burnside's lemma; this is why ℘□G sees exactly Z_G (functorial-composition §5, Theorem 2). Replacing ℘ by an outer species that detects more of ρ_G(K) detects more of G, up to μ_all.</li>
-<li><em>Unknown.</em> Whether every invariant of species that is compatible with all seven operations and refines F(x) is μ_𝒞 for some section-closed 𝒞 (the converse of Theorem 2.1); virtual species and substitution into them; kernel dimensions for n ≥ 7 (degree 6 is in §3); minimal separating pairs beyond degree 3.</li>
+<li><strong>Converse (8 December 2026).</strong> For rationally linear invariants the converse of Theorem 2.1 holds, and needs only ×, ∘ and □: every such invariant is μ_𝒞 for a unique section-closed 𝒞 or is trivial. □ cannot be dropped: Young marks are compatible with the other six operations, refine F(x) and are not μ_𝒞. Proofs, examples and the remaining open cases (integral and non-linear invariants) in <a href="../compatible-invariants/">compatible-invariants</a>. <em>Independently proved there; not yet second-read.</em></li>
+<li><em>Unknown.</em> Whether an invariant compatible with all seven operations and refining F(x) that is not rationally linear can fail to be μ_𝒞 (<a href="../compatible-invariants/">compatible-invariants</a> §5); virtual species and substitution into them; kernel dimensions for n ≥ 7 (degree 6 is in §3); minimal separating pairs beyond degree 3.</li>
 </ul>
 <div class="record-connections">
 <h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
 <p><strong>Draws on</strong></p>
 <ul>
+<li><a href="../compatible-invariants/">Compatible invariants of species: the converse of the mark theorem, and why functorial composition is needed</a> — cited in the argument</li>
 <li><a href="../functorial-composition-as-restriction/">Functorial composition as restriction</a> — declared dependency</li>
 <li><a href="../functorial-composition/">Functorial composition as restriction along a homomorphism</a> — declared dependency</li>
 <li><a href="../species-axioms-and-cycle-types/">Species as S_n-sets: functoriality, isomorphism types, cycle types of transport</a> — declared dependency</li>
@@ -2408,6 +2437,7 @@
 <ul>
 <li><a href="../type-generation/">Algorithmic descriptions realised: ranking labelled structures and generating isomorphism types with their automorphism groups</a> — declared dependency</li>
 <li><a href="../colouring-identity/">Colouring: F(X_τ) ≅ F × E(X_τ), what it commutes with, and how many colours the coloured types need</a> — declared dependency; cited in the argument</li>
+<li><a href="../compatible-invariants/">Compatible invariants of species: the converse of the mark theorem, and why functorial composition is needed</a> — declared dependency; cited in the record's fields</li>
 <li><a href="../multiplicative-species/">Multiplicative species: F(X + Y) ≅ F(X)·F(Y) is classified by totally positive integer polynomials</a> — declared dependency</li>
 <li><a href="../fixed-structures/">Structures fixed by a permutation, ranked naturally; exact uniform generation of isomorphism types</a> — declared dependency</li>
 <li><a href="../series-invariant-hierarchy/">The three series as invariants of isomorphism (bll-2013 §1.2): a strict hierarchy</a> — cited in the argument</li>
