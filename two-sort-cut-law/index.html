@@ -1808,6 +1808,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../cut-law-logarithm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The cut law is the exponential of a linear law
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../derivative-as-restriction/" class="md-nav__link">
         
   
@@ -3079,6 +3106,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../lri-t0-repair/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The cone counter's short-complement route, repaired for letters of several pieces
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../bll1998-contents-map/" class="md-nav__link">
         
   
@@ -3361,7 +3415,7 @@
 <p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9), not re-read for this record: the two-sort cycle index and plethystic substitution in each sort (Definition 3.27, (3.13)–(3.14), p. 90) and C(X+Y) = C(X) + C(Y·L(X)) (p. 92) are used with the locators recorded in <a href="../two-sort-species/">two-sort-species</a> (§1 and Prop. 6.1). The question is the second open item of <a href="https://github.com/spin-arb/species-calculus/blob/7f38f555ed222d1de0e6581a98ef0979d2a1183f/library/laws/cut-and-glue.md">cut-and-glue</a> §6 (open PR #71 at 7f38f555ed22, not yet on master), which also proves that L and S satisfy the multiplicative law (its Props. 4.1, 4.2). None of the theorems here is located in <a href="../literature/#bll-2013"><code>bll-2013</code></a>; <a href="../literature/#bll-1998"><code>bll-1998</code></a> has no freely available copy, so whether it states them is <em>unknown</em>. Application context (not a mathematical source): lmmx/mibz2@eae686b, docs/journal/2026-11-05-partitioned-walk.md, as read for cut-and-glue.</p>
 <p><strong>Dependencies.</strong> <a href="../two-sort-species/">two-sort-species</a> (two-sort cycle index, plethysm, Prop. 6.1 C(X+Y) ≅ C(X) + C(Y·L(X)), Prop. 8.1 for S), cut-and-glue at 7f38f555ed22 (L(X+Y) ≅ L(X)·L(Y·L(X)); the one-hole law G′ ≅ L·G and its census), <a href="../mark-calculus/">mark-calculus</a> (marks are a complete invariant), <a href="../multiplicative-species/">multiplicative-species</a> §1 (the same determination argument for F(X+Y) ≅ F(X)·F(Y)), <a href="../derivative-as-restriction/">derivative-as-restriction</a> (F′ as restriction to S_{n−1}). Attempts and the frozen rule: <a href="https://github.com/spin-arb/species-calculus/blob/ef60ebdfcd9d24ef60f86fc744379a3639b1ab47/research/structural-identities/two-sort-cut-law/log.md">log.md</a>; findings: <a href="https://github.com/spin-arb/species-calculus/blob/ef60ebdfcd9d24ef60f86fc744379a3639b1ab47/research/structural-identities/two-sort-cut-law/findings.tsv">findings.tsv</a>.</p>
 <p><strong>Record type.</strong> law (a functional equation for species: a cycle-index classification, a determination theorem, a characterisation of C and of S among exponential species, and an exhaustive census of solutions through degree 5)</p>
-<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/ef60ebdfcd9d24ef60f86fc744379a3639b1ab47/library/laws/two-sort-cut-law.md">library/laws/two-sort-cut-law.md</a> at the revision that last changed it.</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/1a00b03d7aab3b51de35c2a9b29cab4358ad4b51/library/laws/two-sort-cut-law.md">library/laws/two-sort-cut-law.md</a> at the revision that last changed it.</p>
 </div>
 <h2 id="1-the-law-and-its-linear-part">1. The law and its linear part<a class="headerlink" href="#1-the-law-and-its-linear-part" title="Permanent link">&para;</a></h2>
 <p>The multiplicative cut law says that cutting a G-structure on U + V immediately before every point of V, and recording the uncut part and the marked segments, can be done naturally for G. For S it is the cut of Lemma 1 in cut-and-glue (the uncut cycles, then a permutation of the markers with the segment after each); for L it is the cut of a word before each Y-letter. The additive law says the same for a species of connected pieces, whose structures either avoid V altogether or are cut entirely into marked segments.</p>
@@ -3438,7 +3492,7 @@
 <p>In mibz2's partitioned inverse-BWT walk the decoder relies on two things at once: that the LF permutation can be cut before every start row and reassembled from the segments (the cut law), and that the permutation is a set of cycles. Theorem 4.4 says these two together determine the structure: among species made of connected pieces with one structure on a point, only permutations can always be cut before an arbitrary set of markers and glued back. The cut law by itself, read as an equation between counts or even between species, admits other solutions (§5), and they differ from S already in which structures have symmetries. Nothing here measures the decoder.</p>
 <h2 id="7-open">7. Open<a class="headerlink" href="#7-open" title="Permanent link">&para;</a></h2>
 <ul>
-<li>Whether every a_j of a multiplicative solution is an integer (true in every solution found).</li>
+<li>Whether every a_j of a multiplicative solution is an integer (true in every solution found). <em>Settled:</em> yes, a_j is the number of S_j-orbits of the virtual logarithm E⁻¹(G), and the law is equivalent to the additive law for that logarithm (<a href="../cut-law-logarithm/">cut-law-logarithm</a> Theorems 1.3, 2.1).</li>
 <li>Which partial solutions extend to all degrees, and closed descriptions of the solutions other than L and S (for instance whether (1,0,2,0,0) continues as a product of L with a species built from 3-cycles).</li>
 <li>The additive law for c ≥ 2: whether every solution is, degree by degree, a sum of c transitive or free pieces of the kind found above.</li>
 <li>Weighted forms (a weight per cut cycle, as in cut-and-glue Cor. 3.2) and the unlabelled-marker form.</li>
@@ -3449,9 +3503,14 @@
 <ul>
 <li><a href="../multiplicative-species/">Multiplicative species: F(X + Y) ≅ F(X)·F(Y) is classified by totally positive integer polynomials</a> — declared dependency; cited in the argument</li>
 <li><a href="../multisort-species/">Multisort species: equivalence of definitions, partial-derivative calculus, types by a sort, polynomiality, and exhaustive naturality checks</a> — cited in the record's fields</li>
+<li><a href="../cut-law-logarithm/">The cut law is the exponential of a linear law: logarithms, integrality and the group of solutions</a> — cited in the argument</li>
 <li><a href="../derivative-as-restriction/">The derivative as restriction</a> — declared dependency; cited in the argument</li>
 <li><a href="../mark-calculus/">The mark calculus: every operation on tables of marks, and the invariants it leaves</a> — declared dependency; cited in the record's fields</li>
 <li><a href="../two-sort-species/">Two-sort species: functions, octopuses, mixed permutations, graphs, cutting cycles and types according to a sort</a> — declared dependency; cited in the record's fields; cited in the argument</li>
+</ul>
+<p><strong>Used by</strong></p>
+<ul>
+<li><a href="../cut-law-logarithm/">The cut law is the exponential of a linear law: logarithms, integrality and the group of solutions</a> — declared dependency; cited in the record's fields</li>
 </ul>
 <p><strong>Evidence in the public repository</strong></p>
 <ul>

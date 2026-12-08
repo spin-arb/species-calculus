@@ -17,7 +17,7 @@
         <link rel="prev" href="../bll2013-citation-map/">
       
       
-        <link rel="next" href="../bll1998-contents-map/">
+        <link rel="next" href="../lri-t0-repair/">
       
       
         
@@ -1806,6 +1806,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../cut-law-logarithm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The cut law is the exponential of a linear law
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../derivative-as-restriction/" class="md-nav__link">
         
   
@@ -3020,6 +3047,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#5-correction" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Correction
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#library-connections" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -3034,6 +3072,33 @@
   
 </nav>
       
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lri-t0-repair/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The cone counter's short-complement route, repaired for letters of several pieces
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -3253,6 +3318,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#5-correction" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Correction
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#library-connections" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -3295,7 +3371,7 @@
 <p><strong>Source locators.</strong> no new source reading. The automaton, G and the Möbius sum are <a href="../type-ranking/">type-ranking</a>'s (Theorem 3.4 there), the cone and its rows <a href="../lyndon-bisection/">lyndon-bisection</a>'s (Lemmas 1.1–1.2), the encoding and candidate orders <a href="../graded-restriction/">graded-restriction</a>'s, and the cycle recurrence n c_n = Σ_{d|n} φ(d) ρ_{n/d} <a href="../polya-sampling/">polya-sampling</a>'s, each built on <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9) through its own locators, not re-read here. Kronecker substitution, the totient by factorisation and Karatsuba's cost are standard and not located in an admitted source; the steps used are proved below. <a href="../literature/#bll-1998"><code>bll-1998</code></a> is not accessible to this participant; whether it treats any of this computationally is <code>unknown</code>, and no priority is claimed.</p>
 <p><strong>Dependencies.</strong> <a href="../lyndon-bisection/">lyndon-bisection</a> (lb.py, loaded unchanged: the cone, Lemmas 1.1–1.2, Theorem 1.3); <a href="../graded-restriction/">graded-restriction</a> (graded.py); <a href="../type-ranking/">type-ranking</a> (rank.py: LexLyndon, G); <a href="../polya-sampling/">polya-sampling</a> (polya.py: Cyc). Evidence in <a href="https://github.com/spin-arb/species-calculus/tree/03bf0c7214d2d104de76d36c80d1acf0d9d3a6e4/research/computational-realisation/lyndon-row-inversion">research/computational-realisation/lyndon-row-inversion/</a> (<code>log.md</code>, <code>findings.tsv</code>, <code>lri.py</code>, <code>witness.py</code>, <code>witness-output.txt</code>, <code>cost.py</code>, <code>cost-output.txt</code>, <code>mulbench.py</code>, <code>mulbench-output.txt</code>).</p>
 <p><strong>Record type.</strong> realisation (a faster exact computation of Q = 1/(1 − R) inside <a href="../lyndon-bisection/">lyndon-bisection</a>'s cone counter G(v), and of polya-sampling's cycle recurrence below an inflation), with the proofs that every value of G, every count, every rank and every divisor list is unchanged; and an observation of why Newton or relaxed inversion over the rows was not the remedy in this arithmetic.</p>
-<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/03bf0c7214d2d104de76d36c80d1acf0d9d3a6e4/library/realisations/lyndon-row-inversion.md">library/realisations/lyndon-row-inversion.md</a> at the revision that last changed it.</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/be93b75df868e3dbdadd7ac0cf4b9022f4b13f51/library/realisations/lyndon-row-inversion.md">library/realisations/lyndon-row-inversion.md</a> at the revision that last changed it.</p>
 </div>
 <h2 id="1-the-row-inversion-by-grouped-tails">1. The row inversion by grouped tails<a class="headerlink" href="#1-the-row-inversion-by-grouped-tails" title="Permanent link">&para;</a></h2>
 <p>Where the time went: in lyndon-bisection's code one unrank of C_odd∘A at n = 120 spends 20.9 of its 22 s in the row loop Q_a = Σ_{a′ ≥ 1} R_{a′} Q_{a−a′}, about A²/2 products of packed rows (34 rows × 88 slots of 320 bits); building R, the slot bound and W take about 1 s (log, attempt 1).</p>
@@ -3304,8 +3380,8 @@
 <p>So with Bq = B − ν, row a is Q_a = Σ_c Σ_{a_T} T_{c, a_T} · S_{c, a − a_T} mod y^{Bq}, where S_{c, a′} = Σ_{i ∈ c} y^{β_i} Q_{a′ − α_i} and (α_i, β_i) is the grade of o_i. S is formed by shifting and adding packed rows. Each product is cut to the degrees that can still land below Bq: if S has y-valuation σ and the T row has valuation τ, only Bq − σ − τ slots of each operand are multiplied. Below a direct inflation every letter has one piece (graded-restriction Lemma 1.2), so T_c has the single row a_T = 1 and a row of Q costs one product per distinct c: about 10 at n = 120 against up to 34.</p>
 <p><strong>Lemma 1.2 (slot width).</strong> <em>Independently proved.</em> Let Λ = max_{t ∈ Γ} ℓ_t and L ≥ bits(A·Λ) + 1. Packing each row with L-bit slots, every product, sum and difference above gives row a of Q exactly in its low Bq slots.</p>
 <p><em>Proof.</em> All quantities before the subtraction of Lemma 1.3 are non-negative. (i) A slot of S is a sum of at most A − 1 values of Q at grades of Γ, one per step (the steps contributing to row a have α_i &lt; a and distinct α_i), and Q[t] ≤ ℓ_t because the automaton is deterministic (lyndon-bisection Lemma 1.2); so it is below A·Λ. A slot of T or E is a letter count, at most ℓ_t. (ii) For a fixed step i, the map (letter x, walk w) ↦ the word p_i x w (p_i the advance prefix) is injective, so the number of terms of any product landing at grade t is at most ℓ_t per step, and the unreduced coefficient of the accumulated sum at a degree below Bq is at most (A − 1)·Λ &lt; 2^L. With no slot below Bq overflowing, the low Bq slots of every unreduced product and sum are the true coefficients; higher degrees only carry upwards and are masked off. ∎ (lb.py used bits(max R) + bits(Λ) + bits(B) + 8; this bound is narrower at the sizes met.)</p>
-<p><strong>Lemma 1.3 (short complements).</strong> <em>Independently proved.</em> T_c = T₀ − E_c with E_c ≥ 0 coefficientwise, so for any set C of groups Σ_{c ∈ C} T_c S_c = T₀·(Σ_{c ∈ C} S_c) − Σ_{c ∈ C} E_c S_c. In packed form the difference of the two accumulated integers, reduced mod 2^{Bq·L}, is the packed row: each side's low slots are exact by Lemma 1.2 (E_c ≤ T₀), and each slot of the difference is a coefficient of Q_a, non-negative and below 2^L, so no borrow crosses a slot. ∎ <code>lri.py</code> routes a group through T₀ when E_c has at most Bq/4 coefficients; any routing gives the same Q (witness Q2b runs all-direct, mostly-T₀ and the default).</p>
-<p><strong>Theorem 1.4 (same bijection).</strong> <em>Independently proved.</em> With Q computed by Lemmas 1.1–1.3, every value of G(v) equals lyndon-bisection's, so type-ranking's lexicographic Lyndon unrank and rank below an inflation return the same word at every rank and the same rank of every word. <em>Proof.</em> R as a dictionary, the advance cycles, W and the Möbius sum are lyndon-bisection's; Q agrees with lyndon-bisection's on every grade that W reads (Lemma 1.1); G enters the unrank only through count_le(v) = lyn(s) − G(v). ∎</p>
+<p><strong>Lemma 1.3 (short complements).</strong> <em>Independently proved.</em> T_c = T₀ − E_c with E_c ≥ 0 coefficientwise, so for any set C of groups Σ_{c ∈ C} T_c S_c = T₀·(Σ_{c ∈ C} S_c) − Σ_{c ∈ C} E_c S_c. In packed form the difference of the two accumulated integers, reduced mod 2^{Bq·L}, is the packed row: each side's low slots are exact by Lemma 1.2 (E_c ≤ T₀), and each slot of the difference is a coefficient of Q_a, non-negative and below 2^L, so no borrow crosses a slot. ∎ <code>lri.py</code> routes a group through T₀ when E_c has at most Bq/4 coefficients; any routing gives the same Q (witness Q2b runs all-direct, mostly-T₀ and the default). <em>Correction (2026-12-08, §5):</em> the mathematics holds for any rows, but <code>lri.py</code> accumulates T₀·(Σ S_c) only under the rows that E_c has, so the sentence before holds as implemented only where T₀ has no other row, as directly at an inflation.</p>
+<p><strong>Theorem 1.4 (same bijection).</strong> <em>Independently proved.</em> With Q computed by Lemmas 1.1–1.3, every value of G(v) equals lyndon-bisection's, so type-ranking's lexicographic Lyndon unrank and rank below an inflation return the same word at every rank and the same rank of every word. <em>Proof.</em> R as a dictionary, the advance cycles, W and the Möbius sum are lyndon-bisection's; Q agrees with lyndon-bisection's on every grade that W reads (Lemma 1.1); G enters the unrank only through count_le(v) = lyn(s) − G(v). ∎ <em>Correction (2026-12-08, §5):</em> as implemented by <code>lri.py</code>, this holds for Lyndon codes directly at an inflation (every species checked here); below a deeper context it needs the repaired route of <a href="../lri-t0-repair/">lri-t0-repair</a> or the T₀ route switched off.</p>
 <p><strong>Why not Newton or relaxed inversion</strong> (observation, <code>mulbench-output.txt</code>). Both reduce the A²/2 row products by multiplying blocks of rows together, which pays when multiplication is quasi-linear. CPython's int product is Karatsuba: at N = 30 000 bits one product of h·N bits took 1.0, 3.1, 9.2, 27.6 and 97.6 ms for h = 2, 4, 8, 16, 32 against 0.7, 1.3, 2.7, 5.3 and 10.6 ms for h separate products. decimal's (libmpdec) number-theoretic-transform product overtook int between 3·10⁵ and 10⁶ bits (49 against 129 ms at 10⁶). The rows met at n ≤ 240 have under 10⁵ bits. So the remedy went into the structure of R (fewer products) rather than into the inversion algorithm (larger products).</p>
 <h2 id="2-the-cycle-recurrence-by-divisors">2. The cycle recurrence by divisors<a class="headerlink" href="#2-the-cycle-recurrence-by-divisors" title="Permanent link">&para;</a></h2>
 <p>Where the time went: counts t_0..t_160 of C_odd∘A spend most of their time in polya-sampling's Cyc._d_terms, which scans every d ≤ N for divisors of N (N up to 160·256 = 40 960 below the inflation) and computes φ(d) as a count of the k ≤ d with gcd(k, d) = 1 (160 million gcds at n = 160; log, attempt 1).</p>
@@ -3365,6 +3441,8 @@
 <li><em>Open:</em> the counts' remaining cost is interpretive overhead in the recurrences below the inflation; a bivariate restatement of polya's Seq and Cyc on the grade lattice would remove the encoding's repeated reachability tests. Rows past about 10⁶ bits (far beyond n = 240 here) could switch to decimal's transform product, where Newton inversion would then pay. Weighted and multisort restriction are unchanged.</li>
 <li><em>Unknown:</em> whether the lexicographic Lyndon unranking literature (not admitted) groups the first-return series by maximal letter in this way; whether <a href="../literature/#bll-1998"><code>bll-1998</code></a> treats any of this computationally.</li>
 </ul>
+<h2 id="5-correction">5. Correction<a class="headerlink" href="#5-correction" title="Permanent link">&para;</a></h2>
+<p><em>2026-12-08, beside the text merged in #122; found by <a href="../bivariate-seq-cyc/">bivariate-seq-cyc</a> §3 and repaired by <a href="../lri-t0-repair/">lri-t0-repair</a>.</em> Lemma 1.3 is correct as mathematics. Its implementation in <code>lri.py</code> is not correct for every code. A group routed through T₀ has its S_c placed under T₀'s rows only for the rows a_T that E_c has, so a term T₀,a_T·S_c from a row that E_c lacks is lost. Such a row holds letters with a_T pieces, all above c. Directly at an inflation every letter has one piece (graded-restriction Lemma 1.2 a), so T₀ and E_c have the single row 1, nothing is lost, and every check of this record stands. All five cyclic species of the witness are of that kind. Below a deeper context the counter is wrong. (C∘(X·L))_even∘A raises "necklace count not integral" at n = 7, and (C∘C)_odd∘A and (C∘(X + X·X))_even∘A raise it at some n ≤ 7 (lri-t0-repair witness Q1c, Q2). The statement's "Same G, same bijection (Theorem 1.4)" therefore carries the hypothesis <em>the cyclic code is directly at an inflation</em>, or else the repaired route. <code>lri.py</code> and its evidence are left as integrated. <a href="../lri-t0-repair/">lri-t0-repair</a>'s <code>t0.py</code> is the counter with the route repaired. <a href="../bivariate-seq-cyc/">bivariate-seq-cyc</a>'s <code>biv.py</code> switches the route off below deeper contexts instead. Lemmas 1.1–1.2, Proposition 2.1 and the cost lines are not affected.</p>
 <div class="record-connections">
 <h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
 <p><strong>Draws on</strong></p>
@@ -3372,11 +3450,14 @@
 <li><a href="../graded-restriction/">A code graded by the number of pieces for restriction under substitution</a> — declared dependency; cited in the record's fields</li>
 <li><a href="../polya-sampling/">Exactly uniform isomorphism types from type-series recurrences: Pólya operators and a recursive sampler</a> — declared dependency; cited in the record's fields</li>
 <li>[Ranking isomorphism types: a bijection <a href="../type-ranking/">0, t_n) ↔ types from type-series data, with necklaces ranked lexicographically</a> — declared dependency; cited in the record's fields</li>
+<li><a href="../bivariate-seq-cyc/">Seq, Cyc and E on the grade lattice: bivariate tables by packed rows</a> — cited in the argument</li>
+<li><a href="../lri-t0-repair/">The cone counter's short-complement route, repaired for letters of several pieces</a> — cited in the argument</li>
 <li><a href="../lyndon-bisection/">The Lyndon unrank below an inflation, counted in the dual cone; sparse strict sets</a> — declared dependency; cited in the record's fields</li>
 </ul>
 <p><strong>Used by</strong></p>
 <ul>
 <li><a href="../bivariate-seq-cyc/">Seq, Cyc and E on the grade lattice: bivariate tables by packed rows</a> — declared dependency; cited in the record's fields; cited in the argument</li>
+<li><a href="../lri-t0-repair/">The cone counter's short-complement route, repaired for letters of several pieces</a> — declared dependency; cited in the record's fields</li>
 </ul>
 <p><strong>Evidence in the public repository</strong></p>
 <ul>
