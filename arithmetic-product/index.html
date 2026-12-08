@@ -1,0 +1,2340 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="(1) Transport. σ : U → V sends a rectangle to a rectangle blockwise, and the induced bijections π → σπ, ρ → σρ transport the F- and G-structures; F ⊡ G is a species, with (F ⊡ G)0 = F0 × G0 and, for n ≥ 1, only F+ and G+ contributing. (2) Laws, with explicit natural maps. F ⊡ G ≅ G ⊡ F (swap …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/arithmetic-product/">
+      
+      
+      
+        <link rel="prev" href="../sum-and-product/">
+      
+      
+        <link rel="next" href="../ordered-label-calculus/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>The arithmetic product: species on rectangles - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              The arithmetic product: species on rectangles
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../associated-series/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associated series from transport
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-newton-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../product-cancellation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cancellation for the product of species, through unique factorisation of molecular species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-cancellation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cancellation for the substitution of species, through the shift S ↦ S(1 + X)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Chapter 1's open exercises
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compositional-roots/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compositional roots are unique
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cut-and-glue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cutting a permutation's cycles and gluing them back
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Derivative exercises of the 2013 manuscript
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../induced-cycle-arithmetic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Induced cycle arithmetic
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multiplicative-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multiplicative species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort combinatorial Newton iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../site-pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Site pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-descriptions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Six ways to give a species, and what each must deliver
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-axioms-and-cycle-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species as S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-fixed-points/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species fixed by differentiation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../structured-words-and-relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structured words, structured relations and pure complexes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Substitution of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sum-and-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Sum and product of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The arithmetic product
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The arithmetic product
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-rectangles-and-transport" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Rectangles and transport
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-laws" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Laws
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-molecular-form" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Molecular form
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-series" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Series
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-pointing-and-differentiation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Pointing and differentiation
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-other-operations" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Other operations
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-cancellation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Cancellation
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-open" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        8. Open
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ordered-label-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The calculus on totally ordered label sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative calculus, condensed
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dissymmetry-trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The dissymmetry identity for trees
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../introduction-survey/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The introduction's mathematics
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mark-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The mark calculus
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../series-invariant-hierarchy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The three series as invariants of isomorphism (bll-2013 §1.2)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-cut-law/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The two-sort cut law G(X+Y) ≅ G(X)·G(Y·L(X))
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-plethysm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The weighted k-sort plethysm
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-function-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species, further notes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort through any substitution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multisort-operations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted multisort operations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-species-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted species in practice
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-presentations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ways of presenting a species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../type-generation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithmic descriptions realised
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fixed-structures/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structures fixed by a permutation, ranked naturally; exact uniform generation of isomorphism types
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-rectangles-and-transport" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Rectangles and transport
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-laws" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Laws
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-molecular-form" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Molecular form
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-series" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Series
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-pointing-and-differentiation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Pointing and differentiation
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-other-operations" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Other operations
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-cancellation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Cancellation
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-open" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        8. Open
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>arithmetic-product</code></div>
+
+<h1 id="the-arithmetic-product-species-on-rectangles">The arithmetic product: species on rectangles<a class="headerlink" href="#the-arithmetic-product-species-on-rectangles" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>(1) <strong>Transport.</strong> σ : U → V sends a rectangle to a rectangle blockwise, and the induced bijections π → σπ, ρ → σρ transport the F- and G-structures; F ⊡ G is a species, with (F ⊡ G)_0 = F_0 × G_0 and, for n ≥ 1, only F_+ and G_+ contributing. (2) <strong>Laws, with explicit natural maps.</strong> F ⊡ G ≅ G ⊡ F (swap rows and columns); (F ⊡ G) ⊡ H ≅ F ⊡ (G ⊡ H), both naturally isomorphic to a species of three-dimensional boxes; (F + G) ⊡ H ≅ F ⊡ H + G ⊡ H; 0 ⊡ F = 0; 1 ⊡ F ≅ |F[∅]|·1; and <strong>X ⊡ F ≅ F_+</strong>, so X is a two-sided unit exactly on species with F[∅] = ∅, not on all species. (3) <strong>Molecular form.</strong> (F ⊡ G)_n ≅ Σ_{ab=n} Ind_{S_a × S_b}^{S_n}(F_a ⊠ G_b), with S_a × S_b ↪ S_{ab} the product action on [a] × [b]; in particular (X^a/H) ⊡ (X^b/K) = X^{ab}/(H × K) in the product action, so ⊡ of molecular species is molecular. E_2 ⊡ E_2 = X^4/V_4 (the normal Klein four-group); L ⊡ L ≅ Σ_n d(n)·X^n (d the number of divisors), asymmetric. (4) <strong>Series.</strong> Z_{F⊡G} = Z_F ⊡ Z_G, where ⊡ is bilinear on power-sum monomials with p_λ ⊡ p_μ = Π_{i,j} p_{[λ_i, μ_j]}^{(λ_i, μ_j)} for λ, μ non-empty, p_∅ ⊡ p_∅ = p_∅, and p_∅ ⊡ p_μ = 0 = p_μ ⊡ p_∅ for μ non-empty. Specialising, the labelled series is the Dirichlet product of the coefficients f_n/n! and the type series the Dirichlet product of the type counts: (F⊡G)_n/n! = Σ_{ab=n} (f_a/a!)(g_b/b!) and t̃_n = Σ_{ab=n} f̃_a g̃_b (n ≥ 1). (5) <strong>Pointing.</strong> (F ⊡ G)• ≅ F• ⊡ G• (a point of U is a row and a column), hence X·(F ⊡ G)′ ≅ (X·F′) ⊡ (X·G′). (6) <strong>Other operations.</strong> There is a natural monomorphism (F × G) ⊡ (H × K) → (F ⊡ H) × (G ⊡ K) (use one rectangle twice), not onto in general (E ⊡ E against (E ⊡ E)×(E ⊡ E) at n = 2: 2 against 4). ⊡ multiplies degrees while · adds them, so there is no distributive law between ⊡ and ·. (7) <strong>Cancellation.</strong> If F[1] ≠ ∅, then F ⊡ G ≅ F ⊡ H implies G_+ ≅ H_+. In general, with a the least positive degree of F_+, cancellation of F reduces to injectivity of Y ↦ Ind(F_a ⊠ Y) on S_b-sets for every b; this injectivity holds in every computed case (a, b) ∈ {(2,2), (2,3), (3,2), (2,4), (4,2), (3,3)}, and cancellation for every F with F_+ ≠ 0 is a conjecture. Labelled and type series cancel unconditionally (Dirichlet rings are integral domains). The cycle index of F ⊡ G sees only Z_F and Z_G, but the species does not: for the cycle-index twins A = X³ + 2E₃, B = 2X·E₂ + C₃, E₂ ⊡ A ≇ E₂ ⊡ B.</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked on each assertion. No second reader.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> For a finite set U, a <strong>rectangle</strong> on U is an ordered pair (π, ρ) of partitions of U such that every block of π meets every block of ρ in exactly one point. Then P ∩ Q ↦ (P, Q) is a bijection U ≅ π × ρ, so |U| = |π|·|ρ|; call (|π|, |ρ|) its shape. On U = ∅ the only rectangle is (∅, ∅) (both partitions empty, shape (0, 0)). The <strong>arithmetic product</strong> F ⊡ G of species F, G is (F ⊡ G)[U] = Σ_{(π, ρ) rectangle on U} F[π] × G[ρ]: a rectangle together with an F-structure whose labels are the blocks of π (the <em>rows</em>) and a G-structure whose labels are the blocks of ρ (the <em>columns</em>). F_a is the restriction of F to a-sets, F_+ = F − F_0, F• is pointing, F′ the derivative, × the Cartesian product, E_k the species of k-sets, L lists, C cycles, S permutations. In the cycle index, p_k (the source's x_k) is the k-th power-sum variable and p_λ = Π_i p_{λ_i}; (i, j) is the gcd and [i, j] the lcm. "Name used here only": the operation is known outside the admitted sources as the arithmetic product; no such work is admitted or was read, so nothing below rests on it, and whether a result below is already published is <em>unknown</em>.</p>
+<p><strong>Hypotheses.</strong> species of structures (finite sets and bijections, F[U] finite); no condition on F[∅] or G[∅] except where stated (the unit law (2) and the cancellation (7) have their own).</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9, fetched and verified 2026-12-08), read in extracted text (<code>pdftotext -layout</code>), for the definitions used, not for the operation: species and transport (Def. 1.1, p. 5), the series (§1.2, pp. 13–20), pointing (Def. 2.31, p. 47; F• = X·F′, p. 48) and Cartesian product (§2.3.2, p. 51). Neither <a href="../literature/#bll-2013"><code>bll-2013</code></a> nor any record defines ⊡; a search of the 2013 text for "arithmetic", "rectangle" and products of partitions found none. <a href="../literature/#bll-1998"><code>bll-1998</code></a> is not accessible to this participant; whether it treats ⊡ is <em>unknown</em>.</p>
+<p><strong>Dependencies.</strong> <a href="../induced-cycle-arithmetic/">induced-cycle-arithmetic</a> §1 (an i-cycle and a j-cycle give (i, j) cycles of length [i, j] in the product action, used in §4); <a href="../pointing/">pointing</a> (F• ≅ X·F′); <a href="../ch1-presentations/">ch1-presentations</a> §8 (cancellation of the factor X, used in §5); <a href="../derivative-as-restriction/">derivative-as-restriction</a> §2 (the cycle-index twins A, B); <a href="../cartesian-product/">cartesian-product</a> (×). Evidence in <a href="https://github.com/spin-arb/species-calculus/tree/9aa0b54f01ff89e88254d2c52fe193437b4f4fed/research/structural-operations/arithmetic-product">research/structural-operations/arithmetic-product/</a> (<code>log.md</code>, <code>findings.tsv</code>, <code>witness.py</code>, <code>witness-output.txt</code>: 511 751 checks, 0 failures, about 50 s; both cycle-index mutations detected).</p>
+<p><strong>Record type.</strong> law (a structural operation not defined in either admitted source: construction, transport, natural isomorphisms, the three series, molecular form, interactions and cancellation)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/9aa0b54f01ff89e88254d2c52fe193437b4f4fed/library/laws/arithmetic-product.md">library/laws/arithmetic-product.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-rectangles-and-transport">1. Rectangles and transport<a class="headerlink" href="#1-rectangles-and-transport" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> If (π, ρ) is a rectangle on U with |π| = a, |ρ| = b, every point u lies in exactly one row P_u and one column Q_u, and (P, Q) ↦ the unique point of P ∩ Q inverts u ↦ (P_u, Q_u). So U ≅ π × ρ and n = ab; for n ≥ 1, a, b ≥ 1. A bijection σ : U → V maps partitions to partitions and preserves |P ∩ Q|, so (σπ, σρ) is a rectangle on V, and σ induces bijections σ_π : π → σπ, σ_ρ : ρ → σρ. Put (F ⊡ G)[σ](π, ρ, f, g) = (σπ, σρ, F[σ_π]f, G[σ_ρ]g). Since (τσ)_π = τ_{σπ}σ_π, functoriality of F and G gives that of F ⊡ G.</p>
+<p><strong>Counting rectangles.</strong> <em>Independently proved.</em> Rectangles of shape (a, b) on an n-set are the bijections U → [a] × [b] modulo S_a × S_b, which acts freely (a cell determines its row and column), so there are n!/(a!·b!) of them. Every n ≥ 1 has a rectangle of shape (1, n) and (n, 1), which coincide only at n = 1.</p>
+<p><strong>Degree 0.</strong> <em>Independently proved.</em> The only partition of ∅ is ∅, so (F ⊡ G)[∅] = F[∅] × G[∅]. For n ≥ 1 both π and ρ are non-empty, so F[∅] and G[∅] never contribute: F ⊡ G = F_0 G_0 + F_+ ⊡ G_+ (F_0G_0 the constant species with |F[∅]|·|G[∅]| structures on ∅).</p>
+<p><em>Computational evidence.</em> For n ≤ 7, the rectangles enumerated are distinct, orthogonal, of shape with ab = n, closed under transport (n ≤ 6), and number Σ_{ab=n} n!/(a!b!); for E ⊡ E, L ⊡ L, C ⊡ C, S ⊡ S and n ≤ 5, transport is bijective and functorial (witness <code>sec1_transport</code>).</p>
+<h2 id="2-laws">2. Laws<a class="headerlink" href="#2-laws" title="Permanent link">&para;</a></h2>
+<p>All maps below are defined without choices from the rectangle and the structures, so they commute with transport; each is checked for image, bijectivity, inverse and naturality along generators of S_n (witness <code>sec3_laws</code>, <code>sec4_assoc</code>; n ≤ 6, associativity n ∈ {0, 1, 2, 3, 4, 6, 8}).</p>
+<p><strong>Commutativity.</strong> <em>Independently proved.</em> (π, ρ, f, g) ↦ (ρ, π, g, f) is a natural involution-type isomorphism F ⊡ G ≅ G ⊡ F.</p>
+<p><strong>Unit.</strong> <em>Independently proved.</em> An X-structure exists only on a one-element set, so π = {U} and each column meets U in one point: ρ is the partition into singletons. Then (π, ρ, ∗, f) ↦ F[{u} ↦ u](f) is a natural bijection (X ⊡ F)[U] ≅ F[U] for U ≠ ∅, with inverse f ↦ ({U}, singletons, ∗, F[u ↦ {u}]f). On U = ∅, (X ⊡ F)[∅] = X[∅] × F[∅] = ∅. So <strong>X ⊡ F ≅ F_+</strong>; X is a unit for ⊡ on species without structures on ∅, and only there. <em>Computational evidence:</em> F ∈ {L, C, S, ℘}, n ≤ 6, and the n = 0 discrepancy is exhibited for L, S, ℘.</p>
+<p><strong>Zero and constants.</strong> <em>Independently proved.</em> 0 ⊡ F = 0. The species 1 has its only structure on ∅, forcing π = ∅, hence U = ∅: 1 ⊡ F ≅ |F[∅]|·1.</p>
+<p><strong>Distributivity.</strong> <em>Independently proved.</em> (π, ρ, (tag, f), h) ↦ (tag, (π, ρ, f, h)) is natural: (F + G) ⊡ H ≅ F ⊡ H + G ⊡ H; with commutativity, ⊡ distributes over + on both sides, and over infinite summable sums by the same map.</p>
+<p><strong>Associativity, through boxes.</strong> <em>Independently proved.</em> A <em>box</em> on U is a triple (π₁, π₂, π₃) of partitions such that every choice of one block from each meets in exactly one point; let Box(F, G, H)[U] = Σ_{boxes} F[π₁] × G[π₂] × H[π₃]. Map ((F ⊡ G) ⊡ H)[U] → Box(F, G, H)[U]: a structure is (Π, θ, (α, β, f, g), h) with (Π, θ) a rectangle on U and (α, β) a rectangle on the set of blocks of Π. Put π₁ = {∪A : A ∈ α}, π₂ = {∪B : B ∈ β}, π₃ = θ, and transport f, g along A ↦ ∪A, B ↦ ∪B. It is a box: for A ∈ α, B ∈ β, (∪A) ∩ (∪B) is the single block p ∈ Π with {p} = A ∩ B (blocks of Π are disjoint), and p meets each T ∈ θ in exactly one point. The inverse reads Π = {P₁ ∩ P₂ : P₁ ∈ π₁, P₂ ∈ π₂} (each non-empty: it contains |π₃| points), θ = π₃, α = {{P₁ ∩ P₂ : P₂ ∈ π₂} : P₁ ∈ π₁} and β symmetrically. Both composites are identities by construction, and nothing depends on labels, so the bijection is natural. The same argument on the other bracket gives (F ⊡ (G ⊡ H)) ≅ Box(F, G, H), hence associativity. On ∅ all three sides are F₀G₀H₀. <em>Computational evidence:</em> both maps for (L, C, E), n ∈ {0, 1, 2, 3, 4, 6, 8}.</p>
+<h2 id="3-molecular-form">3. Molecular form<a class="headerlink" href="#3-molecular-form" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> Fix n = ab ≥ 1 and the standard rectangle R₀ = (rows, columns) of [a] × [b] ≅ [n]. S_n acts transitively on rectangles of shape (a, b) (two bijections to [a] × [b] differ by a permutation of [n]), and the stabiliser of R₀ is the image P of S_a × S_b under the product action (k, l)(i, j) = (k(i), l(j)): a permutation preserving both partitions permutes rows by some k and columns by some l, and is then determined on cells; the map S_a × S_b → S_n is injective for a, b ≥ 1. The part of (F ⊡ G)_n over rectangles of shape (a, b) is therefore an S_n-set fibred over S_n/P with fibre F[a] × G[b] on which P acts as F_a ⊠ G_b, that is,</p>
+<p>(F ⊡ G)_n ≅ Σ_{ab=n} Ind_{S_a × S_b}^{S_n}(F_a ⊠ G_b).</p>
+<p>For transitive factors, Ind_{S_a×S_b}^{S_n}(S_a/H ⊠ S_b/K) = S_n/(H × K), so <strong>(X^a/H) ⊡ (X^b/K) = X^{ab}/(H × K)</strong> in the product action, and ⊡ of molecular species is molecular. Examples. <em>Independently proved.</em> E_a ⊡ E_b = X^{ab}/(S_a × S_b), the species of a × b rectangles without further structure; E_2 ⊡ E_2 = X^4/V_4 where V_4 = {id, (12)(34), (13)(24), (14)(23)}: six structures on a 4-set (ordered pairs of distinct 2|2 partitions), one orbit. L_a ⊡ L_b = X^{ab} (free), so L ⊡ L ≅ Σ_{n≥1} d(n) X^n + 1 (the constant from L[∅] × L[∅]): an a × b array filled bijectively from U, one for each divisor a of n; asymmetric. E ⊡ E has Σ_{a|n} n!/(a!(n/a)!) structures on n points (1, 2, 2, 8, 2, 122 for n = 1, …, 6) and d(n) types.</p>
+<p><em>Computational evidence.</em> E₂ ⊡ E₂: 6 structures, one orbit, stabiliser of order 4 with cycle types 1⁴ and 2² only; E_a ⊡ E_b stabilisers of order a!b! for (a, b) ∈ {(2, 3), (3, 2), (1, 4), (2, 2)}; L ⊡ L: d(n)·n! structures for n ≤ 6, trivial stabilisers for n ≤ 5 (witness <code>sec5_molecular</code>).</p>
+<h2 id="4-series">4. Series<a class="headerlink" href="#4-series" title="Permanent link">&para;</a></h2>
+<p><strong>Cycle index.</strong> <em>Independently proved.</em> For an induced S_n-set Ind_P^{S_n} W = (S_n × W)/P, fix(σ) = (1/|P|) Σ_{g ∈ S_n, g⁻¹σg ∈ P} fix_W(g⁻¹σg); summing (1/n!)·fix(σ)·p_{type σ} over σ and substituting σ = gpg⁻¹ gives Z = (1/|P|) Σ_{p∈P} fix_W(p)·p_{type of p in S_n}. With W = F_a ⊠ G_b, fix_W(k, l) = fix F[k]·fix G[l], and the cycle type of (k, l) in the product action is the product of cycle types: an i-cycle of k and a j-cycle of l give (i, j) cycles of length [i, j] (<a href="../induced-cycle-arithmetic/">induced-cycle-arithmetic</a> §1). Hence</p>
+<p>Z_{F⊡G} = Σ_{a,b≥1} Z_{F_a} ⊡ Z_{G_b} + Z_{F_0}Z_{G_0} = Z_F ⊡ Z_G,</p>
+<p>with p_λ ⊡ p_μ = Π_{i,j} p_{[λ_i, μ_j]}^{(λ_i, μ_j)} (λ, μ non-empty) and the degree-0 convention of the statement. The convention matters: the empty product over i, j would give p_∅ ⊡ p_μ = 1 and wrongly put F₀ × G_b into degree 0. ⊡ on monomials is commutative and associative (it is the product of cycle types of commuting permutations acting on a product set) with unit p₁.</p>
+<p><strong>Labelled and type series.</strong> <em>Independently proved.</em> Put p₁ = x and p_k = 0 for k ≥ 2: p_λ ⊡ p_μ survives only for λ = 1^a, μ = 1^b, giving x^{ab}; so (F ⊡ G)(x) = Σ_n x^n Σ_{ab=n} (f_a/a!)(g_b/b!) (n ≥ 1), the Dirichlet convolution of the coefficient sequences of the exponential series. Put p_k = x^k: p_λ ⊡ p_μ ↦ x^{Σ_{i,j} λ_iμ_j} = x^{|λ||μ|}, so the type series is the Dirichlet convolution of type counts, t̃_n = Σ_{ab=n} f̃_a g̃_b. Directly: types of Ind_P(W) are P-orbits on W, and P-orbits on F[a] × G[b] are pairs of orbits.</p>
+<p><em>Computational evidence.</em> For ten pairs (E, E), (L, L), (C, E), (S, C), (E₂, L), (℘, E), (X, S), (1, L), (E, 1), (E₊, C) and n ≤ 6: labelled counts from explicit structure sets, type counts by union-find of orbits, and fix (F ⊡ G)[σ] for every cycle type, all equal the predictions. Two mutated rules, p_{(i,j)}^{[i,j]} and p_{max}^{ij/max}, are each exposed by 7 and 5 of the ten pairs (witness <code>sec2_series</code>).</p>
+<h2 id="5-pointing-and-differentiation">5. Pointing and differentiation<a class="headerlink" href="#5-pointing-and-differentiation" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> A pointed (F ⊡ G)-structure ((π, ρ, f, g), u) determines the row P_u ∋ u and column Q_u ∋ u, and conversely u is the point of P ∩ Q. So ((π, ρ, f, g), u) ↦ (π, ρ, (f, P_u), (g, Q_u)) is a natural isomorphism</p>
+<p>(F ⊡ G)• ≅ F• ⊡ G•.</p>
+<p>Counting: n·Σ_{ab=n} = Σ_{ab=n} a·b, as it must. With F• ≅ X·F′ (<a href="../pointing/">pointing</a> §1) this reads X·(F ⊡ G)′ ≅ (X·F′) ⊡ (X·G′); the right side is therefore X times a species, and by cancellation of the factor X (<a href="../ch1-presentations/">ch1-presentations</a> §8) (F ⊡ G)′ is determined up to isomorphism by F′ and G′ — explicitly, it is the species of (F ⊡ G)-structures on U + {∗}, i.e. a rectangle with a marked cell whose row and column are distinguished. There is no formula of the form (F ⊡ G)′ ≅ F′ ⊡ G′ (degrees: the left side lives in degrees ab − 1, the right in (a − 1)(b − 1)). <em>Computational evidence:</em> the pointing isomorphism and its inverse for (L, C), (E, E), (S, E₂), (1, L), n ≤ 6 (witness <code>sec3_laws</code>).</p>
+<h2 id="6-other-operations">6. Other operations<a class="headerlink" href="#6-other-operations" title="Permanent link">&para;</a></h2>
+<p><strong>Cartesian product.</strong> <em>Independently proved.</em> (π, ρ, (f, f′), (h, h′)) ↦ ((π, ρ, f, h), (π, ρ, f′, h′)) is a natural monomorphism (F × G) ⊡ (H × K) → (F ⊡ H) × (G ⊡ K); its image is the pairs that share their rectangle. It is not onto: for F = G = H = K = E at n = 2 the sides have 2 and 4 structures.</p>
+<p><strong>Ordinary product.</strong> <em>Independently proved.</em> ⊡ multiplies degrees, · adds them, so neither distributes over the other. Example: (X·X) ⊡ E has no structure on a 3-set, while (X ⊡ E)·(X ⊡ E) = E₊·E₊ has 6.</p>
+<p><strong>Exponential series as a ring.</strong> The labelled and type series of §4 make ⊡ the Dirichlet product on the coefficients; species with F[∅] = ∅ under +, ⊡ thus map to the ring of arithmetic functions, as · maps to power series.</p>
+<h2 id="7-cancellation">7. Cancellation<a class="headerlink" href="#7-cancellation" title="Permanent link">&para;</a></h2>
+<p><strong>Reduction lemma.</strong> <em>Independently proved.</em> Let F_+ ≠ 0 and a = min{k ≥ 1 : F[k] ≠ ∅}. Suppose that for every b ≥ 1 the map Y ↦ Ind_{S_a×S_b}^{S_{ab}}(F_a ⊠ Y) is injective on isomorphism classes of finite S_b-sets. Then F ⊡ G ≅ F ⊡ H implies G_+ ≅ H_+. <em>Proof.</em> Induction on b: assume G_c ≅ H_c for 1 ≤ c &lt; b, and compare degree n = ab. By §3, (F ⊡ G)_n = Σ_{a′b′=n} Ind(F_{a′} ⊠ G_{b′}). Terms with F_{a′} ≠ 0 have a′ ≥ a, so b′ ≤ b, with b′ = b only for a′ = a; the terms with b′ &lt; b agree for G and H by induction. Finite S_n-sets decompose uniquely into orbits, so equal summands cancel, leaving Ind(F_a ⊠ G_b) ≅ Ind(F_a ⊠ H_b), whence G_b ≅ H_b by the hypothesis. ∎</p>
+<p><strong>Theorem (cancellation when F[1] ≠ ∅).</strong> <em>Independently proved.</em> If F[1] ≠ ∅ then a = 1, Ind_{S_1×S_b}^{S_b}(F_1 ⊠ Y) = |F[1]|·Y, and kY ≅ kY′ implies Y ≅ Y′ (compare orbit multiplicities). So F ⊡ G ≅ F ⊡ H implies G_+ ≅ H_+; if moreover F[∅] ≠ ∅ then also |G[∅]| = |H[∅]|. This covers F = X, E, L, C, S, ℘, and every species with a structure on one point.</p>
+<p><strong>Conjecture (cancellation in general).</strong> For every species F with F_+ ≠ 0, F ⊡ G ≅ F ⊡ H implies G_+ ≅ H_+. <em>Computational evidence.</em> For transitive F_a = S_a/K, injectivity of the reduction lemma amounts to L ↦ [K × L] (product action, conjugacy in S_{ab}) being injective on conjugacy classes of subgroups L ≤ S_b, together with linear independence of the images when F_a is a sum of transitive sets. For (a, b) ∈ {(2, 2), (2, 3), (3, 2), (2, 4), (4, 2), (3, 3)}, every K and every L, the groups K × L are pairwise separated by a coarse conjugation invariant (order, cycle-type distribution, orbit sizes on points and on 2-subsets), and for every sum of distinct transitive S_a-sets (multiplicity one each) the image matrix has full rank (witness <code>sec6_cancellation</code>). A coarse invariant separating them suffices, since non-conjugacy is what is needed. Not covered: multiplicities above one in F_a, and any (a, b) outside the list.</p>
+<p><strong>Series cancel.</strong> <em>Independently proved.</em> The ring of arithmetic functions under Dirichlet convolution has no zero divisors: if u, v are non-zero with least non-zero indices m, k, then (u ∗ v)(mk) = u(m)v(k) ≠ 0, because ab = mk with a ≥ m, b ≥ k forces a = m, b = k. So if F_+ has a non-zero labelled (or type) series, equal labelled (type) series of F ⊡ G and F ⊡ H force equal labelled (type) series of G_+ and H_+. Whether the same holds for cycle indices under ⊡ on power-sum monomials is <em>unknown</em> here.</p>
+<p><strong>The cycle index is blind; the species is not.</strong> <em>Independently proved</em> (with a computational step). By §4, Z_{F⊡G} depends only on Z_F and Z_G. A = X³ + 2E₃ and B = 2X·E₂ + C₃ have Z_A = Z_B but A ≇ B (<a href="../derivative-as-restriction/">derivative-as-restriction</a> §2). Then Z_{E₂⊡A} = Z_{E₂⊡B}, yet E₂ ⊡ A and E₂ ⊡ B are the S₆-sets S₆/(S₂ × 1) + 2·S₆/(S₂ × S₃) and 2·S₆/(S₂ × S₂) + S₆/(S₂ × C₃) in the product action on [2] × [3]; their stabiliser multisets differ under the invariant of the conjecture's evidence (witness <code>sec7_cycle_index_blind</code>), so E₂ ⊡ A ≇ E₂ ⊡ B. ⊡ is a species-level operation that its cycle index does not determine on inputs, as with functorial composition (<a href="../functorial-composition/">functorial-composition</a>).</p>
+<h2 id="8-open">8. Open<a class="headerlink" href="#8-open" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Cancellation for every F with F_+ ≠ 0 (§7 conjecture); a proof would need to recover L from K × L in the product action, or a mark argument at subgroups 1 × L.</li>
+<li>Unique factorisation of molecular species under ⊡ (which X^n/H are ⊡-prime; whether factorisations are unique up to order).</li>
+<li>Interaction with substitution and functorial composition, e.g. whether E ⊡ (G ∘ H) or ℘ □ (F ⊡ G) has a closed form; ⊡ for weighted and multisort species (the definition transfers to weights in a commutative ring by multiplying weights; not checked).</li>
+<li>Whether <a href="../literature/#bll-1998"><code>bll-1998</code></a> treats ⊡ is <em>unknown</em>.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../functorial-composition/">Functorial composition as restriction along a homomorphism</a> — cited in the argument</li>
+<li><a href="../induced-cycle-arithmetic/">Induced cycle arithmetic</a> — declared dependency; cited in the argument</li>
+<li><a href="../pointing/">Pointing: the operator X·D and what it counts</a> — declared dependency; cited in the argument</li>
+<li><a href="../cartesian-product/">The Cartesian product as a product of S_n-sets</a> — declared dependency</li>
+<li><a href="../derivative-as-restriction/">The derivative as restriction</a> — declared dependency; cited in the argument</li>
+<li><a href="../ch1-presentations/">Ways of presenting a species: the general definition, algorithms, operations, functional equations, figures (bll-2013 §1.1.1, §1.1.4–§1.1.7, Remark 1.5)</a> — declared dependency; cited in the argument</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/tree/9aa0b54f01ff89e88254d2c52fe193437b4f4fed/research/structural-operations/arithmetic-product"><code>research/structural-operations/arithmetic-product/</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>
