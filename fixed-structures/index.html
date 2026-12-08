@@ -1,0 +1,2248 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="(1) For every species F built from 1, X, E, Ek, L, C, S by +, ·, ∘ (G[∅] = ∅), ′, •, × and guarded recursion (A = X·E(A), P = X + E₂(P), AL = X·L(AL)), there is an explicit bijection un{U,σ} : [0, fix F[σ]) → Fix F[σ], computed from the numbers fix F[λ] of the operands alone, which is natural: …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/fixed-structures/">
+      
+      
+      
+        <link rel="prev" href="../molecular-algebra/">
+      
+      
+        <link rel="next" href="../relations/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Structures fixed by a permutation, ranked naturally; exact uniform generation of isomorphism types - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Structures fixed by a permutation, ranked naturally; exact uniform generation of isomorphism types
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../associated-series/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associated series from transport
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-newton-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../product-cancellation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cancellation for the product of species, through unique factorisation of molecular species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-cancellation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cancellation for the substitution of species, through the shift S ↦ S(1 + X)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Chapter 1's open exercises
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compositional-roots/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compositional roots are unique
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cut-and-glue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cutting a permutation's cycles and gluing them back
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Derivative exercises of the 2013 manuscript
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../induced-cycle-arithmetic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Induced cycle arithmetic
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multiplicative-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multiplicative species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort combinatorial Newton iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../site-pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Site pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-descriptions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Six ways to give a species, and what each must deliver
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-axioms-and-cycle-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species as S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-fixed-points/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species fixed by differentiation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../structured-words-and-relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structured words, structured relations and pure complexes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Substitution of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sum-and-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Sum and product of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ordered-label-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The calculus on totally ordered label sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative calculus, condensed
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dissymmetry-trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The dissymmetry identity for trees
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../introduction-survey/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The introduction's mathematics
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mark-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The mark calculus
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../series-invariant-hierarchy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The three series as invariants of isomorphism (bll-2013 §1.2)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-cut-law/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The two-sort cut law G(X+Y) ≅ G(X)·G(Y·L(X))
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-plethysm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The weighted k-sort plethysm
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-function-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species, further notes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort through any substitution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multisort-operations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted multisort operations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-species-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted species in practice
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-presentations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ways of presenting a species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../type-generation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithmic descriptions realised
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structures fixed by a permutation, ranked naturally; exact uniform generation of isomorphism types
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structures fixed by a permutation, ranked naturally; exact uniform generation of isomorphism types
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-why-fixed-structures-and-what-naturality-means-here" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Why fixed structures, and what naturality means here
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-the-ranking-operation-by-operation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. The ranking, operation by operation
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-exact-uniform-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Exact uniform types
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-scale-and-limits" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Scale and limits
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-open" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Open
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-why-fixed-structures-and-what-naturality-means-here" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Why fixed structures, and what naturality means here
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-the-ranking-operation-by-operation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. The ranking, operation by operation
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-exact-uniform-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Exact uniform types
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-scale-and-limits" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Scale and limits
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-open" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Open
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Realisation · <code>fixed-structures</code></div>
+
+<h1 id="structures-fixed-by-a-permutation-ranked-naturally-exact-uniform-generation-of-isomorphism-types">Structures fixed by a permutation, ranked naturally; exact uniform generation of isomorphism types<a class="headerlink" href="#structures-fixed-by-a-permutation-ranked-naturally-exact-uniform-generation-of-isomorphism-types" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>(1) For every species F built from 1, X, E, E_k, L, C, S by +, ·, ∘ (G[∅] = ∅), ′, •, × and guarded recursion (A = X·E(A), P = X + E₂(P), A_L = X·L(A_L)), there is an explicit bijection un_{U,σ} : [0, fix F[σ]) → Fix F[σ], computed from the numbers fix F[λ] of the operands alone, which is <strong>natural</strong>: F[τ](un_{U,σ}(r)) = un_{τU, τστ⁻¹}(r) for every bijection τ and every r. It realises bijectively the fixed-point formula of each operation (mark-calculus §1 at cyclic K), and for ∘ it rests on an explicit decomposition of a σ-fixed assembly into <em>orbits of blocks</em>, each determined by one block B, a residue class of each σ-cycle it meets, and a G-structure on B fixed by σ^ℓ (§2, Theorem 2.1). (2) For C it is the explicit bijection of Theorem 2.2: an n-cycle commuting with σ of type d^k is a unit u mod d, a cyclic order of the k cycles and k − 1 offsets, giving fix C[d^k] = φ(d)(k − 1)! d^{k−1}. (3) <strong>Exact uniform types.</strong> Put W_F(n) = Σ_{λ⊢n} (n!/z_λ)·fix F[λ] = n!·T_F(n) (Burnside). The map type_unrank : [0, W_F(n)) → F[[n]], which reads R as a pair (λ, r) in the blocks of sizes (n!/z_λ)·fix F[λ] and returns un_{[n],σ_λ}(r mod fix F[λ]) for one fixed σ_λ of type λ, sends exactly n! values of R to each isomorphism type (Theorem 3.1). So R uniform gives an exactly uniform random unlabelled F-structure, without rejection and without enumerating types. <a href="https://github.com/spin-arb/species-calculus/blob/85e5c3f21fe533d14380edc0265c04d596066143/research/computational-realisation/fixed-structure-ranking/fixrank.py">fixrank.py</a> realises all of this; <a href="https://github.com/spin-arb/species-calculus/blob/85e5c3f21fe533d14380edc0265c04d596066143/research/computational-realisation/fixed-structure-ranking/witness.py">witness.py</a> checks it (26 477 checks, 0 failures, about 8 minutes).</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked on each assertion. No second reader.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> For a finite label tuple U = (U[0], …, U[n−1]) and a permutation σ of U, Fix F[σ] = {s ∈ F[U] : F[σ]s = s} and fix F[σ] = |Fix F[σ]| (<a href="../literature/#bll-2013"><code>bll-2013</code></a> (1.12), p. 17; it depends only on the cycle type λ of σ, so it is also written fix F[λ]). λ ⊢ n is written as a multiset of cycle lengths, m_ℓ(λ) the number of parts ℓ, z_λ = Π_ℓ ℓ^{m_ℓ} m_ℓ! (the order of the centraliser of σ; <a href="../literature/#bll-2013"><code>bll-2013</code></a> Ex. 1.15 hint, p. 25, writes it aut(n)), T_F(n) the number of isomorphism types of order n (p. 15). The <strong>cycles of σ in U-order</strong> are the cycles listed by the position in U of their first-met element, each cycle written from that element: c = (x, σx, σ²x, …). For a bijection τ : U → V, τU is the tuple (τU[0], …, τU[n−1]) and τστ⁻¹ the transported permutation. un_{U,σ} : [0, fix F[σ]) → Fix F[σ] is the unranking computed here.</p>
+<p><strong>Hypotheses.</strong> species of finite structures; G[∅] = ∅ for F∘G; recursion guarded in the sense of <a href="../type-generation/">type-generation</a> (structures on U refer to the recursive species only on proper subsets), with the product evaluating its left operand first (X·E(A): the factor X decides before E(A) is asked about the whole set). The sampler's preprocessing enumerates the partitions of n, so it is practical to n ≈ 25–30 for rooted trees (witness §W6); sampling once the weights are known is milliseconds.</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9, re-fetched from the registry URL and hash-verified 2026-12-08), read in extracted text, not image-checked: §1.1.4 Algorithmic descriptions (pp. 11–12); Def. 1.4 (p. 9: isomorphism, isomorphism type, automorphism); T(F_n) and Def. 1.8 (p. 15); Def. 1.11 and (1.12) (p. 17: Z_F, fix F[σ]); Thm 1.13 b and its proof by the Cauchy–Frobenius (Burnside) lemma (pp. 18–19); Ex. 1.15 hint (p. 25: the number of permutations commuting with σ of cycle type n is aut(n)); the operations Def. 2.1 (p. 29), 2.9 (p. 32), 2.14 (p. 37), 2.22 (p. 43), 2.31 (p. 47), 2.35 (p. 51); Z_C, (2.20) (p. 41). <a href="../literature/#bll-2013"><code>bll-2013</code></a> gives no ranking of fixed structures and no generation algorithm for types (text search for "algorithm", "generat", "random", "uniform", "fixed"); its bibliography lists I. Constantineau and J. Labelle, <em>On combinatorial structures kept fixed by the action of a given permutation</em> (Studies in Applied Mathematics 84, 1991; entry [64], p. 114), not admitted and not read, so whether it or <a href="../literature/#bll-1998"><code>bll-1998</code></a> (not accessible) contains any result below is <em>unknown</em>. Sampling orbits through pairs (g, x) with g·x = x is a standard group-theoretic device (Burnside's lemma read as a uniform distribution on orbits); its literature is not admitted here and not cited as a source.</p>
+<p><strong>Dependencies.</strong> <a href="../type-generation/">type-generation</a> (the species expressions, structures, transport and the plain labelled ranking, reused unchanged; this record replaces its open "ranking of types beyond the multiset case" by uniform sampling, not by a bijective ranking of types: see §5); <a href="../mark-calculus/">mark-calculus</a> §1 (the fixed-point formulas whose cyclic case is realised bijectively here); <a href="../associated-series/">associated-series</a> §2 (fix F[σ] for C and S, proved by counting; Theorem 2.2 gives the C count bijectively); <a href="../species-axioms-and-cycle-types/">species-axioms-and-cycle-types</a>. Code: <a href="https://github.com/spin-arb/species-calculus/blob/85e5c3f21fe533d14380edc0265c04d596066143/research/computational-realisation/fixed-structure-ranking/fixrank.py">fixrank.py</a> (imports typegen.py); checks: <a href="https://github.com/spin-arb/species-calculus/blob/85e5c3f21fe533d14380edc0265c04d596066143/research/computational-realisation/fixed-structure-ranking/witness.py">witness.py</a>, transcript <a href="https://github.com/spin-arb/species-calculus/blob/85e5c3f21fe533d14380edc0265c04d596066143/research/computational-realisation/fixed-structure-ranking/witness-output.txt">witness-output.txt</a>; frozen rule and attempts in <a href="https://github.com/spin-arb/species-calculus/blob/85e5c3f21fe533d14380edc0265c04d596066143/research/computational-realisation/fixed-structure-ranking/log.md">log.md</a>.</p>
+<p><strong>Record type.</strong> realisation (executable, natural rankings of Fix F[σ] for every species built from the basic species by the operations of <a href="../literature/#bll-2013"><code>bll-2013</code></a> ch. 2 with guarded recursion; and from them an exact uniform sampler of isomorphism types), with the laws that make it correct.</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/85e5c3f21fe533d14380edc0265c04d596066143/library/realisations/fixed-structures.md">library/realisations/fixed-structures.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-why-fixed-structures-and-what-naturality-means-here">1. Why fixed structures, and what naturality means here<a class="headerlink" href="#1-why-fixed-structures-and-what-naturality-means-here" title="Permanent link">&para;</a></h2>
+<p>A uniform random <em>labelled</em> structure (type-generation §1) is not a uniform random <em>type</em>: a type t of order n is hit with probability proportional to n!/|Aut(t)|, so symmetric types are rare. Burnside's lemma, which is how the source proves Thm 1.13 b (p. 19), counts types as (1/n!)Σ_σ fix F[σ]; read as a distribution, the pairs (σ, s) with σ ∈ Aut(s) are equidistributed over types (Theorem 3.1). So uniform types need one thing beyond counts: a way to produce the s fixed by a given σ, uniformly. That is a ranking of Fix F[σ].</p>
+<p>A ranking of Fix F[σ] is <strong>natural</strong> when it commutes with relabelling: F[τ](un_{U,σ}(r)) = un_{τU,τστ⁻¹}(r). This is the analogue for pairs (U, σ) of §1.1.4's requirement (pp. 11–12) that an algorithmic description come with an explicit translation along bijections. It holds below because every choice is made by <em>positions</em> in U and by the cycle structure of σ, never by the labels: the cycles in U-order, the first element of each cycle, the residue of a cycle modulo ℓ counted from that element, and subsets of cycles ranked by their order. A bijection τ carries all of these to the same data for (τU, τστ⁻¹). <em>Independently proved</em> (this paragraph, then per operation by induction on the expression). <em>Computational evidence:</em> witness W2 relabels onto foreign labels in a scrambled order, two random τ for every (F, σ, r) of W1.</p>
+<h2 id="2-the-ranking-operation-by-operation">2. The ranking, operation by operation<a class="headerlink" href="#2-the-ranking-operation-by-operation" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved</em>, each by induction on the expression. In each case the count is the cyclic-K case of mark-calculus §1 and the ranking is a mixed-radix code over the stated choices; bijectivity is the unique decomposition of a fixed structure into those choices.</p>
+<ul>
+<li><strong>1, X, E, E_k.</strong> At most one structure, always fixed.</li>
+<li><strong>L.</strong> A linear order is fixed only by the identity: fix L[λ] = n! if λ = 1ⁿ, else 0; for σ = id the Lehmer code of type-generation.</li>
+<li><strong>S.</strong> π ∈ S[U] is fixed (π = σπσ⁻¹) iff it commutes with σ. Such π maps each ℓ-cycle c = (x, σx, …) onto an ℓ-cycle c′ with π(σ^t x) = σ^{t+o} x′ for an offset o ∈ [0, ℓ), x′ the first element of c′, and any choice of a permutation of the ℓ-cycles and of offsets gives such a π. Rank: for each ℓ in increasing order, a Lehmer code of the permutation of the m_ℓ cycles of length ℓ (in U-order), then one offset per cycle. Count z_λ (Ex. 1.15 hint, p. 25).</li>
+<li><strong>C.</strong> Theorem 2.2 below.</li>
+<li><strong>Sum, Cartesian product, pointing, derivative.</strong> Fix(F + G)[σ] = Fix F[σ] ⊔ Fix G[σ], F-part first. Fix(F × G)[σ] = Fix F[σ] × Fix G[σ], rank q·fix G + i. Fix F•[σ] = Fix F[σ] × (fixed points of σ, in U-order). Fix F′[σ] = Fix F[σ⁺] on U + (∗), ∗ last and fixed (Def. 2.22).</li>
+<li><strong>Product</strong> (Def. 2.9). (f, g) with f on U₁ is fixed iff σU₁ = U₁, f ∈ Fix F[σ|U₁], g ∈ Fix G[σ|U∖U₁]. U₁ is a union of cycles: choose a sub-multiset μ ⊆ λ (in a fixed order of the vectors (k_ℓ)), then for each ℓ a k_ℓ-subset of the ℓ-cycles in U-order (lexicographic subset rank), then f and g ranked on U₁ and U ∖ U₁ ordered as in U. Count Σ_μ Π_ℓ C(m_ℓ, k_ℓ)·fix F[μ]·fix G[λ ∖ μ].</li>
+<li><strong>Substitution</strong> (Def. 2.14, G[∅] = ∅). Theorem 2.1 below. Then a σ-fixed F∘G-structure is a σ-fixed assembly whose block permutation σ̄ has some type ν, plus an F-structure on the blocks fixed by σ̄: fix (F∘G)[λ] = Σ_ν a_G(λ, ν)·fix F[ν]. The F-structure is ranked on the tuple of blocks ordered by their first position in U, with permutation σ̄.</li>
+<li><strong>Guarded recursion.</strong> Ranked through the body. Counts are memoised by cycle type; the assembly table for ∘ is computed without the one-block entry, which is computed directly as fix G[λ] when F has a structure on one block (fixrank.asm_table), so a recursive call is only ever made on strictly smaller sets. (A first version without this split looped on P = X + E₂(P), where E₂ never uses the one-block assembly; log attempt 1.)</li>
+</ul>
+<p><strong>Theorem 2.1 (fixed assemblies by orbits of blocks).</strong> Let σ be a permutation of U, G[∅] = ∅. A σ-fixed G-assembly is a σ-invariant partition π of U with G-structures (γ_B)_{B∈π} such that G[σ|_B]γ_B = γ_{σB}. Let c₀ be the first cycle of σ in U-order, of length L₀, with first element x₀. Then σ-fixed G-assemblies on U correspond bijectively to tuples (ℓ, J, e, γ, A′) where</p>
+<ul>
+<li>ℓ divides L₀ (the length of the orbit of the block B ∋ x₀ under σ);</li>
+<li>J is a set of further cycles of σ whose lengths are multiples of ℓ;</li>
+<li>e assigns to each c ∈ J a residue e(c) ∈ [0, ℓ);</li>
+<li>γ ∈ Fix G[σ^ℓ|_B], where B = {σ^{ℓi}x₀} ∪ ⋃_{c∈J} {σ^{e(c)+ℓi}(first element of c)};</li>
+<li>A′ is a σ-fixed G-assembly on U ∖ W, W = c₀ ∪ ⋃J.</li>
+</ul>
+<p>The assembly is B, σB, …, σ^{ℓ−1}B with γ_{σ^jB} = G[σ^j]γ, together with A′. The cycle type of σ^ℓ|_B is {L₀/ℓ} ∪ {|c|/ℓ : c ∈ J}, the block permutation gains one ℓ-cycle, and so</p>
+<p>a_G(λ, ν) = Σ_{ℓ ∣ L₀, ℓ ∈ ν} Σ_J ℓ^{|J|}·fix G[{L₀/ℓ} ∪ {|c|/ℓ}]·a_G(λ ∖ (L₀ ∪ J), ν ∖ {ℓ}).</p>
+<p><em>Proof.</em> Let B be the block containing x₀ and ℓ its orbit length under σ̄. Since σ^ℓ B = B and σ^j B ≠ B for 0 &lt; j &lt; ℓ, the blocks σ^jB (0 ≤ j &lt; ℓ) are distinct and their union W is σ-invariant, hence a union of cycles. A cycle c ⊆ W of length m meets B in a set stable under σ^ℓ: if y ∈ B ∩ c, then σ^ℓ y ∈ B and σ^j y ∉ B for 0 &lt; j &lt; ℓ (σ^j y ∈ σ^j B ≠ B), so B ∩ c = {σ^{ℓi}y} is one residue class modulo ℓ of c read from its first element, and ℓ ∣ m. For c₀ the class is that of x₀ (residue 0); for every other c ⊆ W it is some e(c), and J = {c ⊆ W, c ≠ c₀}. The fixedness condition on the orbit is equivalent to γ_B ∈ Fix G[σ^ℓ|_B] with the other γ's its transports (mark-calculus §1, substitution case: necessity by σ^ℓ ∈ Stab(B); sufficiency because σ^ℓ fixes γ_B, so γ_{σ^jB} := G[σ^j]γ_B is well defined). The rest of π is a σ-fixed assembly on U ∖ W. Conversely any tuple defines B, the ℓ translates of B are disjoint and cover W (each cycle of W is split into its ℓ residue classes, one per translate, because ℓ ∣ |c|), and the family is fixed. The two constructions are inverse. On a cycle of length m with ℓ ∣ m, σ^ℓ restricted to one residue class is a cycle of length m/ℓ, which gives the cycle type. ∎</p>
+<p>The ranking takes ℓ, then the subsets J (per length, subsets of the cycles in U-order), then the residues (base ℓ digits), then γ ranked on B ordered as in U, then A′ recursively; the F-structure comes last. The anchor is "the first cycle", a positional choice, so the ranking is natural. Counting with the anchor at a cycle of the <em>smallest</em> length gives the same number, since a_G(λ, ν) depends on λ only (it counts a set). <em>Computational evidence:</em> W1 for E(C), E(X·E), C(X·L), L(C), C(E₂), S(E₂+X), C(C), S(C), E₃(X·E), L(X+X), C(X+X), C′(A), C•(A), E(C×C), C(A), S(A), A, P, A_L; the mutation that drops the residue choice ℓ^{|J|} is detected (W5).</p>
+<p>The case ℓ = 1, J = all cycles is the one-block assembly. Summing a_G over ν with the weights Π over ν's parts reproduces the plethysm Z_F(Z_G(x₁, x₂, …), Z_G(x₂, x₄, …), …) of Thm 2.15 c (p. 39): an ℓ-cycle of blocks contributes fix G at the cycle type "divided by ℓ", which is the substitution x_i ↦ x_{ℓi}. <em>Computational evidence:</em> W3 compares every fix (F∘G)[λ] with the coefficient of the cycle-index plethysm computed by type-generation's independently written calculus, to degree 9.</p>
+<p><strong>Theorem 2.2 (cycles fixed by σ).</strong> Let σ have type d^k, n = dk ≥ 1, cycles c₀, …, c_{k−1} in U-order with first elements s_i. The n-cycles γ on U with σγσ⁻¹ = γ are in bijection with triples (u, p, o): u a unit modulo d (u = 0 when d = 1), p a permutation of {1, …, k − 1}, o ∈ [0, d)^{k−1}. Given these, put τ = σ^u, y₀ = s₀, y_j = τ^{o_j}(s_{p_j}), and γ(τ^i y_j) = τ^i y_{j+1} (j &lt; k − 1), γ(τ^i y_{k−1}) = τ^{i+1} y₀. Hence fix C[d^k] = φ(d)(k − 1)! d^{k−1}, and fix C[λ] = 0 for λ not of the form d^k.</p>
+<p><em>Proof.</em> If γ commutes with σ then σ lies in the centraliser of the n-cycle γ, which is ⟨γ⟩ (associated-series §2), so σ = γ^j; σ has type d^k, so gcd(j, n) = k and ⟨σ⟩ = ⟨γ^k⟩, i.e. γ^k = σ^u for a unique unit u modulo d. Put τ = σ^u, which also acts as a d-cycle on each c_i. Reading y_j = γ^j(s₀) for j &lt; k: y_j lies in a cycle c_{p_j} with p a permutation of {1, …, k − 1} (γ permutes the σ-cycles, as it commutes with σ, and γ^k = τ preserves each, so the γ-orbit of c₀ visits all k of them once before returning), and y_j = τ^{o_j}(s_{p_j}) for a unique o_j since τ is transitive on c_{p_j}. Then γ(τ^i y_j) = τ^i γ(y_j) is as displayed, and γ(y_{k−1}) = γ^k(s₀) = τ(y₀). Conversely the displayed γ is a bijection, its orbit of y₀ is y₀, y₁, …, y_{k−1}, τy₀, … and covers U, and γ^k = τ commutes with σ, as does γ (σ = τ^{u⁻¹} = γ^{k u⁻¹} with u⁻¹ the inverse modulo d). Distinct triples give distinct γ: u is recovered from γ^k = σ^u, then p and o from the y_j. ∎ <em>Computational evidence:</em> W1 for C, C′, C″, C•, C·C, C(X·L) and the rest of the zoo; restricting to u = 1 is detected (W5).</p>
+<h2 id="3-exact-uniform-types">3. Exact uniform types<a class="headerlink" href="#3-exact-uniform-types" title="Permanent link">&para;</a></h2>
+<p><strong>Theorem 3.1.</strong> For each λ ⊢ n fix one permutation σ_λ of [n] of type λ (fixrank: consecutive intervals). For a type t of order n, the number of pairs (λ, s) with s ∈ Fix F[σ_λ] of type t, each counted with weight n!/z_λ, is exactly n!. Consequently type_unrank (statement (3)) is n!-to-one onto the types, and random_type is exactly uniform on them.</p>
+<p><em>Proof.</em> Let O_t ⊆ F[[n]] be the orbit of t and N_λ(t) the number of elements of type λ in Aut(t) (well defined up to conjugacy). Double counting the pairs (σ, s), σ of type λ, s ∈ O_t, σ·s = s: over s it is |O_t|·N_λ(t), and over σ it is (n!/z_λ)·#(O_t ∩ Fix F[σ_λ]), since conjugating σ to σ_λ by some ρ maps O_t ∩ Fix F[σ] bijectively to O_t ∩ Fix F[σ_λ] (ρ maps O_t to itself). With |O_t| = n!/|Aut(t)|, the weighted count is Σ_λ (n!/z_λ)·#(O_t ∩ Fix F[σ_λ]) = Σ_λ |O_t| N_λ(t) = (n!/|Aut(t)|)·|Aut(t)| = n!. ∎ Summing over t gives W_F(n) = n!·T_F(n), which is Thm 1.13 b (p. 18) in the source's own Cauchy–Frobenius form.</p>
+<p><em>Computational evidence:</em> W4 computes, for every species of the zoo and n ≤ 5 (n = 6 for A, P, A_L, E(C), C(X·L), S, C, C·C, E(X·E), C(E₂), L(C), C(C), within the size limits), the exact weight received by each isomorphism type (brute-force orbits of F[[n]] under a transposition and an n-cycle, which generate S_n): every type is reached and receives exactly n!. Choosing λ proportionally to fix F[λ] (dropping n!/z_λ) is detected (W5). W6: the type totals for rooted trees equal the classical Otter–Cayley recurrence to n = 25, computed independently of the species code; preprocessing times are in the transcript.</p>
+<p><strong>The species behind it.</strong> <em>Independently proved (immediate).</em> The pairs (σ, s) with σ ∈ S[U], s ∈ Fix F[σ], transported by τ·(σ, s) = (τστ⁻¹, F[τ]s), form a species F^fix (a subspecies of S × F) with |F^fix[n]| = n!·T_F(n), so its exponential generating series is the type generating series F̃(x) of F. Theorem 3.1 says that the forgetful map F^fix → (types of F) has fibres of size exactly n! (the fibre over t is {(σ, s) : s ∈ O_t, σ ∈ Aut(s)}, of size |O_t|·|Aut(t)| = n!). So uniform <em>labelled</em> generation of F^fix is uniform <em>unlabelled</em> generation of F, and fixrank.type_unrank is a labelled-style unranking of F^fix restricted to one representative σ_λ per class, reweighted by the class sizes n!/z_λ.</p>
+<h2 id="4-scale-and-limits">4. Scale and limits<a class="headerlink" href="#4-scale-and-limits" title="Permanent link">&para;</a></h2>
+<p><em>Observation (witness W6, one machine, not a benchmark).</em> With weights precomputed, 20 samples take about 0.05 s at n = 25 for rooted trees (2 067 174 645 types) and for commutative parenthesizations (19 680 277 types), and 0.02 s for S(A) at n = 16 (3 799 624 types). Precomputing the weights for rooted trees took about 0.5 s at n = 20, 3.7 s at n = 25 and 22 s at n = 30 (354 426 847 597 types, equal to the known count of unlabelled rooted trees; separate run recorded in log.md), growing with the number of partitions of n. The cost is that of the counts fix F[λ] for every λ ⊢ n with non-zero weight; nothing enumerates structures or types.</p>
+<h2 id="5-open">5. Open<a class="headerlink" href="#5-open" title="Permanent link">&para;</a></h2>
+<ul>
+<li><em>Unknown:</em> a bijective ranking of isomorphism types (a natural order on types with a rank function) beyond the multiset case of type-generation; Theorem 3.1 gives an n!-to-one unranking, which suffices for uniform sampling but not for exhaustive listing without repetition.</li>
+<li><em>Unknown:</em> avoiding the sum over all partitions of n (for example choosing λ part by part from the cycle-index series), which would push the sampler well past n ≈ 30.</li>
+<li><em>Not treated:</em> functorial composition F□G (Fix(F□G)[σ] = Fix F[G[σ]], which needs the cycle type of G[σ] on G[U], computable but not realised here); weighted and multisort species; virtual species.</li>
+<li><em>Unknown:</em> whether <a href="../literature/#bll-1998"><code>bll-1998</code></a> or Constantineau–Labelle (<a href="../literature/#bll-2013"><code>bll-2013</code></a> [64]) state Theorem 2.1 or 2.2; neither is accessible here.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../type-generation/">Algorithmic descriptions realised: ranking labelled structures and generating isomorphism types with their automorphism groups</a> — declared dependency; cited in the record's fields</li>
+<li><a href="../associated-series/">Associated series from transport: fixed-point counts, closed cycle indices, and the order-dependent bijections L ≡ S</a> — declared dependency</li>
+<li><a href="../species-axioms-and-cycle-types/">Species as S_n-sets: functoriality, isomorphism types, cycle types of transport</a> — declared dependency</li>
+<li><a href="../mark-calculus/">The mark calculus: every operation on tables of marks, and the invariants it leaves</a> — declared dependency</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/85e5c3f21fe533d14380edc0265c04d596066143/research/computational-realisation/fixed-structure-ranking/fixrank.py"><code>research/computational-realisation/fixed-structure-ranking/fixrank.py</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/85e5c3f21fe533d14380edc0265c04d596066143/research/computational-realisation/fixed-structure-ranking/witness.py"><code>research/computational-realisation/fixed-structure-ranking/witness.py</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/85e5c3f21fe533d14380edc0265c04d596066143/research/computational-realisation/fixed-structure-ranking/witness-output.txt"><code>research/computational-realisation/fixed-structure-ranking/witness-output.txt</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/85e5c3f21fe533d14380edc0265c04d596066143/research/computational-realisation/fixed-structure-ranking/log.md"><code>research/computational-realisation/fixed-structure-ranking/log.md</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>
