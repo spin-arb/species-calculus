@@ -1,0 +1,3740 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="(1) Derivation is de-substitution. Cutting at occurrences is a natural isomorphism Φw : C^{(w)} ≅ C(Rw), with inverse concatenation; Dw(T) is Φw(T) read as a cyclic word over the alphabet of return words. (2) Series. Rw is a code with Rw = Pw, Pw(x) = cw(x) + x^m/(1 − kx) and Rw(x) = 1 − …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/context-derivation/">
+      
+      
+      
+        <link rel="prev" href="../cut-and-glue/">
+      
+      
+        <link rel="next" href="../derivative-exercises/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Derivation at a context is de-substitution through the return code - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Derivation at a context is de-substitution through the return code
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Operators
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Operators
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cardinality-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cardinality restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../asymmetry-index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The asymmetric part of a species and its index series Γ_F
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../formal-group-addition-laws/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Addition laws along a formal group
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../associated-series/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associated series from transport
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../associative-multiplicative-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associative multiplicative species are involutive Yang–Baxter solutions, and their polynomials have integer roots through |F[1]| ≤ 5
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-newton-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../product-cancellation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cancellation for the product of species, through unique factorisation of molecular species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-cancellation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cancellation for the substitution of species, through the shift S ↦ S(1 + X)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multiplicative-certificates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Certificates for weighted multiplicative species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Chapter 1's open exercises
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../coloured-cycles-lyndon/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Coloured cycles and Lyndon words
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../colouring-identity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Colouring
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compatible-invariants/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compatible invariants of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compositional-factorisation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compositional factorisation of finite species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../iteration-times/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compositional roots and fractional iteration times
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compositional-roots/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compositional roots are unique
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cut-and-glue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cutting a permutation's cycles and gluing them back
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Derivation at a context is de-substitution through the return code
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Derivation at a context is de-substitution through the return code
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-cutting-at-occurrences-is-a-natural-isomorphism-cw--crw" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Cutting at occurrences is a natural isomorphism C^{(w)} ≅ C(R_w)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-the-series-of-the-return-code-necklaces-containing-w" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. The series of the return code; necklaces containing w
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-symmetry-the-period-exponent-is-preserved" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Symmetry: the period exponent is preserved
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-pointing-rows-the-chain-rule-and-the-order-of-rows" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Pointing: rows, the chain rule and the order of rows
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-composition-is-associativity-of-substitution" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Composition is associativity of substitution
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-derivation-is-not-a-derivative" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Derivation is not a derivative
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-what-is-not-settled-here" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. What is not settled here
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Derivative exercises of the 2013 manuscript
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-division/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Division in the species calculus
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../graph-edge-equations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Do Knuth's graph equations characterise the graph species?
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../centraliser-prime-kernel-rho0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Fibrewise Möbius mark maps
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../centraliser-prime-kernel-genuine/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Genuine species can have a non-zero prime kernel
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../induced-cycle-arithmetic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Induced cycle arithmetic
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../yang-baxter-sat-census/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Involutive Yang–Baxter solutions on six letters
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../yang-baxter-integer-roots/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Involutive Yang–Baxter solutions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mark-gaps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Least mark gaps
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../addition-law-logarithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Logarithms of the addition laws
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mark-gap-constructions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Mark gaps realised
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multiplicative-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multiplicative species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort combinatorial Newton iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../observational-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Observational evaluation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pointwise-collective/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pointwise against collective evaluation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../polarization-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Polarization operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../preorder-quotients/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Preorders as orders of blocks
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../group-action-quotients/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Quotients of species by a group of natural automorphisms
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../site-pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Site pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-descriptions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Six ways to give a species, and what each must deliver
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-axioms-and-cycle-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species as S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-fixed-points/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species fixed by differentiation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../commuting-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species that commute under substitution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../structured-words-and-relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structured words, structured relations and pure complexes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Substitution of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sum-and-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Sum and product of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-with-cycles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Superposing a cycle
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../arithmetic-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The arithmetic product
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ordered-label-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The calculus on totally ordered label sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-exponential/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian exponential
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cut-law-logarithm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The cut law is the exponential of a linear law
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative calculus, condensed
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-dissymmetry/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The dissymmetry identity for connected graphs and blocks
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dissymmetry-trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The dissymmetry identity for trees
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../right-division-image/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The image of right compositional division
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../introduction-survey/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The introduction's mathematics
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lyndon-residue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Lyndon factorisation as a map of species, and the residue E(C̄(X_τ)) − L(X_τ)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mark-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The mark calculus
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../centraliser-prime-kernel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The prime kernel is a normal-form question
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../series-invariant-hierarchy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The three series as invariants of isomorphism (bll-2013 §1.2)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-cut-law/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The two-sort cut law G(X+Y) ≅ G(X)·G(Y·L(X))
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-plethysm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The weighted k-sort plethysm
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-function-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species, further notes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort through any substitution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types-functorial/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort through functorial composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../virtual-antiderivatives/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Virtual antiderivatives and the integrable monoid
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multiplicative-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted multiplicative species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multisort-operations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted multisort operations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-species-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted species in practice
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../graph-equation-uniqueness/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  When does the edge-derivative equation determine its species?
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../centraliser-cycle-index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Centralisers at the cycle index
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../centraliser-prime-order/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Centralisers at the marks of prime-order subgroups
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-lie-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Lie algebra of species substitution, and centralisers of non-free species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-presentations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ways of presenting a species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_6">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../graded-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  A code graded by the number of pieces for restriction under substitution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../type-generation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithmic descriptions realised
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../polya-sampling/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exactly uniform isomorphism types from type-series recurrences
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composites realised
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../type-ranking/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ranking isomorphism types
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bivariate-seq-cyc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Seq, Cyc and E on the grade lattice
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fixed-structures/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structures fixed by a permutation, ranked naturally; exact uniform generation of isomorphism types
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bll2013-citation-map/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The bibliography of `bll-2013`
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lyndon-row-inversion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The cone counter's inversion by grouped letter tails; the cycle recurrence by divisors
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lri-t0-repair/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The cone counter's short-complement route, repaired for letters of several pieces
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bll1998-contents-map/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The contents of `bll-1998`
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lyndon-bisection/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Lyndon unrank below an inflation, counted in the dual cone; sparse strict sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../operation-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types of the asymmetric part, the arithmetic product and cardinality restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-cutting-at-occurrences-is-a-natural-isomorphism-cw--crw" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Cutting at occurrences is a natural isomorphism C^{(w)} ≅ C(R_w)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-the-series-of-the-return-code-necklaces-containing-w" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. The series of the return code; necklaces containing w
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-symmetry-the-period-exponent-is-preserved" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Symmetry: the period exponent is preserved
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-pointing-rows-the-chain-rule-and-the-order-of-rows" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Pointing: rows, the chain rule and the order of rows
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-composition-is-associativity-of-substitution" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Composition is associativity of substitution
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-derivation-is-not-a-derivative" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Derivation is not a derivative
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-what-is-not-settled-here" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. What is not settled here
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>context-derivation</code></div>
+
+<h1 id="derivation-at-a-context-is-de-substitution-through-the-return-code">Derivation at a context is de-substitution through the return code<a class="headerlink" href="#derivation-at-a-context-is-de-substitution-through-the-return-code" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>(1) <strong>Derivation is de-substitution.</strong> Cutting at occurrences is a natural isomorphism Φ_w : C^{(w)} ≅ C(R_w), with inverse concatenation; D_w(T) is Φ_w(T) read as a cyclic word over the alphabet of return words. (2) <strong>Series.</strong> R_w is a code with R_w* = P_w, P_w(x) = c_w(x) + x^m/(1 − kx) and R_w(x) = 1 − 1/P_w(x); necklaces of length n containing w are counted by [xⁿ] Σ_{d≥1} φ(d)/d · log P_w(x^d), and words of length n with a cyclic occurrence by n[xⁿ] log P_w(x). (3) <strong>Symmetry.</strong> Aut(T) = Aut(D_w(T)) under Φ_w, so T = x^q exactly when D_w(T) = s^q with the same q. (4) <strong>Pointing.</strong> Pointing at an occurrence is pointing in the outer species, (C^•)(R_w) ≅ L₊(R_w): the w-rows. Pointing at a position is pointing of the composite, (C(R_w))^• ≅ L(R_w)·R_w^•, the chain rule: every row lies over a derived row with fibre the positions of one return word. The lexicographic order of the w-rows equals that of the derived rows when return words are ordered by uw, not by u. (5) <strong>Composition.</strong> For a non-empty word v over the derived alphabet and u = η_w(v)·w, η_w(R_v) = R_u as codes, and D_u = (concatenation)∘(associativity of substitution)∘D_v∘D_w: the law D_v∘D_w = D_{η(v)w} is associativity of substitution, not a chain rule. (6) <strong>Not a derivative.</strong> Occurrences of w in a concatenation st are those of s and of t (Leibniz) for every s, t exactly when |w| = 1.</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> independently proved throughout (§§1–6); computational evidence in <a href="https://github.com/spin-arb/species-calculus/blob/de36622079410d1aa3635fbc60582d2bd0810a13/research/structural-operations/context-derivation/witness.py">witness.py</a> (389 661 checks, 0 failures, about 21 s; three named mutations each detected). No second reader.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> A is a finite alphabet with k letters; kX = Σ_{a∈A} X_a, so C(kX) is the species of A-coloured cycles (cyclic texts whose positions are the labels) and L(kX) that of A-coloured linear orders (words). Equivalently C(kX) ≅ C × E(kX) by <a href="../colouring-identity/">colouring-identity</a>. For a non-empty word w of length m and a cyclic text T, an <em>occurrence</em> of w is a position from which the periodic reading T T T ⋯ begins with w (|w| &gt; |T| is allowed). C^{(w)} ⊆ C(kX) is the subspecies of texts with at least one occurrence. The <strong>return code</strong> R_w ⊆ L(kX) is the subspecies of words u ≠ ε such that uw contains w exactly at positions 0 and |u|; P_w = {s : sw begins with w}. c_w(x) = Σ_{p period of w, 0 ≤ p &lt; m} x^p is the autocorrelation polynomial (p = 0 included). F^• = X·F′ is pointing (bll-2013 Def. 2.31). D_w, η_w and "derived word" are as in the question below: D_w(T) is T cut at its occurrences of w into return words, η_w spells a derived letter back into a word.</p>
+<p><strong>Hypotheses.</strong> w non-empty; texts non-empty; species of structures over finite sets with bijections; the alphabet of derived letters is treated as a set of sorts (countably many, finitely many in each degree), so multisort substitution (bll-2013 Def. 3.25) applies. No hypothesis of primitivity: non-primitive texts are covered by (3).</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9, fetched from the registry URL and verified 2026-12-08), extracted text (<code>pdftotext -layout</code>, printed page = PDF leaf − 4), not image-checked: the species C and L (p. 10), Definition 2.9 product (p. 32), Definition 2.14 and Theorem 2.15 substitution and its series (pp. 37, 39), (2.20) Z_C = Σ φ(k)/k log 1/(1 − x_k) (p. 41), C′ = L (p. 44), associativity of substitution (p. 42; (F∘G)∘H = F∘(G∘H), p. 63), the product rule and the chain rule (F∘G)′ = (F′∘G)·G′ (p. 46), Definition 2.31 pointing (p. 47), Exercise 2.58 circular words C^{&lt;m&gt;} (p. 73), Example 3.15 colourings (pp. 81–83), Definition 3.25 multisort substitution (p. 88). Return words, codes, autocorrelation and derived sequences do not occur in the admitted sources (text search for "return", "code", "correlation", "derived": no such use); everything about them is proved below. <a href="../literature/#bll-1998"><code>bll-1998</code></a>: not accessible; whether it treats any of this is <em>unknown</em>.</p>
+<p><strong>Dependencies.</strong> <a href="../colouring-identity/">colouring-identity</a> (F(kX) ≅ F × E(kX)); <a href="../derivative-calculus/">derivative-calculus</a> (chain rule); <a href="../one-hole-word-contexts/">one-hole-word-contexts</a> (occurrence contexts ∂_a, the |w| = 1 case of §6); <a href="../species-differential-operators/">species-differential-operators</a> (pointing). Evidence: <a href="https://github.com/spin-arb/species-calculus/tree/de36622079410d1aa3635fbc60582d2bd0810a13/research/structural-operations/context-derivation">research/structural-operations/context-derivation/</a> (log.md, findings.tsv, witness.py, witness-output.txt).</p>
+<p><strong>Record type.</strong> law (a natural isomorphism with its inverse; the series of the code it substitutes; pointing in the outer and in the composite species; composition as associativity of substitution; an order statement; two failed readings with counterexamples)</p>
+<p><strong>Question.</strong> derived-BWT lead 16 of the owner's lead list (lmmx/mibz2, docs/journal/2026-12-05-algebra-of-computational-structures/derived-bwt-campaign-opportunities.md, read at mibz2 origin/master 2026-12-08), with definitions from derivation-composition-and-branching.md in the same directory. These are repository notes, not admitted sources; they fix the question and notation only. The composition law and the primitivity lemma stated there are reproved here independently.</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/de36622079410d1aa3635fbc60582d2bd0810a13/library/laws/context-derivation.md">library/laws/context-derivation.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-cutting-at-occurrences-is-a-natural-isomorphism-cw--crw">1. Cutting at occurrences is a natural isomorphism C^{(w)} ≅ C(R_w)<a class="headerlink" href="#1-cutting-at-occurrences-is-a-natural-isomorphism-cw--crw" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> <strong>Lemma A (blocks are return words).</strong> Let T ∈ C^{(w)}[U] with occurrences o₁, …, o_r in cyclic order. Let B_i be the positions from o_i up to, not including, o_{i+1}, read along the cycle, and u_i its word. The periodic reading from o_{i+1} begins with w, so the reading from o_i begins with u_i w. An occurrence of w in u_i w at a position p with 0 &lt; p &lt; |u_i| would be an occurrence of T at a position inside B_i other than o_i, which is excluded; the positions 0 and |u_i| are occurrences. So u_i ∈ R_w. (When r = 1, B₁ is the whole cycle and the same argument applies with o₂ = o₁.)</p>
+<p><strong>Lemma B (concatenations of return words).</strong> Let u₁, …, u_r ∈ R_w (r ≥ 1) be placed in a cycle and read cyclically. Then (i) the reading from the start of each u_i begins with w, and (ii) no position inside u_i other than its start is an occurrence. For (i): u_r w begins with w by definition; inductively, if u_{j+1} ⋯ u_r w begins with w then u_j u_{j+1} ⋯ u_r w begins with the length-m prefix of u_j w, which is w. So u_i u_{i+1} ⋯ u_{i+t} w begins with w for every t, and since the periodic reading from the start of u_i is u_i u_{i+1} ⋯ (indices mod r), taking t large enough that the blocks cover m letters gives (i). For (ii): a position p with 0 &lt; p &lt; |u_i| reads u_i[p..] followed by text that begins with w by (i), so an occurrence at p would lie inside u_i w, at a position other than 0 and |u_i|, contradicting u_i ∈ R_w.</p>
+<p><strong>The isomorphism.</strong> Φ_w(T) is the C(R_w)-structure (Def. 2.14) whose blocks are B₁, …, B_r, each carrying its linear order and colouring (an R_w-structure by Lemma A), with the cyclic order B₁ → B₂ → ⋯ → B_r → B₁. Ψ_w concatenates: given a C(R_w)-structure, link the last position of each block to the first position of the next. Ψ_w∘Φ_w = id because cutting and relinking a cycle at chosen positions restores it. Φ_w∘Ψ_w = id by Lemma B: the occurrences of the concatenation are exactly the block starts, so the cut returns the same blocks. Both maps use only the cycle, the colours and the reading of w, so they commute with every relabelling σ : U → V (naturality).</p>
+<p><strong>Boundaries.</strong> |w| &gt; |U| is allowed: in the one-letter cyclic text a, w = aaa occurs at the only position; the single block is a, and a ∈ R_aaa because a·aaa = aaaa contains aaa exactly at 0 and 1. Texts without an occurrence are outside C^{(w)}; C(kX) ≅ C^{(w)} + C^{(¬w)}. Non-primitive texts need no special treatment (§3).</p>
+<p><strong>Reading D_w.</strong> Forgetting labels, Φ_w(T) is a cyclic word over the alphabet R_w, which is the derived word D_w(T). So derivation at a context is not an operation on species applied to C(kX); it is the inverse of substitution, restricted to the subspecies where w occurs.</p>
+<p><em>Computational evidence.</em> For A = {a, b}, w ∈ {a, b, aa, ab, aba, aab, aaa} and n ≤ 6, and A = {a, b, c}, w ∈ {a, ab, aa}, n ≤ 4: C(R_w)-structures enumerated independently (set partitions × linear orders × colourings tested against the definition of R_w × cyclic orders of blocks) coincide with the image of Φ_w; Ψ_w∘Φ_w and Φ_w∘Ψ_w are identities; naturality on the generators (12) and (12⋯n). Mutation <code>linear-occ</code> (occurrences read without wrapping) fails (18 282 failures).</p>
+<h2 id="2-the-series-of-the-return-code-necklaces-containing-w">2. The series of the return code; necklaces containing w<a class="headerlink" href="#2-the-series-of-the-return-code-necklaces-containing-w" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> <em><em>R_w is a code and R_w</em> = P_w.</em>* By Lemma B applied to a linear concatenation followed by w (the same induction), every product u₁ ⋯ u_r of return words lies in P_w. Conversely, for s ∈ P_w cut s at the positions p &lt; |s| at which sw has an occurrence of w (p = 0 is one): each piece u, with the next cut point q (or q = |s|), satisfies (uw) = (sw)[p, q + m) with occurrences exactly at 0 and q − p, so u ∈ R_w. The factorisation is unique because, by Lemma B (ii), the cut points of any factorisation are exactly those occurrences. So P_w(x) = 1/(1 − R_w(x)).</p>
+<p><strong>P_w by autocorrelation.</strong> If |s| ≥ m, sw begins with w iff s begins with w: k^{|s|−m} words. If |s| = p &lt; m, sw begins with w iff s = w[0, p) and w[i] = w[i + p] for i &lt; m − p, that is, iff p is a period of w; exactly one word. So P_w(x) = c_w(x) + x^m/(1 − kx) and R_w(x) = 1 − 1/P_w(x). With commutative letter weights ω the same argument gives P_w = Σ_{p period} ω(w[0, p))x^p + ω(w)x^m/(1 − ω(A)x), ω(A) = Σ_a ω(a) (proved; witnessed only at ω ≡ 1).</p>
+<p><strong>Necklaces.</strong> R_w is a subspecies of L(kX), so its structures have trivial automorphism groups and Z_{R_w} = R_w(x₁). By Theorem 2.15 and (2.20), Z_{C(R_w)} = Σ_d φ(d)/d · log P_w(x_d). Isomorphism types of C(kX)-structures are necklaces (rotation classes of words), and Φ_w, being natural, is a bijection on types, so the type series of C^{(w)} is Σ_d φ(d)/d · log P_w(x^d). Labelled: |C(R_w)[n]| = n!·[xⁿ] log P_w(x), and |C^{(w)}[n]| = (n − 1)!·W_n with W_n the number of words of length n with a cyclic occurrence (read each text from a fixed label), so W_n = n[xⁿ] log P_w(x).</p>
+<p><em>Computational evidence.</em> R_w(x) and P_w(x) against enumeration to length 12 for every binary w with |w| ≤ 4 and to length 8 for every ternary w with |w| ≤ 3; necklace and W_n counts against canonical rotations to n = 14 (binary) and n = 9 (ternary), exact rational arithmetic. Mutation <code>no-autocorr</code> (P_w = 1 + x^m/(1 − kx), the non-overlapping guess) fails (672 failures, first at w = aa).</p>
+<h2 id="3-symmetry-the-period-exponent-is-preserved">3. Symmetry: the period exponent is preserved<a class="headerlink" href="#3-symmetry-the-period-exponent-is-preserved" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> A natural isomorphism commutes with transport, so σ fixes T iff σ fixes Φ_w(T): Aut(T) = Aut(Φ_w(T)) as subgroups of S_U. The automorphisms of an A-coloured cycle are the powers c^j of its cycle under which the colouring is invariant, a cyclic group of order q, where T = x^q with x primitive. The automorphisms of a C(R_w)-structure are the rotations of its cycle of blocks that carry each block onto a block with the same word, a cyclic group of order q′, where D_w(T) = s^{q′} with s primitive. Hence q = q′. This strengthens the primitivity lemma of the question's note (D_w(T) primitive iff T is) to equality of exponents, and gives it as a consequence of naturality alone.</p>
+<p><em>Computational evidence.</em> Exponents equal on 1 612 random binary and ternary texts (30% built as powers), every w tried.</p>
+<h2 id="4-pointing-rows-the-chain-rule-and-the-order-of-rows">4. Pointing: rows, the chain rule and the order of rows<a class="headerlink" href="#4-pointing-rows-the-chain-rule-and-the-order-of-rows" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> <strong>Occurrence-pointing is outer pointing.</strong> C^• = X·C′ ≅ X·L (C′ = L, p. 44). Pointing one block of a C(R_w)-structure is a C^•(R_w)-structure, and C^•(R_w) ≅ R_w·L(R_w) = L₊(R_w): open the cycle of blocks at the pointed block. Through Φ_w this is C^{(w)} pointed at an occurrence, i.e. the rotation of T starting at an occurrence, a w-row of the BWT; as a sequence of derived letters it is the rotation of D_w(T) starting at the corresponding letter, a row of the derived BWT.</p>
+<p><strong>Position-pointing is pointing of the composite, by the chain rule.</strong> (C(R_w))^• = X·(C∘R_w)′ ≅ X·(C′∘R_w)·R_w′ = L(R_w)·(X·R_w′) = L(R_w)·R_w^•. Explicit map: a text with a pointed position x goes to the block B containing x, pointed at x (an R_w^•-structure), and the other blocks listed from the successor of B (an L(R_w)-structure); the inverse closes the list into a cycle after B. Natural, since it uses only Φ_w and the pointed label. Read on rows: every row of the BWT of T lies over exactly one derived row (the block containing its starting position, read as a rotation of D_w(T)), with fibre the positions of that return word; Σ over derived rows of |u_i| = n.</p>
+<p><strong>Order.</strong> <em>Lemma (prefix code).</em> {uw : u ∈ R_w} is a prefix code: if uw were a proper prefix of u′w with u, u′ ∈ R_w, then u′w would have an occurrence of w at |u|, with 0 &lt; |u| &lt; |u′|, which R_w excludes. <em>Theorem.</em> Order R_w by the lexicographic order of uw. For occurrences o, o′ of T, the periodic reading from o is lexicographically smaller than that from o′ iff the derived reading from the corresponding letter is smaller. Proof: let the derived readings be u₁u₂⋯ and u′₁u′₂⋯. If they agree, so do the texts. Otherwise let i be the first difference; the texts agree up to the start of u_i and u′_i, and continue as u_i w ⋯ and u′_i w ⋯ (the following text begins with w); these are distinct words of a prefix code, so they differ at a position inside both, and that position decides both comparisons the same way. <em>Ordering by u alone fails:</em> w = b, cyclic text bba: the occurrences are 0, 1 with return words b and ba; the row from 1 (bab⋯) is below the row from 0 (bbab⋯), matching bab &lt; bb, but b &lt; ba.</p>
+<p><em>Computational evidence.</em> The bijection C(R_w)^• ≅ L(R_w)·R_w^• with inverse and naturality for n ≤ 5 (binary, seven w); the occurrence-pointed reading equals the concatenated rotation of blocks; prefix code and row order on 1 612 random texts (10 875 pairs); the counterexample checked.</p>
+<h2 id="5-composition-is-associativity-of-substitution">5. Composition is associativity of substitution<a class="headerlink" href="#5-composition-is-associativity-of-substitution" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> Let v = v₁ ⋯ v_ℓ (ℓ ≥ 1) be a word over the derived alphabet R_w and u = η_w(v)·w. <strong>Occurrences correspond.</strong> (a) If the derived reading of T from an occurrence o begins with v, the text from o begins with η_w(v) followed by the text at the next occurrence, which begins with w; so u occurs at o. (b) u begins with w (since v₁w does), so every occurrence of u is an occurrence of w. If u occurs at an occurrence o, the cut points of T in [o, o + |η_w(v)|) are the occurrences of w starting there, which depend only on the letters in [o, o + |η_w(v)| + m − 1), i.e. on u; by the unique factorisation of §2 (η_w(v) ∈ P_w, cut at the occurrences of w in η_w(v)·w before |η_w(v)|) they are the starts of v₁, …, v_ℓ. So the derived reading from o begins with v. Hence the occurrences of u in T are exactly the occurrences of w whose derived letter starts an occurrence of v in D_w(T).</p>
+<p><strong>Code identity.</strong> η_w(R_v) = R_u, where R_v is the return code of v over the alphabet R_w. If s = η_w(s′) with s′ ∈ R_v, consider the cyclic text s; its occurrences of w are the starts of the letters of s′ (Lemma B), so D_w(s) = s′ cyclically, whose only occurrence of v is at 0 (Lemma B over the derived alphabet); by the correspondence, u occurs in the cyclic text s only at 0, and the cut at 0 gives the single block s, so s ∈ R_u by Lemma A. Conversely, for s ∈ R_u the cyclic text s has exactly one occurrence of u (Lemma B), it is an occurrence of w, and by the correspondence D_w(s) has exactly one occurrence of v, at the letter starting there; by Lemma A over the derived alphabet D_w(s), opened there, is in R_v, and its spelling is s.</p>
+<p><strong>The square commutes.</strong> Treat the letters of R_w as sorts. The subspecies of C(R_w) whose derived word contains v is C^{(v)} over that alphabet, composed with R_w; by §1 over the derived alphabet it is C(R_v)(R_w), and by associativity of (multisort) substitution C(R_v)(R_w) ≅ C(R_v(R_w)) (Def. 2.14, 3.25; substitution is associative up to isomorphism, p. 42, and Exercise 2.14 i, p. 63, for G[∅] = ∅ = H[∅]). Concatenation within each outer block carries R_v(R_w) onto R_u by the code identity. By the correspondence of occurrences, the blocks of Φ_u(T) are exactly the concatenations of the R_w-blocks between consecutive occurrences of v, so Φ_u = (concatenation) ∘ (associativity) ∘ Φ_v ∘ Φ_w on C^{(u)}. This is the content of D_v∘D_w = D_{η(v)w}. The chain rule plays no part: it concerns pointing a position (§4), whereas composition is two de-substitutions and one rebracketing.</p>
+<p><em>Computational evidence.</em> The code identity by enumeration to length 12 for every binary w with |w| ≤ 3 and every v of at most three derived letters with |η_w(v)| ≤ 6, and to length 8 for two ternary contexts (626 instances); occurrences of u equal the images of occurrences of v in D_w(T) on 1 978 random texts. Mutation <code>no-trailing-w</code> (u = η_w(v)) fails (1 024 failures).</p>
+<h2 id="6-derivation-is-not-a-derivative">6. Derivation is not a derivative<a class="headerlink" href="#6-derivation-is-not-a-derivative" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> A derivative in the species sense satisfies Leibniz on products ((F·G)′ = F′·G + F·G′, bll-2013 p. 46); on words, the product is concatenation and the candidate is "pointing at an occurrence of w". For |w| = 1 the occurrences in st are those of s and, shifted, those of t: this is the ∂_a of <a href="../one-hole-word-contexts/">one-hole-word-contexts</a>. For |w| ≥ 2 take s = w[0, 1), t = w[1, m): st = w has an occurrence and neither factor does. So occurrence-pointing obeys Leibniz exactly when |w| = 1, and derivation at a context of length ≥ 2 is not a derivative.</p>
+<p><em>Computational evidence.</em> For every binary w with |w| ≤ 3 and all s, t with |s| + |t| ≤ 6: Leibniz holds for all pairs iff |w| = 1.</p>
+<h2 id="7-what-is-not-settled-here">7. What is not settled here<a class="headerlink" href="#7-what-is-not-settled-here" title="Permanent link">&para;</a></h2>
+<ul>
+<li>The children that stop inside a return word (§5 of the question's note): the union of derived contexts it describes would need return codes of a finite prefix code of contexts; not treated.</li>
+<li>The order statement of §4 is proved for cyclic texts; the extended BWT (multisets of cycles) is E(C(kX)) ≅ E(C^{(w)})·E(C^{(¬w)}) ≅ E(C(R_w))·E(C^{(¬w)}) (by §1 and E(F + G) ≅ E(F)E(G)), but its row order, and the Gessel–Reutenauer correspondence (lead 15), are not treated.</li>
+<li>Weighted letters: the series of §2 is proved with commutative weights and witnessed only at ω ≡ 1.</li>
+<li>No second reader. Whether <a href="../literature/#bll-1998"><code>bll-1998</code></a> treats codes or derived texts is <em>unknown</em>.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../colouring-identity/">Colouring: F(X_τ) ≅ F × E(X_τ), what it commutes with, and how many colours the coloured types need</a> — declared dependency; cited in the record's fields</li>
+<li><a href="../one-hole-word-contexts/">One-hole word contexts and their composition</a> — declared dependency; cited in the argument</li>
+<li><a href="../species-differential-operators/">Species differential operators</a> — declared dependency</li>
+<li><a href="../derivative-calculus/">The derivative calculus, condensed</a> — declared dependency</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/de36622079410d1aa3635fbc60582d2bd0810a13/research/structural-operations/context-derivation/witness.py"><code>research/structural-operations/context-derivation/witness.py</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/tree/de36622079410d1aa3635fbc60582d2bd0810a13/research/structural-operations/context-derivation"><code>research/structural-operations/context-derivation/</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>

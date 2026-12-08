@@ -946,6 +946,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../context-derivation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Derivation at a context is de-substitution through the return code
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../derivative-exercises/" class="md-nav__link">
         
   
@@ -1251,6 +1278,33 @@
     
   
   Least mark gaps
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../addition-law-logarithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Logarithms of the addition laws
 
     
   </span>
@@ -3550,7 +3604,7 @@
 <p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9), not re-read for this record: the two-sort cycle index and plethysm (Definition 3.27, (3.13)–(3.14), p. 90) only through the locators recorded in <a href="../two-sort-species/">two-sort-species</a> §1. None of the statements here is located in <a href="../literature/#bll-2013"><code>bll-2013</code></a>; <a href="../literature/#bll-1998"><code>bll-1998</code></a> has no freely available copy, so whether it states any of them is <em>unknown</em>. "Formal group law" is used descriptively for the polynomial x + y + bxy; no external source is relied on, and every identity used about it is proved below.</p>
 <p><strong>Dependencies.</strong> <a href="../multiplicative-species/">multiplicative-species</a> (the b = 0 law, its classification F ≅ F_P and its cycle index exp Σ_k p_k(α)x_k/k), <a href="../two-sort-cut-law/">two-sort-cut-law</a> (the b = −1 law: Theorem 2.1, Proposition 1.1, Lemma 4.3, Theorem 4.4, Proposition 4.5, the census of §5 and the open items of §7), <a href="../two-sort-species/">two-sort-species</a> (plethysm in each sort), <a href="../derivative-as-restriction/">derivative-as-restriction</a> (G′ as restriction to S_{n−1}), <a href="../mark-calculus/">mark-calculus</a> (marks are a complete invariant). Attempts, the frozen rule and outputs: <a href="https://github.com/spin-arb/species-calculus/blob/e12f84fabd068f84bf1874c3b99a19fd53effe71/research/structural-identities/formal-group-addition-laws/log.md">log.md</a>; findings: <a href="https://github.com/spin-arb/species-calculus/blob/e12f84fabd068f84bf1874c3b99a19fd53effe71/research/structural-identities/formal-group-addition-laws/findings.tsv">findings.tsv</a>.</p>
 <p><strong>Record type.</strong> law (a synthesis of two recorded functional equations into one family indexed by an integer b, with a unified cycle-index theorem, an infinitesimal form, a rigidity theorem for b ≥ 1, a congruence obstruction for b ≤ −2 and an exhaustive census at b = −2)</p>
-<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/e12f84fabd068f84bf1874c3b99a19fd53effe71/library/laws/formal-group-addition-laws.md">library/laws/formal-group-addition-laws.md</a> at the revision that last changed it.</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/109c6d31ad1da72a194624dbaaa1b881721ae4ce/library/laws/formal-group-addition-laws.md">library/laws/formal-group-addition-laws.md</a> at the revision that last changed it.</p>
 </div>
 <h2 id="1-one-family-of-addition-laws">1. One family of addition laws<a class="headerlink" href="#1-one-family-of-addition-laws" title="Permanent link">&para;</a></h2>
 <p>Both recorded laws say that a structure on U + V can be split naturally into a structure on U and a structure on V. <a href="../multiplicative-species/">multiplicative-species</a> splits by restriction (F(X + Y) ≅ F(X)·F(Y)); <a href="../two-sort-cut-law/">two-sort-cut-law</a> splits after cutting before every point of V, so that the V-part is built on the marked segments (G(X + Y) ≅ G(X)·G(Y·L(X))). Their cycle-index theorems have visibly different shapes, exp Σ c_j x_j against Π (1 − x_j)^{−c_j}. The two shapes are the exponentials of the logarithms of two formal group laws.</p>
@@ -3651,7 +3705,7 @@
 <td>−1</td>
 <td>G(X + Y) ≅ G(X)G(Y·L(X))</td>
 <td>L, S, products, and others: 1, 2, 5, 7, 10 through degree 5 at c = 1</td>
-<td>two-sort-cut-law; classification open, c_j integral in every solution found</td>
+<td>two-sort-cut-law; classification open, c_j integral (proved in cut-law-logarithm Theorem 2.1; <a href="../addition-law-logarithms/">addition-law-logarithms</a> Corollary 3.2 places it in the whole family)</td>
 </tr>
 <tr>
 <td>−2</td>
@@ -3664,8 +3718,9 @@
 <p>Read along b, the law tightens as b increases: the additive formal group law sits between a rigid side (b ≥ 1, finite polynomial species) and a side (b ≤ −1) where the right-hand cut leaves the transitive marks free in every degree (two-sort-cut-law Theorem 3.1). At b = 0 integrality of the c_j (c_j = p_j(α)/j need not be an integer, for instance F_{x²−3x+1} has c₂ = 7/2) is replaced by integrality of P.</p>
 <h2 id="7-open">7. Open<a class="headerlink" href="#7-open" title="Permanent link">&para;</a></h2>
 <ul>
-<li>Whether the (−1)-law forces every c_j to be an integer (two-sort-cut-law §7). Theorem 4.1 shows the congruence that rules integrality out at b = −m, p | m, p ∤ c is vacuous at b = −1, so a proof must use more than the orbit count of one cycle.</li>
+<li>Whether the (−1)-law forces every c_j to be an integer (two-sort-cut-law §7). Theorem 4.1 shows the congruence that rules integrality out at b = −m, p | m, p ∤ c is vacuous at b = −1, so a proof must use more than the orbit count of one cycle. <em>Settled:</em> yes, by the virtual logarithm (<a href="../cut-law-logarithm/">cut-law-logarithm</a> Theorem 2.1). For every b, the orbit counts of Log G are the necklace transform o_n = (1/q) Σ_{jk=n} λ_k(q) c_j, q = −b, which is the identity exactly at q = 1; it gives c_n modulo ℤ for every b, recovers Theorem 4.1 at k = 1 and explains the c₄ of the b = −2 census (<a href="../addition-law-logarithms/">addition-law-logarithms</a> Theorem 3.1, Corollaries 3.2, 3.3).</li>
 <li>Which (m, c) make (1 − mx)^{−c/m} integral, as a statement about species: Proposition 5.1 reduces the free solutions to this classical integrality question and gives m = 4, c = 2; a natural (choice-free) model of Σ C(2n, n)·X^n as a cut-law solution is not given.</li>
+<li>The virtual logarithm linearises every b-law, not only b = −1 (<a href="../addition-law-logarithms/">addition-law-logarithms</a> Theorem 1.1), so for b ≥ 1 there are non-zero virtual additive solutions such as Log(1 + bX); Theorem 3.1's rigidity concerns genuine species only.</li>
 <li>A species-level (virtual two-sort) form of Lemma 1.1, G(X + Y − XY) = G(X)G(Y) for the cut law, and of the sign change X ↦ −X between the b- and (−b)-laws.</li>
 <li>Classifications at b = −2: which partial solutions extend to all degrees, and whether the additive (−2)-law with c = 2 has C(2X) as its only solution with a closed description.</li>
 <li>Laws along other formal group laws (x + y + bxy is the general polynomial one; non-polynomial laws such as (x + y)/(1 + xy) would need a two-sort species for the right side).</li>
@@ -3674,12 +3729,18 @@
 <h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
 <p><strong>Draws on</strong></p>
 <ul>
+<li><a href="../addition-law-logarithms/">Logarithms of the addition laws: one linear law for every b, and the necklace dictionary between cycle data and orbit counts</a> — cited in the argument</li>
 <li><a href="../multiplicative-species/">Multiplicative species: F(X + Y) ≅ F(X)·F(Y) is classified by totally positive integer polynomials</a> — declared dependency; cited in the record's fields; cited in the argument</li>
 <li><a href="../multisort-species/">Multisort species: equivalence of definitions, partial-derivative calculus, types by a sort, polynomiality, and exhaustive naturality checks</a> — cited in the record's fields</li>
+<li><a href="../cut-law-logarithm/">The cut law is the exponential of a linear law: logarithms, integrality and the group of solutions</a> — cited in the argument</li>
 <li><a href="../derivative-as-restriction/">The derivative as restriction</a> — declared dependency; cited in the argument</li>
 <li><a href="../mark-calculus/">The mark calculus: every operation on tables of marks, and the invariants it leaves</a> — declared dependency; cited in the argument</li>
 <li><a href="../two-sort-cut-law/">The two-sort cut law G(X+Y) ≅ G(X)·G(Y·L(X)): what it forces, and what pins down permutations and cycles</a> — declared dependency; cited in the record's fields; cited in the argument</li>
 <li><a href="../two-sort-species/">Two-sort species: functions, octopuses, mixed permutations, graphs, cutting cycles and types according to a sort</a> — declared dependency; cited in the record's fields</li>
+</ul>
+<p><strong>Used by</strong></p>
+<ul>
+<li><a href="../addition-law-logarithms/">Logarithms of the addition laws: one linear law for every b, and the necklace dictionary between cycle data and orbit counts</a> — declared dependency; cited in the record's fields</li>
 </ul>
 <p><strong>Evidence in the public repository</strong></p>
 <ul>

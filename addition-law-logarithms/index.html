@@ -1,0 +1,3802 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="(1) For every integer b, G satisfies the multiplicative b-law if and only if Log G satisfies the additive one. The virtual solutions of each b-law form an abelian group under product, isomorphic to a ℤ-module of virtual additive solutions. In particular b ≥ 1 has non-zero virtual additive …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/addition-law-logarithms/">
+      
+      
+      
+        <link rel="prev" href="../mark-gaps/">
+      
+      
+        <link rel="next" href="../mark-gap-constructions/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Logarithms of the addition laws: one linear law for every b, and the necklace dictionary between cycle data and orbit counts - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Logarithms of the addition laws: one linear law for every b, and the necklace dictionary between cycle data and orbit counts
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Operators
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Operators
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cardinality-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cardinality restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../asymmetry-index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The asymmetric part of a species and its index series Γ_F
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../formal-group-addition-laws/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Addition laws along a formal group
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../associated-series/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associated series from transport
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../associative-multiplicative-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associative multiplicative species are involutive Yang–Baxter solutions, and their polynomials have integer roots through |F[1]| ≤ 5
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-newton-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../product-cancellation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cancellation for the product of species, through unique factorisation of molecular species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-cancellation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cancellation for the substitution of species, through the shift S ↦ S(1 + X)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multiplicative-certificates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Certificates for weighted multiplicative species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Chapter 1's open exercises
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../coloured-cycles-lyndon/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Coloured cycles and Lyndon words
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../colouring-identity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Colouring
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compatible-invariants/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compatible invariants of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compositional-factorisation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compositional factorisation of finite species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../iteration-times/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compositional roots and fractional iteration times
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compositional-roots/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compositional roots are unique
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cut-and-glue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cutting a permutation's cycles and gluing them back
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../context-derivation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Derivation at a context is de-substitution through the return code
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Derivative exercises of the 2013 manuscript
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-division/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Division in the species calculus
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../graph-edge-equations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Do Knuth's graph equations characterise the graph species?
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../centraliser-prime-kernel-rho0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Fibrewise Möbius mark maps
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../centraliser-prime-kernel-genuine/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Genuine species can have a non-zero prime kernel
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../induced-cycle-arithmetic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Induced cycle arithmetic
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../yang-baxter-sat-census/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Involutive Yang–Baxter solutions on six letters
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../yang-baxter-integer-roots/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Involutive Yang–Baxter solutions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mark-gaps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Least mark gaps
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Logarithms of the addition laws
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Logarithms of the addition laws
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-the-logarithm-linearises-every-member-of-the-family" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. The logarithm linearises every member of the family
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-the-degree-by-degree-shape-is-the-same-for-every-b" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. The degree-by-degree shape is the same for every b
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-the-necklace-dictionary-between-cycle-data-and-orbit-counts" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. The necklace dictionary between cycle data and orbit counts
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-the-virtual-solution-lattices-across-b" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. The virtual solution lattices across b
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-reading" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Reading
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-open" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Open
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mark-gap-constructions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Mark gaps realised
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multiplicative-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multiplicative species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort combinatorial Newton iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../observational-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Observational evaluation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pointwise-collective/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pointwise against collective evaluation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../polarization-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Polarization operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../preorder-quotients/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Preorders as orders of blocks
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../group-action-quotients/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Quotients of species by a group of natural automorphisms
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../site-pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Site pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-descriptions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Six ways to give a species, and what each must deliver
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-axioms-and-cycle-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species as S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-fixed-points/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species fixed by differentiation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../commuting-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species that commute under substitution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../structured-words-and-relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structured words, structured relations and pure complexes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Substitution of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sum-and-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Sum and product of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-with-cycles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Superposing a cycle
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../arithmetic-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The arithmetic product
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ordered-label-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The calculus on totally ordered label sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-exponential/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian exponential
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cut-law-logarithm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The cut law is the exponential of a linear law
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative calculus, condensed
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-dissymmetry/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The dissymmetry identity for connected graphs and blocks
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dissymmetry-trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The dissymmetry identity for trees
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../right-division-image/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The image of right compositional division
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../introduction-survey/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The introduction's mathematics
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lyndon-residue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Lyndon factorisation as a map of species, and the residue E(C̄(X_τ)) − L(X_τ)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mark-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The mark calculus
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../centraliser-prime-kernel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The prime kernel is a normal-form question
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../series-invariant-hierarchy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The three series as invariants of isomorphism (bll-2013 §1.2)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-cut-law/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The two-sort cut law G(X+Y) ≅ G(X)·G(Y·L(X))
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-plethysm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The weighted k-sort plethysm
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-function-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species, further notes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort through any substitution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types-functorial/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort through functorial composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../virtual-antiderivatives/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Virtual antiderivatives and the integrable monoid
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multiplicative-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted multiplicative species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multisort-operations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted multisort operations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-species-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted species in practice
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../graph-equation-uniqueness/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  When does the edge-derivative equation determine its species?
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../centraliser-cycle-index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Centralisers at the cycle index
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../centraliser-prime-order/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Centralisers at the marks of prime-order subgroups
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-lie-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Lie algebra of species substitution, and centralisers of non-free species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-presentations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ways of presenting a species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_6">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../graded-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  A code graded by the number of pieces for restriction under substitution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../type-generation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithmic descriptions realised
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../polya-sampling/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exactly uniform isomorphism types from type-series recurrences
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composites realised
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../type-ranking/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ranking isomorphism types
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bivariate-seq-cyc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Seq, Cyc and E on the grade lattice
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fixed-structures/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structures fixed by a permutation, ranked naturally; exact uniform generation of isomorphism types
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bll2013-citation-map/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The bibliography of `bll-2013`
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lyndon-row-inversion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The cone counter's inversion by grouped letter tails; the cycle recurrence by divisors
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lri-t0-repair/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The cone counter's short-complement route, repaired for letters of several pieces
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bll1998-contents-map/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The contents of `bll-1998`
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lyndon-bisection/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Lyndon unrank below an inflation, counted in the dual cone; sparse strict sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../operation-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types of the asymmetric part, the arithmetic product and cardinality restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-the-logarithm-linearises-every-member-of-the-family" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. The logarithm linearises every member of the family
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-the-degree-by-degree-shape-is-the-same-for-every-b" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. The degree-by-degree shape is the same for every b
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-the-necklace-dictionary-between-cycle-data-and-orbit-counts" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. The necklace dictionary between cycle data and orbit counts
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-the-virtual-solution-lattices-across-b" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. The virtual solution lattices across b
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-reading" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Reading
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-open" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Open
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>addition-law-logarithms</code></div>
+
+<h1 id="logarithms-of-the-addition-laws-one-linear-law-for-every-b-and-the-necklace-dictionary-between-cycle-data-and-orbit-counts">Logarithms of the addition laws: one linear law for every b, and the necklace dictionary between cycle data and orbit counts<a class="headerlink" href="#logarithms-of-the-addition-laws-one-linear-law-for-every-b-and-the-necklace-dictionary-between-cycle-data-and-orbit-counts" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>(1) <strong>For every integer b, G satisfies the multiplicative b-law if and only if Log G satisfies the additive one.</strong> The virtual solutions of each b-law form an abelian group under product, isomorphic to a ℤ-module of virtual additive solutions. In particular b ≥ 1 has non-zero virtual additive solutions (Log(1 + bX), whose type series at b = 1 is t − t²), although formal-group-addition-laws Theorem 3.1 shows it has no genuine one; and b = 0 has virtual solutions such as E(2E₂ − X²) outside the genuine classification of multiplicative-species. (2) For every b, the truncation A_N(b) → A_{N−1}(b) has kernel T_N, of rank t(N). At b = 0 every truncation is onto, so rank A_N(0) = Σ_{k≤N} t(k) for every N. (3) <strong>The necklace dictionary.</strong> For a virtual solution G of the multiplicative b-law, q = −b ≠ 0, the type series of G factors in two ways, Π_n (1 − tⁿ)^{−o_n(Log G)} = G̃(t) = Π_j (1 − q t^j)^{−c_j/q}, and the cyclotomic identity converts one into the other: <strong>o_n(Log G) = (1/q) Σ_{jk=n} λ_k(q)·c_j</strong>. At q = 1 this is o_n = c_n, the integrality theorem of cut-law-logarithm; at b = 0 it degenerates to o_n = α_n. (4) Consequently c_n ≡ −(1/q) Σ_{j|n, j&lt;n} λ_{n/j}(q)·c_j (mod ℤ) for every n; every c_j lies in ℤ[1/q]; c_p ∈ ℤ for every prime p ∤ q; and for p | q, p ∤ c₁, c_p has denominator exactly p (formal-group-addition-laws Theorem 4.1 at k = 1). At b = −2, c = 1 this predicts the census exactly: c₂ ≡ 1/2, c₃ ∈ ℤ, and c₄ ≡ 1/4 or 3/4 (mod ℤ) according as c₂ ≡ 1/2 or 3/2 (mod 2), which all 127 census solutions obey. (5) <em>Computational evidence:</em> for b ∈ {2, 1, 0, −1, −2, −3} through degree 4 (5 for b ∈ {1, −1, −2}), rank A_N(b) = Σ_{k≤N} t(k), every truncation is onto, and the cycle-index image of A_N(b) is exactly the lattice of α for which every n ≤ N has o_n ∈ ℤ: <strong>any integer sequence of orbit counts is the logarithm's of some virtual solution</strong>, and the integrality of the cycle index at Young subgroups other than S_n imposes nothing further. Given onto truncations, this last statement is equivalent, for every b at once, to the b-independent statement that T_N contains a virtual S_N-set on which the N-cycle has N fixed points (Proposition 4.2), checked for N ≤ 5.</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked per assertion. Theorem 1.1, Proposition 2.1, Theorem 3.1, Corollaries 1.2, 3.2, 3.3, Proposition 4.1 and Proposition 4.2 are <em>independently proved</em> here. The lattice table of §4 is <em>computational evidence</em>, exact integer arithmetic through degree 4 for b ∈ {2, 0, −3} and degree 5 for b ∈ {1, −1, −2}. No second reader. Witness: <a href="https://github.com/spin-arb/species-calculus/blob/109c6d31ad1da72a194624dbaaa1b881721ae4ce/research/structural-identities/addition-law-logarithms/witness.py">witness.py</a> (imports the cut-law-logarithm, two-sort-cut-law and formal-group-addition-laws witnesses unmodified), 1 020 checks, 0 failures, 5 of 5 named mutations detected, about 20 s (<a href="https://github.com/spin-arb/species-calculus/blob/109c6d31ad1da72a194624dbaaa1b881721ae4ce/research/structural-identities/addition-law-logarithms/witness-output.txt">witness-output.txt</a>).</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> as in <a href="../formal-group-addition-laws/">formal-group-addition-laws</a>: x ⊕_b y = x + y + bxy, ℓ_b(x) = log(1 + bx)/b (ℓ₀(x) = x); the <strong>multiplicative b-law</strong> is G(X + Y + m·XY) ≅ G(X)·G(Y) for b = m ≥ 0 and G(X + Y) ≅ G(X)·G(Y·L(mX)) for b = −m &lt; 0, and the <strong>additive b-law</strong> replaces the product by a sum. <strong>q := −b</strong>, so the cut law is q = 1. For G with G(0) = 1, c_j = [x_j] Z_G. As in <a href="../cut-law-logarithm/">cut-law-logarithm</a>: V₀, V₁ are the virtual (one- or two-sort) species with nothing, respectively exactly one structure, on the empty set; <strong>Log G</strong> = E⁻¹(G) ∈ V₀; for F ∈ V₀, α_j = [x_j] Z_F and <strong>o_n(F)</strong> is the number of S_n-orbits of F_n (for a virtual set, the sum of its coefficients on transitive S_n-sets), so F̃(t) = Σ o_n tⁿ is the type series. t(N) is the number of conjugacy classes of transitive subgroups of S_N (1, 1, 2, 5, 5 for N ≤ 5); T_N is the group of virtual S_N-sets whose marks vanish at every intransitive subgroup. A_N(b) is the group of F ∈ V₀ concentrated in degrees 1, …, N that satisfy the additive b-law through total degree N. <strong>λ_k(q) = (1/k) Σ_{d|k} μ(d) q^{k/d}</strong>, the number of primitive necklaces (Lyndon words) of length k over q letters when q ≥ 1 (<a href="../coloured-cycles-lyndon/">coloured-cycles-lyndon</a> Prop. 1.2 iii, §5).</p>
+<p><strong>Hypotheses.</strong> finite species identified with families of finite S_n-sets (bll-2013 Def. 1.3); virtual species as formal differences (<a href="../product-cancellation/">product-cancellation</a> Cor. 5) with isomorphism tested by marks (<a href="../mark-calculus/">mark-calculus</a>); two-sort species and plethysm in each sort as in <a href="../two-sort-species/">two-sort-species</a> and <a href="../multisort-species/">multisort-species</a>; b an integer throughout. Formal power series in t with rational coefficients; for a series A with constant term 1 and r ∈ ℚ, A^r := exp(r log A).</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9), not re-read for this record; it enters only through the locators recorded in the dependencies (the two-sort cycle index, Definition 3.27, (3.13)–(3.14), p. 90, through two-sort-species; Exercise 3.11 b, p. 101, the cyclotomic identity, through coloured-cycles-lyndon §5). None of the statements here is located in <a href="../literature/#bll-2013"><code>bll-2013</code></a>. <a href="../literature/#bll-1998"><code>bll-1998</code></a> has no freely available copy (§2.5 treats virtual species, per its printed contents as recorded in product-cancellation), so whether it states any of them is <em>unknown</em>. The congruence Σ_{d|k} μ(d) a^{k/d} ≡ 0 (mod k) for integers a is classical; it is proved below from the necklace count rather than cited.</p>
+<p><strong>Dependencies.</strong> <a href="../cut-law-logarithm/">cut-law-logarithm</a> (Lemmas 1.1, 1.2, Theorem 1.3, whose proof is generalised; Theorem 2.1; Proposition 3.1 and its rank of T_N; §3's lattice for b = −1), <a href="../formal-group-addition-laws/">formal-group-addition-laws</a> (the b-laws, Theorem 2.1, Theorem 3.1, Theorem 4.1 and the b = −2 census of §4), <a href="../coloured-cycles-lyndon/">coloured-cycles-lyndon</a> (Proposition 1.2 iii: λ_k(m) counts Lyndon words; Proposition 5.1 (i): the cyclotomic identity), <a href="../multiplicative-species/">multiplicative-species</a> (the genuine b = 0 classification), <a href="../species-axioms-and-cycle-types/">species-axioms-and-cycle-types</a> (6) (the type series as the cycle index at x_j = t^j), <a href="../pointwise-collective/">pointwise-collective</a> (Theorem 1, in the remark of §4). Attempts and the frozen rule: <a href="https://github.com/spin-arb/species-calculus/blob/109c6d31ad1da72a194624dbaaa1b881721ae4ce/research/structural-identities/addition-law-logarithms/log.md">log.md</a>; findings: <a href="https://github.com/spin-arb/species-calculus/blob/109c6d31ad1da72a194624dbaaa1b881721ae4ce/research/structural-identities/addition-law-logarithms/findings.tsv">findings.tsv</a>.</p>
+<p><strong>Record type.</strong> law (a synthesis: the virtual logarithm of <a href="../cut-law-logarithm/">cut-law-logarithm</a> applied to the whole family of <a href="../formal-group-addition-laws/">formal-group-addition-laws</a>, with the cyclotomic identity of <a href="../coloured-cycles-lyndon/">coloured-cycles-lyndon</a> as the bridge; a linearisation theorem for every b, an exact formula for the orbit counts of the logarithm, the congruences it forces on the cycle-index coordinates, and the virtual solution lattices for six values of b)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/109c6d31ad1da72a194624dbaaa1b881721ae4ce/library/laws/addition-law-logarithms.md">library/laws/addition-law-logarithms.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-the-logarithm-linearises-every-member-of-the-family">1. The logarithm linearises every member of the family<a class="headerlink" href="#1-the-logarithm-linearises-every-member-of-the-family" title="Permanent link">&para;</a></h2>
+<p><strong>Theorem 1.1 (independently proved).</strong> Let b be an integer and G ∈ V₁ with logarithm F = Log G. Then G satisfies the multiplicative b-law if and only if F satisfies the additive b-law, as virtual two-sort species.</p>
+<p><em>Proof.</em> Write the law as G∘H₁ = (G∘H₂)·(G∘H₃) with (H₁, H₂, H₃) = (X + Y + m·XY, X, Y) for b = m ≥ 0 and (X + Y, X, Y·L(mX)) for b = −m &lt; 0. Each H_i is a genuine two-sort species with no structure on (∅, ∅). By cut-law-logarithm Lemma 1.2, E(F)∘H_i = E(F∘H_i), so the law reads E(F∘H₁) = E(F∘H₂)·E(F∘H₃) = E(F∘H₂ + F∘H₃), and E is injective on two-sort V₀ (cut-law-logarithm Lemma 1.1). ∎</p>
+<p>This is cut-law-logarithm Theorem 1.3 with the cut replaced by any H₁, H₃ of the two shapes; formal-group-addition-laws §3 used its genuine special case (two-sort-cut-law Theorem 4.4) to show the additive b-law has no genuine solution for b ≥ 1.</p>
+<p><strong>Corollary 1.2 (independently proved).</strong> (a) For every b the virtual solutions of the multiplicative b-law form an abelian group M_b under product and E is an isomorphism onto it from the ℤ-module A_b of virtual additive solutions; c(G) = |G[1]| = (Log G)₁. (b) For b ≥ 1, Log(1 + bX) is a non-zero element of A_b, the genuine solutions (1 + bX)^r are E(r·Log(1 + bX)), and so the genuine part of M_b, which formal-group-addition-laws Theorem 3.1 shows is exactly these, is the ray ℕ·Log(1 + bX) inside A_b. (c) At b = 1, Log(1 + X) has Z = Σ_j (μ(j)/j) log(1 + p_j) and type series t − t², and Log(1 + X) = X − E₂ in degrees ≤ 2. (d) At b = 0, F = 2E₂ − X² satisfies F(X + Y) = F(X) + F(Y), so E(2E₂ − X²) is a virtual solution of F(X + Y) ≅ F(X)·F(Y) with cycle index exp(x₂).</p>
+<p><em>Proof.</em> (a) is Theorem 1.1 with cut-law-logarithm Lemma 1.1, exactly as cut-law-logarithm Corollary 1.4. (b) (1 + bX)^r solves the multiplicative b-law (formal-group-addition-laws Theorem 3.1), so r·Log(1 + bX) = Log((1 + bX)^r) ∈ A_b, non-zero for r ≠ 0 since its degree-1 part is rbX. (c) By formal-group-addition-laws Theorem 2.1, Z_{1+X} = (1 + x₁)^{1}, so c₁ = 1 and c_j = 0 for j ≥ 2; the relation c_m = Σ_{j|m} (j/m)·α_j (proof of Theorem 3.1 below) inverts to j·α_j = Σ_{d|j} μ(j/d)·d·c_d = μ(j), and Z_F = Σ_j α_j ℓ₁(x_j) by formal-group-addition-laws Theorem 2.1 for the additive law (whose proof is an identity of cycle indices and holds verbatim for virtual F). The type series is Theorem 3.1 with q = −1 (λ₁(−1) = −1, λ₂(−1) = 1, λ_k(−1) = 0 for k ≥ 3, so o₁ = 1, o₂ = −1, o_n = 0 for n ≥ 3); check: E(F) then has type series (1 − t)^{−1}(1 − t²) = 1 + t, that of 1 + X. In degree 2, (1 + X)₂ = 0 = F₂ + E₂(F₁) with F₁ = X. (d) 2E₂(X + Y) − (X + Y)² = 2E₂(X) + 2XY + 2E₂(Y) − X² − 2XY − Y². Its cycle index is (x₁² + x₂) − x₁² = x₂. ∎</p>
+<h2 id="2-the-degree-by-degree-shape-is-the-same-for-every-b">2. The degree-by-degree shape is the same for every b<a class="headerlink" href="#2-the-degree-by-degree-shape-is-the-same-for-every-b" title="Permanent link">&para;</a></h2>
+<p><strong>Proposition 2.1 (independently proved).</strong> For every integer b and N ≥ 2 the kernel of the truncation A_N(b) → A_{N−1}(b) is T_N, free of rank t(N). Hence rank A_N(b) ≤ Σ_{k≤N} t(k), with equality exactly when every truncation has finite cokernel. At b = 0 every truncation is onto and A(0) = Π_N T_N, so rank A_N(0) = Σ_{k≤N} t(k) for every N.</p>
+<p><em>Proof.</em> Let F ∈ A_N(b) vanish below degree N. The law in a total degree D &lt; N involves only F_k with k ≤ D, so it holds. In total degree N and bidegree (n, m) with n, m ≥ 1, the right side F(X) + F(Y) (b ≥ 0) or F(X) + F(Y·L(mX)) (b &lt; 0) involves only F_k with k ≤ m &lt; N, so it vanishes; on the left, F(X + Y + m·XY) (b ≥ 0) is the restriction of F_N to S_n × S_m plus terms in which at least one (X, Y) pair is a single block, which involve F_k with k &lt; N; F(X + Y) (b &lt; 0) is the restriction of F_N. So the law says exactly that F_N restricted to every S_n × S_m (n, m ≥ 1) is zero, that is, that its mark vanishes at every subgroup contained in some S_n × S_m, which up to conjugacy is every intransitive subgroup. The rank of T_N is t(N) (cut-law-logarithm Proposition 3.1). At b = 0 the left side has no pair terms, so the law in total degree N, for any F, is that F_N vanishes at intransitive subgroups, independently of the lower degrees: A_N(0) = T₁ ⊕ ⋯ ⊕ T_N. ∎</p>
+<p>So at b = 0 the virtual primitive species (F(X + Y) = F(X) + F(Y)) are freely parametrised by one integer for each transitive subgroup class in each degree, and the genuine solutions F_P of <a href="../multiplicative-species/">multiplicative-species</a> are a positive cone in Π_N T_N under E.</p>
+<h2 id="3-the-necklace-dictionary-between-cycle-data-and-orbit-counts">3. The necklace dictionary between cycle data and orbit counts<a class="headerlink" href="#3-the-necklace-dictionary-between-cycle-data-and-orbit-counts" title="Permanent link">&para;</a></h2>
+<p><strong>Theorem 3.1 (independently proved).</strong> Let G be a virtual solution of the multiplicative b-law, q = −b, with c_j = [x_j] Z_G, and let o_n = o_n(Log G). Then</p>
+<p>Π_{n≥1} (1 − tⁿ)^{−o_n} = G̃(t) = Π_{j≥1} (1 − q t^j)^{−c_j/q}  (q ≠ 0),  G̃(t) = exp Σ_j c_j t^j  (q = 0),</p>
+<p>and for q ≠ 0, <strong>o_n = (1/q) Σ_{jk=n} λ_k(q)·c_j</strong>. Also c_m = Σ_{j|m} (j/m)·α_j(Log G), and at q = 0, o_n = α_n.</p>
+<p><em>Proof.</em> (i) The type series of a species is its cycle index at x_j = t^j (<a href="../species-axioms-and-cycle-types/">species-axioms-and-cycle-types</a> (6)), and both sides are additive, so this holds for virtual species. (ii) Z_{E(F)} = exp Σ_k Z_F(x_k, x_{2k}, …)/k for F ∈ V₀ (for species by plethysm; for virtual F both sides are multiplicative in F, as used in the proof of cut-law-logarithm Theorem 2.1). At x_j = t^j, Z_F(x_k, x_{2k}, …) becomes F̃(t^k), so G̃ = exp Σ_k Σ_n o_n t^{nk}/k = Π_n (1 − tⁿ)^{−o_n}. (iii) By Theorem 1.1, F = Log G solves the additive b-law, so Z_F = Σ_j α_j ℓ_b(x_j) (formal-group-addition-laws Theorem 2.1, whose proof is an identity of cycle indices: the cycle index is additive and multiplicative on virtual species and compatible with substitution of the genuine H_i, so it holds verbatim for virtual F), and as in (ii), log Z_G = Σ_k Σ_j α_j ℓ_b(x_{jk})/k = Σ_m (Σ_{j|m} (j/m)·α_j) ℓ_b(x_m). Comparing coefficients of x_m gives c_m = Σ_{j|m} (j/m)·α_j and Z_G = Π_m (1 + b x_m)^{c_m/b} (exp Σ c_m x_m at b = 0); at x_j = t^j this is the right-hand factorisation. (iv) The cyclotomic identity 1/(1 − αx) = Π_{k≥1} (1 − x^k)^{−λ_k(α)} holds in ℚ[α][[x]] (<a href="../coloured-cycles-lyndon/">coloured-cycles-lyndon</a> Proposition 5.1 (i)). Specialise α = q, put x = t^j and raise both sides to the power c_j/q (both have constant term 1, and (Π A_k)^r = Π A_k^r): (1 − q t^j)^{−c_j/q} = Π_k (1 − t^{jk})^{−λ_k(q)c_j/q}. Multiplying over j, G̃(t) = Π_n (1 − tⁿ)^{−e_n} with e_n = (1/q) Σ_{jk=n} λ_k(q)·c_j. (v) Exponents are unique: log Π_n (1 − tⁿ)^{−e_n} = Σ_N (Σ_{d|N} (d/N)·e_d) t^N, and the map (e_n) ↦ (Σ_{d|N} (d/N) e_d) is triangular with unit diagonal. So e_n = o_n. At q = 0, (ii) and (iii) give Π (1 − tⁿ)^{−o_n} = exp Σ_n α_n Σ_k t^{nk}/k = Π (1 − tⁿ)^{−α_n}, so o_n = α_n. ∎</p>
+<p>The formula is uniform in q: λ_k(q)/q = (1/k) Σ_{d|k} μ(d) q^{k/d − 1} tends to μ(k)/k as q → 0, and Σ_{jk=n} μ(k)c_j/k = α_n by Möbius inversion of c_m = Σ_{j|m} (j/m)α_j.</p>
+<p><strong>Corollary 3.2 (independently proved; integrality along the family).</strong> In the situation of Theorem 3.1 with q ≠ 0:
+(a) c_n ≡ −(1/q) Σ_{j|n, j&lt;n} λ_{n/j}(q)·c_j (mod ℤ) for every n ≥ 1; c₁ = o₁ ∈ ℤ.
+(b) <strong>q = 1 (the cut law):</strong> λ_k(1) = 0 for k ≥ 2, so o_n = c_n and every c_n is an integer. This is cut-law-logarithm Theorem 2.1, and settles the first open item of formal-group-addition-laws §7: the integrality there is the statement that the necklace transform at q = 1 is the identity.
+(c) Every c_n lies in ℤ[1/q].
+(d) Let p be prime. If p ∤ q, then c_p ∈ ℤ. If p | q and p ∤ c₁, then c_p has denominator exactly p.
+(e) At b ≥ 1 (q ≤ −1), every c_n lies in ℤ[1/b]; at b = 1 every c_n is an integer.</p>
+<p><em>Proof.</em> (a) Theorem 3.1 with λ₁(q) = q: o_n = c_n + (1/q) Σ_{j|n, j&lt;n} λ_{n/j}(q)c_j, and o_n ∈ ℤ because Log G is a virtual species. (b) Σ_{d|k} μ(d) = 0 for k ≥ 2. (c) λ_k(q) is an integer for every integer q: λ_k is a polynomial with rational coefficients, and λ_k(m) counts Lyndon words of length k over m letters for every m ≥ 1 (coloured-cycles-lyndon Proposition 1.2 iii); a polynomial that is integer-valued at k + 1 consecutive integers is an integer combination of the binomial polynomials C(x, i), i ≤ k, so it is integer-valued on ℤ. Then (a) and induction on n give c_n ∈ ℤ[1/q]. (d) By (a) with n = p, c_p ≡ −c₁·λ_p(q)/q = −c₁(q^{p−1} − 1)/p (mod ℤ). If p ∤ q, Fermat gives p | q^{p−1} − 1. If p | q, then −(q^{p−1} − 1) ≡ 1 (mod p), so the numerator −c₁(q^{p−1} − 1) is prime to p. (e) is (c) at q = −b. ∎</p>
+<p>Part (d) for p | q is formal-group-addition-laws Theorem 4.1 at k = 1 (where it was proved by the orbit count of one p-cycle); the general case of (a) gives c_{p^k} modulo ℤ exactly, in terms of the c_{p^i} with i &lt; k.</p>
+<p><strong>Corollary 3.3 (independently proved; the b = −2 census explained).</strong> At b = −2 (q = 2) with c₁ = 1: c₂ ≡ 1/2, c₃ ∈ ℤ, and c₄ ≡ −(3 + c₂)/2 (mod ℤ), that is c₄ ≡ 1/4 when c₂ ≡ 1/2 (mod 2) and c₄ ≡ 3/4 when c₂ ≡ 3/2 (mod 2). With c₁ = 2, c₂, c₃ ∈ ℤ.</p>
+<p><em>Proof.</em> λ₂(2) = 1, λ₃(2) = 2, λ₄(2) = 3. (a) gives c₂ ≡ −c₁/2, c₃ ≡ −c₁, c₄ ≡ −(3c₁ + c₂)/2. ∎</p>
+<p><em>Computational evidence (W2).</em> All 127 genuine c₁ = 1 solutions through degree 4 and all 218 c₁ = 2 solutions through degree 3 of the formal-group-addition-laws census satisfy Theorem 3.1 with the orbit counts of their logarithms computed directly, and their c-vectors fall into exactly the two residue classes (0, 1/2, 0, 1/4) and (0, 1/2, 0, 3/4) (c₁ = 1), respectively (0, 0, 0) (c₁ = 2). The census record described c₄ only as "odd quarters": Corollary 3.3 pairs the quarter with c₂ (c₂ = 1/2 occurs with c₄ ∈ {1/4, 5/4}, c₂ = 3/2 with c₄ ∈ {3/4, 7/4, 11/4, 15/4}). The ten c₁ = 1 cut-law solutions through degree 5 satisfy o_n = c_n, and Theorem 3.1 holds on every basis vector of every lattice in §4. Replacing λ_k by the count ν_k of all necklaces breaks the formula on the census (mutation detected).</p>
+<h2 id="4-the-virtual-solution-lattices-across-b">4. The virtual solution lattices across b<a class="headerlink" href="#4-the-virtual-solution-lattices-across-b" title="Permanent link">&para;</a></h2>
+<p><strong>Proposition 4.1 (independently proved).</strong> For every b and N, the cycle-index image of A_N(b), in the coordinates (α₁, …, α_N), lies in the lattice P_N(b) of α for which Σ_j α_j ℓ_b(x_j), truncated at degree N, has an integer number of S_λ-orbits for every Young subgroup S_λ (λ ⊢ n ≤ N), and P_N(b) lies in the lattice O_N(b) cut out by the conditions at S_λ = S_n alone, which are o_n ∈ ℤ.</p>
+<p><em>Proof.</em> The number of orbits of S_λ on a virtual S_n-set X is (1/|S_λ|) Σ_{σ∈S_λ} fix_X(σ) (Burnside, additive in X), an integer, and it is a linear function of the coefficients of Z_X. P ⊆ O by restricting the conditions. ∎</p>
+<p><em>Remark.</em> By <a href="../pointwise-collective/">pointwise-collective</a> Theorem 1 the Young orbit counts determine the cycle index, and every orbit count at any subgroup is a fixed rational combination of the cyclic marks. An α in P_N(b) has integral Young orbit counts, so its truncated series is the cycle index of some virtual S_n-set in each degree (the h_λ, which are the permutation characters of the S_n/S_λ, span the integral symmetric functions), and so it has integral orbit counts at every subgroup. P_N(b) is therefore also the lattice where <em>all</em> orbit counts are integral. The computation of §4 shows that for these particular series the single count at S_n already forces the rest.</p>
+<p><strong>Computational evidence (W3, exact integer lattices).</strong> The additive b-law through degree N as an integer matrix on ⊕_{k≤N} B(S_k), built for b ≥ 0 by summing over the K-invariant partial matchings between the two sorts (pairs weighted m^{#orbits}) and for b &lt; 0 by the K-invariant list assignments (weighted m^{#orbits on the listed points}).</p>
+<table>
+<thead>
+<tr>
+<th>b</th>
+<th>N</th>
+<th>rank A_N(b) (= Σ_{k≤N} t(k))</th>
+<th>truncation index</th>
+<th>truncation kernel</th>
+<th>cycle-index image = P_N(b) = O_N(b)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>1–4</td>
+<td>1, 2, 4, 9</td>
+<td>1</td>
+<td>T_N</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>1</td>
+<td>1–5</td>
+<td>1, 2, 4, 9, 14</td>
+<td>1</td>
+<td>T_N</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>0</td>
+<td>1–4</td>
+<td>1, 2, 4, 9</td>
+<td>1 (proved for all N)</td>
+<td>T_N</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>−1</td>
+<td>1–5</td>
+<td>1, 2, 4, 9, 14</td>
+<td>1</td>
+<td>T_N</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>−2</td>
+<td>1–5</td>
+<td>1, 2, 4, 9, 14</td>
+<td>1</td>
+<td>T_N</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>−3</td>
+<td>1–4</td>
+<td>1, 2, 4, 9</td>
+<td>1</td>
+<td>T_N</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table>
+<p>The b = −1 row reproduces cut-law-logarithm §3. Logarithms of the known genuine solutions ((1 + bX)^r for r = 1, 2; L(mX) and S(mX) for b = −m) lie in the kernels, and for b ≠ 0, E of basis vectors and of a mixed combination of each lattice solves the multiplicative b-law through degree 4 (W1); at b = 0 the witness checks E(2E₂ − X²). So through these degrees: <strong>the cycle data of the virtual solutions of every b-law are exactly the c with integer necklace transform</strong>, every integer sequence (o₁, …, o_N) being the orbit counts of the logarithm of some virtual solution; and the positive cones differ wildly (a ray at b ≥ 1, the irregular censuses at b = −1 and b = −2) inside lattices of the same rank.</p>
+<p><strong>Proposition 4.2 (independently proved; a b-independent reduction).</strong> Fix b and N ≥ 2, and suppose the truncation A_N(b) → A_{N−1}(b) is onto and the cycle-index image of A_{N−1}(b) is O_{N−1}(b). Then the cycle-index image of A_N(b) is O_N(b) if and only if some element of T_N has N fixed points of the N-cycle (equivalently, α_N(T_N) = ℤ).</p>
+<p><em>Proof.</em> For F ∈ T_N every non-identity cyclic subgroup other than that of an N-cycle is intransitive, so fix_F(σ) = 0 unless σ is an N-cycle, Z_F = α_N x_N, and o_N(F) = α_N. The projection of O_N(b) to the first N − 1 coordinates is O_{N−1}(b) (the condition o_N ∈ ℤ fixes α_N modulo ℤ given α₁, …, α_{N−1}, since o_N = α_N + terms in lower α), and so is the image of A_N(b) by the hypotheses. The fibre of O_N(b) over 0 is {α_N ∈ ℤ}; the fibre of the image over 0 is α_N of the kernel of the truncation, which is α_N(T_N) by Proposition 2.1. ∎</p>
+<p>The condition on T_N does not mention b. The witness finds α_N(T_N) = ℤ for N ≤ 5 (the gcd of α_N over a basis of T_N is 1).</p>
+<h2 id="5-reading">5. Reading<a class="headerlink" href="#5-reading" title="Permanent link">&para;</a></h2>
+<p>The two concurrent records approached the same family from opposite sides. formal-group-addition-laws found one cycle-index theorem for all b but treated integrality of the c_j at b = −1 as open, and proved non-integrality at b = −m, p | m from one orbit count. cut-law-logarithm proved integrality at b = −1 by the virtual logarithm but only for that b. Put together, the logarithm makes every member of the family a ℤ-linear law with the same degree-by-degree shape (kernels T_N, ranks Σ t(k) through the computed degrees), and the only b-dependent link between the lattice and the cycle index is the necklace transform o = (1/q) λ(q) ∗ c of Theorem 3.1. At q = 1 there are no primitive necklaces of length k ≥ 2 over one letter, the transform is the identity, and the c_j are orbit counts; for q ≥ 2 the Lyndon words of length k over q letters are exactly what shifts c_{jk} off the integers. Which solutions are genuine is a question about positive cones, not about the laws.</p>
+<h2 id="6-open">6. Open<a class="headerlink" href="#6-open" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Whether every truncation A_N(b) → A_{N−1}(b) is onto for all N and b (proved at b = 0; computed through degree 4 or 5 for six values of b).</li>
+<li>Whether α_N(T_N) = ℤ for every N (Proposition 4.2; true for N ≤ 5). This is a question about the Burnside ring of S_N alone: a virtual S_N-set with marks zero at all intransitive subgroups and mark N at the cyclic group of an N-cycle.</li>
+<li>A species-level meaning for the necklace transform: an isomorphism of virtual species, natural in the solution, whose type-series shadow is Theorem 3.1 (at q = m ≥ 1 the factors (1 − t^{jk})^{−λ_k(m)} suggest Lyndon words over m colours, as in the bijective proof of the cyclotomic identity in coloured-cycles-lyndon §5).</li>
+<li>The positive cone {F ∈ A_b : E(F) genuine} for b = −2, now a positivity question over a lattice whose cycle-index image is known.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../formal-group-addition-laws/">Addition laws along a formal group: G(X ⊕_b Y) ≅ G(X)·G(Y), from multiplicative species to the cut law and beyond</a> — declared dependency; cited in the record's fields</li>
+<li><a href="../product-cancellation/">Cancellation for the product of species, through unique factorisation of molecular species</a> — cited in the record's fields</li>
+<li><a href="../coloured-cycles-lyndon/">Coloured cycles and Lyndon words: types, automorphisms, factorisation and the cyclotomic identities</a> — declared dependency; cited in the record's fields; cited in the argument</li>
+<li><a href="../multiplicative-species/">Multiplicative species: F(X + Y) ≅ F(X)·F(Y) is classified by totally positive integer polynomials</a> — declared dependency; cited in the argument</li>
+<li><a href="../multisort-species/">Multisort species: equivalence of definitions, partial-derivative calculus, types by a sort, polynomiality, and exhaustive naturality checks</a> — cited in the record's fields</li>
+<li><a href="../pointwise-collective/">Pointwise against collective evaluation: orbit counts see exactly the cycle index</a> — declared dependency; cited in the argument</li>
+<li><a href="../species-axioms-and-cycle-types/">Species as S_n-sets: functoriality, isomorphism types, cycle types of transport</a> — declared dependency; cited in the argument</li>
+<li><a href="../cut-law-logarithm/">The cut law is the exponential of a linear law: logarithms, integrality and the group of solutions</a> — declared dependency; cited in the record's fields</li>
+<li><a href="../mark-calculus/">The mark calculus: every operation on tables of marks, and the invariants it leaves</a> — cited in the record's fields</li>
+<li><a href="../two-sort-species/">Two-sort species: functions, octopuses, mixed permutations, graphs, cutting cycles and types according to a sort</a> — cited in the record's fields</li>
+</ul>
+<p><strong>Used by</strong></p>
+<ul>
+<li><a href="../formal-group-addition-laws/">Addition laws along a formal group: G(X ⊕_b Y) ≅ G(X)·G(Y), from multiplicative species to the cut law and beyond</a> — cited in the argument</li>
+<li><a href="../cut-law-logarithm/">The cut law is the exponential of a linear law: logarithms, integrality and the group of solutions</a> — cited in the argument</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/109c6d31ad1da72a194624dbaaa1b881721ae4ce/research/structural-identities/addition-law-logarithms/witness.py"><code>research/structural-identities/addition-law-logarithms/witness.py</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/109c6d31ad1da72a194624dbaaa1b881721ae4ce/research/structural-identities/addition-law-logarithms/witness-output.txt"><code>research/structural-identities/addition-law-logarithms/witness-output.txt</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/109c6d31ad1da72a194624dbaaa1b881721ae4ce/research/structural-identities/addition-law-logarithms/log.md"><code>research/structural-identities/addition-law-logarithms/log.md</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/109c6d31ad1da72a194624dbaaa1b881721ae4ce/research/structural-identities/addition-law-logarithms/findings.tsv"><code>research/structural-identities/addition-law-logarithms/findings.tsv</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>
