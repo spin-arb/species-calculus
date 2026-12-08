@@ -75,6 +75,6 @@ The cut law looked like a multiplicative constraint with a large and irregular s
 
 ## 5. Open
 
-- Whether every truncation A_N → A_{N−1} is onto for all N (true through N = 5). Equivalently: whether every family of virtual S_n × S_m-sets that the law prescribes, compatible on the Young subgroups S_a × S_b × S_c, is the restriction of a virtual S_N-set. Degree 6 was not run (the frozen budget allowed it only if the S₆ subgroup tables built within 15 minutes with the inherited enumerator).
+- Whether every truncation A_N → A_{N−1} is onto for all N (true through N = 5). The same question for every member of the formal-group family: kernels are T_N for every b, truncations are onto at b = 0 for all N, and computed onto through degree 4 or 5 for b ∈ {2, 1, −1, −2, −3}; with onto truncations, the cycle-index image is the full orbit-count lattice exactly when α_N(T_N) = ℤ, a b-independent condition ([addition-law-logarithms](addition-law-logarithms.md) Propositions 2.1, 4.2). Equivalently: whether every family of virtual S_n × S_m-sets that the law prescribes, compatible on the Young subgroups S_a × S_b × S_c, is the restriction of a virtual S_N-set. Degree 6 was not run (the frozen budget allowed it only if the S₆ subgroup tables built within 15 minutes with the inherited enumerator).
 - A canonical basis of A, for instance one additive solution starting with each transitive S_N-set, and a description of the positive cone {F ∈ A : E(F) genuine}.
 - The genuine census beyond degree 5, now reducible to a positivity search over a lattice of known rank.
