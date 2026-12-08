@@ -1,0 +1,36 @@
+W1 families: 5455; N_dep < N_arr in 1780 (first ('a', 'ab')), N_dep > N_arr in 1780 (first ('a', 'ba'))
+C2 control (append on departure floors): 19008 mismatches (must be > 0)
+W2 evaluations compared: 66159; C3 control (o_min order): 41719 mismatches (must be > 0)
+W3 (column, base) cases: 34802
+W3 species-level departure nodes < row-coordinate nodes in 8646 cases (first ('aba', 0, 3, 2, 3)); species cells < row cells in 6948
+W3 dep strict: 64628 exterior classes, 0 not row intervals, in 0 cases (a smallest: None)
+W3 dep incl: 66564 exterior classes, 28 not row intervals, in 28 cases (a smallest: ('bcbaaa', 3, 6))
+W3 arr strict: 60302 exterior classes, 4242 not row intervals, in 3992 cases (a smallest: ('baba', 1, 3))
+W3 arr incl: 63498 exterior classes, 1602 not row intervals, in 1410 cases (a smallest: ('bacb', 1, 3))
+W3 mibz2 witness L=babaa B=[3,5): LF=[3, 0, 4, 1, 2]
+
+    51744  C1 commutative: prepend = append
+        1  C2 detected
+        1  C3 detected
+     5455  W1 N_dep(rho F) = N_arr(F)
+    15840  W1 arrival exit = V
+    51744  W1 arrival law = hhat(text prefix)
+    39808  W1 arrival payload node-constant
+     5455  W1 cells = image of (dep, arr)
+    15840  W1 departure exit = V
+    51744  W1 departure in M^op on rho = arrival in M
+    51744  W1 departure law = hhat(history)
+    39808  W1 departure payload node-constant
+    39808  W1 remaining value takes <= m values (T)
+    39808  W1 remaining value takes exactly m values (free)
+     5455  W1 |C|-N_arr = sum(m'-1)
+     5455  W1 |C|-N_dep = sum(m-1)
+    25181  W2 concatenation natural
+    66159  W2 evaluation of L o L+ = evaluation of concatenation
+   148689  W2 hist = earlier blocks + inner hist
+    97852  W3 V = L-evaluation of the excursion
+    34802  W3 species cells <= row cells
+    34802  W3 species nodes <= row nodes
+        1  W3 strict arrival non-convexity witnessed
+    34802  W3 strict departure classes are row intervals
+total checks 861998; failures 0
