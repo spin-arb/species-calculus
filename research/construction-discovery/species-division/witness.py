@@ -34,8 +34,9 @@ W3  divisibility by an atom (Theorem 2): for every molecular X^n/H, n <= 6,
     splits H; species F (random sums) are divisible by X iff each summand is.
 W4  right division Q∘G = F (Theorem 3): random G (lowest degree d = 1, 2),
     random species Q; the top-down procedure recovers Q; for G = X + G_+ the
-    quotient equals F∘G^<-1>, with G^<-1> computed independently by fixed-point
-    iteration R = X - G_+∘R; examples: Q∘E_+ for F = L, C, S (permutations)
+    quotient equals F∘R, with R computed independently by fixed-point
+    iteration R = X - G_+∘R (substitution with a virtual inner argument by the
+    mark formula extended linearly; computational only); examples: Q∘E_+ for F = L, C, S (permutations)
     and Q∘X^2 for F = E(X^2).
 W5  the one-block lemma (Lemma 4): for homogeneous A (degree e), B (degree
     j > e) and homogeneous G_m, the degree-((m-1)e + j) part of
@@ -43,13 +44,17 @@ W5  the one-block lemma (Lemma 4): for homogeneous A (degree e), B (degree
 W6  left division G∘Q = F (Theorem 5): random G (m = 1, 2, 3), random Q;
     the procedure (homogeneous lowest step by finite enumeration, then product
     division by P = G_m'∘Q_e) recovers Q; obstructions: E_2∘Q = E_2 + X^3
-    (no rational Q: the degree-4 step asks X | E_2(X^2)), confirmed by solving
-    the degree-4 linear system directly; E_+∘Q = F for F = L_+ gives a virtual
-    quotient with a negative multiplicity.
+    (no species Q; the degree-4 step X.Q_3 = -E_2(X^2) has no rational
+    solution), confirmed by solving the degree-4 linear system directly;
+    E_+∘Q = L_+ meets a negative multiplicity.
 W7  Cartesian division G x Q = F (Theorem 6): for n <= 4, every G_n with at
     most two orbits and every F_n = G_n x Q_n with Q_n of at most two orbits:
     the restriction criterion, the finite enumeration of S_n-sets of size
-    |F[n]|/|G[n]| and the marks agree; the local-global obstruction
+    |F[n]|/|G[n]| and the marks agree; targets that pass every per-stabiliser
+    test but have no species solution are counted (n <= 3: G <= 2 orbits,
+    F <= 5 orbits, each with a virtual solution found and multiplied back;
+    n = 4: F <= 3 orbits; G always with two stabiliser classes, since with
+    one class the per-stabiliser test is the full test); the local-global obstruction
     (X.E_2 + C_3) x Q = X^3 + 3 X.E_2: each stabiliser's restriction is
     realisable separately, a virtual solution exists, no species solution;
     count of such obstructions over the range.
@@ -757,12 +762,19 @@ def w7():
                     ok(all(marks({n: A}, n)[k] == marks(Q, n)[k] for k in range(NC[n])
                            if any(subconj(n, k, h) for h in G[n])), "restriction criterion")
                 tot += 1
-            # targets F with integral mark quotients but no species solution
-            for ff in itertools.combinations_with_replacement(range(NC[n]), 2 if n < 4 else 1):
-                F = {n: {}}
-                for a in ff: F[n][a] = F[n].get(a, 0) + 1
-                if not cdiv(F, G, n) and cdiv(F, G, n, local=True) and virtual_cdiv(F, G, n) is not None:
-                    obstr.append((n, g, ff))
+            # targets F (n <= 3: at most 5 orbits; n = 4: at most 3) that pass every
+            # per-stabiliser test but have no species solution
+            if len(set(g)) < 2 or n == 4 and len(g) > 2: continue   # one stabiliser class: per-stabiliser = global
+            for r in range(1, 6 if n <= 3 else 4):
+                for ff in itertools.combinations_with_replacement(range(NC[n]), r):
+                    F = {n: {}}
+                    for a in ff: F[n][a] = F[n].get(a, 0) + 1
+                    G = {n: {}}
+                    for a in g: G[n][a] = G[n].get(a, 0) + 1
+                    if not cdiv(F, G, n) and cdiv(F, G, n, local=True):
+                        V = virtual_cdiv(F, G, n) if n <= 3 else "not searched"
+                        if n <= 3: ok(V is not None and eq(cart(G, {n: V}, n), F), "obstruction has a virtual solution")
+                        obstr.append((n, g, ff, V))
     # the named instance
     G = sadd(prod_marks(X, E2), C3); F = sadd(Xn(3), scale(prod_marks(X, E2), 3))
     ok(cdiv(F, G, 3) == [], "no species Q")
@@ -777,13 +789,17 @@ def w7():
     except AssertionError: det = True
     MUT = None
     ok(det, "mutation M3 detected")
-    print("W7 Cartesian division: %d planted equations; %d local-global obstructions (n <= 4, G <= 2 orbits); "
+    print("W7 Cartesian division: %d planted equations; %d local-global obstructions (G with two stabiliser classes; F <= 5 orbits for n <= 3, <= 3 for n = 4); "
           "named instance: virtual Q = %s; M3 detected %s" % (tot, len(obstr), V, det))
+    print("  degree-3 classes:", [(h, sorted(REPS[3][h][0])) for h in range(NC[3])])
     return obstr
 
 def main():
     w0(); w1(); w2(); w3(); w4(); w5(); R = w6(); ob = w7()
-    print("first obstructions:", ob[:6])
+    for n in (2, 3, 4):
+        on = [o for o in ob if o[0] == n]
+        print("  degree %d: %d obstructions; smallest target %s" % (n, len(on), min(on, key=lambda o: len(o[2]))[1:] if on else None))
+    print("  degree-4 classes:", [(h, sorted(REPS[4][h][1])) for h in range(NC[4])])
     print("checks %d, failures 0, %.0f s" % (checks, time.time() - T0))
 
 if __name__ == "__main__":
