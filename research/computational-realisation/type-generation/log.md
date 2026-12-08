@@ -22,3 +22,14 @@ Investigation `computational-realisation--type-generation`, mechanism `bll2013:1
 **Budget.** About 3 hours of session time; witness under 5 minutes.
 
 ## Attempts
+
+### Attempt 1 (2026-12-08): one module, rules per operation, definitional oracle
+
+`typegen.py` implements count, definitional enumeration, transport, rank/unrank and types for 1, X, E, E_k, L, C, S, +, ·, ∘, ′, •, × and guarded recursion. Types carry a representative, generators of its automorphism group and the group order. Substitution uses Schreier orbits of colourings under Aut(t), with the multiset/Young shortcut when Aut(t) = S_k.
+
+- First quick run: 7578 checks, 2 failures, both in the mutation section and both mis-aimed tests, not wrong rules: (i) `comp-no-orbits` was applied to E(C), whose outer group is full, so the Young shortcut ran and the mutated generic path was never exercised; moved to C(C). (ii) `asm-no-anchor` (choose the first block among all j-subsets of positions) is *identical* to the anchored rule, because in lexicographic order the first C(n−1, j−1) j-subsets of [n] are exactly those containing 0; replaced by `asm-anchor-last` (unrank anchors at the last label, rank at the first). Both now detected. Recorded, not hidden: the frozen rule's five-mutation minimum was met only after re-aiming.
+- `Comp.enum` first recursed without end on P = X + E₂(P) (it enumerated G on the one-block partition before learning that F[1] is empty); fixed by skipping partitions with |F_k| = 0, still definitional.
+- Deviation from the frozen rule, stated: × type generation enumerates S_n, so the series check for species involving × is to degree 7 (6 for S×S and A×A), not 10; nested ′ and ∘ over S to degree 9; brute force for A×A to n = 4, A′ and C′(A), C•(A) to n = 5. The full run takes 177 s, inside the 5-minute budget.
+- Full run: 5433 checks, 0 failures (`witness-output.txt`). Molecular cross-check (§4) agrees for A, P, A_L in every degree ≤ 7. Beyond brute force (§6) to n = 13: labelled counts recovered from Σ n!/|Aut| are exact for A, P, A_L; type counts equal the cycle index; asymmetric rooted trees 1, 1, 1, 2, 3, 6, 12, 25, 52, 113, 247, 548, 1226 (n = 1, …, 13); P has no asymmetric type for n ≥ 2; every plane tree is rigid.
+
+Verdict under the frozen rule: (a)–(f) met on every species and order checked, with the scope deviation above. Proofs of the rules are in library/realisations/type-generation.md §§1–2.
