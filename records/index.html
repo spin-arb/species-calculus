@@ -1105,6 +1105,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#graded-restriction" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        A code graded by the number of pieces for restriction under substitution
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#type-generation" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -3283,6 +3294,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../graded-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  A code graded by the number of pieces for restriction under substitution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../type-generation/" class="md-nav__link">
         
   
@@ -4403,6 +4441,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#graded-restriction" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        A code graded by the number of pieces for restriction under substitution
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#type-generation" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -4515,7 +4564,7 @@
 <div class="eyebrow">Species calculus · Library</div>
 
 <h1 id="records">Records<a class="headerlink" href="#records" title="Permanent link">&para;</a></h1>
-<p>All 77 records in the canonical library, generated from <code>library/</code> at build time. Each page shows the record's statement, standing, source locators, argument and evidence exactly as the record gives them.</p>
+<p>All 78 records in the canonical library, generated from <code>library/</code> at build time. Each page shows the record's statement, standing, source locators, argument and evidence exactly as the record gives them.</p>
 <h2 id="operators">Operators<a class="headerlink" href="#operators" title="Permanent link">&para;</a></h2>
 <h3 id="cardinality-restriction"><a href="../cardinality-restriction/">Cardinality restriction: multisection, interaction laws and residue-graded recursion</a><a class="headerlink" href="#cardinality-restriction" title="Permanent link">&para;</a></h3>
 <div class="record-summary">
@@ -5003,6 +5052,13 @@
 <p><strong>Standing.</strong> mixed, marked per assertion. Finite checks in research/species-foundations/ch1-section-1-1/witness.py (126 933 checks, 0 failures, about 7 s; six named mutations, each detected) and cancellation.py (§8). §4–§6 are an independent concurrent derivation agreeing with <a href="../species-descriptions/">species-descriptions</a>, merged first; that is a second computation, not a review. No second reader.</p>
 </div>
 <h2 id="realisations">Realisations<a class="headerlink" href="#realisations" title="Permanent link">&para;</a></h2>
+<h3 id="graded-restriction"><a href="../graded-restriction/">A code graded by the number of pieces for restriction under substitution</a><a class="headerlink" href="#graded-restriction" title="Permanent link">&para;</a></h3>
+<div class="record-summary">
+<p>(1) <strong>Encoding.</strong> For M ≥ N, φ_M is injective and strictly order-preserving (lexicographic order on (q, r)) on {(0, 0)} ∪ {(q, r) : 1 ≤ r ≤ q ≤ N}, and R_M is closed under addition inside [0, M²) (Lemma 1.1). (2) <strong>Grades under an inflation.</strong> Every type of every node evaluated at a context below an inflation with parameter M, of order N &lt; M², has N = φ_M(q, r) ∈ R_M, with r the number of letters of W̃ in it and q the sum of their W-orders; letters directly at W̃ have orders mM + 1 (Lemma 1.2). (3) <strong>The inflation code is the graded code.</strong> The univariate count of F∘W̃ at order φ_M(n, k) is t(n, k) for every M &gt; n, and every rank that operation-types' code assigns there is independent of M: the codes use only counts at orders, the order relation, addition, and division of an order by an integer d, and φ_M carries each of these to the bivariate grading (for d, a non-zero term needs d | q and d | r) (Theorem 2.1). So a code "graded by k directly" adds no mathematics: the factor n of operation-types' Q6 is cost, not content. (4) <strong>The code.</strong> <code>graded.py</code> runs operation-types' ranking unchanged except that (i) M is the least power of two exceeding n, so one inflated context serves a band of orders; (ii) every loop over argument orders below an inflation runs over the candidate orders only (mM + 1 directly at W̃, R_M below it); (iii) coefficients at orders outside R_M return 0 without recursion; (iv) Lyndon words are counted by s·lyn(s) = Σ_{d|s} μ(s/d) p(d), p(d) = Σ_m m a_m ℓ_{d−m}, and the lexicographic Lyndon counter keeps its series on R_M. It gives the same bijection as operation-types §3 (same type at every rank, the inflation parameter erased) and every t(n, k) from one context (Theorem 2.2, Proposition 2.3). (5) <strong>Cost</strong> (observation, one machine): E_even∘C at n = 40 needs 0.47 s of counts against 39.6 s for operation-types' code (unrank 0.007 s against 3.8 s); C_odd∘A at n = 40 needs 0.19 s against 5.1 s (unrank 0.015 s against 16.9 s); the candidate loops (ii) and, for cycles, the sparse Lyndon counter (iv) account for most of it (§3).</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> independently proved, marked on each assertion; the finite checks are computational evidence. No second reader.</p>
+</div>
 <h3 id="type-generation"><a href="../type-generation/">Algorithmic descriptions realised: ranking labelled structures and generating isomorphism types with their automorphism groups</a><a class="headerlink" href="#type-generation" title="Permanent link">&para;</a></h3>
 <div class="record-summary">
 <p>(1) Every species F built from 1, X, E, E_k, L, C, S by +, ·, ∘ (G[∅] = ∅), ′, • and ×, and by guarded recursion (A = X·E(A), P = X + E₂(P), A_L = X·L(A_L)), has an explicit ranking rk_U, computed from the counting sequences of the operands alone, that is natural for order-preserving relabelling: σ·un_U(r) = un_{σU}(r). This is exactly what <a href="../literature/#bll-2013"><code>bll-2013</code></a> §1.1.4 asks of an algorithmic description, and it gives uniform random generation as un_U of a uniform integer. (2) The isomorphism types of F, with generators and orders of their automorphism groups, are produced from those of the operands by five rules: pairs for ·; Aut(t)-orbits of G-type colourings for ∘, with |Aut| = |Stab_{Aut(t)}(c)|·Π_i |Aut(c(i))|; Aut(t)-orbits of points for ′ and •, with the point stabiliser as automorphism group; double cosets Aut(t₁)\S_n/Aut(t₂) for ×, with Aut = Aut(t₁) ∩ σAut(t₂)σ⁻¹. The type counts so obtained are the source's type generating series (Thm 1.13 b with Prop. 2.3, 2.10, Thm 2.15, Prop. 2.25, 2.33, 2.38), and Σ_t n!/|Aut(t)| = |F[n]|. (3) The automorphism groups are explicit, so the molecular decomposition of F (molecular-algebra §1) is read off by classifying them; for A, P and A_L it agrees with molecular-algebra's group-theoretic computation through degree 7. <a href="https://github.com/spin-arb/species-calculus/blob/ae91f085edaae8c4afb76151d12505980f3758c6/research/computational-realisation/type-generation/typegen.py">typegen.py</a> realises all of this; <a href="https://github.com/spin-arb/species-calculus/blob/ae91f085edaae8c4afb76151d12505980f3758c6/research/computational-realisation/type-generation/witness.py">witness.py</a> checks it.</p>
