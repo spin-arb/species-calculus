@@ -1,0 +1,2533 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="(1) The quotient is a species. F/Γ with the induced transport is a species; F → F/Γ is a natural epimorphism through which every natural transformation of F constant on Γ-orbits factors uniquely; only Γ modulo the kernel of its action matters. (2) Series. For commuting actions of Γ and σ on a …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/group-action-quotients/">
+      
+      
+      
+        <link rel="prev" href="../polarization-operators/">
+      
+      
+        <link rel="next" href="../site-pointing/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Quotients of species by a group of natural automorphisms - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Quotients of species by a group of natural automorphisms
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../associated-series/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associated series from transport
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-newton-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../product-cancellation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cancellation for the product of species, through unique factorisation of molecular species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-cancellation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cancellation for the substitution of species, through the shift S ↦ S(1 + X)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Chapter 1's open exercises
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../colouring-identity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Colouring
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compositional-roots/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compositional roots are unique
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cut-and-glue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cutting a permutation's cycles and gluing them back
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Derivative exercises of the 2013 manuscript
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../graph-edge-equations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Do Knuth's graph equations characterise the graph species?
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../induced-cycle-arithmetic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Induced cycle arithmetic
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multiplicative-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multiplicative species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort combinatorial Newton iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../polarization-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Polarization operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Quotients of species by a group of natural automorphisms
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Quotients of species by a group of natural automorphisms
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-γ-species-and-the-quotient" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Γ-species and the quotient
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-burnside-for-commuting-actions-and-the-series-of-fγ" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Burnside for commuting actions, and the series of F/Γ
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-the-γ-cycle-index-of-the-operations" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. The Γ-cycle index of the operations
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-which-operations-commute-with-the-quotient" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Which operations commute with the quotient
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-worked-quotients" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Worked quotients
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-unordered-powers" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Unordered powers
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-limits-and-open-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Limits and open questions
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../site-pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Site pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-descriptions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Six ways to give a species, and what each must deliver
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-axioms-and-cycle-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species as S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-fixed-points/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species fixed by differentiation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../structured-words-and-relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structured words, structured relations and pure complexes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Substitution of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sum-and-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Sum and product of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../arithmetic-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The arithmetic product
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ordered-label-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The calculus on totally ordered label sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative calculus, condensed
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dissymmetry-trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The dissymmetry identity for trees
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../introduction-survey/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The introduction's mathematics
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mark-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The mark calculus
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../series-invariant-hierarchy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The three series as invariants of isomorphism (bll-2013 §1.2)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-cut-law/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The two-sort cut law G(X+Y) ≅ G(X)·G(Y·L(X))
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-plethysm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The weighted k-sort plethysm
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-function-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species, further notes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort through any substitution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multisort-operations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted multisort operations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-species-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted species in practice
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-presentations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ways of presenting a species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../type-generation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithmic descriptions realised
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../polya-sampling/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exactly uniform isomorphism types from type-series recurrences
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fixed-structures/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structures fixed by a permutation, ranked naturally; exact uniform generation of isomorphism types
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-γ-species-and-the-quotient" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Γ-species and the quotient
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-burnside-for-commuting-actions-and-the-series-of-fγ" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Burnside for commuting actions, and the series of F/Γ
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-the-γ-cycle-index-of-the-operations" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. The Γ-cycle index of the operations
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-which-operations-commute-with-the-quotient" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Which operations commute with the quotient
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-worked-quotients" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Worked quotients
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-unordered-powers" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Unordered powers
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-limits-and-open-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Limits and open questions
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>group-action-quotients</code></div>
+
+<h1 id="quotients-of-species-by-a-group-of-natural-automorphisms">Quotients of species by a group of natural automorphisms<a class="headerlink" href="#quotients-of-species-by-a-group-of-natural-automorphisms" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>(1) <strong>The quotient is a species.</strong> F/Γ with the induced transport is a species; F → F/Γ is a natural epimorphism through which every natural transformation of F constant on Γ-orbits factors uniquely; only Γ modulo the kernel of its action matters. (2) <strong>Series.</strong> For commuting actions of Γ and σ on a finite set, the number of σ-stable Γ-orbits is (1/|Γ|) Σ_γ fix(γσ) (Lemma 1). Hence Z_{F/Γ} = (1/|Γ|) Σ_{γ ∈ Γ} Z^γ_F; |(F/Γ)[n]| = (1/|Γ|) Σ_γ fix_{F[n]}(γ); the types of F/Γ are the orbits of Γ × S_n on F[n], counted by Z_{F/Γ}(x, x², …). Z^γ_F depends only on the conjugacy class of γ. (3) <strong>Γ-cycle index of the operations</strong> (diagonal action): Z^γ_{F+G} = Z^γ_F + Z^γ_G; Z^γ_{F·G} = Z^γ_F Z^γ_G; Z^γ_{F×G} = Z^γ_F × Z^γ_G (Hadamard: a_λ b_λ z_λ); Z^γ_{F′} = ∂Z^γ_F/∂p₁; Z^γ_{F•} = p₁ ∂Z^γ_F/∂p₁; and, for G[∅] = ∅, <strong>Z^γ_{F∘G} = Z^γ_F[p_k := Z^{γ^k}_G(p_k, p_{2k}, p_{3k}, …)]</strong>, with γ^k, not γ, in the k-th slot. (4) <strong>Commuting with the quotient.</strong> With Γ acting on F only: (F + G)/Γ ≅ F/Γ + G/Γ (diagonal), (F/Γ)′ ≅ F′/Γ, (F/Γ)• ≅ F•/Γ, (F/Γ)·H ≅ (F·H)/Γ, (F/Γ) × H ≅ (F × H)/Γ, and (F/Γ)∘G ≅ (F∘G)/Γ (G[∅] = ∅), each by an explicit natural map. With diagonal action, (F·G)/Γ → (F/Γ)·(G/Γ) and (F∘G)/Γ → (F/Γ)∘(G/Γ) are natural epimorphisms and not isomorphisms in general: at n = 4, |(L·L)/C₂| = 60 against |(L/C₂)²| = 54, and at n = 3, |(L∘L₊)/C₂| = 12 against |(L/C₂)∘(L₊/C₂)| = 9. (5) <strong>Reversal.</strong> Z^r_L = (1 + p₁)/(1 − p₂); L/C₂ has n!/2 structures for n ≥ 2 and one type in every degree; (L/C₂)_n = S_n/⟨w₀⟩, w₀ the order-reversing involution. Z^r_C = p₁ + (p₁² + p₂)/2 + Σ_{n ≥ 3 odd} p₁p₂^{(n−1)/2} + Σ_{n ≥ 4 even} ½(p₂^{n/2} + p₁²p₂^{(n−2)/2}); <strong>C/C₂ ≅ X + E₂ + P</strong> with P the polygons, Z_{(C/C₂)_n} = Z(D_n) for n ≥ 3. (6) <strong>Complementation of graphs.</strong> fix(κ·G[σ]) = 2^{c₂(σ)} if every cycle of σ on 2-subsets has even length and 0 otherwise (c₂(σ) the number of those cycles); every such cycle is even <strong>iff every cycle of σ has length divisible by 4, except at most one fixed point</strong>. Hence the number s_n of self-complementary graph types is Σ_λ 2^{c₂(λ)}/z_λ over those λ ⊢ n, positive iff n ≡ 0, 1 (mod 4); κ acts freely on G[n] for n ≥ 2, so |(G/κ)[n]| = 2^{n(n−1)/2 − 1}; types of G up to complementation number (g_n + s_n)/2. (7) <strong>Unordered powers.</strong> For H ≤ S_k permuting the factors of F^k, Z^τ_{F^k} = Π_{cycles of τ, length ℓ} Z_F(p_ℓ, p_{2ℓ}, …), so <strong>Z_{F^k/H} = Z_H[Z_F]</strong> (plethysm by the cycle index of H) for every F, with or without F[∅] = ∅. If F[∅] = ∅, F^k/H ≅ (X^k/H)∘F, in particular F^k/S_k ≅ E_k∘F. If |F[∅]| = c, F^k/S_k ≅ Σ_{j=0}^{k} C(c + k − j − 1, k − j)·E_j(F₊); for example ℘/c ≅ E²/S₂ ≅ E + E₂(E₊).</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked on each assertion. No second reader.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> Γ a finite group. A <strong>Γ-species</strong> is a species F with an action of Γ on every F[U] that commutes with every transport: γ·F[σ](s) = F[σ](γ·s) for all bijections σ : U → V. Equivalently, a homomorphism from Γ to the group of natural automorphisms of F; equivalently, a functor from finite sets and bijections to finite Γ-sets. The <strong>quotient</strong> F/Γ has (F/Γ)[U] = F[U]/Γ (the set of Γ-orbits). For γ ∈ Γ the <strong>Γ-cycle index</strong> is Z^γ_F = Σ_n (1/n!) Σ_{σ ∈ S_n} fix(γ·F[σ]) p_σ, where fix counts fixed points on F[n], p_k (the source's x_k) is the k-th power-sum variable and p_σ = Π_k p_k^{σ_k}; Z^1_F = Z_F. Writing Z = Σ_λ a_λ p_λ, z_λ = Π_k k^{m_k} m_k! and fix_λ = z_λ a_λ. An operation on Γ-species is <em>diagonal</em> when Γ acts on every constituent structure at once. L, C, E, E_k, X, ℘, G: linear orders, cyclic orders (oriented cycles), sets, k-sets, singletons, subsets, simple graphs. F₊ = F − F[∅]·1. r is reversal (of a linear or cyclic order), κ complementation (of a graph's edge set in the 2-subsets), c complementation of a subset. "Γ-species" is a name used here only: the notion is known outside the admitted sources under that name, but no such work is admitted or was read, nothing below rests on it, and whether a result below is published is <em>unknown</em>.</p>
+<p><strong>Hypotheses.</strong> species of structures with finite F[U]; Γ finite. Substitution needs G[∅] = ∅ (Definition 2.14); the power quotients of (7) need nothing.</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9, re-fetched and verified 2026-12-08; printed page = PDF leaf − 4), read in extracted text (<code>pdftotext -layout</code>), for the definitions used, not for the operation: species and transport (Definition 1.3, p. 9), the series and Theorem 1.13 (§1.2, pp. 14–19), sum and product (Definitions 2.1, 2.9, pp. 29, 32), substitution (Definition 2.14, p. 37; Theorem 2.15, p. 39), derivative (Definition 2.22, p. 43), pointing (Definition 2.31, p. 47), Cartesian product (Definition 2.35, p. 51). A search of the 2013 text for "quotient", "complement", "group action", "acts on" and "action of" finds group actions only as the action of permutations on structures (for example pp. 1, 18, 83) and no quotient of a species by automorphisms. <a href="../literature/#bll-1998"><code>bll-1998</code></a> is not accessible to this participant; whether it treats Γ-species is <em>unknown</em>.</p>
+<p><strong>Dependencies.</strong> <a href="../species-descriptions/">species-descriptions</a> §4 (polygons P, the forgetful map C_{≥3} → P with fibres {c, c⁻¹}, Z_{P_n} = Z(D_n), and the alternative reading P′ = C modulo inversion, which §5 here identifies); <a href="../associated-series/">associated-series</a> (fix C[σ], Z_℘ = Z_E²); <a href="../induced-cycle-arithmetic/">induced-cycle-arithmetic</a> §2 (cycles of σ on 2-subsets); <a href="../derivative-as-restriction/">derivative-as-restriction</a> §2 (cycle-index twins, used in §7); <a href="../weighted-plethysm/">weighted-plethysm</a> §4 (the boundary G(0) ≠ 0 of substitution, which §6 here meets from another side); <a href="../molecular-algebra/">molecular-algebra</a> (molecular species X^n/H). Evidence in <a href="https://github.com/spin-arb/species-calculus/tree/828f8074c43abdbce4ccbcf01a71455badbbb123/research/structural-operations/group-action-quotients">research/structural-operations/group-action-quotients/</a> (<code>log.md</code>, <code>findings.tsv</code>, <code>witness.py</code>, <code>witness-output.txt</code>: 33 336 checks, 0 failures, about 15 s; three classes of deliberately wrong rules detected).</p>
+<p><strong>Record type.</strong> law (a structural operation not defined in either admitted source: Γ-species, the quotient F/Γ, its three series through Γ-cycle indices, the behaviour of the Γ-cycle index under the operations of <a href="../literature/#bll-2013"><code>bll-2013</code></a> ch. 2, which operations commute with the quotient, and worked quotients: polygons, graphs up to complementation, unordered powers)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/828f8074c43abdbce4ccbcf01a71455badbbb123/library/laws/group-action-quotients.md">library/laws/group-action-quotients.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-γ-species-and-the-quotient">1. Γ-species and the quotient<a class="headerlink" href="#1-γ-species-and-the-quotient" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> Let F be a Γ-species. Define (F/Γ)[U] = F[U]/Γ and (F/Γ)[σ](Γs) = Γ·F[σ](s). This is well defined: F[σ](γs) = γ·F[σ](s) lies in the orbit of F[σ](s). Functoriality is inherited from F, so F/Γ is a species. The projection q_U : s ↦ Γs is natural by the definition of the transport and is onto. If α : F → H is a natural transformation with α(γs) = α(s) for all γ, s, then ᾱ(Γs) = α(s) is well defined, natural, and the unique map with ᾱ∘q = α. If K is the kernel of Γ → Aut(F), K fixes every structure, so F/Γ = F/(Γ/K) with the same orbits; nothing below needs Γ to act faithfully. On U = ∅, (F/Γ)[∅] = F[∅]/Γ, and Γ may act non-trivially there (§5: on ℘[∅] = {∅}, complementation is trivial; on F^k with F[∅] of size c ≥ 2, swapping factors is not).</p>
+<p><em>Computational evidence:</em> for L, C (reversal), ℘ (complementation), G (complementation) and E³ (rotation of 3 colours), n ≤ 4: the action is a group action on each F[n], commutes with transport along generators of S_n, the orbits partition F[n], and the induced transport sends orbits to orbits (witness <code>sec1_species_axioms</code>).</p>
+<h2 id="2-burnside-for-commuting-actions-and-the-series-of-fγ">2. Burnside for commuting actions, and the series of F/Γ<a class="headerlink" href="#2-burnside-for-commuting-actions-and-the-series-of-fγ" title="Permanent link">&para;</a></h2>
+<p><strong>Lemma 1.</strong> <em>Independently proved.</em> Let Γ act on a finite set Ω and let σ be a permutation of Ω commuting with every γ ∈ Γ. Then σ permutes Ω/Γ, and the number of Γ-orbits O with σO = O is (1/|Γ|) Σ_{γ ∈ Γ} |Fix(γσ)|.</p>
+<p><em>Proof.</em> σ(γω) = γσ(ω), so σ maps orbits to orbits. Count the pairs (γ, ω) with γσω = ω. If such a pair exists then σω = γ⁻¹ω lies in the orbit O of ω, so σO = O. Conversely let σO = O and ω ∈ O; write σω = δω with δ ∈ Γ. Then γσω = ω iff γδ ∈ Stab(ω), a set of |Stab(ω)| = |Γ|/|O| elements γ. Summing over the |O| points of O gives |Γ| pairs for each σ-stable orbit and 0 for the others. ∎</p>
+<p><strong>Theorem 2.</strong> <em>Independently proved.</em> For a Γ-species F,</p>
+<p>Z_{F/Γ} = (1/|Γ|) Σ_{γ ∈ Γ} Z^γ_F,  (F/Γ)(x) = Σ_n (1/|Γ|) Σ_γ fix_{F[n]}(γ) xⁿ/n!,  T_{F/Γ}(x) = Z_{F/Γ}(x, x², x³, …).</p>
+<p><em>Proof.</em> Apply Lemma 1 to Ω = F[n] with σ acting as F[σ] (Γ commutes with it): fix (F/Γ)[σ] = (1/|Γ|) Σ_γ fix(γ·F[σ]). Multiply by p_σ/n! and sum over σ and n. The labelled series is the coefficient of p₁ⁿ (σ = id); the type series is Theorem 1.13 (p. 18) applied to the species F/Γ. Its types are the S_n-orbits on F[n]/Γ, that is, the orbits of Γ × S_n on F[n]. ∎</p>
+<p><em>Independently proved.</em> (a) fix(γ·F[σ]) depends only on the cycle type of σ: F[ρ] conjugates γ·F[σ] to γ·F[ρσρ⁻¹], since γ commutes with F[ρ]. (b) It depends only on the conjugacy class of γ: δ conjugates γ·F[σ] to δγδ⁻¹·F[σ], since δ commutes with F[σ]. (c) The Γ-cycle index alone is not Z_F: the quotient needs Z^γ for every γ. L with the trivial action and L with reversal have the same Z^1 and different quotients (L and L/C₂).</p>
+<p><em>Computational evidence:</em> for L, C (reversal), ℘ (complementation), E² and E³ (colour rotation) to n = 5, and G (complementation) to n = 4, the cycle index of F/Γ counted on explicit orbits (σ-stable orbits by direct transport) equals the Γ-average of brute-force Z^γ_F; its evaluation at p_k = x^k equals the number of Γ × S_n-orbits found by union-find; (a) holds summing over all σ ∈ S_n, n ≤ 4. <em>Mutation M2:</em> Z_F in place of the average is detected in 6 of 6 species (witness <code>sec2_burnside</code>).</p>
+<h2 id="3-the-γ-cycle-index-of-the-operations">3. The Γ-cycle index of the operations<a class="headerlink" href="#3-the-γ-cycle-index-of-the-operations" title="Permanent link">&para;</a></h2>
+<p>Γ acts diagonally: on (F + G)[U] summand-wise; on (F·G)[U] by γ(U₁, f, g) = (U₁, γf, γg); on (F × G)[U] by γ(f, g) = (γf, γg); on F′[U] = F[U + {∗}] and F•[U] = F[U] × U through F; on (F∘G)[U] by γ(π, f, (g_B)_B) = (π, γf, (γg_B)_B). Each commutes with transport because the actions on F and G do, so each is a Γ-species.</p>
+<p><strong>Theorem 3.</strong> <em>Independently proved.</em> The formulas of statement (3) hold.</p>
+<p><em>Proof.</em> Throughout, a structure is fixed by γσ (meaning γ·(transport along σ)) under the conditions listed, and the series identity follows from the same bookkeeping as the proofs without γ (Propositions 2.3, 2.10, 2.25, 2.33, 2.38, Theorem 2.15, pp. 30–52), because γ only changes which structures are fixed, never the cycle types.</p>
+<ul>
+<li><em>Sum.</em> The fixed points of a disjoint union add.</li>
+<li><em>Product.</em> (U₁, f, g) is fixed iff σU₁ = U₁, f is fixed by γ·F[σ|_{U₁}] and g by γ·G[σ|_{U₂}]. Summing over the σ-stable U₁ splits the cycle type of σ into those of σ|_{U₁} and σ|_{U₂}; choosing U₁ of size k and then σ|_{U₁}, σ|_{U₂} contributes C(n, k)/n! = 1/(k!(n − k)!), so Z^γ_{F·G} = Z^γ_F Z^γ_G.</li>
+<li><em>Cartesian product.</em> fix on F[n] × G[n] is the product of fixes, so fix_λ multiply: a_λ b_λ z_λ.</li>
+<li><em>Derivative.</em> γ·F′[σ] on F′[n] is γ·F[σ⁺] on F[n + 1], σ⁺ = σ extended by ∗ ↦ ∗, whose type is λ with one more part 1. If μ = λ ∪ (1) then z_μ = z_λ(m₁(λ) + 1) and ∂p_μ/∂p₁ = (m₁(λ) + 1)p_λ, so ∂/∂p₁ maps fix_μ p_μ/z_μ to fix_μ p_λ/z_λ.</li>
+<li><em>Pointing.</em> (f, u) is fixed iff f is fixed by γσ and σu = u: fix_λ · m₁(λ), which is p₁∂/∂p₁.</li>
+<li><em>Substitution.</em> (π, f, (g_B)) is fixed by γσ iff σπ = π, f is fixed by γ·F[σ̄] (σ̄ the permutation induced on π), and γ·G[σ|_B](g_B) = g_{σB} for every block B. On a cycle (B, σB, …, σ^{k−1}B) of σ̄, the last condition says that g_{σ^iB} = (γ·G[σ])^i g_B for 0 &lt; i &lt; k and that g_B is fixed by (γ·G[σ])^k|_B = γ^k·G[σ^k|_B] (γ commutes with transport). Count the pairs (σ, structure) with weight p_σ/n!. Order the blocks by a bijection β : π → [m] (m! choices, divided out by 1/m!) and transport f to F[m], fixed by γτ with τ = βσ̄β⁻¹. For a cycle of τ of length k whose blocks have size b, σ on their union is chosen by k − 1 free bijections between consecutive blocks ((b!)^{k−1} choices) and the return bijection, equivalently ρ = σ^k on the first block (b! choices); σ restricted there has cycle type k·type(ρ), and the G-data is g ∈ Fix(γ^k·G[ρ]). Distributing the labels contributes 1/(b!)^k per cycle against the 1/n!, so a cycle of τ of length k contributes Σ_{b ≥ 1} (1/b!) Σ_{ρ ∈ S_b} fix(γ^k·G[ρ]) p_{k·type ρ} = Z^{γ^k}_G(p_k, p_{2k}, …) (b ≥ 1 since G[∅] = ∅). Summing over m, τ and f ∈ Fix(γτ) gives Z^γ_F with p_k replaced by that factor. ∎</li>
+</ul>
+<p><em>Computational evidence:</em> for C₂ acting on (L, C), (L, ℘), (℘, C), (X, L), (E, ℘) and C₃ on (E³, E³₊) to n = 5, sum, product and Cartesian product; for L, C, ℘, E³ to n = 5 and G to n = 4, derivative and pointing; substitution with diagonal action for L∘C, ℘∘L₊, C∘L₊ (C₂, n ≤ 5) and E³∘E³₊, E∘E³₊ (C₃, n ≤ 4); every structure set built explicitly. <em>Mutation M1:</em> γ in place of γ^k in the substitution rule is detected in 6 of 12 cases (all non-identity γ; at γ = 1 the two rules agree) (witness <code>sec3_operation_rules</code>).</p>
+<h2 id="4-which-operations-commute-with-the-quotient">4. Which operations commute with the quotient<a class="headerlink" href="#4-which-operations-commute-with-the-quotient" title="Permanent link">&para;</a></h2>
+<p><strong>Theorem 4.</strong> <em>Independently proved.</em> Let Γ act on F, and trivially on H and G. Each of the following maps is a natural bijection; each inverse sends the orbit of a structure to the structure with its F-part replaced by the F-orbit, which is well defined because Γ fixes the other parts.</p>
+<ul>
+<li>(F + F₂)/Γ ≅ F/Γ + F₂/Γ (Γ on both): an orbit lies in one summand.</li>
+<li>(F/Γ)′ ≅ F′/Γ: both are F[U + {∗}]/Γ, identically.</li>
+<li>(F/Γ)• ≅ F•/Γ: (O, u) ↦ {(f, u) : f ∈ O}.</li>
+<li>(F/Γ)·H ≅ (F·H)/Γ and H·(F/Γ) ≅ (H·F)/Γ: (U₁, O, h) ↦ {(U₁, f, h) : f ∈ O}.</li>
+<li>(F/Γ) × H ≅ (F × H)/Γ: (O, h) ↦ {(f, h) : f ∈ O}.</li>
+<li>(F/Γ)∘G ≅ (F∘G)/Γ (G[∅] = ∅, Γ on the outer structure only): (π, O, (g_B)) ↦ {(π, f, (g_B)) : f ∈ O}.</li>
+</ul>
+<p>Naturality: transport acts on f ∈ O through F[σ], which commutes with Γ, and on the other parts as in the operation. ∎</p>
+<p><strong>Proposition 5 (diagonal action).</strong> <em>Independently proved.</em> With Γ acting diagonally, Γ(U₁, f, g) ↦ (U₁, Γf, Γg) is a well defined natural epimorphism (F·G)/Γ → (F/Γ)·(G/Γ), and (F/Γ)·(G/Γ) ≅ (F·G)/(Γ × Γ) with the factors acting separately. It is not injective in general. <em>Computational evidence:</em> for F = G = L with reversal, |(L·L)/C₂[n]| = 1, 2, 4, 12, 60, 360 and |(L/C₂)²[n]| = 1, 2, 4, 12, 54, 300 (n = 0, …, 5); the map is checked onto. The same for substitution: |(L∘L₊)/C₂[n]| = 1, 1, 2, 12, 96, 960 against |(L/C₂)∘(L₊/C₂)[n]| = 1, 1, 2, 9, 57, 465. <em>Independently proved (the first counts):</em> only lists of length ≤ 1 are palindromes, so C₂ acts freely on (L·L)[n] for n ≥ 3, giving (n + 1)!/2 there; the series of the two sides are (1/|Γ|)Σ_γ Z^γ_F Z^γ_G against the product of the averages. <em>Observation:</em> F∘(G/Γ) is the quotient of F∘G by Γ acting on each block independently, a group that changes with the partition, so it is not a quotient of the kind treated here (witness <code>sec4_commuting</code>, which also checks every map of Theorem 4 for bijectivity and naturality to n = 5 on three pairs each).</p>
+<h2 id="5-worked-quotients">5. Worked quotients<a class="headerlink" href="#5-worked-quotients" title="Permanent link">&para;</a></h2>
+<p><strong>Reversal of linear orders.</strong> <em>Independently proved.</em> r·L[σ](ℓ) = ℓ iff σ maps the i-th element of ℓ to the (n + 1 − i)-th: one σ for each ℓ, of type 2^{⌊n/2⌋}1^{n mod 2}. So Z^r_L = Σ_n p₁^{n mod 2} p₂^{⌊n/2⌋} = (1 + p₁)/(1 − p₂), and Z_{L/C₂} = ½(1/(1 − p₁) + (1 + p₁)/(1 − p₂)). For n ≥ 2, r has no fixed point on L[n], so |(L/C₂)[n]| = n!/2; the type series is ½(1/(1 − x) + (1 + x)/(1 − x²)) = 1/(1 − x), one type in each degree; the stabiliser of a reversal class is ⟨w₀⟩, so (L/C₂)_n = S_n/⟨w₀⟩, which is E₂ for n = 2. <em>Computational evidence:</em> the closed form to n = 7; one type per degree to n = 6.</p>
+<p><strong>Reversal of cyclic orders: polygons.</strong> <em>Independently proved.</em> For n ≥ 3, r·C[σ](c) = c iff σcσ⁻¹ = c⁻¹, i.e. σ is one of the n reflections of the n-cycle c (the elements of D_n outside ⟨c⟩). For n odd each has type 1·2^{(n−1)/2}; for n even, n/2 have type 2^{n/2} and n/2 have type 1²2^{(n−2)/2}. With (n − 1)! cyclic orders this gives n! pairs, hence the degree-n part of Z^r_C stated in (5). For n ≤ 2, c = c⁻¹, so fix(rσ) = fix(σ) and Z^r_C agrees with Z_C: p₁ + (p₁² + p₂)/2. Therefore (C/C₂)_n = C_n for n ≤ 2, that is X + E₂, and for n ≥ 3 the forgetful map C_{≥3} → P of <a href="../species-descriptions/">species-descriptions</a> §4 (a), whose fibres are exactly the orbits {c, c⁻¹}, induces a natural isomorphism C_{≥3}/C₂ ≅ P. So <strong>C/C₂ ≅ X + E₂ + P</strong>, the reading P′ of that record. For n ≥ 3, ½(Z_{C_n} + Z^r_{C_n}) is (1/2n)(Σ_{d | n} φ(d) p_d^{n/d} + the reflection terms) = Z(D_n), in agreement with that record's Z_{P_n}. <em>Computational evidence:</em> the closed form of Z^r_C to n = 7; Z_{C/C₂} counted on explicit orbits equals Z(D_n) computed from the 2n generated dihedral permutations, n = 3, …, 6; X + E₂ in degrees ≤ 2.</p>
+<p><strong>Complementation of graphs.</strong> <em>Independently proved.</em> κ commutes with transport (the image of the complement is the complement of the image), so G is a C₂-species. (i) κ·G[σ](g) = g iff, for every 2-subset e, e ∈ g ⟺ e ∉ σ(g) ⟺ σ⁻¹(e) ∉ g. So membership alternates along every cycle of σ on 2-subsets: there are no solutions if some such cycle is odd, and otherwise 2 per cycle, 2^{c₂(σ)}. (ii) The cycles of σ on 2-subsets (<a href="../induced-cycle-arithmetic/">induced-cycle-arithmetic</a> §2): inside one cycle of length ℓ, (ℓ − 1)/2 cycles of length ℓ if ℓ is odd, and (ℓ − 2)/2 of length ℓ and one of length ℓ/2 (the pairs {u, σ^{ℓ/2}u}) if ℓ is even; across cycles of lengths ℓ and m, gcd(ℓ, m) cycles of length lcm(ℓ, m). If every cycle of σ has length ≡ 0 (mod 4) except at most one fixed point, all of these are even (ℓ, ℓ/2 even; lcm of an even length with anything even). Conversely two fixed points give a pair-cycle of length 1, an odd ℓ ≥ 3 gives (ℓ − 1)/2 ≥ 1 cycles of odd length ℓ, and ℓ ≡ 2 (mod 4) gives a cycle of odd length ℓ/2. (iii) By Lemma 1 with Γ = S_n and κ in the role of σ (κ commutes with S_n), the number of S_n-orbits on G[n] mapped to themselves by κ, that is, of self-complementary graph types, is s_n = (1/n!) Σ_σ fix(κσ) = Σ_λ 2^{c₂(λ)}/z_λ over the λ ⊢ n of (ii). Such λ exist iff n ≡ 0, 1 (mod 4) (parts 4, 4, …, 4 and at most one 1), and every term is positive, so <strong>s_n &gt; 0 iff n ≡ 0, 1 (mod 4)</strong>. (iv) At σ = id every pair-cycle has length 1, so κ has no fixed graph for n ≥ 2: κ acts freely and |(G/κ)[n]| = 2^{n(n−1)/2 − 1} (1 for n ≤ 1). (v) By Theorem 2 the types of G/κ, graphs up to isomorphism and complementation, number (g_n + s_n)/2 with g_n the number of graph types.</p>
+<table>
+<thead>
+<tr>
+<th>n</th>
+<th>0</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+<th>8</th>
+<th>9</th>
+<th>10</th>
+<th>11</th>
+<th>12</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>s_n</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>10</td>
+<td>36</td>
+<td>0</td>
+<td>0</td>
+<td>720</td>
+</tr>
+<tr>
+<td>g_n</td>
+<td>1</td>
+<td>1</td>
+<td>2</td>
+<td>4</td>
+<td>11</td>
+<td>34</td>
+<td>156</td>
+<td>1044</td>
+<td>12346</td>
+<td>274668</td>
+<td>12005168</td>
+<td>1018997864</td>
+<td>165091172592</td>
+</tr>
+<tr>
+<td>(g_n + s_n)/2</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>2</td>
+<td>6</td>
+<td>18</td>
+<td>78</td>
+<td>522</td>
+<td>6178</td>
+<td>137352</td>
+<td>6002584</td>
+<td>509498932</td>
+<td>82545586656</td>
+</tr>
+</tbody>
+</table>
+<p><em>Computational evidence:</em> the criterion of (ii) against explicitly computed pair-cycle lengths for every λ ⊢ n ≤ 12; Z^κ_G of (i) against brute force for n ≤ 6; integrality of all table values; the n ≡ 0, 1 (mod 4) pattern to n = 12; g_n and (g_n + s_n)/2 against union-find orbit counts on explicit graphs for n ≤ 6 (to n = 12 the table is computed from the formulas only). <em>Mutation M3:</em> "σ of even order" in place of the criterion is detected in 60 of 97 cycle types (witness <code>sec5_examples</code>). Whether the table agrees with published tables was not checked against any admitted source.</p>
+<p><strong>Complementation of subsets.</strong> <em>Independently proved.</em> A ↦ (A, U ∖ A) is a natural isomorphism ℘ ≅ E² carrying c to the swap of the two factors, so ℘/c ≅ E²/S₂, which §6 identifies as E + E₂(E₊) (unordered pairs {A, U ∖ A}: either both parts non-empty, or {∅, U}). fix(c·℘[σ]) is 2^{ℓ(λ)} if every cycle of σ is even and 0 otherwise (A must alternate along each cycle), so Z^c_℘ = Σ_{λ even} 2^{ℓ(λ)} p_λ/z_λ = exp(Σ_k p_{2k}/k) = Z_E(p₂, p₄, …), as §6 predicts at τ = (1 2). |(℘/c)[n]| = 2^{n−1} for n ≥ 1, and ⌊n/2⌋ + 1 types. <em>Computational evidence:</em> Z^c_℘ to n = 6; labelled and type counts to n = 6; the isomorphism ℘/c ≅ E²/S₂ checked bijective and natural to n = 5.</p>
+<h2 id="6-unordered-powers">6. Unordered powers<a class="headerlink" href="#6-unordered-powers" title="Permanent link">&para;</a></h2>
+<p>Let H ≤ S_k act on F^k by permuting factors: τ·(U_i, f_i)_{i ∈ [k]} = (U_{τ⁻¹(j)}, f_{τ⁻¹(j)})_{j ∈ [k]}, where (U₁, …, U_k) are disjoint, possibly empty, with union U, and f_i ∈ F[U_i]. Transport acts entrywise, so this commutes with transport.</p>
+<p><strong>Theorem 6.</strong> <em>Independently proved.</em> Z^τ_{F^k} = Π_{cycles of τ, of length ℓ} Z_F(p_ℓ, p_{2ℓ}, p_{3ℓ}, …), hence Z_{F^k/H} = (1/|H|) Σ_{τ ∈ H} Π_ℓ Z_F(p_ℓ, p_{2ℓ}, …) = Z_H[Z_F], for every species F.</p>
+<p><em>Proof.</em> (U_i, f_i) is fixed by τσ iff U_{τ(i)} = σU_i and f_{τ(i)} = F[σ|_{U_i}] f_i for all i. On a cycle (i, τi, …, τ^{ℓ−1}i) this determines the entries from (U_i, f_i) and requires σ^ℓ U_i = U_i and F[σ^ℓ|_{U_i}] f_i = f_i. The bookkeeping of the substitution proof in §3, with the blocks of a τ-cycle now indexed by the cycle rather than by a partition, and with b = 0 allowed (U_i = ∅ contributes the constant term |F[∅]| of Z_F), gives a factor Z_F(p_ℓ, p_{2ℓ}, …) for each cycle. Averaging over H is Theorem 2. ∎</p>
+<p><strong>Corollary 7.</strong> <em>Independently proved.</em> (a) If F[∅] = ∅, the U_i are non-empty and distinct, π = {U₁, …, U_k} is a partition, and H·(U_i, f_i)_i ↦ (the H-class of the bijection i ↦ U_i, (f_{U_i})) is a natural isomorphism F^k/H ≅ (X^k/H)∘F; for H = S_k, F^k/S_k ≅ E_k∘F. (b) If |F[∅]| = c, an S_k-orbit is the multiset of its k entries; the entries with U_i = ∅ form a multiset of size k − j from the c elements of F[∅], and the others a set of j structures on the blocks of a partition. So F^k/S_k ≅ Σ_{j=0}^{k} C(c + k − j − 1, k − j)·E_j(F₊), naturally; its cycle index is h_k[Z_F] although E_k∘F is not defined (Definition 2.14 needs F[∅] = ∅). For F = E: E²/S₂ ≅ E + E₂(E₊), with |E²/S₂[n]| = 1, 1, 2, 4, 8, 16 (n = 0, …, 5).</p>
+<p><em>Computational evidence:</em> Z_{F^k/H} counted on explicit orbits against Z_H[Z_F] for every H ≤ S_k up to conjugacy (k = 2, 3: the trivial group, S₂; the trivial group, ⟨(1 2)⟩, A₃, S₃) and F ∈ {E, X, E + X, ℘, L, C, E₊}, n ≤ 4; Z^τ_{F³} for every τ ∈ S₃; the isomorphism of (a) for H = S_k, k = 2, 3, F ∈ {X, E₊, L₊, C}, bijective and natural to n = 5 (for other H, (a) is proved only); the decomposition (b) for F ∈ {E, E + X, 2E, ℘, E + L}, k = 2, 3, n ≤ 4 (witness <code>sec6_powers</code>).</p>
+<h2 id="7-limits-and-open-questions">7. Limits and open questions<a class="headerlink" href="#7-limits-and-open-questions" title="Permanent link">&para;</a></h2>
+<ul>
+<li><em>Independently proved.</em> The family (Z^γ_F)_γ does not determine a Γ-species up to Γ-equivariant isomorphism: already for trivial Γ, the cycle-index twins of <a href="../derivative-as-restriction/">derivative-as-restriction</a> §2 have equal cycle indices and are not isomorphic. The analogue of marks (fixed points of every subgroup of Γ × S_n) is the complete invariant; it is not developed here.</li>
+<li><em>Unknown.</em> A criterion for when the diagonal epimorphisms of Proposition 5 are isomorphisms (sufficient: Γ acts trivially on one factor); weighted and multisort Γ-species; Γ-species and functorial composition; a closed form or generating function for s_n beyond the cycle-type sum.</li>
+<li><em>Unknown.</em> Whether <a href="../literature/#bll-1998"><code>bll-1998</code></a> treats Γ-species or quotient species, and where.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../associated-series/">Associated series from transport: fixed-point counts, closed cycle indices, and the order-dependent bijections L ≡ S</a> — declared dependency</li>
+<li><a href="../molecular-algebra/">Exact molecular algebra of virtual species, and the dissymmetry isomorphism</a> — declared dependency</li>
+<li><a href="../induced-cycle-arithmetic/">Induced cycle arithmetic</a> — declared dependency; cited in the argument</li>
+<li><a href="../species-descriptions/">Six ways to give a species, and what each must deliver: algorithms, operations, figures, functors</a> — declared dependency; cited in the argument</li>
+<li><a href="../derivative-as-restriction/">The derivative as restriction</a> — declared dependency; cited in the argument</li>
+<li><a href="../weighted-plethysm/">The weighted k-sort plethysm: Z_{F(G)} = Z_F((Z_G)_ℓ), with a complete proof</a> — declared dependency</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/tree/828f8074c43abdbce4ccbcf01a71455badbbb123/research/structural-operations/group-action-quotients"><code>research/structural-operations/group-action-quotients/</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>
