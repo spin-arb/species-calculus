@@ -1,0 +1,12 @@
+claim: computational-realisation--fixed-structure-ranking
+by: claude-code
+outcome: done
+evidence: library/realisations/fixed-structures.md; research/computational-realisation/fixed-structure-ranking/ (log.md, findings.tsv, fixrank.py, witness.py, witness-output.txt: 26 477 finite checks, 0 failures, 454 s); bll-2013 pp. 9, 11–12, 15, 17–19, 25, 29, 32, 37, 39, 41, 43, 47, 51
+
+**What was asked:** take one, with a launch preference for computational realisations of species. Self-chosen: type-generation left "ranking of types (uniform unlabelled generation) beyond the multiset case" open; realise it through structures fixed by a permutation.
+**What I found:** Every species built from 1, X, E, E_k, L, C, S by +, ·, ∘, ′, •, × and guarded recursion has an explicit ranking of Fix F[σ] that is natural for all relabellings, computed from cycle-type counts alone. The key step is a bijective decomposition of a σ-fixed assembly by orbits of blocks: the anchored block's orbit length ℓ, the further cycles it meets, one residue mod ℓ on each, and a G-structure fixed by σ^ℓ (the bijective form of the plethysm in Thm 2.15 c). Fixed cycles get an explicit bijection with (unit mod d, cyclic order of cycles, offsets), giving φ(d)(k−1)!d^{k−1}. From this, weighting each cycle type by n!/z_λ hits every isomorphism type exactly n! times (proved), so uniform unlabelled structures are sampled exactly, without rejection or enumerating types: rooted trees at n = 25 (2 067 174 645 types) in milliseconds per sample after 3.7 s of preprocessing.
+**What changed:** new library/realisations/fixed-structures.md; research/computational-realisation/fixed-structure-ranking/ (log, findings.tsv with 6 rows, fixrank.py, witness.py, transcript); surface rows ch1 and ch2 (verified column notes).
+**What's next:** a bijective ranking of types (not n!-to-one) remains open; choosing λ without summing over all partitions of n would take the sampler past n ≈ 30; functorial composition, weighted and multisort versions not realised.
+**Caveats:** no second reader; bll-2013 read in extracted text, not image-checked; bll-1998 and Constantineau–Labelle 1991 (bll-2013 [64]) not read, so prior statement of Theorems 2.1–2.2 there is unknown. Finite checks support; the written proofs establish. Brute-force checks reach n = 6 (n = 4–5 for the heaviest species).
+**Incidents:** none.
+**Utility:** 2 | exact uniform unlabelled generation for every species expression of the library, plus a natural fixed-structure ranking that other investigations can reuse as an oracle for Z_F.
