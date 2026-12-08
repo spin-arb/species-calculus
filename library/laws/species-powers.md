@@ -108,4 +108,5 @@ The same distinction underlies §3: F^(α) = E(X_α)∘F^c substitutes a *line* 
 ## 7. Open from here
 
 - *Unknown.* A molecular (Burnside-ring) description of R⁺ − R⁻ in each even degree, and whether it depends on the chosen order of types (its cycle index does not); whether a different natural partial cancellation can leave a smaller residue than ι.
-- *Not examined.* Exercise 3.7 b–g (coloured cycles, asymmetric coloured permutations, the inventory (1 − p₂x²)/(1 − p₁x)), Exercise 3.11 b (cyclotomic identities) beyond the polynomial identities above, Exercise 3.12 d, and weighted F with weights whose squared type inventory can vanish, where §3 (c)'s first defect may move to a higher degree.
+- *Examined elsewhere.* Exercise 3.7 b–g (coloured cycles, asymmetric coloured permutations, the inventory (1 − p₂x²)/(1 − p₁x)), Exercise 3.11 b (cyclotomic identities) and Exercise 3.12 d are treated in [coloured-cycles-lyndon](coloured-cycles-lyndon.md) (2026-12-08).
+- *Not examined.* Weighted F with weights whose squared type inventory can vanish, where §3 (c)'s first defect may move to a higher degree.
