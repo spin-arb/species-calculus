@@ -1,0 +1,17 @@
+section 1: Ex. 2.48 / (2.31), every cycle type n <= 9
+  2.49 c left side negative or non-integral in 224 cases; first ((2,), 2, 2, Fraction(-1, 2))
+section 2: Ex. 2.49 a-c, (2.35)-(2.36), n <= 10, k <= 30, m <= 5
+section 3: cycle type of p^[m][sigma], n <= 9, m <= 5; (2.33) m <= 3, n^m <= 4000
+section 4: fix G, G_l, D, D_w against explicit relations, n <= 4
+  G~(x) to x^10: [1, 1, 2, 4, 11, 34, 156, 1044, 12346, 274668, 12005168]
+  G_l~(x) to x^10: [1, 2, 6, 20, 90, 544, 5096, 79264, 2208612, 113743760, 10926227136]
+  D~(x) to x^10: [1, 2, 10, 104, 3044, 291968, 96928992, 112282908928, 458297100061728, 6666621572153927936, 349390545493499839161856]
+  D_w~(x) to x^10: [1, 1, 3, 16, 218, 9608, 1540944, 882033440, 1793359192848, 13027956824399552, 341260431952972580352]
+  H3~(x) to x^10: [1, 1, 1, 2, 5, 34, 2136, 7013320, 1788782616656, 53304527811667897248, 366299663432194332594005123072]
+section 5: series to x^10; brute-force orbits {'G': 6, 'G_l': 5, 'D': 3, 'D_w': 4, 'H3': 5}; labelled n <= 8
+  mutation 'drop sigma_2k (antipodal pairs)': detected in 28 cases
+  mutation 'floor(k/2) for floor((k-1)/2)': detected in 28 cases
+  mutation 'ordered sum without diagonal correction': detected in 75 cases
+  mutation '2.49b without coprimality': detected in 185 cases
+section 6: mutations, n <= 7
+95119 checks, 0 failures
