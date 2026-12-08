@@ -1,0 +1,7 @@
+kind	statement	evidence	assumptions
+realisation	SAT encoding of involutive braided beta (sigma/tau one-hot, involution clauses, braid unrolled with one-hot intermediate letters, two-way unary degree counters) reproduces the labelled totals 1, 3, 19, 529, 16201 for |A| <= 5; every model independently re-checked	library/laws/yang-baxter-sat-census.md §1-2; ybsat.py count; count5.txt	python-sat 1.9.dev26, CaDiCaL 1.9.5
+observation	|A| = 6: out-degree of the fixed-pair digraph is constant along every arc (yang-baxter-integer-roots C1 / Conjecture 7 at six letters)	yang-baxter-sat-census.md §3; r6-C1.txt (UNSAT, 590 s)	solver UNSAT without checked certificate; relabelling symmetry only
+observation	|A| <= 6: every involutive braided beta realises an integer-root P = prod (x - c)^(N_c/c) (associative-multiplicative Conjecture 6 through |F[1]| = 6)	yang-baxter-sat-census.md §3 with yang-baxter-integer-roots Theorem 5 (proved)	as above
+observation	|A| = 6: sigma_x(z) = x <=> x -> z <=> tau_z(x) = z (F)	yang-baxter-sat-census.md §3; r6-Fsig.txt, r6-Ftau.txt (UNSAT)	as above
+law	Given F, x in sigma_x(A) iff d+(x) >= 1 and x in tau_x(A) iff d-(x) >= 1, so T (Lemma 4's hypotheses) is equivalent to D1	yang-baxter-sat-census.md §3 (proof)	F
+observation	All eight negations (C1, D1 out/in, D2, F sigma/tau, T sigma/tau) UNSAT at |A| = 5 under CaDiCaL and Glucose 4; braid-dropped control SAT with a non-braided decoded model	cross5-glucose.txt; log.md	-
