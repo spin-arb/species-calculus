@@ -99,6 +99,27 @@ def last_contributors(B, k1, order):
     return out
 
 
+def last_other_contributors(B, k1, order):
+    """for each position p, the targets u of R (with the coefficient f of their pointed type) whose last
+    contributor other than that pointed type is at p: from then on T[u] - acc[u] must be a non-negative
+    multiple of f"""
+    R, info = B["R"][k1], B["info"][k1]
+    selfpos = {}
+    for p, i in enumerate(order):
+        if info[i][0]:
+            selfpos[info[i][1]] = (p, info[i][2])
+    last = {}
+    for p, i in enumerate(order):
+        for u, _m in R[i]:
+            if selfpos[u][0] != p:
+                last[u] = p
+    out = [[] for _ in order]
+    for u, p in last.items():
+        assert p < selfpos[u][0]
+        out[p].append((u, selfpos[u][1]))
+    return out
+
+
 def fibre(B, k1, T, out, lookahead=True):
     """every x >= 0 at level k1 with R x = T (T: dict u -> value at level k1 - 1); calls out(x) with x a dict.
     With lookahead, x whose state (P - D) x has a negative entry are skipped: R has non-negative
@@ -107,8 +128,8 @@ def fibre(B, k1, T, out, lookahead=True):
     cache = B.setdefault("_order", {})
     if k1 not in cache:
         order = processing_order(B, k1)
-        cache[k1] = (order, last_contributors(B, k1, order))
-    order, last = cache[k1]
+        cache[k1] = (order, last_contributors(B, k1, order), last_other_contributors(B, k1, order))
+    order, last, early = cache[k1]
     n = len(R)
     acc = {}
     pd = {}
@@ -125,6 +146,10 @@ def fibre(B, k1, T, out, lookahead=True):
                 pd[w] = pd.get(w, 0) + m * v
 
     def closed_ok(p):
+        for u, f in early[p]:
+            r = T.get(u, 0) - acc.get(u, 0)
+            if r < 0 or r % f:
+                return False
         return not lookahead or all(pd.get(w, 0) >= 0 for w in last[p])
 
     def rec(p):
@@ -167,6 +192,229 @@ def fibre(B, k1, T, out, lookahead=True):
     rec(0)
 
 
+def open_sets(B, k1, order):
+    """for each position p: targets of R and of (P - D) with a contributor before p and one at or after p"""
+    R, PD = B["R"][k1], B["PD"][k1]
+    first_r, last_r, first_d, last_d = {}, {}, {}, {}
+    for p, i in enumerate(order):
+        for u, _m in R[i]:
+            first_r.setdefault(u, p)
+            last_r[u] = p
+        for w, _m in PD[i]:
+            first_d.setdefault(w, p)
+            last_d[w] = p
+    n = len(order)
+    def spans(first, last):
+        start = [[] for _ in range(n + 1)]
+        stop = [[] for _ in range(n + 1)]
+        for u in first:
+            if last[u] > first[u]:
+                start[first[u] + 1].append(u)
+                stop[last[u] + 1].append(u)
+        cur, out = set(), []
+        for p in range(n + 1):
+            cur |= set(start[p])
+            cur -= set(stop[p])
+            out.append(tuple(sorted(cur)))
+        return out
+    return spans(first_r, last_r), spans(first_d, last_d)
+
+
+def fibre_states(B, k1, T, lookahead=True):
+    """the multiset {(P - D) x : x in the fibre of T at level k1}, as a dict frozenset(state) -> count.
+    Same search as fibre(), with the count of the remaining positions memoised on the open part of
+    the partial sums (acc, pd), which is all that the remaining checks read."""
+    R, info, PD = B["R"][k1], B["info"][k1], B["PD"][k1]
+    cache = B.setdefault("_order", {})
+    if k1 not in cache:
+        order = processing_order(B, k1)
+        cache[k1] = (order, last_contributors(B, k1, order), last_other_contributors(B, k1, order))
+    order, last, early = cache[k1]
+    oc = B.setdefault("_open", {})
+    if k1 not in oc:
+        oc[k1] = open_sets(B, k1, order)
+    openR, openD = oc[k1]
+    n = len(order)
+    acc, pd = {}, {}
+    memo = {}
+
+    def add(i, v):
+        for w, m in R[i]:
+            acc[w] = acc.get(w, 0) + m * v
+        for w, m in PD[i]:
+            pd[w] = pd.get(w, 0) + m * v
+
+    def closed_ok(p):
+        for u, f in early[p]:
+            r = T.get(u, 0) - acc.get(u, 0)
+            if r < 0 or r % f:
+                return False
+        return not lookahead or all(pd.get(w, 0) >= 0 for w in last[p])
+
+    def shift(res, contrib):
+        if not contrib:
+            return res
+        out = {}
+        for key, c in res.items():
+            d = dict(key)
+            for w, m in contrib.items():
+                d[w] = d.get(w, 0) + m
+            nk = frozenset((w, m) for w, m in d.items() if m)
+            out[nk] = out.get(nk, 0) + c
+        return out
+
+    def rec(p):
+        """dict: (P - D)-contribution of positions >= p -> number of completions"""
+        changes = []
+        ok = True
+        while p < n and info[order[p]][0]:
+            i = order[p]
+            _, u, f = info[i]
+            r = T.get(u, 0) - acc.get(u, 0)
+            if r < 0 or r % f:
+                ok = False
+                break
+            v = r // f
+            if v:
+                add(i, v)
+                changes.append((i, v))
+                if any(w != u and acc[w] > T.get(w, 0) for w, _m in R[i]):
+                    ok = False
+                    break
+            if not closed_ok(p):
+                ok = False
+                break
+            p += 1
+        res = {}
+        if ok:
+            if p == n:
+                res = {frozenset(): 1}
+            else:
+                key = (p, tuple(acc.get(u, 0) for u in openR[p]), tuple(pd.get(w, 0) for w in openD[p]))
+                res = memo.get(key)
+                if res is None:
+                    res = {}
+                    i = order[p]
+                    ub = min((T.get(w, 0) - acc.get(w, 0)) // m for w, m in R[i])
+                    for v in range(ub + 1):
+                        if v:
+                            add(i, 1)
+                        if closed_ok(p):
+                            sub = shift(rec(p + 1), {w: m * v for w, m in PD[i]} if v else None)
+                            for kk, c in sub.items():
+                                res[kk] = res.get(kk, 0) + c
+                    if ub > 0:
+                        add(i, -ub)
+                    memo[key] = res
+        contrib = {}
+        for j, v in changes:
+            for w, m in PD[j]:
+                contrib[w] = contrib.get(w, 0) + m * v
+        for j, v in reversed(changes):
+            add(j, -v)
+        return shift(res, contrib) if res else {}
+
+    return rec(0)
+
+
+def fibre_count_to(B, k1, T, target):
+    """number of x in the fibre of T at level k1 with (P - D) x = target exactly (memoised counting)"""
+    R, info, PD = B["R"][k1], B["info"][k1], B["PD"][k1]
+    cache = B.setdefault("_order", {})
+    if k1 not in cache:
+        order = processing_order(B, k1)
+        cache[k1] = (order, last_contributors(B, k1, order), last_other_contributors(B, k1, order))
+    order, last, early = cache[k1]
+    oc = B.setdefault("_open", {})
+    if k1 not in oc:
+        oc[k1] = open_sets(B, k1, order)
+    openR, openD = oc[k1]
+    touched = {w for row in PD for w, _m in row}
+    if any(v and w not in touched for w, v in target.items()):
+        return 0
+    n = len(order)
+    acc, pd = {}, {}
+    memo = {}
+
+    def add(i, v):
+        for w, m in R[i]:
+            acc[w] = acc.get(w, 0) + m * v
+        for w, m in PD[i]:
+            pd[w] = pd.get(w, 0) + m * v
+
+    def closed_ok(p):
+        for u, f in early[p]:
+            r = T.get(u, 0) - acc.get(u, 0)
+            if r < 0 or r % f:
+                return False
+        return all(pd.get(w, 0) == target.get(w, 0) for w in last[p])
+
+    def rec(p):
+        changes = []
+        ok = True
+        while p < n and info[order[p]][0]:
+            i = order[p]
+            _, u, f = info[i]
+            r = T.get(u, 0) - acc.get(u, 0)
+            if r < 0 or r % f:
+                ok = False
+                break
+            v = r // f
+            if v:
+                add(i, v)
+                changes.append((i, v))
+                if any(w != u and acc[w] > T.get(w, 0) for w, _m in R[i]):
+                    ok = False
+                    break
+            if not closed_ok(p):
+                ok = False
+                break
+            p += 1
+        res = 0
+        if ok:
+            if p == n:
+                res = 1
+            else:
+                key = (p, tuple(acc.get(u, 0) for u in openR[p]), tuple(pd.get(w, 0) for w in openD[p]))
+                res = memo.get(key)
+                if res is None:
+                    res = 0
+                    i = order[p]
+                    ub = min((T.get(w, 0) - acc.get(w, 0)) // m for w, m in R[i])
+                    for v in range(ub + 1):
+                        if v:
+                            add(i, 1)
+                        if closed_ok(p):
+                            res += rec(p + 1)
+                    if ub > 0:
+                        add(i, -ub)
+                    memo[key] = res
+        for j, v in reversed(changes):
+            add(j, -v)
+        return res
+
+    return rec(0)
+
+
+def invisible_only(B, verbose=False):
+    """solutions whose state path is Gamma's: per level, the number of x in the fibre of Gamma's state
+    with Gamma's next state; the product counts them (the levels are then independent)"""
+    q = B["q"]
+    gam = [{i: v for i, v in enumerate(row) if v} for row in B["gam"]]
+    gstate = [apply_rows(B["PD"][k], gam[k]) for k in range(q + 1)]
+    per = []
+    for k1 in range(1, q + 1):
+        t0 = time.time()
+        c = fibre_count_to(B, k1, gstate[k1 - 1], gstate[k1])
+        per.append(c)
+        if verbose:
+            print(f"  level {k1}: {c} ({time.time()-t0:.1f}s)", flush=True)
+    total = 1
+    for c in per:
+        total *= c
+    return total, per
+
+
 def apply_rows(rows, x):
     t = {}
     for i, v in x.items():
@@ -189,6 +437,12 @@ def count(B, verbose=False, keep=False):
         nfib = 0
         for key, (mult, paths) in states.items():
             T = dict(key)
+            if not keep:
+                for nk, c in fibre_states(B, k1, T).items():
+                    m0, _ = new.get(nk, (0, None))
+                    new[nk] = (m0 + c * mult, None)
+                    nfib += c
+                continue
             sols = []
             fibre(B, k1, T, sols.append)
             nfib += len(sols)
