@@ -50,6 +50,10 @@ Zm = dict(Z); Zm[(2, 1)] = Zm[(2, 1)] + 1          # M1: one extra X^2.(X^3/<sig
 k, w, obs = obstruction(R, Zm, N // q)
 check('W7 M1 (perturb c_{2,1} by 1) detected: obstruction appears', any(any(o) for o in obs))
 dec = decomposition(q, N, C=1)                       # M2: C = 1 breaks the domination inequality
-check('W7 M2 (C = 1) detected: some free multiplicity negative', any(m < 0 for m in dec.values()))
+# M2 as frozen for run 1 (q = 3) was NOT detected: at q = 3, C = 1 still dominates (log.md). Kept, reported, not counted.
+print('INFO W7 M2 (C = 1 at q = 3), undetected in run 1 and still:', 'detected' if any(m < 0 for m in dec.values()) else 'undetected')
+# W8 (frozen after run 1, before its own first run): M2 at q = 2, where e^{1/C} - 1 >= 1 at C = 1
+dec2 = decomposition(2, 12, C=1)
+check('W8 M2 (C = 1 at q = 2) detected: some free multiplicity negative by size 12', any(m < 0 for m in dec2.values()))
 print('%d checks, %d failures, %.0fs' % (n, fails, time.time() - t0))
 sys.exit(1 if fails else 0)
