@@ -1000,6 +1000,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../polarization-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Polarization operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../site-pointing/" class="md-nav__link">
         
   
@@ -2201,7 +2228,7 @@
 <p><strong>Dependencies.</strong> <a href="../two-sort-species/">two-sort-species</a> (Ex. 3.14–3.17, 3.23–3.26, with proofs), <a href="../species-axioms-and-cycle-types/">species-axioms-and-cycle-types</a> (unisort S_n-sets, Burnside form), <a href="../functorial-composition/">functorial-composition</a>.</p>
 <p><strong>Record type.</strong> law (complement to <a href="../two-sort-species/">two-sort-species</a>: the parts of bll-2013 §3.2 and its exercises that record does not treat, plus an independent exhaustive witness for its natural isomorphisms)</p>
 <p><strong>Condensed in.</strong> <a href="../derivative-calculus/">derivative-calculus</a> §1, §2 (sum, Leibniz, mixed partials and the chain rule of §2 here, as instances of one multisort weighted chain rule with an explicit natural isomorphism; added 7 December 2026).</p>
-<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/0a12b74c62ed725acaf8abee320c749cd79f32a8/library/laws/multisort-species.md">library/laws/multisort-species.md</a> at the revision that last changed it.</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/12423f993c06c34d02d8b456f0cfad5010c52b43/library/laws/multisort-species.md">library/laws/multisort-species.md</a> at the revision that last changed it.</p>
 </div>
 <p>Exercise statements are source-stated; solutions and readings are this record's, with the standing given.</p>
 <h2 id="1-two-descriptions-of-a-multisort-species-remark-321-ex-319">1. Two descriptions of a multisort species (Remark 3.21, Ex. 3.19)<a class="headerlink" href="#1-two-descriptions-of-a-multisort-species-remark-321-ex-319" title="Permanent link">&para;</a></h2>
@@ -2210,7 +2237,7 @@
 <h2 id="2-partial-derivative-calculus-322-p-89-ex-321-322">2. Partial-derivative calculus (§3.2.2 p. 89, Ex. 3.21, 3.22)<a class="headerlink" href="#2-partial-derivative-calculus-322-p-89-ex-321-322" title="Permanent link">&para;</a></h2>
 <p><em>Independently proved; natural isomorphisms witnessed n, k ≤ 2 for (Φ, Sur), (Inj, X·Y), (C_alt, Bij).</em> ∂(F+G)/∂X = ∂F/∂X + ∂G/∂X and ∂²F/∂X∂Y = ∂²F/∂Y∂X are equalities of species (same structures, same transport). Leibniz: in an (F·G)-structure on (U + {∗_X}, V), ∗_X lies in the F-part or the G-part, giving ∂F/∂X·G + F·∂G/∂X.</p>
 <p><em>Chain rule (Ex. 3.21 b; independently proved, finite witness at cycle-index level only).</em> ∂F(G,H)/∂X = F_X(G,H)·∂G/∂X + F_Y(G,H)·∂H/∂X. In an F(G,H)-structure on (U + {∗_X}, V) the point ∗_X lies in exactly one block B. If B is a G-block, then B with ∗_X is a ∂G/∂X-structure, and the remaining blocks, with B's slot as the distinguished X-point, form an F_X(G,H)-structure; an H-block gives the second term. This is a natural bijection. The witness compares cycle indices for F = Φ, G = X + X·Y, H = Y + X², n, k ≤ 3 (structures exist at every n, k checked); the explicit bijection is not implemented. (Implemented and checked exhaustively, natural under every multibijection and weight-preserving, in <a href="../derivative-calculus/">derivative-calculus</a> §2, 7 December 2026.)</p>
-<p><em>Ex. 3.22 (interpretation, independently proved; counts witnessed in two sorts, n, k ≤ 3 for Φ, Sur, C_alt).</em> (a) Σ_i X_i ∂F/∂X_i is total pointing: an F-structure with one distinguished element of any sort, so it multiplies |F[U]| by ‖U‖. (b) X₂ ∂F/∂X₁: an element v of sort 2 together with an F-structure on (U₁ + {v}, U₂ − {v}) — v is used as an element of sort 1. (c) Σ_{i≠j} X_i ∂F/∂X_j: F-structures with one distinguished element whose own sort i differs from the sort j it occupies. (c) is not checked.</p>
+<p><em>Ex. 3.22 (interpretation, independently proved; counts witnessed in two sorts, n, k ≤ 3 for Φ, Sur, C_alt).</em> (a) Σ_i X_i ∂F/∂X_i is total pointing: an F-structure with one distinguished element of any sort, so it multiplies |F[U]| by ‖U‖. (b) X₂ ∂F/∂X₁: an element v of sort 2 together with an F-structure on (U₁ + {v}, U₂ − {v}) — v is used as an element of sort 1. (c) Σ_{i≠j} X_i ∂F/∂X_j: F-structures with one distinguished element whose own sort i differs from the sort j it occupies. (c) is not checked. (Checked, with explicit natural maps for a–c, the gl_k commutation relations of the X_i ∂/∂X_j and their series, in <a href="../polarization-operators/">polarization-operators</a>, 8 December 2026.)</p>
 <h2 id="3-types-according-to-a-sort-formula-315-a-in-general-ex-320-c-d">3. Types according to a sort: formula (3.15 a) in general (Ex. 3.20 c, d)<a class="headerlink" href="#3-types-according-to-a-sort-formula-315-a-in-general-ex-320-c-d" title="Permanent link">&para;</a></h2>
 <p><em>Independently proved.</em> σ ∈ S(U) fixes the Y-type (S(V)-orbit) O of s iff F[σ, θ](s) = s for some θ. For a σ-fixed orbit, the pairs (θ, s ∈ O) with F[σ, θ](s) = s number exactly k!: for each s the admissible θ form a coset of its stabiliser in S(V), of size k!/|O|. A non-fixed orbit contributes no pair. So the number of σ-fixed Y-types with |V| = k is (1/k!) Σ_θ |Fix F[σ, θ]|, and summing gives Z_{τ_{Y;y}F}(x₁, x₂, …) = Z_F(x₁, x₂, …; y, y², …); (3.15 b, c) follow by (3.13), (3.14). <a href="../two-sort-species/">two-sort-species</a> §0 checks instances; this is the general argument. <em>Finite witness:</em> direct orbit computation against Z_F for Φ, Sur, Γ, Γ_mult, S(X+Y) (boxes up to n, k ≤ 4). <em>Ex. 3.20 c (finite witness only):</em> (3.13) and (3.14) against direct counts and union-find orbit counts for Φ, Sur, S^mix, C_alt, C(X+Y), n, k ≤ 3.</p>
 <h2 id="4-polynomiality-of-tree-species-ex-327">4. Polynomiality of tree species (Ex. 3.27)<a class="headerlink" href="#4-polynomiality-of-tree-species-ex-327" title="Permanent link">&para;</a></h2>
@@ -2228,12 +2255,13 @@
 <li><em>Negative controls:</em> f ↦ f⁻¹ followed by a fixed swap of two Y-labels (a bijection Bij(X,Y) → Bij(Y,X) that is not natural) and Z_Sur compared with Z_Φ are both rejected by the same harness.</li>
 </ul>
 <h2 id="7-not-done">7. Not done<a class="headerlink" href="#7-not-done" title="Permanent link">&para;</a></h2>
-<p><em>Unknown / open.</em> Ex. 3.20 a, b, e (complete weighted multisort operations and their laws) beyond what is used here; the explicit chain-rule bijection; Ex. 3.22 c beyond the statement; three-sort species are only counted (Ex. 3.23 is treated in the other record), not implemented; <a href="../literature/#bll-1998"><code>bll-1998</code></a> ch. 2. The §3.1 exercises are treated in <a href="../weighted-species-exercises/">weighted-species-exercises</a>, not here.</p>
+<p><em>Unknown / open.</em> Ex. 3.20 a, b, e (complete weighted multisort operations and their laws) beyond what is used here; the explicit chain-rule bijection; Ex. 3.22 c beyond the statement (since treated in <a href="../polarization-operators/">polarization-operators</a>); three-sort species are only counted (Ex. 3.23 is treated in the other record), not implemented; <a href="../literature/#bll-1998"><code>bll-1998</code></a> ch. 2. The §3.1 exercises are treated in <a href="../weighted-species-exercises/">weighted-species-exercises</a>, not here.</p>
 <div class="record-connections">
 <h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
 <p><strong>Draws on</strong></p>
 <ul>
 <li><a href="../functorial-composition/">Functorial composition as restriction along a homomorphism</a> — declared dependency</li>
+<li><a href="../polarization-operators/">Polarization operators: X_i ∂/∂X_j recolours one point, and the k² recolourings satisfy the gl_k relations up to natural isomorphism</a> — cited in the argument</li>
 <li><a href="../species-axioms-and-cycle-types/">Species as S_n-sets: functoriality, isomorphism types, cycle types of transport</a> — declared dependency</li>
 <li><a href="../derivative-calculus/">The derivative calculus, condensed</a> — cited in the record's fields; cited in the argument</li>
 <li><a href="../two-sort-species/">Two-sort species: functions, octopuses, mixed permutations, graphs, cutting cycles and types according to a sort</a> — declared dependency; cited in the record's fields; cited in the argument</li>
@@ -2243,6 +2271,7 @@
 <ul>
 <li><a href="../product-cancellation/">Cancellation for the product of species, through unique factorisation of molecular species</a> — cited in the argument</li>
 <li><a href="../multiplicative-species/">Multiplicative species: F(X + Y) ≅ F(X)·F(Y) is classified by totally positive integer polynomials</a> — cited in the record's fields</li>
+<li><a href="../polarization-operators/">Polarization operators: X_i ∂/∂X_j recolours one point, and the k² recolourings satisfy the gl_k relations up to natural isomorphism</a> — declared dependency</li>
 <li><a href="../derivative-fixed-points/">Species fixed by differentiation</a> — declared dependency</li>
 <li><a href="../derivative-calculus/">The derivative calculus, condensed</a> — declared dependency; cited in the argument</li>
 <li><a href="../two-sort-cut-law/">The two-sort cut law G(X+Y) ≅ G(X)·G(Y·L(X)): what it forces, and what pins down permutations and cycles</a> — cited in the record's fields</li>
