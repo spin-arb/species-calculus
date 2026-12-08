@@ -36,7 +36,7 @@ Spans are derived from the contents' start pages (each unit ends the page before
 | §3.4 | Elements of Asymptotic Analysis | 247–276 | none | none |
 | §4.0 | Introduction | 277 | — | — |
 | §4.1 | The Dissymmetry Theorem for Trees | 278–296 | §0.1 statement only | dissymmetry-trees |
-| §4.2 | Connected Graphs and Blocks | 297–308 | none | none (molecular-algebra mentions blocks only in passing) |
+| §4.2 | Connected Graphs and Blocks | 297–308 | none (§0.1 p. 3 names Norman and Robinson on 2-connected components) | block-decomposition (from definitions; the 1998 text unread) |
 | §4.3 | Proof of the Substitution Formulas | 309–320 | Thm 2.15 b, c and (3.4 e′) stated, proofs deferred to [22] ch. 4 | substitution-exercises §1 d (Thm 2.15 c), weighted-plethysm, fixed-structures §2 |
 | §4.4 | Asymmetric Structures | 321–340 | none | asymmetry-index |
 | §5.0 | Introduction | 341 | — | — |

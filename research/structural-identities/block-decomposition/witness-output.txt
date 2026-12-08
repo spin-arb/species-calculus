@@ -1,0 +1,65 @@
+W1/W2 structural maps
+  E2       n=1: |K|=1 |K.|=1 flags=0 blocks=0
+  E2       n=2: |K|=1 |K.|=2 flags=2 blocks=1
+  E2       n=3: |K|=3 |K.|=9 flags=12 blocks=6
+  E2       n=4: |K|=16 |K.|=64 flags=96 blocks=48
+  E2       n=5: |K|=125 |K.|=625 flags=1000 blocks=500
+  E2       n=6: |K|=1296 |K.|=7776 flags=12960 blocks=6480
+  E>=2     n=1: |K|=1 |K.|=1 flags=0 blocks=0
+  E>=2     n=2: |K|=1 |K.|=2 flags=2 blocks=1
+  E>=2     n=3: |K|=4 |K.|=12 flags=15 blocks=7
+  E>=2     n=4: |K|=29 |K.|=116 flags=160 blocks=73
+  E>=2     n=5: |K|=311 |K.|=1555 flags=2265 blocks=1021
+  E>=2     n=6: |K|=4447 |K.|=26682 flags=40236 blocks=18001
+  E3       n=1: |K|=1 |K.|=1 flags=0 blocks=0
+  E3       n=2: |K|=0 |K.|=0 flags=0 blocks=0
+  E3       n=3: |K|=1 |K.|=3 flags=3 blocks=1
+  E3       n=4: |K|=0 |K.|=0 flags=0 blocks=0
+  E3       n=5: |K|=15 |K.|=75 flags=90 blocks=30
+  cactus   n=1: |K|=1 |K.|=1 flags=0 blocks=0
+  cactus   n=2: |K|=1 |K.|=2 flags=2 blocks=1
+  cactus   n=3: |K|=4 |K.|=12 flags=15 blocks=7
+  cactus   n=4: |K|=31 |K.|=124 flags=168 blocks=75
+  cactus   n=5: |K|=362 |K.|=1810 flags=2560 blocks=1112
+  cactus   n=6: |K|=5676 |K.|=34056 flags=49500 blocks=21120
+  L>=2     n=1: |K|=1 |K.|=1 flags=0 blocks=0
+  L>=2     n=2: |K|=2 |K.|=4 flags=4 blocks=2
+  L>=2     n=3: |K|=18 |K.|=54 flags=66 blocks=30
+  L>=2     n=4: |K|=296 |K.|=1184 flags=1584 blocks=696
+  L>=2     n=5: |K|=7220 |K.|=36100 flags=50800 blocks=21920
+  BG       n=1: |K|=1 |K.|=1 flags=0 blocks=0
+  BG       n=2: |K|=1 |K.|=2 flags=2 blocks=1
+  BG       n=3: |K|=4 |K.|=12 flags=15 blocks=7
+  BG       n=4: |K|=38 |K.|=152 flags=196 blocks=82
+  BG       n=5: |K|=728 |K.|=3640 flags=4530 blocks=1618
+  BG       n=6: |K|=26704 |K.|=160224 flags=187908 blocks=54388
+W3 graphs <-> blocks
+  graphs n=1: connected=1 |K_BG|=1
+  graphs n=2: connected=1 |K_BG|=1
+  graphs n=3: connected=4 |K_BG|=4
+  graphs n=4: connected=38 |K_BG|=38
+  graphs n=5: connected=728 |K_BG|=728
+  graphs n=6: connected=26704 |K_BG|=26704
+W4 series
+  E2       labelled 1..6: [1, 1, 3, 16, 125, 1296]
+  E2       types    1..6: [1, 1, 1, 2, 3, 6]
+  E>=2     labelled 1..6: [1, 1, 4, 29, 311, 4447]
+  E>=2     types    1..6: [1, 1, 2, 4, 9, 22]
+  E3       labelled 1..7: [1, 0, 1, 0, 15, 0, 735]
+  E3       types    1..7: [1, 0, 1, 0, 1, 0, 2]
+  cactus   labelled 1..6: [1, 1, 4, 31, 362, 5676]
+  cactus   types    1..6: [1, 1, 2, 4, 9, 23]
+  L>=2     labelled 1..5: [1, 2, 18, 296, 7220]
+  L>=2     types    1..5: [1, 1, 4, 15, 75]
+  BG       labelled 1..6: [1, 1, 4, 38, 728, 26704]
+  BG       types    1..6: [1, 1, 2, 6, 21, 112]
+  block (2-connected + K2) types k=2..6: [1, 1, 3, 10, 56]
+  labelled blocks k=2..6 from log C'(x) = B'(x C'(x)): [1, 1, 10, 238, 11368] brute: [1, 1, 10, 238, 11368]
+W5 mutations
+  M1 drop -R.B'(R) [E2]: detected
+  M1 drop -R.B'(R) [BG]: detected
+  M2 flags all to vertices: detected (not injective)
+  M3 2-edge-connected 'blocks': detected (15 graphs fail)
+  M4 B for B' [E2]: detected
+  M4 B for B' [E>=2]: detected
+checks: 3167832, failures: 0
