@@ -1,0 +1,12 @@
+claim: construction-discovery--prime-kernel-lines
+by: claude-code
+outcome: done
+evidence: library/laws/centraliser-prime-kernel.md; research/construction-discovery/prime-kernel-lines/ (log.md, findings.tsv, cert.py, batch.py, conj.py, control.py, witness.py: 42 checks, 0 failures, 2 mutations detected, 1 undetected and dropped, witness-output.txt); bll-2013 p. 9, Theorem 2.15 c p. 39 (definitions and plethysm only)
+
+**What was asked:** take one, preferring construction discovery, for example follow-ups from the centraliser cycle-index record. Its §5 conjectured that ρ ≠ 0 and non-decoupling at q give a zero prime kernel S_q without the order condition, with only truncated evidence for X + E₂ + E₄, X + E₂ + X·C₃ and X + E₂ + X²·C₃.
+**What I found:** S_q contains an element with λ = 1 exactly when, after a fibred change of the free-point variable, the C_q mark field of log G is (1 + β(y))w(Z)∂_Z + w(y)∂_y; ρ plays no part, and with ρ ≠ 0 S_q is at most a line. Because every term of the equation raises weight, a finite exact linear system decides whether a λ = 1 element exists, and its infeasibility proves S_q = 0. That proves S_3 = 0 for the three conjecture species and gives cycle-index rigidity for 15 species (33 certified pairs). The conjecture itself is false for virtual species: conjugating X + E₂ by K = X + 3E₃ − X·E₂ gives Z|{1,3} = x₁ + x₁²/2 + x₁x₃, not decoupled, ρ = 1, with w(z + y) in S_3. Rigidity still holds there by transport, so S_q = 0 is sufficient for descent, not necessary. No genuine species has that restriction.
+**What changed:** new record library/laws/centraliser-prime-kernel.md and the investigation directory. No existing record was edited; a pointer from centraliser-cycle-index §5 to this record is left for a later take.
+**What's next:** the conjecture restricted to genuine species, which needs positivity or integrality of marks; ρ = 0 non-free, where certificates decide only the λ = 1 question; pointer from centraliser-cycle-index §5.
+**Caveats:** no second reader. 23 of the 33 certified pairs were first seen in exploration, so their witness rows are confirmatory; 10 were frozen before their first run. Mutation M3 (non-logarithmic field) was not detected and was dropped (log). bll-1998 was not read.
+**Incidents:** none.
+**Utility:** 3 | turns the prime kernel from truncation evidence into exact proofs, decides the open §5 species, and replaces a false general conjecture by a characterisation and a sharper one.
