@@ -21,3 +21,13 @@ Investigation `enrichment-and-transport--sort-types-functorial`. Append-only.
 5. *No retuning.* A failed check is reported and investigated; a statement changes only with the reason recorded here.
 
 **Budget.** One session, one PR; witness under three minutes.
+
+## 2026-12-08 — result
+
+(H1) held: Proposition 1 and, with a projection lemma, a molecular double-coset formula (Theorem 2). (H2) held: Proposition 5 and the obstruction Corollary 5.1. (H3) held: Theorem 6 identifies the series invariant exactly as the half-labelled cycle-type distribution; the S₆ outer-automorphism pair separates it from Z_G.
+
+Witness: one non-deterministic failure on the second run (a `KeyError` in the orbit routine for C on frozenset points). Cause: the cyclic-order canonical form chose its starting point by `repr`, and the repr of equal frozensets can differ with hash order. A witness coding error, not a mathematical failure; replaced by a hash-independent sort key, and the run repeated under PYTHONHASHSEED 0, 1, 2, 3, 5, 9 and random: identical outputs, 88 219 checks, 0 failures, about 4 s. All three controls rejected. The detection search (rule 3) was widened after the first run took seconds: size ≤ 24 for n ≤ 4, ≤ 12 for n = 5. No collision found.
+
+While writing: the first draft of Proposition 5 named G_a = E(X)·Y², but the witness inner species carries the extra unstructured Y-points, E(X)·Y²·E(Y); the record was changed to match what was checked (the statement holds for both). Theorem 6's proof first had a garbled sentence on detecting g; replaced by the E_{g′} argument.
+
+Not done: species-level detection for k ≥ 2; second reading.

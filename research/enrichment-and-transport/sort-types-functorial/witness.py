@@ -191,15 +191,24 @@ L_ = Outer("L (linear orders)", lambda M: list(it.permutations(M)),
            lambda f, mp: tuple(mp[x] for x in f), lambda f: ONE, asym=True, cap=6)
 
 
+def skey(x):
+    """A hash-seed-independent sort key (frozenset repr order is not stable)."""
+    if isinstance(x, frozenset):
+        return ("S",) + tuple(sorted(skey(y) for y in x))
+    if isinstance(x, tuple):
+        return ("T",) + tuple(skey(y) for y in x)
+    return ("A", repr(x))
+
+
 def _cyc_canon(seq):
     if not seq:
         return ()
-    k = min(range(len(seq)), key=lambda i: repr(seq[i]))
+    k = min(range(len(seq)), key=lambda i: skey(seq[i]))
     return tuple(seq[k:] + seq[:k])
 
 
 C_ = Outer("C (cyclic orders)",
-           lambda M: sorted({_cyc_canon(list(p)) for p in it.permutations(M)}, key=repr) if M else [],
+           lambda M: sorted({_cyc_canon(list(p)) for p in it.permutations(M)}, key=skey) if M else [],
            lambda f, mp: _cyc_canon([mp[x] for x in f]), lambda f: ONE, cap=6)
 # two slots: relations R subset of M1 x M2, weight t^|R|
 REL_t = Outer("Rel_t(T1,T2) (relations M1 x M2, weight t^|R|)",
