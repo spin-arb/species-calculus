@@ -36,3 +36,11 @@ Finite checks are evidence; the proofs establish. A failure is recorded, not ret
 - Exhaustive unrank comparison at n ≤ 8 raised "necklace count not integral" for (C∘(X·L))_even∘A at n = 7 **with biv switched off**: the defect is in lri.py (integrated in #122). lb.py's G (lri.ON = False) gives 91, 145, 161 on the first three failing words (order 60 = grade (q, r) = (7, 4) at M = 8), where lri raises.
 - Diagnosis: lri.py's Lemma 1.3 route (T_c S = T₀ S − E_c S) adds T₀·ΣS only for the rows `at` that E_c has; a row of T₀ that E_c lacks (letters with more pieces, all above c) loses its term. Directly at an inflation every letter has one piece, T₀ and E_c both have the single row a = 1, and nothing is lost, which is why lri's witness (five species, all with the cyclic code directly at an inflation) did not see it. With lri's T₀ route switched off (its `OFF = {"E"}`) the same calls agree with lb.py.
 - Remedy here (lri.py is outside this investigation's paths and stays unchanged): biv.py wraps the cone counter and switches the T₀ route off for codes whose context is not a direct inflation. Recorded in the record's §3 and findings.
+
+### Attempt 1, witness and cost (10:55–11:15Z)
+
+- *Quick run* (`--quick`, 66 checks, 0 failures, 21 s) before the full run; nothing changed between them.
+- *Full run* (`witness-output.txt`): 66 checks, **1 failure**, 200 s. The failure is Q2's frozen size threshold: every coefficient served while counting to n = 24 satisfies the earlier one-step recurrence (0 differences), but there are 4074 of them, not the ≥ 10 000 the rule asked for. The threshold was set without counting how many distinct coefficients those counts serve (each is served once and then memoised). Recorded as failed; not re-run with a changed threshold.
+- *Q2b* (added after the miss, a separately labelled check, `q2b.py`, `q2b-output.txt`): the identical check while counting to n = 40: 13 906 entries, 0 differences, 6 s.
+- *Q4* without the repair raises at n = 7, before any G call differs; the frozen rule accepts a raise.
+- *Cost* (`cost-output.txt`; the full witness ran on another core during the first lines): see the record §4. The C_odd∘A unrank is unchanged (lri's cone counter), as expected.
