@@ -356,6 +356,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#block-type-collisions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Assemblies with equal type series: when two block species with the same derivative cannot be told apart by types
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#associated-series" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -1742,6 +1753,33 @@
     
   
   Assemblies of blocks
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-type-collisions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Assemblies with equal type series
 
     
   </span>
@@ -4832,6 +4870,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#block-type-collisions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Assemblies with equal type series: when two block species with the same derivative cannot be told apart by types
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#associated-series" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -6034,7 +6083,7 @@
 <div class="eyebrow">Species calculus · Library</div>
 
 <h1 id="records">Records<a class="headerlink" href="#records" title="Permanent link">&para;</a></h1>
-<p>All 108 records in the canonical library, generated from <code>library/</code> at build time. Each page shows the record's statement, standing, source locators, argument and evidence exactly as the record gives them.</p>
+<p>All 109 records in the canonical library, generated from <code>library/</code> at build time. Each page shows the record's statement, standing, source locators, argument and evidence exactly as the record gives them.</p>
 <h2 id="operators">Operators<a class="headerlink" href="#operators" title="Permanent link">&para;</a></h2>
 <h3 id="cardinality-restriction"><a href="../cardinality-restriction/">Cardinality restriction: multisection, interaction laws and residue-graded recursion</a><a class="headerlink" href="#cardinality-restriction" title="Permanent link">&para;</a></h3>
 <div class="record-summary">
@@ -6064,6 +6113,13 @@
 </div>
 <div class="standing">
 <p><strong>Standing.</strong> Theorems 1–3, Lemmas A–D and Corollaries 5, 6 independently proved (§§2–4). <em>Relation to <a href="../block-dissymmetry/">block-dissymmetry</a></em>, integrated while this record was in progress: that record proves, for isomorphism-closed classes of graph blocks, the same root decomposition and dissymmetry (its Theorems 1, 2, with B^•(C^•) = C^•·B′(C^•)) and an inversion theorem not treated here. This record was derived concurrently and independently (neither read the other before integration). Its additions: the identities for an arbitrary block species, whose structures need not be graphs (hypertrees, ordered blocks, any B with B[0] = B[1] = ∅), with the graph case obtained by a separate realisation theorem (§4, maximal biconnected sets, every lemma proved); a separate witness. On every shared statement the two agree, including all shared numerical values; that is a second derivation, not a review. Computational evidence in <a href="https://github.com/spin-arb/species-calculus/blob/3095bfde50c3ce435bb1567acdd54d62d534e8d8/research/structural-identities/block-decomposition/witness.py">witness.py</a>: 3 167 836 checks, 0 failures, about 3.5 minutes; four mutation families (six instances), all detected (<a href="https://github.com/spin-arb/species-calculus/blob/3095bfde50c3ce435bb1567acdd54d62d534e8d8/research/structural-identities/block-decomposition/witness-output.txt">witness-output.txt</a>). No second reader.</p>
+</div>
+<h3 id="block-type-collisions"><a href="../block-type-collisions/">Assemblies with equal type series: when two block species with the same derivative cannot be told apart by types</a><a class="headerlink" href="#block-type-collisions" title="Permanent link">&para;</a></h3>
+<div class="record-summary">
+<p>Let B, B̃ be block species with B′ ≅ B̃′, and V = B − B̃ (a virtual species with V′ = 0, so Z_V ∈ ℚ[p₂, p₃, …]). 1. K_B − K_B̃ = V∘R as virtual species. So K_B and K_B̃ always have the same labelled series, their cycle indices differ by Z_V∘Z_R, and their type series differ by <strong>τ_V(x) = Z_V(0, R̃(x²), R̃(x³), …)</strong> (Theorem 1). 2. K̃_B = K̃_B̃ iff τ_V = 0. If n₀ is the least degree in which Z_B and Z_B̃ differ, then τ_V = (t(B_{n₀}) − t(B̃_{n₀}))·x^{n₀} + O(x^{n₀+1}). So equal type series of assemblies force equal type counts of B and B̃ in degree n₀, and n₀ ≥ 4 (Theorem 2). 3. Both kinds of collision exist (Theorem 3): (a) <em>invisible:</em> B = E₂² + E₄ and B̃ = X·E₃ + E₂(E₂) have B′ ≅ B̃′ and Z_B = Z_B̃, so Z_{K_B} = Z_{K_B̃}, yet K_B ≇ K_B̃; (b) <em>visible:</em> there are block species B ≇ B̃ with B′ ≅ B̃′, Z_B ≠ Z_B̃ (they differ first in degree 4 by (p₄ − p₂²)/2) and K̃_B = K̃_B̃. B and B̃ are the positive and negative parts of V = ½(P₄ − P₂²) + Σ_{n≥5} t_n P_n, with the integers t_n fixed recursively. Up to degree 22 the only nonzero t_n are t₁₀ = 14, t₁₆ = 616 and t₂₂ = 70 350.</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> Theorems 1–3 and Lemma 0 independently proved. Computational evidence for the construction of Theorem 3 (b) in <a href="https://github.com/spin-arb/species-calculus/blob/c93b75c49fff0889ce5fd9be3b01d3a7178d4e94/research/construction-discovery/block-type-collisions/witness.py">witness.py</a>, exact integer arithmetic to degree 22, 340 checks, 0 failures, three mutations each detected (<a href="https://github.com/spin-arb/species-calculus/blob/c93b75c49fff0889ce5fd9be3b01d3a7178d4e94/research/construction-discovery/block-type-collisions/witness-output.txt">witness-output.txt</a>); frozen rule in <a href="https://github.com/spin-arb/species-calculus/blob/c93b75c49fff0889ce5fd9be3b01d3a7178d4e94/research/construction-discovery/block-type-collisions/log.md">log.md</a>. No second reader.</p>
 </div>
 <h3 id="associated-series"><a href="../associated-series/">Associated series from transport: fixed-point counts, closed cycle indices, and the order-dependent bijections L ≡ S</a><a class="headerlink" href="#associated-series" title="Permanent link">&para;</a></h3>
 <div class="record-summary">

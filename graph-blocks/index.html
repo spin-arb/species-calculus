@@ -458,6 +458,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../block-type-collisions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Assemblies with equal type series
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../associated-series/" class="md-nav__link">
         
   
@@ -3668,7 +3695,7 @@
 <p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9; printed page = PDF leaf − 4), extracted text (pdftotext -layout), not image-checked: p. 3 (§0.1) names "the decomposition of graphs into 2-connected components" (Norman [257], Robinson [282]) as the inspiration of the tree dissymmetry theorem and states nothing more about it; Example 2.20 (p. 41), G = E(G^c); Definitions 1.3 (p. 9), 2.14 (p. 37), 2.22 (p. 43), 2.31 (p. 47). <a href="../literature/#bll-1998"><code>bll-1998</code></a> §4.2 is known only by its title and pages (<a href="../bll1998-contents-map/">bll1998-contents-map</a>); its body was not read, so whether it states anything below is <code>unknown</code>. Outside works were not read; whether these results are published in this form is <code>unknown</code>.</p>
 <p><strong>Dependencies.</strong> <a href="../block-decomposition/">block-decomposition</a> (assemblies; Theorem 1: R ≅ X·E(B′(R)); Theorem 2 with Corollary 5: K_B + R·B′(R) ≅ R + B(R); Theorem 3 and Corollary 6 (d): C ≅ K_{B_G} and its restriction to B ⊆ B_G); <a href="../block-dissymmetry/">block-dissymmetry</a> (the graph case; Theorem 4, the cycle-index inversion and its two kernels); <a href="../substitution-cancellation/">substitution-cancellation</a> (2), left cancellation; <a href="../product-cancellation/">product-cancellation</a> Theorem 3 (cancelling X); <a href="../two-sort-cut-law/">two-sort-cut-law</a> Lemma 4.3 (E(A) ≅ E(Ã) ⇒ A ≅ Ã, used with one sort); <a href="../species-descriptions/">species-descriptions</a> §3 (sums cancel); <a href="../substitution-exercises/">substitution-exercises</a> (Z_C from Z_G by the logarithm); <a href="../virtual-antiderivatives/">virtual-antiderivatives</a> (the kernel of the derivative).</p>
 <p><strong>Record type.</strong> law (an exact criterion for tree-like assemblies of graph pieces to be graphs, with an explicit collision when it fails; species-level recovery of a block species from its assemblies, and its failure from the rooted assemblies) and oracle (non-separable graphs by cycle index to degree 7)</p>
-<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/aa805b86155a924f9c5def52c65643e8e8f15753/library/laws/graph-blocks.md">library/laws/graph-blocks.md</a> at the revision that last changed it.</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/c93b75c49fff0889ce5fd9be3b01d3a7178d4e94/library/laws/graph-blocks.md">library/laws/graph-blocks.md</a> at the revision that last changed it.</p>
 </div>
 <h2 id="1-what-this-record-re-checks-of-the-concurrent-records">1. What this record re-checks of the concurrent records<a class="headerlink" href="#1-what-this-record-re-checks-of-the-concurrent-records" title="Permanent link">&para;</a></h2>
 <p>The witness enumerates assemblies independently (all sets of pieces with Σ(|S| − 1) = |U| − 1 and connected incidence graph) for eleven block species: B_G, K₂, complete graphs, polygons with K₂ (cacti), non-separable graphs of odd order, P₃, B_G + P₃, C_{≥2}, X², 2E₂, E_{≥2}. For each, n ≤ 5 (n ≤ 6 for six of them), it checks as bijections onto independently generated targets, and for equivariance, its own implementations of the rooted decomposition, of K_B^{flag} ≅ R·B′(R) and K_B^{blk} ≅ B(R), and of the centre map, with the centre always a single node (witness §A); and the cycle-index forms of both identities against enumerated fixed points to degree 5 (§C). These are the statements of <a href="../block-decomposition/">block-decomposition</a> Theorems 1, 2 and Corollary 5. Its counts agree with that record's table where they overlap: trees 1, 1, 3, 16, 125, 1296; E_{≥2} and complete graphs 1, 1, 4, 29, 311, 4447; cacti 1, 1, 4, 31, 362, 5676; B_G 1, 1, 4, 38, 728 (n ≤ 5 by enumeration; 26 704 at n = 6 through the block map). This is a further computation, not a review.</p>
@@ -3704,7 +3731,7 @@
 <h2 id="5-open">5. Open<a class="headerlink" href="#5-open" title="Permanent link">&para;</a></h2>
 <ul>
 <li>A virtual-species form of §4 (B_G through a compositional inverse of C•): no record defines substitution into a virtual species with a degree-1 part.</li>
-<li>For which pairs B ≇ B̃ with B′ ≅ B̃′ do K_B and K_{B̃} have equal type series? (X², 2E₂ already differ at n = 2.)</li>
+<li>For which pairs B ≇ B̃ with B′ ≅ B̃′ do K_B and K_{B̃} have equal type series? (X², 2E₂ already differ at n = 2.) <em>Answered in <a href="../block-type-collisions/">block-type-collisions</a>:</em> exactly when Z_{B−B̃}(0, R̃(x²), R̃(x³), …) = 0; both pairs with equal cycle index and pairs with different cycle index (first in degree 4) occur.</li>
 <li>Weighted refinements, and the decomposition of non-separable graphs into 3-connected components.</li>
 <li>Whether <a href="../literature/#bll-1998"><code>bll-1998</code></a> §4.2 states Theorem 2 or 3 is <code>unknown</code> (body not read).</li>
 </ul>
@@ -3713,6 +3740,7 @@
 <p><strong>Draws on</strong></p>
 <ul>
 <li><a href="../block-decomposition/">Assemblies of blocks: the root decomposition and dissymmetry for any species of blocks</a> — declared dependency; cited in the record's fields; cited in the argument</li>
+<li><a href="../block-type-collisions/">Assemblies with equal type series: when two block species with the same derivative cannot be told apart by types</a> — cited in the argument</li>
 <li><a href="../product-cancellation/">Cancellation for the product of species, through unique factorisation of molecular species</a> — declared dependency; cited in the argument</li>
 <li><a href="../substitution-cancellation/">Cancellation for the substitution of species, through the shift S ↦ S(1 + X)</a> — declared dependency; cited in the argument</li>
 <li><a href="../species-descriptions/">Six ways to give a species, and what each must deliver: algorithms, operations, figures, functors</a> — declared dependency; cited in the argument</li>
@@ -3721,6 +3749,10 @@
 <li><a href="../block-dissymmetry/">The dissymmetry identity for connected graphs and blocks</a> — declared dependency; cited in the record's fields; cited in the argument</li>
 <li><a href="../two-sort-cut-law/">The two-sort cut law G(X+Y) ≅ G(X)·G(Y·L(X)): what it forces, and what pins down permutations and cycles</a> — declared dependency; cited in the argument</li>
 <li><a href="../virtual-antiderivatives/">Virtual antiderivatives and the integrable monoid</a> — declared dependency; cited in the argument</li>
+</ul>
+<p><strong>Used by</strong></p>
+<ul>
+<li><a href="../block-type-collisions/">Assemblies with equal type series: when two block species with the same derivative cannot be told apart by types</a> — declared dependency; cited in the record's fields; cited in the argument</li>
 </ul>
 <p><strong>Evidence in the public repository</strong></p>
 <ul>
