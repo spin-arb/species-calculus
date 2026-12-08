@@ -1,0 +1,2793 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="(1) Reduction. A species F with natural, associative isomorphisms θ{U,V} : F[U + V] → F[U] × F[V] (no symmetry required) is the same thing as an involutive braided β on A = F[1]: Fn is A^n with Sn acting through ρn, and isomorphisms of such pairs (F, θ) are the bijections of A that conjugate β. …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/associative-multiplicative-species/">
+      
+      
+      
+        <link rel="prev" href="../associated-series/">
+      
+      
+        <link rel="next" href="../block-newton-substitution/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Associative multiplicative species are involutive Yang–Baxter solutions, and their polynomials have integer roots through |F[1]| ≤ 5 - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Associative multiplicative species are involutive Yang–Baxter solutions, and their polynomials have integer roots through |F[1]| ≤ 5
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Operators
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Operators
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cardinality-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cardinality restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../associated-series/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associated series from transport
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associative multiplicative species are involutive Yang–Baxter solutions, and their polynomials have integer roots through |F[1]| ≤ 5
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associative multiplicative species are involutive Yang–Baxter solutions, and their polynomials have integer roots through |F[1]| ≤ 5
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-coordinates-from-an-associative-isomorphism" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Coordinates from an associative isomorphism
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-theorem-1-reduction" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Theorem 1 (reduction)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-theorem-2-walk-formula" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Theorem 2 (walk formula)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-theorem-3-realisations-and-proposition-4-rigidity-of-ta" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Theorem 3 (realisations) and Proposition 4 (rigidity of T_a)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-theorem-5-census-a--5" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Theorem 5 (census, |A| ≤ 5)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-open" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Open
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-newton-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../product-cancellation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cancellation for the product of species, through unique factorisation of molecular species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-cancellation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cancellation for the substitution of species, through the shift S ↦ S(1 + X)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Chapter 1's open exercises
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../coloured-cycles-lyndon/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Coloured cycles and Lyndon words
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../colouring-identity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Colouring
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compatible-invariants/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compatible invariants of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../iteration-times/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compositional roots and fractional iteration times
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compositional-roots/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compositional roots are unique
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cut-and-glue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cutting a permutation's cycles and gluing them back
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Derivative exercises of the 2013 manuscript
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../graph-edge-equations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Do Knuth's graph equations characterise the graph species?
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../induced-cycle-arithmetic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Induced cycle arithmetic
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multiplicative-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multiplicative species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort combinatorial Newton iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../polarization-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Polarization operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../group-action-quotients/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Quotients of species by a group of natural automorphisms
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../site-pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Site pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-descriptions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Six ways to give a species, and what each must deliver
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-axioms-and-cycle-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species as S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-fixed-points/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species fixed by differentiation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../commuting-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species that commute under substitution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../structured-words-and-relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structured words, structured relations and pure complexes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Substitution of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sum-and-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Sum and product of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../arithmetic-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The arithmetic product
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ordered-label-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The calculus on totally ordered label sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-exponential/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian exponential
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative calculus, condensed
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dissymmetry-trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The dissymmetry identity for trees
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../introduction-survey/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The introduction's mathematics
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mark-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The mark calculus
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../series-invariant-hierarchy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The three series as invariants of isomorphism (bll-2013 §1.2)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-cut-law/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The two-sort cut law G(X+Y) ≅ G(X)·G(Y·L(X))
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-plethysm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The weighted k-sort plethysm
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-function-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species, further notes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort through any substitution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../virtual-antiderivatives/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Virtual antiderivatives and the integrable monoid
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multisort-operations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted multisort operations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-species-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted species in practice
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../graph-equation-uniqueness/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  When does the edge-derivative equation determine its species?
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-presentations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ways of presenting a species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_6">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../type-generation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithmic descriptions realised
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../polya-sampling/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exactly uniform isomorphism types from type-series recurrences
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../type-ranking/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ranking isomorphism types
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fixed-structures/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structures fixed by a permutation, ranked naturally; exact uniform generation of isomorphism types
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-coordinates-from-an-associative-isomorphism" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Coordinates from an associative isomorphism
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-theorem-1-reduction" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Theorem 1 (reduction)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-theorem-2-walk-formula" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Theorem 2 (walk formula)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-theorem-3-realisations-and-proposition-4-rigidity-of-ta" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Theorem 3 (realisations) and Proposition 4 (rigidity of T_a)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-theorem-5-census-a--5" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Theorem 5 (census, |A| ≤ 5)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-open" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Open
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>associative-multiplicative-species</code></div>
+
+<h1 id="associative-multiplicative-species-are-involutive-yangbaxter-solutions-and-their-polynomials-have-integer-roots-through-f1-5">Associative multiplicative species are involutive Yang–Baxter solutions, and their polynomials have integer roots through |F[1]| ≤ 5<a class="headerlink" href="#associative-multiplicative-species-are-involutive-yangbaxter-solutions-and-their-polynomials-have-integer-roots-through-f1-5" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>(1) <strong>Reduction.</strong> A species F with natural, associative isomorphisms θ_{U,V} : F[U + V] → F[U] × F[V] (no symmetry required) is the same thing as an involutive braided β on A = F[1]: F_n is A^n with S_n acting through ρ_n, and isomorphisms of such pairs (F, θ) are the bijections of A that conjugate β. (2) <strong>Walk formula.</strong> The species of β is F_P with p_n(α) = <strong>1</strong>ᵀ M_β^{n−1} <strong>1</strong>, the number of words of length n each of whose adjacent pairs is fixed by β; so Π(1 − α_i t) = exp(−Σ_n (<strong>1</strong>ᵀ M_β^{n−1} <strong>1</strong>) tⁿ/n). (3) <strong>Every integer-root P occurs.</strong> The disjoint union of two solutions, with the flip on mixed pairs, realises the product of their species, and the coordinatewise product realises the Cartesian product; with β = id on b letters realising T_b, every F_P with integer roots admits an associative isomorphism. T_a admits exactly one (β = id). (4) <strong>Census.</strong> For |A| ≤ 5, the polynomials realised by involutive braided β are exactly the integer-root P with Σα_i = |A|, and F ≅ E(|A|·X) exactly for the non-degenerate β; in particular F_{x²−3x+1}, the first multiplicative species with irrational roots, admits no associative natural isomorphism F(X + Y) ≅ F(X)F(Y), and neither does any irrational F_P with |F[1]| ≤ 5. (5) <strong>Conjecture:</strong> every finite involutive braided β realises an integer-root P, so that the associative multiplicative species are exactly the products of the T_b.</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> independently proved: Theorems 1, 2, 3 and Proposition 4. Computational evidence (exhaustive within its bound): Theorem 5, the census for |A| ≤ 5. Conjecture 6 is open. No second reader. Witnesses: <a href="https://github.com/spin-arb/species-calculus/blob/bdb77bd749fe688e0d3b2b850fa7301c50471ffa/research/structural-identities/associative-multiplicative/witness.py">witness.py</a> (3 257 checks, 0 failures, 3 of 3 named controls detected, about 2 s; |A| ≤ 4, with the backtracking enumeration cross-checked against brute force for |A| ≤ 3) and <a href="https://github.com/spin-arb/species-calculus/blob/bdb77bd749fe688e0d3b2b850fa7301c50471ffa/research/structural-identities/associative-multiplicative/census.c">census.c</a> (exhaustive over all involutions of A × A for |A| ≤ 5; |A| = 5 in about 4 min; outputs <a href="https://github.com/spin-arb/species-calculus/blob/bdb77bd749fe688e0d3b2b850fa7301c50471ffa/research/structural-identities/associative-multiplicative/census-output-a1-4.txt">a ≤ 4</a>, <a href="https://github.com/spin-arb/species-calculus/blob/bdb77bd749fe688e0d3b2b850fa7301c50471ffa/research/structural-identities/associative-multiplicative/census-output-a5.txt">a = 5</a>).</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> As in <a href="../multiplicative-species/">multiplicative-species</a>: F_n = F[[n]] as an S_n-set; for a monic P ∈ ℤ[x] with positive real roots α = (α₁, …, α_d), F_P = Σ_λ m_λ(α) E_λ is the multiplicative species with F_P(X + Y) ≅ F_P(X)·F_P(Y); p_k(α) = Σ α_i^k; T_b = Σ_n b^n E_n (b^n structures on every n-set, each fixed by every permutation) = F_{x−b}. For a finite set A and a bijection β : A × A → A × A, the word action of s_i = (i i+1) ∈ S_n on A^n is ρ_n(s_i) = 1^{i−1} × β × 1^{n−i−1}. β is <strong>involutive</strong> if β² = 1 and <strong>braided</strong> (satisfies the set-theoretic Yang–Baxter equation in braid form) if (β × 1)(1 × β)(β × 1) = (1 × β)(β × 1)(1 × β) on A³. Writing β(x, y) = (λ_x(y), ρ_y(x)), β is <strong>non-degenerate</strong> if every λ_x and every ρ_y is a bijection of A. The <strong>fixed-pair digraph</strong> D_β has vertex set A and an arc x → y when β(x, y) = (x, y); M_β is its adjacency matrix and <strong>1</strong> the all-ones vector.</p>
+<p><strong>Hypotheses.</strong> finite species with F[U] finite (bll-2013 Def. 1.3), identified with families of finite S_n-sets; two-sort substitution F(X + Y) as in <a href="../multisort-species/">multisort-species</a>; naturality of θ is in pairs of bijections (U → U′, V → V′); associativity is the equality (θ_{U,V} × 1)∘θ_{U+V,W} = (1 × θ_{V,W})∘θ_{U,V+W} under the canonical identification of (F[U] × F[V]) × F[W] with F[U] × (F[V] × F[W]). No symmetry condition is imposed. The census needs |A| ≤ 5; the integer-root conclusion for a given P with Σα_i ≤ 5 uses that a monic integer polynomial with positive real roots has degree at most Σα_i (each irreducible factor's roots have product a positive integer, so arithmetic mean ≥ geometric mean ≥ 1).</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9) states none of these results; the operations +, ·, × and E(X + Y) = E(X)E(Y) are used with the locators recorded in <a href="../sum-and-product/">sum-and-product</a> and <a href="../cartesian-product/">cartesian-product</a>, and the multiplicative species come from Exercise 2.44 b (pp. 69–70, locator as recorded in cartesian-product) through <a href="../cartesian-product/">cartesian-product</a> §5 and <a href="../multiplicative-species/">multiplicative-species</a>. Not re-read for this record. <a href="../literature/#bll-1998"><code>bll-1998</code></a>: no freely available copy; whether it treats multiplicative species or their coherence is <em>unknown</em>. External mathematics used, not admitted: the Coxeter presentation of S_n by the s_i (s_i² = 1, s_is_j = s_js_i for |i − j| ≥ 2, s_is_{i+1}s_i = s_{i+1}s_is_{i+1}). External leads, cited and not admitted or read for this record: the set-theoretic Yang–Baxter equation and its involutive non-degenerate solutions (Etingof, Schedler and Soloviev, <em>Duke Math. J.</em> 100 (1999)); the statement that a non-degenerate involutive solution's word action is isomorphic to the permutation action on A^n is recalled from that literature and is <em>not</em> proved here (Theorem 5 is computational evidence for it through |A| ≤ 5). The class counts 1, 2, 5, 23, 88 for non-degenerate involutive solutions in Theorem 5 are recomputed here; agreement with published tables is recalled, not checked.</p>
+<p><strong>Dependencies.</strong> <a href="../multiplicative-species/">multiplicative-species</a> (the classification F ≅ F_P, the marks of F_P, and §4, which shows associativity with symmetry forces E(aX) and left open which F_P admit an associative θ; this record answers that question through |F[1]| ≤ 5 and reduces it in general); <a href="../cartesian-product/">cartesian-product</a> §5 (multiplicativity as Res_{S_k × S_m} F_n ≅ F_k ⊠ F_m); <a href="../sum-and-product/">sum-and-product</a> (the product). Attempts and frozen rules: <a href="https://github.com/spin-arb/species-calculus/blob/bdb77bd749fe688e0d3b2b850fa7301c50471ffa/research/structural-identities/associative-multiplicative/log.md">log.md</a>; findings: <a href="https://github.com/spin-arb/species-calculus/blob/bdb77bd749fe688e0d3b2b850fa7301c50471ffa/research/structural-identities/associative-multiplicative/findings.tsv">findings.tsv</a>.</p>
+<p><strong>Record type.</strong> law (a reduction theorem with forward and inverse constructions, a walk formula for the classifying polynomial, two realisation constructions, a rigidity statement, an exhaustive census and a conjecture)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/bdb77bd749fe688e0d3b2b850fa7301c50471ffa/library/laws/associative-multiplicative-species.md">library/laws/associative-multiplicative-species.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-coordinates-from-an-associative-isomorphism">1. Coordinates from an associative isomorphism<a class="headerlink" href="#1-coordinates-from-an-associative-isomorphism" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> Let (F, θ) be as in the hypotheses. Then F[∅] has at most one point (θ_{∅,∅} is a bijection F[∅] → F[∅] × F[∅]); if it had none, θ_{∅,U} : F[U] → F[∅] × F[U] would force F = 0, which we exclude. So F[∅] is a point and θ_{∅,U} is the canonical map. Put A = F[{∗}]. For each singleton {u} the unique bijection {∗} → {u} transports A onto F[{u}]; use this to identify every F[{u}] with A.</p>
+<p><strong>Ordered coordinates.</strong> For a total order ω = (u₁, …, u_n) of U, peel off points along ω: Θ_ω : F[U] → Aⁿ is the composite of θ_{{u₁}, U∖u₁}, then θ on the remainder, and so on. Associativity, applied inductively, makes Θ_ω independent of the bracketing, and gives the <strong>concatenation rule</strong>: if ω lists U and then V, Θ_{ω} = (Θ_{ω|U} × Θ_{ω|V})∘θ_{U,V}. Naturality of θ in both arguments, with the singleton identifications (which commute with every transport between singletons), gives <strong>transport invariance</strong>: Θ_{f(ω)}∘F[f] = Θ_ω for every bijection f : U → U′.</p>
+<p><strong>The local datum.</strong> For U = {u, v} define β = Θ_{(v,u)}∘Θ_{(u,v)}^{−1} : A² → A². By transport invariance it does not depend on u, v.</p>
+<p><strong>The action in coordinates.</strong> On F_n = F[[n]], use the standard order std = (1, …, n). For s_i, transport invariance gives Θ_std∘F[s_i] = Θ_{s_i^{−1}·std}, the order with i and i + 1 exchanged. Split [n] as {1, …, i − 1} + {i, i + 1} + {i + 2, …, n} and apply the concatenation rule to both orders: they differ only in the middle factor, Θ_{(i,i+1)} against Θ_{(i+1,i)}. Hence</p>
+<p>Θ_std∘F[s_i]∘Θ_std^{−1} = 1^{i−1} × β × 1^{n−i−1} = ρ_n(s_i).</p>
+<p>So in coordinates F_n is Aⁿ with the word action. Since F[s_i]² = 1, β² = 1 (take n = 2); since s₁s₂s₁ = s₂s₁s₂ in S₃, β is braided (take n = 3).</p>
+<h2 id="2-theorem-1-reduction">2. Theorem 1 (reduction)<a class="headerlink" href="#2-theorem-1-reduction" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> <strong>(a)</strong> Every (F, θ) yields an involutive braided β on A = F[1] (§1). <strong>(b)</strong> Conversely, let β on a finite set A be involutive and braided. The operators ρ_n(s_i) satisfy s_i² = 1 (β² = 1), s_is_j = s_js_i for |i − j| ≥ 2 (they act on disjoint positions) and the braid relation (the Yang–Baxter equation at positions i, i + 1, i + 2), so by the Coxeter presentation they define an action ρ_n of S_n on Aⁿ. Define the species F_β by</p>
+<p>F_β[U] = (Bij([n], U) × Aⁿ)/S_n, (ω∘σ, w) ∼ (ω, ρ_n(σ)w), transport by postcomposition with bijections.</p>
+<p>ρ_{m+n} restricted to S_m × S_n is ρ_m × ρ_n: the generators s_i with i ≠ m lie in one factor and act there by the same formula. Hence θ_{U,V}[(ω_U ω_V, w_U w_V)] = ([ω_U, w_U], [ω_V, w_V]) (concatenated orders and words) is well defined on classes, bijective (every class has a representative listing U first, and two such representatives differ by an element of S_m × S_n), natural (postcomposition commutes with concatenation) and associative (concatenation is). <strong>(c)</strong> The two passages are mutually inverse up to isomorphism: §1 applied to F_β returns β (the coordinates Θ_std are the class representatives with ω = std), and §1's coordinates identify any (F, θ) with F_β compatibly with θ (concatenation rule). <strong>(d)</strong> A natural isomorphism φ : F → F′ commuting with θ and θ′ is determined by its component g = φ_{{∗}} : A → A′: in coordinates, φ_n = gⁿ (concatenation rule), and φ_2 commutes with the S₂-action iff (g × g)β = β′(g × g). Conversely every such g gives φ_n = gⁿ, which commutes with all ρ_n(s_i). ∎</p>
+<p>So associative multiplicative structures on species are classified by involutive braided β up to relabelling, and the species underlying (F_β, θ) is multiplicative in the sense of <a href="../multiplicative-species/">multiplicative-species</a>; by its classification, F_β ≅ F_P for a unique P. <em>Computational evidence:</em> for |A| = 2, 3, every involution of A² is braided iff the word action of S₃ is well defined (the images of a word under all generator words of length ≤ 5 for the same permutation agree); for |A| = 3 the S₄ action is well defined and the marks at all cycle types multiply (witness s1).</p>
+<p><strong>Symmetric case.</strong> θ is symmetric (θ_{V,U} = swap∘θ_{U,V}) iff Θ_{(v,u)} = swap∘Θ_{(u,v)}, i.e. β is the flip (x, y) ↦ (y, x). Then F_β[U] = A^U with the permutation action, E(aX): this recovers <a href="../multiplicative-species/">multiplicative-species</a> §4.</p>
+<h2 id="3-theorem-2-walk-formula">3. Theorem 2 (walk formula)<a class="headerlink" href="#3-theorem-2-walk-formula" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> For an involutive braided β, F_β ≅ F_P with</p>
+<p>p_n(α) = <strong>1</strong>ᵀ M_β^{n−1} <strong>1</strong> (n ≥ 1),</p>
+<p>the number of words w ∈ Aⁿ with β(w_i, w_{i+1}) = (w_i, w_{i+1}) for all i.</p>
+<p><em>Proof.</em> In F_P = Σ_λ m_λ(α)E_λ, the summand E_λ = X^n/S_λ has an S_n-fixed point only for λ = (n), where it has exactly one; so |Fix_{S_n}(F_P)_n| = m_{(n)}(α) = p_n(α). In F_β, Fix_{S_n} Aⁿ is the set of words fixed by every ρ_n(s_i), which are exactly the words whose adjacent pairs are fixed by β, i.e. the walks with n vertices in D_β; there are <strong>1</strong>ᵀM_β^{n−1}<strong>1</strong> of them. ∎</p>
+<p>Consequently P is determined by the fixed-pair digraph alone: Σ_{n≥1} p_n tⁿ = t·<strong>1</strong>ᵀ(I − tM_β)^{−1}<strong>1</strong>, and every α_i is an eigenvalue of M_β. (Marks of F_P at a cyclic subgroup generated by an n-cycle are also p_n(α), so the same number counts the words fixed by the n-cycle s₁s₂⋯s_{n−1}; witness s2 checks all three counts agree for |A| ≤ 4, n ≤ 4.) Example: for β = id, D_β is complete with loops, M = J, p_n = aⁿ, P = x − a; for the flip, D_β is the loops, M = I, p_n = a, P = (x − 1)^a; for β(x, y) = (τy, τx) with τ an involution of A, D_β is the graph of τ, a permutation matrix, and p_n = a again.</p>
+<h2 id="4-theorem-3-realisations-and-proposition-4-rigidity-of-ta">4. Theorem 3 (realisations) and Proposition 4 (rigidity of T_a)<a class="headerlink" href="#4-theorem-3-realisations-and-proposition-4-rigidity-of-ta" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> Let β₁ on A and β₂ on B be involutive and braided.</p>
+<p><strong>Union.</strong> On A ⊔ B let β = β₁ on A², β₂ on B², and the flip on mixed pairs. It is involutive, and braided: on a triple with all letters in one part it is β₁ or β₂; on a mixed triple, both sides of the braid relation move the letters of the minority part past the others by flips and apply the relevant β_i exactly once to the two letters of the majority part, which reach the same positions in the same order (e.g. (x, x′, b) ↦ (b, β₁(x, x′)) on both sides). <strong>F_β ≅ F_{β₁}·F_{β₂}</strong>: send the class of (ω, w) to the subset U₁ ⊆ U of points carrying letters from A, with the class of (ω|_{U₁}, the A-subword) in F_{β₁}[U₁], and likewise for U₂ = U ∖ U₁. Each generator either acts inside one part (and the image changes by a relation of that part) or flips a mixed pair (which moves no letter relative to the others of its part), so the map is well defined; it is natural (transport relabels U₁, U₂); its inverse sends (U₁, [ω₁, w₁], U₂, [ω₂, w₂]) to [ω₁ω₂, w₁w₂], and every class has a representative with the A-letters first, reached by mixed flips. Hence the polynomials multiply: P_{β} = P_{β₁}P_{β₂} (power sums add).</p>
+<p><strong>Product.</strong> On A × B let β((x, y), (x′, y′)) = ((u, v), (u′, v′)) where β₁(x, x′) = (u, u′), β₂(y, y′) = (v, v′). Involutivity and the braid relation hold coordinatewise. (A × B)ⁿ = Aⁿ × Bⁿ with the diagonal action, so <strong>F_β ≅ F_{β₁} × F_{β₂}</strong> (the Cartesian product of species is the diagonal product of S_n-sets); the roots multiply pairwise and power sums multiply.</p>
+<p><strong>Consequence.</strong> β = id on b letters gives T_b (Theorem 2: P = x − b). By the union construction every Π_i T_{c_i}, i.e. every F_P with integer roots c_i, admits an associative natural isomorphism. <em>Witness s4:</em> union and product are solutions with added, respectively multiplied, power sums for all pairs of solutions on ≤ 2 letters and a sample on 3, within total size 4.</p>
+<p><strong>Proposition 4.</strong> If F ≅ T_a carries an associative θ, then β = id, and (T_a, θ) is unique up to isomorphism. <em>Proof:</em> every structure of T_a is fixed by S₂, so ρ₂(s₁) = β is the identity; Theorem 1 (d). ∎ (Witness s5: among all solutions with |A| ≤ 4 only β = id has p₂ = a².)</p>
+<p>Integer roots are realised by many non-isomorphic β: the census below finds 23 classes realising (x − 2)² on four letters and 84 realising (x − 2)(x − 3) on five.</p>
+<h2 id="5-theorem-5-census-a--5">5. Theorem 5 (census, |A| ≤ 5)<a class="headerlink" href="#5-theorem-5-census-a--5" title="Permanent link">&para;</a></h2>
+<p><em>Computational evidence, exhaustive.</em> census.c enumerates every involution β of A × A, |A| ≤ 5, by backtracking with partial Yang–Baxter checks, keeps the braided ones, computes for each the fixed points of every cycle type of S_n for n ≤ 5 on Aⁿ, checks that they multiply over cycles (so the species is multiplicative, as Theorem 1 predicts), and records p₁, …, p₅, the number of isomorphism classes (β lexicographically least under relabelling) and how many are non-degenerate. witness.py repeats this independently in Python for |A| ≤ 4, with its own enumeration cross-checked against brute force for |A| ≤ 3.</p>
+<table>
+<thead>
+<tr>
+<th>|A|</th>
+<th>braided involutive β (labelled)</th>
+<th>classes</th>
+<th>realised P, as root multisets (classes; non-degenerate classes)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>{1} (1; 1)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>3</td>
+<td>3</td>
+<td>{2} (1; 0), {1,1} (2; 2)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>19</td>
+<td>8</td>
+<td>{3} (1; 0), {2,1} (2; 0), {1,1,1} (5; 5)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>529</td>
+<td>64</td>
+<td>{4} (1; 0), {3,1} (3; 0), {2,2} (23; 0), {2,1,1} (14; 0), {1⁴} (23; 23)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>16 201</td>
+<td>342</td>
+<td>{5} (1; 0), {4,1} (5; 0), {3,2} (84; 0), {3,1,1} (34; 0), {2,2,1} (69; 0), {2,1³} (61; 0), {1⁵} (88; 88)</td>
+</tr>
+</tbody>
+</table>
+<p>The root multisets are read from p₁, …, p₅ by Newton's identities; by the degree bound in the hypotheses, P has degree ≤ |A| ≤ 5, so p₁, …, p₅ determine it. In every row the realised P are exactly the partitions of |A|, i.e. all integer-root P with Σα_i = |A|, each realised. No irrational P occurs: in particular not x² − 3x + 1 (p = 3, 7, 18), x² − 4x + 1, x² − 4x + 2, (x − 1)(x² − 3x + 1), x² − 5x + c for c ∈ {1, 2, 3, 5}, nor any other irrational totally positive P of trace ≤ 5. And F_β ≅ E(|A|·X) exactly for the non-degenerate β.</p>
+<p><strong>Answer to <a href="../multiplicative-species/">multiplicative-species</a> §4 within the bound.</strong> For |F[1]| ≤ 5, a multiplicative species admits an associative natural isomorphism F(X + Y) ≅ F(X)F(Y) if and only if its polynomial has integer roots, i.e. iff it is a product of species T_b. F_{x²−3x+1}, whose isomorphism F(X + Y) ≅ F(X)F(Y) exists degree by degree, admits none that is associative.</p>
+<h2 id="6-open">6. Open<a class="headerlink" href="#6-open" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Conjecture 6.</strong> Every finite involutive braided β realises an integer-root P. By Theorem 2 this is a statement about the fixed-pair digraph alone: the rational function t·<strong>1</strong>ᵀ(I − tM_β)^{−1}<strong>1</strong> has only poles at reciprocals of integers, each with residue structure Σ c_i t/(1 − c_i t). Neither the census nor Theorem 2 proves it; a proof would need structure of <em>degenerate</em> involutive solutions, about which the leads above say little. A natural route: find, for every β, a partition A = ⊔ B_i with |B_i| = c_i and an S_n-isomorphism between the word action and Π T_{c_i}, generalising the non-degenerate case (all c_i = 1).</li>
+<li><em>Unknown, not proved here:</em> that every non-degenerate β gives E(aX) for all |A| (recalled from the Yang–Baxter literature; true here for |A| ≤ 5), and that only non-degenerate β give E(aX).</li>
+<li><em>Unknown:</em> weighted and multisort versions; the braided (not involutive) analogue, which would be the natural home of associative isomorphisms for a functor from the braid groupoid rather than from finite sets.</li>
+<li><em>Unknown:</em> whether <a href="../literature/#bll-1998"><code>bll-1998</code></a> treats any of this.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../multiplicative-species/">Multiplicative species: F(X + Y) ≅ F(X)·F(Y) is classified by totally positive integer polynomials</a> — declared dependency; cited in the record's fields; cited in the argument</li>
+<li><a href="../multisort-species/">Multisort species: equivalence of definitions, partial-derivative calculus, types by a sort, polynomiality, and exhaustive naturality checks</a> — cited in the record's fields</li>
+<li><a href="../sum-and-product/">Sum and product of species: laws, series, infinite families</a> — declared dependency; cited in the record's fields</li>
+<li><a href="../cartesian-product/">The Cartesian product as a product of S_n-sets</a> — declared dependency; cited in the record's fields</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/bdb77bd749fe688e0d3b2b850fa7301c50471ffa/research/structural-identities/associative-multiplicative/witness.py"><code>research/structural-identities/associative-multiplicative/witness.py</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/bdb77bd749fe688e0d3b2b850fa7301c50471ffa/research/structural-identities/associative-multiplicative/census.c"><code>research/structural-identities/associative-multiplicative/census.c</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/bdb77bd749fe688e0d3b2b850fa7301c50471ffa/research/structural-identities/associative-multiplicative/census-output-a1-4.txt"><code>research/structural-identities/associative-multiplicative/census-output-a1-4.txt</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/bdb77bd749fe688e0d3b2b850fa7301c50471ffa/research/structural-identities/associative-multiplicative/census-output-a5.txt"><code>research/structural-identities/associative-multiplicative/census-output-a5.txt</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/bdb77bd749fe688e0d3b2b850fa7301c50471ffa/research/structural-identities/associative-multiplicative/log.md"><code>research/structural-identities/associative-multiplicative/log.md</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/bdb77bd749fe688e0d3b2b850fa7301c50471ffa/research/structural-identities/associative-multiplicative/findings.tsv"><code>research/structural-identities/associative-multiplicative/findings.tsv</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>
