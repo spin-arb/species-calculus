@@ -1,0 +1,7 @@
+kind	statement	evidence	assumptions
+law	The multiplicative-species law (b = 0) and the two-sort cut law (b = -1) are members of G(X (+)_b Y) = G(X)G(Y), x (+)_b y = x + y + bxy; every solution with G(0) = 1 has log Z_G = sum_j c_j log(1 + b x_j)/b (c_j x_j at b = 0)	library/laws/formal-group-addition-laws.md Lemma 1.1, Thm 2.1; witness.py W1, W4	two-sort plethysm (bll-2013 Def. 3.27 p. 90 via two-sort-species)
+law	The law at one point of the second sort is (1 + bX)G' = cG; |G_n| = prod_{i<n}(c - ib)	library/laws/formal-group-addition-laws.md Prop 2.2	
+law	For b >= 1 the only solutions are 0 and (1 + bX)^r; the only additive solution is 0	library/laws/formal-group-addition-laws.md Thm 3.1, Cor 3.2; witness.py W2, W3	
+law	For the (-m)-law, p^k c_{p^k} = prod_{i<p^k}(c + im) mod p; if p | m and p does not divide c, c_{p^k} is not an integer	library/laws/formal-group-addition-laws.md Thm 4.1; witness.py W4 (b = -2, c = 1: c_2 in {1/2, 3/2}, c_4 odd quarters)	
+computational-evidence	b = -2: multiplicative c = 1 has 1, 2, 15, 127 solutions through degrees 1-4 (one partial without extension), c = 2 has 1, 5, 218 through degree 3; additive c = 1 has 1, 2, 4, 8 through degree 4, c = 2 has 1, 3, 9 through degree 3	witness.py W4; witness-output.txt	exhaustive within the stated degrees
+law	Solutions of the (-m)-law with c_j = 0 (j >= 2) are the free species with series (1 - mx)^(-c/m), existing iff it is integral; sum C(2n,n) X^n solves the (-4)-law with c = 2	library/laws/formal-group-addition-laws.md Prop 5.1; witness.py W5	
