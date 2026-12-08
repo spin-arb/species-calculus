@@ -17,7 +17,7 @@
         <link rel="prev" href="../yang-baxter-integer-roots/">
       
       
-        <link rel="next" href="../multiplicative-species/">
+        <link rel="next" href="../mark-gap-constructions/">
       
       
         
@@ -1166,6 +1166,33 @@
   
 </nav>
       
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mark-gap-constructions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Mark gaps realised
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -3204,7 +3231,7 @@
 <p><strong>Source locators.</strong> the question is posed by <a href="../cartesian-product/">cartesian-product</a> §4 ("The gap is at least 2", conjecture) and §7, from <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9) Def. 2.35 (p. 51) and the failure of simplification L × L = S × L (p. 54), both as located there; the manuscript does not treat marks, Burnside rings or least gaps (not re-read here; the locators are inherited). Congruences of the shape of (1) are attributed in the literature to A. Dress; no such work is admitted in sources/registry.tsv, so no statement here rests on it, and both directions are proved below. <a href="../literature/#bll-1998"><code>bll-1998</code></a> was not consulted; whether it treats marks is <em>unknown</em>.</p>
 <p><strong>Dependencies.</strong> <a href="../cartesian-product/">cartesian-product</a> (§3 marks determine a species; §4 Theorem 4.1, the cancellation criterion, and the parity lemma); <a href="../derivative-as-restriction/">derivative-as-restriction</a> §2 (the pair X³ + 2E₃, 2X·E₂ + C₃); finite checks in <a href="https://github.com/spin-arb/species-calculus/blob/bf4fdbd0de44950c17cf133623de7f3c8bf7fea4/research/structural-operations/mark-gaps/witness.py">witness.py</a> (8 181 checks, 0 failures; output in witness-output.txt; ranges in §5).</p>
 <p><strong>Record type.</strong> law (a characterisation of the mark vectors of virtual species of one degree, an exact formula for the least gap at each subgroup class, the proof of the gap-2 conjecture of <a href="../cartesian-product/">cartesian-product</a> §4, §7, and its reading for Cartesian cancellation)</p>
-<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/bf4fdbd0de44950c17cf133623de7f3c8bf7fea4/library/laws/mark-gaps.md">library/laws/mark-gaps.md</a> at the revision that last changed it.</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/b98994ee15dcf9fd22f0a1a7ab8fae131936ec70/library/laws/mark-gaps.md">library/laws/mark-gaps.md</a> at the revision that last changed it.</p>
 </div>
 <h2 id="1-the-congruences">1. The congruences<a class="headerlink" href="#1-the-congruences" title="Permanent link">&para;</a></h2>
 <p><strong>Theorem 1.1.</strong> <em>Independently proved.</em> Let x be an integer function on the subgroups of a finite group G, constant on conjugacy classes. Then x = φ(A) − φ(B) for G-sets A, B iff for every L ≤ G</p>
@@ -3241,19 +3268,21 @@
 <p><em>Boundaries.</em> n = 0, 1: S_n = 1, one class, m = 1. K = 1: m = n!. The formula needs only finite G, so it applies verbatim to the multisort case with G = S_{n₁} × ⋯ × S_{n_k} (two-sort species of degree (n₁, n₂) are S_{n₁} × S_{n₂}-sets); the resulting values are not computed here.</p>
 <h2 id="6-open-from-here">6. Open from here<a class="headerlink" href="#6-open-from-here" title="Permanent link">&para;</a></h2>
 <ul>
-<li><em>Unknown.</em> A basis (or the index over its diagonal part ⊕ ℤ·m_K δ_[K]) of the module D(F) of invisible differences for a given F; §4 shows the index can exceed 1.</li>
-<li><em>Unknown.</em> An explicit species-level construction, uniform in n, of a pair A, B of degree n realising 2·δ_{S_n} (the existence proof peels transitive sets; the pairs for n ≤ 6 have no evident pattern beyond n ≤ 4).</li>
-<li><em>Unknown.</em> The least gaps for multisort species (G a Young subgroup), and for the cycle-index level: the least nonzero values of virtual cycle indices supported on one cycle type (cyclic marks only), which is a different question because non-cyclic marks are then free.</li>
+<li><em>Unknown.</em> A basis (or the index over its diagonal part ⊕ ℤ·m_K δ_[K]) of the module D(F) of invisible differences for a given F; §4 shows the index can exceed 1. <em>Partly answered 2026-12-08 in <a href="../mark-gap-constructions/">mark-gap-constructions</a> §4:</em> a basis by echelon form, the bounds Π|W(K)| ∣ [ℤ^U : D_U] ∣ Π m_K, a decoupling criterion for diagonality, a census of every up-set to S₅ and a refuted candidate formula; a closed form remains open.</li>
+<li><em>Unknown.</em> An explicit species-level construction, uniform in n, of a pair A, B of degree n realising 2·δ_{S_n} (the existence proof peels transitive sets; the pairs for n ≤ 6 have no evident pattern beyond n ≤ 4). <em>Answered 2026-12-08 in <a href="../mark-gap-constructions/">mark-gap-constructions</a> §1:</em> A − B = Σ_{[L]} (2μ(L, S_n)/|W(L)|)·X^n/L, μ the subgroup-lattice Möbius function.</li>
+<li><em>Unknown.</em> The least gaps for multisort species (G a Young subgroup), and for the cycle-index level: the least nonzero values of virtual cycle indices supported on one cycle type (cyclic marks only), which is a different question because non-cyclic marks are then free. <em>Answered 2026-12-08 in <a href="../mark-gap-constructions/">mark-gap-constructions</a> §2–§3:</em> at cycle-index level the least gap at type λ is z_λ, realised by power-sum species P_λ, and z_λ ∣ m_{⟨σ⟩}; for multisort species m_G = 2 unless every n_i ≤ 1, and Theorem 2.1 applies at every class.</li>
 </ul>
 <div class="record-connections">
 <h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
 <p><strong>Draws on</strong></p>
 <ul>
+<li><a href="../mark-gap-constructions/">Mark gaps realised: the Möbius pair, power-sum species, multisort gaps and invisible differences</a> — cited in the argument</li>
 <li><a href="../cartesian-product/">The Cartesian product as a product of S_n-sets</a> — declared dependency; cited in the record's fields; cited in the argument</li>
 <li><a href="../derivative-as-restriction/">The derivative as restriction</a> — declared dependency; cited in the argument</li>
 </ul>
 <p><strong>Used by</strong></p>
 <ul>
+<li><a href="../mark-gap-constructions/">Mark gaps realised: the Möbius pair, power-sum species, multisort gaps and invisible differences</a> — declared dependency; cited in the record's fields</li>
 <li><a href="../cartesian-product/">The Cartesian product as a product of S_n-sets</a> — cited in the record's fields; cited in the argument</li>
 </ul>
 <p><strong>Evidence in the public repository</strong></p>
