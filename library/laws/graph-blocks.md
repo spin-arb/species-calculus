@@ -67,6 +67,6 @@ with Z_C = Σ_k μ(k)/k · log Z_G(p_k, p_{2k}, …) and [p_λ]Z_G = 2^{o(λ)}/z
 ## 5. Open
 
 - A virtual-species form of §4 (B_G through a compositional inverse of C•): no record defines substitution into a virtual species with a degree-1 part.
-- For which pairs B ≇ B̃ with B′ ≅ B̃′ do K_B and K_{B̃} have equal type series? (X², 2E₂ already differ at n = 2.)
+- For which pairs B ≇ B̃ with B′ ≅ B̃′ do K_B and K_{B̃} have equal type series? (X², 2E₂ already differ at n = 2.) *Answered in [block-type-collisions](block-type-collisions.md):* exactly when Z_{B−B̃}(0, R̃(x²), R̃(x³), …) = 0; both pairs with equal cycle index and pairs with different cycle index (first in degree 4) occur.
 - Weighted refinements, and the decomposition of non-separable graphs into 3-connected components.
 - Whether `bll-1998` §4.2 states Theorem 2 or 3 is `unknown` (body not read).
