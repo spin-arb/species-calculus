@@ -36,3 +36,11 @@
 **Live states at level 4 (live.py).** The states t_4 over all solutions, enumerated with nogoods: more than 316 after 274 s and still rising at about one per second, then stopped. 16 coordinates of t_4 vary among the first 131. So the number of state paths is at least 316, and the live-state transfer would need several hours of solver time per level at this rate: **the exact count at n = 6 is not reached and stays `unknown`**, with the lower bound above.
 
 **Verdict on the question.** Count: `unknown`, at least 991 298 (computational evidence: each of 49 distinct state paths counted exactly by exhaustive enumeration). Mechanisms: the invisible part is classified exactly (6 400, with explicit generators); the rest consists of state paths that change visible marks over a block of levels 3–11, the n = 6 analogue of §8's cyclic alternatives, not classified.
+
+## 2026-12-08 — the independent check of level 6 (about 11:28Z)
+
+invisible_search.py finished level 6 in 252 s: 16, as the solver. So all fifteen per-level invisible-only counts at n = 6 (1, 1, 1, 1, 5, 16, 1, 1, 16, 5, 1, 1, 1, 1, 1) are reproduced by the standard-library search, which shares only orbit_types.py with the solver runs (invisible_search-output.txt; levels 1–5 from the interrupted dp.invisible_only run, /tmp log copied there). The 6 400 stands on two methods.
+
+**Stopping.** The remaining question, the exact total, needs a method that does not enumerate state paths one by one. Not attempted further in this session; the next step is recorded in the delta.
+
+**Correction (times).** The clock times in the two previous headings and in "installed … at about 11:25Z" were estimated, not read, and are wrong: `date -u` read 11:27:53Z when the level-6 check finished. The order of events stated there is right; the whole session ran from about 10:17Z to 11:30Z.
