@@ -1,0 +1,43 @@
+# asymmetry-index witness; degrees <= 5; mutation = None
+subgroups of S_n, n=0..5: [1, 1, 2, 6, 30, 156]
+mu(1,S_n) n=1..5: [1, -1, 3, -12, 60]
+Gamma_E2 = {(2, 0, 0, 0, 0): Fraction(1, 2), (0, 1, 0, 0, 0): Fraction(-1, 2)}
+Gamma_C3 = {(3, 0, 0, 0, 0): Fraction(1, 3), (0, 0, 1, 0, 0): Fraction(-1, 3)}
+Gamma_S (abar) by degree: [Fraction(1, 1), Fraction(1, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)]
+|bar(E(2X))[n]| n<4: [1, 2, 2, 0]  |Ebar(2X)[n]|: [1, 2, 0, 0]
+|(Cbar)'[n]|: [1, 0, 0, 0, 0]  |bar(C')[n]|: [1, 1, 2, 6, 24]
+asymmetric (f,g) in (X.E2 x X.E2)[3] with both factors symmetric: 6
+## Burnside ring: c(n) classes; ranks of Z, Gamma, (Z,Gamma) on B(S_n) (x) Q
+n=1 c(n)=1 p(n)=1 rank Z=1 rank Gamma=1 rank (Z,Gamma)=1
+n=2 c(n)=2 p(n)=2 rank Z=2 rank Gamma=2 rank (Z,Gamma)=2
+n=3 c(n)=4 p(n)=3 rank Z=3 rank Gamma=3 rank (Z,Gamma)=4
+  dim ker Z=1, ker Gamma=1, ker (Z,Gamma)=0
+n=4 c(n)=11 p(n)=5 rank Z=5 rank Gamma=5 rank (Z,Gamma)=8
+  dim ker Z=6, ker Gamma=6, ker (Z,Gamma)=3
+n=5 c(n)=19 p(n)=7 rank Z=7 rank Gamma=7 rank (Z,Gamma)=12
+  dim ker Z=12, ker Gamma=12, ker (Z,Gamma)=7
+n=3: Z-kernel vectors with Gamma != 0: 1; Gamma-kernel vectors with Z != 0: 1
+  ker Z: +1*X^3/[|K|=1 cyclic orbits=[1, 1, 1]] -2*X^3/[|K|=2 cyclic orbits=[1, 2]] -1*X^3/[|K|=3 cyclic orbits=[3]] +2*X^3/[|K|=6 noncyclic orbits=[3]] -> Gamma diff {(0, 0, 1, 0, 0): Fraction(1, 1)}
+  ker Gamma: -1*X^3/[|K|=2 cyclic orbits=[1, 2]] +1*X^3/[|K|=3 cyclic orbits=[3]] +1*X^3/[|K|=6 noncyclic orbits=[3]] -> Z diff {(0, 0, 1, 0, 0): Fraction(1, 1)}
+n=4: Z-kernel vectors with Gamma != 0: 6; Gamma-kernel vectors with Z != 0: 5
+  ker Z: +1*X^4/[|K|=1 cyclic orbits=[1, 1, 1, 1]] -1*X^4/[|K|=2 cyclic orbits=[2, 2]] -2*X^4/[|K|=2 cyclic orbits=[1, 1, 2]] +2*X^4/[|K|=4 noncyclic orbits=[2, 2]] -> Gamma diff {(0, 2, 0, 0, 0): Fraction(1, 1)}
+  ker Z: +1*X^4/[|K|=1 cyclic orbits=[1, 1, 1, 1]] -3*X^4/[|K|=2 cyclic orbits=[2, 2]] +2*X^4/[|K|=4 noncyclic orbits=[4]] -> Gamma diff {(0, 0, 0, 1, 0): Fraction(1, 1)}
+  ker Gamma: +1*X^4/[|K|=2 cyclic orbits=[2, 2]] -2*X^4/[|K|=2 cyclic orbits=[1, 1, 2]] +2*X^4/[|K|=4 noncyclic orbits=[2, 2]] -> Z diff {(0, 2, 0, 0, 0): Fraction(1, 1)}
+  ker Gamma: -1*X^4/[|K|=2 cyclic orbits=[2, 2]] +2*X^4/[|K|=4 cyclic orbits=[4]] -> Z diff {(0, 0, 0, 1, 0): Fraction(1, 1)}
+Gamma(L3+2E3) - Gamma(2X.E2+C3) = {(0, 0, 1, 0, 0): Fraction(1, 1)}
+Cartesian witness: F1 - F2 = +1*X^4/[|K|=2 cyclic orbits=[2, 2]] -2*X^4/[|K|=2 cyclic orbits=[1, 1, 2]] +2*X^4/[|K|=4 noncyclic orbits=[2, 2]] ; G = X^4/[|K|=2] ; Gamma diff = {(0, 2, 0, 0, 0): Fraction(-4, 1)}
+joint (Z,Gamma) kernel nonzero at n=4: True  n=5: True
+Cartesian with equal (Z,Gamma): n=4 F1-F2 = +1*X^4/[|K|=2 cyclic orbits=[2, 2]] -1*X^4/[|K|=3 cyclic orbits=[1, 3]] -1*X^4/[|K|=4 noncyclic orbits=[4]] +1*X^4/[|K|=12 noncyclic orbits=[4]]; G = X^4/[|K|=4 orbits=[4]]
+## functorial composition
+functorial witness: F1 - F2 = +1*X^4/[|K|=2 cyclic orbits=[2, 2]] -2*X^4/[|K|=2 cyclic orbits=[1, 1, 2]] +2*X^4/[|K|=4 noncyclic orbits=[2, 2]] ; G = 2L2 ; Gamma diff = {(0, 1, 0, 0, 0): Fraction(-4, 1)}
+## explicit witnesses
+F1 = X^4/<(13)(24)> + X^4/A4 vs F2 = X.C3 + X^4/C4: Z equal False, Gamma equal False
+F1 = X^4/<(13)(24)> + X^4/A4 vs F2 = X.C3 + X^4/V4: Z equal True, Gamma equal True
+   x C4: Gamma diff {}, Z diff {}
+   x V4: Gamma diff {(0, 0, 0, 1, 0): Fraction(-2, 1)}, Z diff {}
+   x E2.E2: Gamma diff {}, Z diff {}
+   x X^4/A4: Gamma diff {}, Z diff {}
+Gamma(X.E2 x C3) - Gamma((C3+E3) x C3) = {(0, 0, 1, 0, 0): Fraction(1, 1)}
+degree-2 part of Gamma(P1 box 2L2) - Gamma(P2 box 2L2) = {(0, 1, 0, 0, 0): Fraction(-4, 1)}
+asymmetric rooted trees from Gamma (n=1..13): [1, 1, 1, 2, 3, 6, 12, 25, 52, 113, 247, 548, 1226]
+checks: 1130, failures: 0
