@@ -81,7 +81,7 @@ In mibz2's partitioned inverse-BWT walk the decoder relies on two things at once
 
 ## 7. Open
 
-- Whether every a_j of a multiplicative solution is an integer (true in every solution found).
+- Whether every a_j of a multiplicative solution is an integer (true in every solution found). *Settled:* yes, a_j is the number of S_j-orbits of the virtual logarithm E⁻¹(G), and the law is equivalent to the additive law for that logarithm ([cut-law-logarithm](cut-law-logarithm.md) Theorems 1.3, 2.1).
 - Which partial solutions extend to all degrees, and closed descriptions of the solutions other than L and S (for instance whether (1,0,2,0,0) continues as a product of L with a species built from 3-cycles).
 - The additive law for c ≥ 2: whether every solution is, degree by degree, a sum of c transitive or free pieces of the kind found above.
 - Weighted forms (a weight per cut cycle, as in cut-and-glue Cor. 3.2) and the unlabelled-marker form.
