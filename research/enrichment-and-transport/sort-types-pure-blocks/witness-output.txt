@@ -1,0 +1,25 @@
+
+== W1: tau_Y(F(G)) -> F<A>(H+), unisort outer
+
+== W1: two-slot outer
+  632 (F, G, box) cases; 23864 composite structures in 6945 Y-types
+  checks so far: 62033, failures: 0
+
+== W2: Z_{F<A>} = Z_F(t_l + p_l[A]) against Burnside
+  checks so far: 62300, failures: 0
+
+== W3: F<A><B> = F<A+B>
+  checks so far: 62455, failures: 0
+
+== Worked values
+  E(X+Y), empty X-set, |V| = 0..3: 1*; 1*y^1; 1*y^2; 1*y^3
+  E(C_t(X+Y)) = S(X+Y), empty X-set, |V| = 0..3: 1*; 1*t^1*y^1; 2*t^2*y^2; 3*t^3*y^3
+  E(X + 2Y), empty X-set, |V| = 0..3: 1*; 2*y^1; 4*y^2; 8*y^3
+  E(X + Y + Y), empty X-set, |V| = 0..3: 1*; 2*y^1; 3*y^2; 4*y^3
+
+== Negative controls (must be rejected)
+  (a) F(H - H(0)) in place of F<A>(H+): rejected in 352 cases
+  (b) labelled pure blocks: not constant on an orbit in 172 cases
+  (c) Remark 3.10 shortcut for p_l[A] with non-unit coefficients: rejected in 8 cases
+
+TOTAL checks: 62483, failures: 0

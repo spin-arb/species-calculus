@@ -116,7 +116,7 @@ The frozen completeness rule (log.md) took every match of "chain rule", "Leibniz
 - *Unknown.* A single statement containing both masters: a context-valued derivative for symmetric outer species would need a natural block order, which §5.1 excludes; whether a partially commutative weight ring (commuting exactly the weights that symmetries exchange) admits one is open, as in [noncommutative-evaluation](noncommutative-evaluation.md) §6.
 - *Settled at the second reading.* The multisort cycle-index form of master A: §8, Theorem 8.1.
 - *Settled at the second reading.* Master A for weights in a commutative semiring, indeed any commutative monoid: §8, Theorem 8.2.
-- *Open.* Theorem 8.1 (c) rests on the weighted plethysm (3.14 b′), whose full proof the source defers ([weighted-multisort-operations](weighted-multisort-operations.md) §9.1, §10); (a) and (b) do not.
+- *Open.* Theorem 8.1 (c) rests on the weighted plethysm (3.14 b′), whose full proof the source defers ([weighted-multisort-operations](weighted-multisort-operations.md) §9.1, §10); (a) and (b) do not. *Settled 2026-12-08:* (3.14 b′) is proved for weighted m-sort F and k-sort G in [weighted-plethysm](weighted-plethysm.md) Theorem 1, so (c) is unconditional; the condition is kept in §8 as originally recorded, with this note.
 
 ## 8. Added at the second reading: the cycle-index form and weights without subtraction
 
@@ -124,7 +124,7 @@ Notation: k sorts; Z_F the cycle index of a weighted k-sort species, in variable
 
 **Theorem 8.1.** *Independently proved (a), (b); (c) conditional on (3.14 b′).* (a) Z_{∂_i F} = ∂Z_F/∂x_{i,1} for every weighted k-sort species F. (b) For F(Z₁, …, Z_m) and G₁, …, G_m with G_r(0) = 0,
 ∂/∂x_{i,1} Z_{F(G₁,…,G_m)} = Σ_r Z_{F_r(G₁,…,G_m)} · ∂Z_{G_r}/∂x_{i,1}.
-(c) Granting the weighted plethysm Z_{F(G)} = Z_F((Z_{G_r})_j) (`bll-2013` (3.14 b′), p. 90, two sorts, proof deferred to its [22] Ch. 4), Z_{F_r(G)} = (∂Z_F/∂z_{r,1})∘Z_G, and (b) is the ordinary chain rule for this substitution.
+(c) Granting the weighted plethysm Z_{F(G)} = Z_F((Z_{G_r})_j) (`bll-2013` (3.14 b′), p. 90, two sorts, proof deferred to its [22] Ch. 4), Z_{F_r(G)} = (∂Z_F/∂z_{r,1})∘Z_G, and (b) is the ordinary chain rule for this substitution. [The grant is discharged by [weighted-plethysm](weighted-plethysm.md) Theorem 1, 2026-12-08.]
 
 *Proof of (a).* The degree-(n + e_i) part of Z_F is (1/(n + e_i)!) Σ_{τ ∈ S_{n+e_i}} |Fix F[τ]|_w x^{type τ}. Differentiating in x_{i,1} multiplies each term by the number of fixed points of τ of sort i and lowers that exponent, so the result is (1/(n + e_i)!) Σ over pairs (τ, p), p a sort-i fixed point of τ, of |Fix F[τ]|_w x^{type τ − e_{i,1}}. For each of the n_i + 1 choices of p, transport along a multibijection sending p to ∗_i puts the τ fixing p in bijection with σ ∈ S_n, τ ↦ σ with τ conjugate to σ⁺; conjugation carries Fix F[τ] to Fix F[σ⁺] = Fix ∂_iF[σ] preserving weights, and type σ = type τ − e_{i,1}. So the sum is (n_i + 1) Σ_{σ∈S_n} |Fix ∂_iF[σ]|_w x^{type σ}, and (n + e_i)! = (n_i + 1)·n!. This is the multisort, weighted form of `bll-2013` Prop. 2.25 c (p. 44) and Prop. 3.11 c′ (p. 80), whose unisort proof is recorded in [derivative-exercises](derivative-exercises.md) §2; p. 90 asserts compatibility of the two-sort series with ′ without writing the formula. ∎
 
