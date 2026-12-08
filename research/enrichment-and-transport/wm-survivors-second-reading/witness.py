@@ -345,7 +345,7 @@ check(all(nonneg(a10xx[c]) for c in range(1, 31)), "#10 (x^4 - t^2)(x^2 - t^2) n
 check(S10[0].get(0) == 3 and S10[1].get(0) == 2, "#10 at t = 0: x^2 - 3x + 2 = (x-1)(x-2)")
 
 # ---- second-reading additions: Theorem 3' hypotheses and the reduced target of section 4.1 --------------
-check(pE10[4].get(2, 0) >= 0 and pE10[2].get(2, 0) >= 0, "Thm 3': [t^2]p_4(E10) >= 0 and [t^2]p_2(E10) >= 0")
+check(pE10[4].get(2, 0) >= 0 and pE10[2].get(2, 0) >= 0, "several-factor theorem (survivor-ten Thm 1, unsigned): [t^2]p_4(E10) >= 0 and [t^2]p_2(E10) >= 0")
 X2pT = [t, {}, ONE]
 check(polyx_eq(polyx_mul(X2pT, X2mT := [pscale(t, -1), {}, ONE]), X4mT2), "(x^2 + t)(x^2 - t) = x^4 - t^2")
 C2 = [[ZERO, ONE], [t, ZERO]]
@@ -419,7 +419,7 @@ print("Second witness for weighted-multiplicative-survivors")
 print(f"- Cor 1.1 coefficients for #1 and #10; Theorem 1 on 30 random real matrices (rational exponents, mn <= 9)")
 print(f"- Cor 4: characteristic polynomial by permutation expansion, all principal minors, n_i, tr A^k - q_k = p_k for k <= {K}")
 print(f"- Thm 3: {THM3[0]} random matrices over N[t] with a factor x^d - t^e found in {THM3[1]} draws; p_k(E) in N[t], k <= 30")
-print("- Thm 3' hypotheses for E10 (x^4 - t^2)(x^2 - t^2); reduced target P10 (x^2 + t): necklace components (d <= 40) and power sums (k <= 40)")
+print("- several-factor theorem hypotheses for E10 (x^4 - t^2)(x^2 - t^2); reduced target P10 (x^2 + t): necklace components (d <= 40) and power sums (k <= 40)")
 print("- Lemma 4.2 box for the 4 x 4 target; admissible diagonals (5 at size 4, 6 at size 5); the solver control matrix for #1")
 print("- Evidence 5: p_k(#10) in N[t] for k <= 1000; necklace components with x^4 - t^2 (d <= 40) and (x^4 - t^2)(x^2 - t^2) (d <= 30)")
 for label, detected in controls:
