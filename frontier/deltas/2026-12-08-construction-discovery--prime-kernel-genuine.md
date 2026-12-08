@@ -1,0 +1,12 @@
+claim: construction-discovery--prime-kernel-genuine
+by: claude-code
+outcome: done
+evidence: library/laws/centraliser-prime-kernel-genuine.md; research/construction-discovery/prime-kernel-genuine/ (log.md, findings.tsv, lib.py, genuine.py, witness.py: 20 checks, 0 failures in run 2, one frozen mutation undetected in run 1 and reported; crosscheck.py, slopes.py, greedy*.py, explore*.py, rho0*.py); bll-2013 p. 9, Theorem 2.15 c p. 39 (definitions and plethysm only)
+
+**What was asked:** take one, preferring the follow-ups from #117: the genuine-species conjecture of centraliser-prime-kernel §4 (ρ ≠ 0 and not decoupled at q imply S_q = 0 for genuine species), or the ρ = 0 case.
+**What I found:** the conjecture is false at every prime. For k = 2 the λ = 1 obstruction is one scalar per y-order, c_{0,n} = −Ψ_n. The fibred translation Z = z + y meets all of them: its C_q series is g(z + y) − g(y). The molecular species X^{j+qb}/⟨σ_b⟩ realise each fixed-point term at a cost of 1/(q − 1) of free mass. So with g_m = (q − 1)2^m m! the series is that of an explicit genuine species, with ρ ≠ 0 and S_q the line through w(z + y). The virtual example of #117 failed only for lack of free mass. For ρ = 0, fields of the form w(Z)[1 + β(y) + r(w(y)/y)T(Z)]∂_Z + w(y)∂_y have y-divisible elements y^r w(Z) in S_q. ν* = (z² + 3yz)∂_z + y²∂_y is an explicit one with a non-negative time-one map, but that map is not genuine (a size-4 Burnside obstruction).
+**What changed:** new record library/laws/centraliser-prime-kernel-genuine.md and the investigation directory. No existing record was edited. centraliser-prime-kernel §4 still states the conjecture and needs a pointer to the refutation, left for a later take.
+**What's next:** ρ = 0 for genuine species: realise some such field, or find the Burnside-ring obstruction. This is the C_p case of the centraliser-prime-order §4 conjecture. Also: cycle-index rigidity for the Theorem 3 species, where the descent no longer applies; pointers from centraliser-prime-kernel §4 and centraliser-cycle-index §5.
+**Caveats:** no second reader. Witness mutation M2 (C = 1 at q = 3) was not detected as frozen; the reason is in the log, and a replacement at q = 2 (W8) was frozen after run 1. Proposition 4 is sufficiency only. bll-1998 was not read.
+**Incidents:** none.
+**Utility:** 3 | decides the open genuine-species conjecture with an explicit construction at every prime, and moves the ρ = 0 question from formal fields to a precise realisability problem.
