@@ -587,6 +587,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#filtered-tower-evaluation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Evaluation along a first-return tower: the two filtrations, their trees, nested bases, and what the row order adds
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#centraliser-prime-kernel-rho0" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -2331,6 +2342,33 @@
     
   
   Do Knuth's graph equations characterise the graph species?
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../filtered-tower-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Evaluation along a first-return tower
 
     
   </span>
@@ -5139,6 +5177,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#filtered-tower-evaluation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Evaluation along a first-return tower: the two filtrations, their trees, nested bases, and what the row order adds
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#centraliser-prime-kernel-rho0" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -6132,7 +6181,7 @@
 <div class="eyebrow">Species calculus · Library</div>
 
 <h1 id="records">Records<a class="headerlink" href="#records" title="Permanent link">&para;</a></h1>
-<p>All 110 records in the canonical library, generated from <code>library/</code> at build time. Each page shows the record's statement, standing, source locators, argument and evidence exactly as the record gives them.</p>
+<p>All 111 records in the canonical library, generated from <code>library/</code> at build time. Each page shows the record's statement, standing, source locators, argument and evidence exactly as the record gives them.</p>
 <h2 id="operators">Operators<a class="headerlink" href="#operators" title="Permanent link">&para;</a></h2>
 <h3 id="cardinality-restriction"><a href="../cardinality-restriction/">Cardinality restriction: multisection, interaction laws and residue-graded recursion</a><a class="headerlink" href="#cardinality-restriction" title="Permanent link">&para;</a></h3>
 <div class="record-summary">
@@ -6309,6 +6358,13 @@
 </div>
 <div class="standing">
 <p><strong>Standing.</strong> mixed, marked on each assertion. Theorem 3 and Proposition 4 are independently proved; uniqueness for simple graphs is computational evidence and a conjecture. Finite checks in <a href="https://github.com/spin-arb/species-calculus/blob/5f7ab62805f3b7c5f43c5adc072cd0acfce78f96/research/structural-identities/graph-edge-equations/witness.py">witness.py</a>: 390 236 checks, 0 failures, about 50 s; four named mutations, all detected. No second reader.</p>
+</div>
+<h3 id="filtered-tower-evaluation"><a href="../filtered-tower-evaluation/">Evaluation along a first-return tower: the two filtrations, their trees, nested bases, and what the row order adds</a><a class="headerlink" href="#filtered-tower-evaluation" title="Permanent link">&para;</a></h3>
+<div class="record-summary">
+<p>(1) <strong>Dictionary.</strong> Each excursion's rows, ordered by departure index, form a coloured linear order δ_x, and V(x) = m̂(ρ δ_x) with m(z) = h(L[z]): V is the multilinear evaluation of L attached to ρ (noncommutative-evaluation Theorem 2.1), transported to the rows by z_t ↦ t. A tower cell is an L′-structure, and L′ ≅ L·L (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Example 2.27, p. 45) cuts the excursion into its before and after parts; the departure law grows m(z)·m̂(ρ before) by left multiplication and the arrival law grows m̂(ρ after)·m(z) by right multiplication (§1). (2) <strong>No intrinsic direction.</strong> Reversing every order and passing to M^op exchanges the two filtrations exactly: nodes, cells and payloads of the departure filtration of (F, M) are those of the arrival filtration of (ρF, M^op) (Proposition 1.2). For a fixed family neither tree is smaller in general: among the 5 455 families of ≤ 3 words of length ≤ 4 over {a, b}, departure &lt; arrival in 1 780 and departure &gt; arrival in 1 780 (§1). (3) <strong>Which evaluations factor through a tree.</strong> The departure tree and the arrival tree are the images of two natural observations of rows, the types of the initial segment ending at the row and of the final segment starting at it; the cells are the image of the pair. A function of rows is computed on the departure tree iff it is constant on the fibres of the first observation, with a unique factor (observational-evaluation Lemma 1.1); the identity |cells| − |nodes| = Σ_nodes (m − 1) is the fibre count of the projection of cells onto nodes; in the free monoid the departure payloads take exactly |nodes| values and the after-part values over a node exactly m values, so no scheme with fewer payloads exists (Proposition 2.1). No statement of this kind was found in <a href="../literature/#bll-2013"><code>bll-2013</code></a> (frozen search, §2); <a href="../literature/#bll-1998"><code>bll-1998</code></a> is unread here. (4) <strong>Nested bases are an ordered substitution.</strong> For B′ ⊆ B the rows of a B′-excursion carry an (L∘L₊)-structure (the B-excursions as blocks, ordered by the first return), the B′ departure order is its concatenation, and V_{B′} is the ordered-substitution value of L∘L₊ with inner weights V_B; the two-sided chain rule (L∘G)′ ≅ (L∘G)·G′·(L∘G) splits a B′-cell into earlier blocks, a B-cell and later blocks (§3). (5) <strong>Mismatch.</strong> The asymmetries the mibz2 record reports (convex departure classes against non-convex arrival classes; distribution against merge) are properties of the rows' ambient total order, which species forget and L-species keep: species-level counts are reversal-symmetric by (2), while on every binary column n ≤ 8 and ternary column n ≤ 6 and every base, the exterior rows with one strict past form row intervals (0 exceptions in 64 628 classes) and the exterior rows with one strict future do not (4 242 of 60 302; smallest found L = baba, B = [1, 3)). Including the row's own letter breaks departure convexity too (28 of 66 564; L = bbabaaa, B = [4, 7)). Row-coordinate counts exceed the species-level ones in 8 646 of 34 802 cases (smallest L = aba, B = [0, 3): 3 wavefront nodes, 2 distinct histories) (§4).</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked on each assertion. No second reader. Novelty unknown: §1–§3 are short arguments from the companion records, and the tower facts quoted in §4 are proved in the cited records, not here.</p>
 </div>
 <h3 id="centraliser-prime-kernel-rho0"><a href="../centraliser-prime-kernel-rho0/">Fibrewise Möbius mark maps: genuine species with ρ = 0 and a y-divisible prime kernel</a><a class="headerlink" href="#centraliser-prime-kernel-rho0" title="Permanent link">&para;</a></h3>
 <div class="record-summary">

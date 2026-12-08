@@ -1,0 +1,3908 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="(1) Dictionary. Each excursion's rows, ordered by departure index, form a coloured linear order δx, and V(x) = m̂(ρ δx) with m(z) = h(L[z]): V is the multilinear evaluation of L attached to ρ (noncommutative-evaluation Theorem 2.1), transported to the rows by zt ↦ t. A tower cell is an …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/filtered-tower-evaluation/">
+      
+      
+      
+        <link rel="prev" href="../graph-edge-equations/">
+      
+      
+        <link rel="next" href="../centraliser-prime-kernel-rho0/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Evaluation along a first-return tower: the two filtrations, their trees, nested bases, and what the row order adds - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Evaluation along a first-return tower: the two filtrations, their trees, nested bases, and what the row order adds
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Operators
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Operators
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cardinality-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cardinality restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../asymmetry-index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The asymmetric part of a species and its index series Γ_F
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../formal-group-addition-laws/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Addition laws along a formal group
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-decomposition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Assemblies of blocks
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-type-collisions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Assemblies with equal type series
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../associated-series/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associated series from transport
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../associative-multiplicative-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associative multiplicative species are involutive Yang–Baxter solutions, and their polynomials have integer roots through |F[1]| ≤ 5
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-newton-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../graph-blocks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Block trees and graphs
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../product-cancellation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cancellation for the product of species, through unique factorisation of molecular species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-cancellation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cancellation for the substitution of species, through the shift S ↦ S(1 + X)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multiplicative-certificates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Certificates for weighted multiplicative species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Chapter 1's open exercises
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../coloured-cycles-lyndon/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Coloured cycles and Lyndon words
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../colouring-identity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Colouring
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compatible-invariants/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compatible invariants of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compositional-factorisation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compositional factorisation of finite species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../iteration-times/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compositional roots and fractional iteration times
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compositional-roots/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compositional roots are unique
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cut-and-glue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cutting a permutation's cycles and gluing them back
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../context-derivation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Derivation at a context is de-substitution through the return code
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Derivative exercises of the 2013 manuscript
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-division/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Division in the species calculus
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../graph-edge-equations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Do Knuth's graph equations characterise the graph species?
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Evaluation along a first-return tower
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Evaluation along a first-return tower
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-the-dictionary-and-why-the-direction-is-not-intrinsic" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. The dictionary, and why the direction is not intrinsic
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-which-evaluations-factor-through-the-prefix-tree-and-which-only-through-cells" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Which evaluations factor through the prefix tree, and which only through cells
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-nested-bases-an-ordered-substitution-with-a-compatible-evaluation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Nested bases: an ordered substitution with a compatible evaluation
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-the-mismatch-the-asymmetry-lives-in-the-row-order" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. The mismatch: the asymmetry lives in the row order
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-open" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Open
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../centraliser-prime-kernel-rho0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Fibrewise Möbius mark maps
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../centraliser-prime-kernel-genuine/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Genuine species can have a non-zero prime kernel
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../induced-cycle-arithmetic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Induced cycle arithmetic
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../yang-baxter-sat-census/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Involutive Yang–Baxter solutions on six letters
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../yang-baxter-integer-roots/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Involutive Yang–Baxter solutions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mark-gaps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Least mark gaps
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../addition-law-logarithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Logarithms of the addition laws
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mark-gap-constructions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Mark gaps realised
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multiplicative-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multiplicative species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort combinatorial Newton iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../observational-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Observational evaluation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pointwise-collective/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pointwise against collective evaluation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../polarization-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Polarization operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../preorder-quotients/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Preorders as orders of blocks
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../group-action-quotients/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Quotients of species by a group of natural automorphisms
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../site-pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Site pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-descriptions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Six ways to give a species, and what each must deliver
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-axioms-and-cycle-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species as S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-fixed-points/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species fixed by differentiation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../primitive-power-sums/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species power sums
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../commuting-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species that commute under substitution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../structured-words-and-relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structured words, structured relations and pure complexes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Substitution of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sum-and-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Sum and product of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-with-cycles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Superposing a cycle
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../arithmetic-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The arithmetic product
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ordered-label-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The calculus on totally ordered label sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-exponential/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian exponential
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cut-law-logarithm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The cut law is the exponential of a linear law
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative calculus, condensed
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-dissymmetry/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The dissymmetry identity for connected graphs and blocks
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dissymmetry-trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The dissymmetry identity for trees
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../right-division-image/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The image of right compositional division
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../introduction-survey/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The introduction's mathematics
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multiplicative-survivors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The last two census survivors
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lyndon-residue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Lyndon factorisation as a map of species, and the residue E(C̄(X_τ)) − L(X_τ)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mark-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The mark calculus
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../centraliser-prime-kernel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The prime kernel is a normal-form question
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../series-invariant-hierarchy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The three series as invariants of isomorphism (bll-2013 §1.2)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-cut-law/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The two-sort cut law G(X+Y) ≅ G(X)·G(Y·L(X))
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-plethysm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The weighted k-sort plethysm
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-function-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species, further notes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort through any substitution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types-functorial/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort through functorial composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../virtual-antiderivatives/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Virtual antiderivatives and the integrable monoid
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multiplicative-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted multiplicative species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multisort-operations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted multisort operations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-species-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted species in practice
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../graph-equation-uniqueness/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  When does the edge-derivative equation determine its species?
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../centraliser-cycle-index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Centralisers at the cycle index
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../centraliser-prime-order/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Centralisers at the marks of prime-order subgroups
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-lie-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Lie algebra of species substitution, and centralisers of non-free species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-presentations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ways of presenting a species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_6">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../graded-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  A code graded by the number of pieces for restriction under substitution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../type-generation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithmic descriptions realised
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../polya-sampling/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exactly uniform isomorphism types from type-series recurrences
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composites realised
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../type-ranking/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ranking isomorphism types
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bivariate-seq-cyc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Seq, Cyc and E on the grade lattice
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fixed-structures/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structures fixed by a permutation, ranked naturally; exact uniform generation of isomorphism types
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bll2013-citation-map/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The bibliography of `bll-2013`
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lyndon-row-inversion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The cone counter's inversion by grouped letter tails; the cycle recurrence by divisors
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lri-t0-repair/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The cone counter's short-complement route, repaired for letters of several pieces
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bll1998-contents-map/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The contents of `bll-1998`
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lyndon-bisection/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Lyndon unrank below an inflation, counted in the dual cone; sparse strict sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types of multisort species with monomial weights
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../operation-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types of the asymmetric part, the arithmetic product and cardinality restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-the-dictionary-and-why-the-direction-is-not-intrinsic" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. The dictionary, and why the direction is not intrinsic
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-which-evaluations-factor-through-the-prefix-tree-and-which-only-through-cells" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Which evaluations factor through the prefix tree, and which only through cells
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-nested-bases-an-ordered-substitution-with-a-compatible-evaluation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Nested bases: an ordered substitution with a compatible evaluation
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-the-mismatch-the-asymmetry-lives-in-the-row-order" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. The mismatch: the asymmetry lives in the row order
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-open" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Open
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>filtered-tower-evaluation</code></div>
+
+<h1 id="evaluation-along-a-first-return-tower-the-two-filtrations-their-trees-nested-bases-and-what-the-row-order-adds">Evaluation along a first-return tower: the two filtrations, their trees, nested bases, and what the row order adds<a class="headerlink" href="#evaluation-along-a-first-return-tower-the-two-filtrations-their-trees-nested-bases-and-what-the-row-order-adds" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>(1) <strong>Dictionary.</strong> Each excursion's rows, ordered by departure index, form a coloured linear order δ_x, and V(x) = m̂(ρ δ_x) with m(z) = h(L[z]): V is the multilinear evaluation of L attached to ρ (noncommutative-evaluation Theorem 2.1), transported to the rows by z_t ↦ t. A tower cell is an L′-structure, and L′ ≅ L·L (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Example 2.27, p. 45) cuts the excursion into its before and after parts; the departure law grows m(z)·m̂(ρ before) by left multiplication and the arrival law grows m̂(ρ after)·m(z) by right multiplication (§1). (2) <strong>No intrinsic direction.</strong> Reversing every order and passing to M^op exchanges the two filtrations exactly: nodes, cells and payloads of the departure filtration of (F, M) are those of the arrival filtration of (ρF, M^op) (Proposition 1.2). For a fixed family neither tree is smaller in general: among the 5 455 families of ≤ 3 words of length ≤ 4 over {a, b}, departure &lt; arrival in 1 780 and departure &gt; arrival in 1 780 (§1). (3) <strong>Which evaluations factor through a tree.</strong> The departure tree and the arrival tree are the images of two natural observations of rows, the types of the initial segment ending at the row and of the final segment starting at it; the cells are the image of the pair. A function of rows is computed on the departure tree iff it is constant on the fibres of the first observation, with a unique factor (observational-evaluation Lemma 1.1); the identity |cells| − |nodes| = Σ_nodes (m − 1) is the fibre count of the projection of cells onto nodes; in the free monoid the departure payloads take exactly |nodes| values and the after-part values over a node exactly m values, so no scheme with fewer payloads exists (Proposition 2.1). No statement of this kind was found in <a href="../literature/#bll-2013"><code>bll-2013</code></a> (frozen search, §2); <a href="../literature/#bll-1998"><code>bll-1998</code></a> is unread here. (4) <strong>Nested bases are an ordered substitution.</strong> For B′ ⊆ B the rows of a B′-excursion carry an (L∘L₊)-structure (the B-excursions as blocks, ordered by the first return), the B′ departure order is its concatenation, and V_{B′} is the ordered-substitution value of L∘L₊ with inner weights V_B; the two-sided chain rule (L∘G)′ ≅ (L∘G)·G′·(L∘G) splits a B′-cell into earlier blocks, a B-cell and later blocks (§3). (5) <strong>Mismatch.</strong> The asymmetries the mibz2 record reports (convex departure classes against non-convex arrival classes; distribution against merge) are properties of the rows' ambient total order, which species forget and L-species keep: species-level counts are reversal-symmetric by (2), while on every binary column n ≤ 8 and ternary column n ≤ 6 and every base, the exterior rows with one strict past form row intervals (0 exceptions in 64 628 classes) and the exterior rows with one strict future do not (4 242 of 60 302; smallest found L = baba, B = [1, 3)). Including the row's own letter breaks departure convexity too (28 of 66 564; L = bbabaaa, B = [4, 7)). Row-coordinate counts exceed the species-level ones in 8 646 of 34 802 cases (smallest L = aba, B = [0, 3): 3 wavefront nodes, 2 distinct histories) (§4).</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked on each assertion. No second reader. Novelty unknown: §1–§3 are short arguments from the companion records, and the tower facts quoted in §4 are proved in the cited records, not here.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> As in <a href="../noncommutative-evaluation/">noncommutative-evaluation</a>: M a monoid, M^op its opposite, m : U → M, m̂ the induced value of a word or linear order (the product of the m(u) in order); L, L₊, X, E; ρ : L → L the reversal of a linear order (a natural involution). Words are written in the order they are read. A <strong>coloured linear order</strong> is a linear order whose points carry letters of an alphabet Σ (equivalently an L-structure in the letter sorts X_a, a ∈ Σ, as in <a href="../multisort-species/">multisort-species</a>); its type is a word. A <strong>family</strong> is a finite set of disjoint coloured linear orders (an E∘L₊-structure in the letter sorts); its points are called rows. For a row z of the order d = (z₀ &lt; z₁ &lt; ⋯ &lt; z_{τ−1}), z = z_t: the <strong>before</strong> part is z₀ ⋯ z_{t−1}, the <strong>after</strong> part is z_{t+1} ⋯ z_{τ−1}. Tower notation (L the column, LF its stable LF, Ψ = LF⁻¹, base B = [lo, hi), first return g, excursion x = x₀, x₁ = LF x₀, …, x_{τ−1}, return word w(x) = L[x_{τ−1}] ⋯ L[x₀], cocycle h : Σ → M, V(x) = ĥ(w(x)), departure and arrival indices, nodes, cells, columns, N→, N←, |C|) is that of the mibz2 record cited below; here a column of the tower is called a <em>tower column</em> to avoid a clash with the species L.</p>
+<p><strong>Hypotheses.</strong> finite families; M any monoid; G(0) = 0 for substitution. Tower statements: L any column over an ordered alphabet with its stable LF, B a nonempty interval of rows, every row of an excursion from B is visited once before the return (LF is a permutation).</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9, re-fetched and verified 8 December 2026): Example 2.27 and Figure 2.18 (L′ = L², p. 45, page image checked); Example 1.18 (bijections L[U] → S[U] all use a linear order given a priori on U, p. 21, page image checked); the list on p. 13 (L = 1 + X·L, ordered rooted trees A_L = X·L(A_L); extracted text, not image-checked). Search result in §2. <a href="../literature/#bll-1998"><code>bll-1998</code></a>: no freely available copy; not read; whether its ch. 3 (tree-like structures) or ch. 5 (L-species) states Proposition 2.1 or §4 is <em>unknown</em>. External, not a source of this library: lmmx/mibz2 <code>research/synthesis/fibre-prefix-composition-law/README.md</code> at mibz2 master 744e87bda5 (the tower framework, Theorems A–D, Proposition E), and spin-arb/word-algebra #151 (<code>library/derivations/2026-12-08-explore--synthesis-51c970.md</code>, its Theorem 4: convex past classes), cited for what they prove; nothing from them is used as a premise in §1–§3.</p>
+<p><strong>Dependencies.</strong> <a href="../noncommutative-evaluation/">noncommutative-evaluation</a> Theorem 2.1, §4 (ordered substitution, independence of φ, L∘L → L natural, two-sided chain rule); <a href="../observational-evaluation/">observational-evaluation</a> Lemma 1.1; <a href="../ordered-label-calculus/">ordered-label-calculus</a> Lemma 0 (on totally ordered label sets the type is the structure); <a href="../multisort-species/">multisort-species</a> (letter sorts); <a href="../noncommutative-weights/">noncommutative-weights</a> §4 (∘_min, used only by control C3). Evidence: <a href="https://github.com/spin-arb/species-calculus/blob/d509a636604c2f9cbcbe1d64943c90d62292349c/research/explore/filtered-tower-evaluation/witness.py">witness.py</a>, transcript <a href="https://github.com/spin-arb/species-calculus/blob/d509a636604c2f9cbcbe1d64943c90d62292349c/research/explore/filtered-tower-evaluation/witness-output.txt">witness-output.txt</a> (861 998 checks, 0 failures, three controls detected); frozen protocol and attempts in <a href="https://github.com/spin-arb/species-calculus/blob/d509a636604c2f9cbcbe1d64943c90d62292349c/research/explore/filtered-tower-evaluation/log.md">log.md</a>.</p>
+<p><strong>Record type.</strong> law (a dictionary from a monoid cocycle on a first-return tower to noncommutative evaluation of linear orders, with a reversal duality, a factorisation criterion and cost identity for the two trees, nested composition as ordered substitution, and a precise mismatch: the convexity asymmetry is label-order structure, not species structure).</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/d509a636604c2f9cbcbe1d64943c90d62292349c/library/laws/filtered-tower-evaluation.md">library/laws/filtered-tower-evaluation.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-the-dictionary-and-why-the-direction-is-not-intrinsic">1. The dictionary, and why the direction is not intrinsic<a class="headerlink" href="#1-the-dictionary-and-why-the-direction-is-not-intrinsic" title="Permanent link">&para;</a></h2>
+<p>Fix an excursion x with rows U_x = {x₀, …, x_{τ−1}} (distinct because LF is a permutation and the walk stops at its first return). Let δ_x ∈ L[U_x] be the departure order x₀ &lt; x₁ &lt; ⋯ &lt; x_{τ−1}, coloured by z ↦ L[z], and m(z) = h(L[z]).</p>
+<p><strong>Proposition 1.1 (dictionary).</strong> <em>Independently proved.</em> (a) V(x) = m̂(ρ δ_x). Hence V is the value at (δ_x, m) of the multilinear evaluation of L corresponding to the natural transformation ρ : L → L (noncommutative-evaluation Theorem 2.1 (1)), and it depends only on the coloured type of δ_x (naturality in transport). (b) For the row z = x_t, with before part b and after part a, V(x) = m̂(ρ a) · m(z) · m̂(ρ b). The departure payload is P(z) = m(z)·m̂(ρ b) and satisfies P(x_t) = m(x_t)·P(x_{t−1}); the arrival payload is Q(z) = m̂(ρ a)·m(z) and satisfies Q(x_t) = Q(x_{t+1})·m(x_t). At the ends P(x_{τ−1}) = Q(x₀) = V(x).</p>
+<p><em>Proof.</em> ρ δ_x is x_{τ−1} ⋯ x₀, whose m̂-value is h(L[x_{τ−1}]) ⋯ h(L[x₀]) = ĥ(w(x)). (b) ρ δ_x = (ρ a) z (ρ b) as words and m̂ is a monoid morphism on concatenation. The recursions are this factorisation one row at a time. ∎</p>
+<p>So the two filtrations are the two factors of the cut of a linear order at a point, the isomorphism L′ ≅ L·L of <a href="../literature/#bll-2013"><code>bll-2013</code></a> Example 2.27 (Figure 2.18, “cutting up a list at the special point”, p. 45): the departure filtration accumulates the factor before the point, the arrival filtration the factor after it. In the language of the claim, yes: the departure/arrival distinction is the left/right orientation of m̂ on the two factors of an L′-structure. The next proposition shows that this orientation is not a property of evaluation on linear orders.</p>
+<p><strong>Proposition 1.2 (reversal duality).</strong> <em>Independently proved.</em> Let ρF reverse every order of a family F, and identify M^op with M as sets. For every row z, the departure observation, node and payload of z in (ρF, M^op) are the arrival observation, node and payload of z in (F, M), and conversely. In particular N→(ρF) = N←(F), N←(ρF) = N→(F), and the cells correspond.</p>
+<p><em>Proof.</em> ρ exchanges the before and after parts of z and reverses each. In M^op the product x ∗ y is y·x, so the departure payload of z in (ρF, M^op), m(z) ∗ m̂_{op}(ρ(ρ a)), equals m̂(ρ a)·m(z), the arrival payload in (F, M); m̂_{op}(ℓ) = m̂(ρ ℓ) because the product is taken in the reverse order. Observations are types of segments and ρ maps initial segments ending at z to final segments starting at z. ∎</p>
+<p><em>Consequence.</em> No statement that uses only the family of coloured linear orders and a monoid can distinguish the departure filtration from the arrival filtration, beyond the exchange (F, M) ↔ (ρF, M^op). A given family can have the smaller tree on either side (§2 example). Whatever is intrinsically asymmetric must use more structure than the family: §4 locates it in the row order.</p>
+<p><em>Computational evidence (W1).</em> For all 5 455 families of 1–3 words of length 1–4 over {a, b}, with M the transformation monoid of {0, 1, 2} and noncommuting letters: both recursions equal the closed forms at every row and V at the ends (51 744 rows), and departure in M^op on ρF equals arrival in M on F at every row. Control C2 (departure recursion with right instead of left multiplication) fails on 19 008 rows, as it must.</p>
+<h2 id="2-which-evaluations-factor-through-the-prefix-tree-and-which-only-through-cells">2. Which evaluations factor through the prefix tree, and which only through cells<a class="headerlink" href="#2-which-evaluations-factor-through-the-prefix-tree-and-which-only-through-cells" title="Permanent link">&para;</a></h2>
+<p>For a family F, define on its rows the natural observations</p>
+<ul>
+<li>ω→(z) = the type (a word) of the coloured initial segment of z's order ending at z (z included);</li>
+<li>ω←(z) = the type of the final segment starting at z (z included);</li>
+<li>κ(z) = (ω→(z), ω←(z)).</li>
+</ul>
+<p>They are natural (transport-invariant) because types are. The <strong>departure tree</strong> is the set of values of ω→ with the parent map that deletes the last letter (closed under truncation because initial segments of initial segments are initial segments); the <strong>arrival tree</strong> is the same for ω← with the first letter deleted; the <strong>cells</strong> are the values of κ. κ(z) determines the type of z's whole order and z's position in it, so the number of cells is Σ |d| over the distinct words d of F. In the tower these are the species-level versions of the mibz2 nodes and cells: the departure tree is the trie of departure histories of the excursions, counted once per distinct history (§4 compares them with the row-coordinate counts).</p>
+<p><strong>Proposition 2.1.</strong> <em>Independently proved.</em></p>
+<ol>
+<li><em>(Factorisation.)</em> A function α of rows of F into any set is computed on the departure tree, α = φ ∘ ω→, iff α(z) = α(z′) whenever ω→(z) = ω→(z′); then φ is unique and, when α is natural in transport, natural (observational-evaluation Lemma 1.1, applied to the pointed family). The same holds for ω← and for κ. Every natural function of the pointed coloured family that depends only on z's own order factors through κ, since κ is the type of that pointed order.</li>
+<li><em>(The one-sided payloads.)</em> P factors through ω→ and Q through ω←, for every M. The departure tree computes all P with one multiplication per non-root node, P(node) = h(c)·P(parent), c the node's last letter; symmetrically for Q.</li>
+<li><em>(Cost identity.)</em> Let m(n) be the number of cells over a departure node n. Then |cells| − |departure nodes| = Σ_n (m(n) − 1), and symmetrically for the arrival tree.</li>
+<li><em>(The after-part value is two-sided.)</em> The value R(z) = m̂(ρ a) of the after part is constant over a departure node n iff the continuations over n have equal values; in the free monoid (m injective on letters into Σ*) it takes exactly m(n) distinct values over n. So R, and the full two-sided triple (m̂(ρ a), m(z), m̂(ρ b)), factor through κ and, in general, through nothing coarser.</li>
+<li><em>(Minimality.)</em> In the free monoid the departure payloads are pairwise distinct across departure nodes and the two-sided triples pairwise distinct across cells. Hence any scheme that stores one payload per class of rows needs at least |departure nodes| classes for P and at least |cells| for the triple.</li>
+</ol>
+<p><em>Proof.</em> (1) is Lemma 1.1 with ω = ω→ (resp. ω←, κ). (2) P(z) = ĥ(ρ ω→(z)) by Proposition 1.1 (b), a function of ω→(z); the recursion is the definition. (3) κ maps rows onto cells and the first coordinate maps cells onto departure nodes; a surjection A → B has |A| − |B| = Σ_b (|fibre(b)| − 1). (4) Over n the before part's type and z's letter are fixed, and the cells over n differ exactly in the after part's type; distinct words have distinct images in the free monoid. (5) In the free monoid P(z) is the reversed word ω→(z) itself, and the triple is the triple of words, which determines κ(z). ∎</p>
+<p><em>Reading.</em> The prefix tree carries exactly the evaluations that look only at one side of the cut. Anything that looks at both sides, such as the after-part value seen from a departure node or a per-row quantity that depends on both the entry state and the exit, lives on cells; the excess over the tree is the branching Σ (m − 1). This is the species-level form of the mibz2 record's Lemma B and Theorem C (node level), with the tower's coordinates removed.</p>
+<p><em>Example.</em> F = {a, ab} (departure order): departure tree {a, ab}, 2 nodes; arrival tree {a, ab, b}, 3 nodes; cells 3. ρF = {a, ba} has 3 and 2. <em>(Computational evidence, W1.)</em></p>
+<p><em>Computational evidence (W1).</em> On the 5 455 families: the identity of (3) for both trees, cells = image of κ, P and Q node-constant (39 808 nodes), R taking exactly m(n) values in the free monoid and at most m(n) in the transformation monoid.</p>
+<p><strong>Source search for part (2) of the question.</strong> <em>Source-checked (negative).</em> The frozen search of <a href="../literature/#bll-2013"><code>bll-2013</code></a> (whole extracted text; terms prefix, suffix, trie, word, factor, linear order, reverse, opposite, L-species, ordered, rooted tree, enriched) finds no occurrence of prefix, suffix or trie, and no statement on which evaluations of a family of linear orders sharing initial segments factor through the tree of those segments. The nearest located material: L′ = L² (Example 2.27, p. 45); L = 1 + X·L and A_L = X·L(A_L) (p. 13); words of length m as a species on the alphabet, L^{&lt;m&gt;}, in Exercise 2.58 (p. 73) and m-ary relations in Exercise 2.59 (p. 73), both about words over a labelled alphabet, not about prefix sharing (extracted text); conjugacy and Lyndon words in Exercise 3.7 (pp. 96–97, as located in noncommutative-evaluation). <em>Unknown:</em> whether <a href="../literature/#bll-1998"><code>bll-1998</code></a> ch. 3 (R-enriched rooted trees) or ch. 5 states Proposition 2.1 or describes the departure tree as a tree-like species. The departure tree is an unlabelled rooted tree whose children carry distinct letters; it is the image of an observation of rows, not a structure on the rows, so it is not by itself a species operation on the row set.</p>
+<h2 id="3-nested-bases-an-ordered-substitution-with-a-compatible-evaluation">3. Nested bases: an ordered substitution with a compatible evaluation<a class="headerlink" href="#3-nested-bases-an-ordered-substitution-with-a-compatible-evaluation" title="Permanent link">&para;</a></h2>
+<p>Let B′ ⊆ B be intervals, g the first return to B, and x ∈ B′ with first return of g to B′ after k steps. The B′-excursion of x visits B at x, gx, …, g^{k−1}x, and between consecutive visits follows a B-excursion. So its row set U′ is the disjoint union of the row sets of these k B-excursions (the <strong>blocks</strong>).</p>
+<p><strong>Proposition 3.1.</strong> <em>Independently proved.</em></p>
+<ol>
+<li>The blocks, each with its departure order, ordered by the first return (x, gx, …, g^{k−1}x), form an (L∘L₊)-structure σ_x on U′; each block's first point is its B-row, so the inner structures are X·L-structures, and X·L ≅ L₊ by L = 1 + X·L (<a href="../literature/#bll-2013"><code>bll-2013</code></a> p. 13). The B′ departure order δ′_x is the concatenation κ(σ_x), for the natural transformation κ : L∘L₊ → L that concatenates in block order (noncommutative-evaluation §4).</li>
+<li>The tower recovers the cuts: σ_x is determined by δ′_x together with the marked subset U′ ∩ B, which contains the first point; cutting before every marked point is an inverse. (Linear orders with a marked subset containing the minimum correspond naturally to L∘L₊-structures.)</li>
+<li><em>(Compatible evaluation.)</em> For any M and m : U′ → M, m̂(ρ δ′_x) = ∏ over the blocks in reverse first-return order of m̂(ρ (block)): V_{B′}(x) = V_B(g^{k−1}x) ⋯ V_B(gx)·V_B(x). This is the ordered-substitution value of L ∘ L₊ (noncommutative-evaluation §4) with outer order ρ of the block order, outer weight 1 and inner weights the L₊-evaluation V_B. By the independence of the outer order φ up to weighted isomorphism (same section), the choice of ρ rather than the identity affects only which isomorphic copy is used.</li>
+<li><em>(Cells.)</em> By the two-sided chain rule (L∘G)′ ≅ (L∘G)·G′·(L∘G) (noncommutative-evaluation §4) with G = L₊, a B′-cell is a triple (blocks before the hole block, a cell of the hole block's B-excursion, blocks after). In particular the B′ departure observation of z is the concatenation of the types of the earlier blocks with z's B departure observation inside its block, and z's B′ two-sided value is determined by (the earlier blocks' values, z's B-cell, the later blocks' values).</li>
+</ol>
+<p><em>Proof.</em> (1) A B′-excursion leaves x and passes through B only at the g-iterates before returning to B′ (definition of first return); between visits it is a B-excursion by definition of g. Concatenating the blocks in visiting order is the walk. (2) Marked points are exactly the block starts. (3) m̂ ∘ ρ reverses a concatenation and is multiplicative: m̂(ρ(b₁ ⋯ b_k)) = m̂(ρ b_k) ⋯ m̂(ρ b₁). (4) is the chain rule applied to σ_x, read through κ. ∎</p>
+<p>So, answering the claim's part (3): nested-base composition <strong>is</strong> a substitution, the ordered substitution L ∘ L₊ followed by the natural concatenation κ, with the evaluation of the composite computed blockwise; it is the cocycle form of “inducing composes”. Two points are not species structure: the derived letters are ordered by uv &lt; vu in the mibz2 record (an order on labels), and κ is not injective without the marks (2), which the tower supplies as B.</p>
+<p><em>Computational evidence (W2).</em> For every L∘L₊-structure on n ≤ 6 points (25 181), all letterings over {a, b, c} for n ≤ 4 and two fixed letterings for n = 5, 6: the blockwise product equals the evaluation of the concatenation (66 159 comparisons), concatenation commutes with a relabelling, and the decomposition of departure histories in (4) holds at every point (148 689). Control C3, multiplying the blocks in order of their minima (the ∘_min order of noncommutative-weights) instead of the block order, fails in 41 719 comparisons.</p>
+<h2 id="4-the-mismatch-the-asymmetry-lives-in-the-row-order">4. The mismatch: the asymmetry lives in the row order<a class="headerlink" href="#4-the-mismatch-the-asymmetry-lives-in-the-row-order" title="Permanent link">&para;</a></h2>
+<p>The rows of a tower are [n] with its natural order, and the tower is built from LF, which is increasing on each letter class (stability). Structure on a totally ordered label set is the setting of L-species (<a href="../ordered-label-calculus/">ordered-label-calculus</a>), where by Lemma 0 the type of a structure is the structure itself; species keep only types up to arbitrary relabelling. <a href="../literature/#bll-2013"><code>bll-2013</code></a> Example 1.18 (p. 21) makes the same point for L and S: bijections between them all use a linear order given a priori on the labels. Proposition 1.2 shows the species-level data are symmetric under (ρ, op). The following are properties of the label order.</p>
+<ul>
+<li><strong>Convexity.</strong> <em>Computational evidence (W3), proof external.</em> On every binary column of length ≤ 8 and ternary column of length ≤ 6, and every base (34 802 cases): exterior rows at one departure level with the same <strong>strict</strong> past (letters of the earlier rows of the excursion) form an interval of rows, 0 exceptions in 64 628 classes. This is word-algebra #151 Theorem 4 (proved there; the mibz2 record checks it too); the check here is a third, independent reading. Its proof uses that lexicographic order is left compatible, an order property of the labels. The dual fails: exterior rows at one arrival level with the same strict future (letters of the later rows) are not intervals in 4 242 of 60 302 classes (3 992 cases; smallest found L = baba, B = [1, 3)), which is the mibz2 record's Theorem C (i).</li>
+<li><strong>The convex statement is the strict one.</strong> <em>Computational evidence (W3).</em> With the row's own letter included, departure classes fail to be intervals in 28 of 66 564 classes. In L = bbabaaa, B = [4, 7) (LF = 4 5 0 6 1 2 3), the level-1 rows 1 and 3 both have history ab and row 2, between them, has aa. With the row's letter included, arrival classes fail in 1 602 of 63 498.</li>
+<li><strong>Row-coordinate counts against species counts.</strong> <em>Computational evidence (W3).</em> The departure wavefront in row coordinates (sub-pieces after letter splits, as in the mibz2 record) has more nodes than the species-level departure tree in 8 646 of the 34 802 cases. Smallest: L = aba, B = [0, 3): every row returns at once, the wavefront has 3 sub-pieces and the family {a, b, a} has 2 distinct histories. The tower's cells (Σ over maximal row intervals of constant return word) exceed the species-level cells in 6 948 cases. A row scheme can share a payload only across a row interval; the species-level tree shares it across all rows with one history, wherever they lie. Merging adjacent equal classes (#151) is the intermediate quotient. Species nodes ≤ row nodes and species cells ≤ row cells held in all cases.</li>
+<li><strong>Access order.</strong> That departure floors come out sorted after a stable distribution and arrival floors need a merge (mibz2 Theorem C (ii)) is a statement about sorting rows, with no counterpart in the species data. <em>Not re-checked here.</em></li>
+</ul>
+<p><em>Answer to the claim's part (1), as a precise mismatch.</em> V is an L-evaluation, and departure against arrival is the orientation of the two factors of L′ ≅ L·L. But that orientation is exchanged by (ρ, op) and so is not intrinsic to evaluation on linear structures. The asymmetry the mibz2 record observes is an artefact of the row coordinates in the precise sense that it is a property of the ambient total order on rows (convexity of strict-past classes, sortedness of floors), which the species forget and an L-species formulation would have to carry.</p>
+<h2 id="5-open">5. Open<a class="headerlink" href="#5-open" title="Permanent link">&para;</a></h2>
+<ul>
+<li><em>Unknown.</em> A located source for Proposition 2.1 in <a href="../literature/#bll-1998"><code>bll-1998</code></a> (chs. 3 and 5 are the candidate ranges); a proof of the strict-past convexity inside this library, in L-species terms (it is proved in word-algebra #151, not here).</li>
+<li><em>Unknown.</em> Whether the departure tree, as an unlabelled letter-branching rooted tree, is naturally the type of a structure of an R-enriched tree species, and whether the cost identity of Proposition 2.1 (3) then becomes a dissymmetry-type identity.</li>
+<li><em>Not examined.</em> Arrival-side analogues of Proposition 3.1 (4) at row level, and whether the derived letter order uv &lt; vu has an L-species description compatible with ∘_min.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../multisort-species/">Multisort species: equivalence of definitions, partial-derivative calculus, types by a sort, polynomiality, and exhaustive naturality checks</a> — declared dependency; cited in the record's fields</li>
+<li><a href="../noncommutative-evaluation/">Noncommutative evaluation along species structures</a> — declared dependency; cited in the record's fields</li>
+<li><a href="../observational-evaluation/">Observational evaluation: when a natural map is computed from the automorphism group alone</a> — declared dependency</li>
+<li><a href="../ordered-label-calculus/">The calculus on totally ordered label sets: ordinal product, integral, and uniquely solvable differential equations</a> — declared dependency; cited in the argument</li>
+<li><a href="../noncommutative-weights/">Weights that do not commute</a> — declared dependency</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/d509a636604c2f9cbcbe1d64943c90d62292349c/research/explore/filtered-tower-evaluation/witness.py"><code>research/explore/filtered-tower-evaluation/witness.py</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/d509a636604c2f9cbcbe1d64943c90d62292349c/research/explore/filtered-tower-evaluation/witness-output.txt"><code>research/explore/filtered-tower-evaluation/witness-output.txt</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/d509a636604c2f9cbcbe1d64943c90d62292349c/research/explore/filtered-tower-evaluation/log.md"><code>research/explore/filtered-tower-evaluation/log.md</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>
