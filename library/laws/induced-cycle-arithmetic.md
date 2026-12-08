@@ -92,7 +92,7 @@ The source's closed form for m-ary relations Rel^[m] = ℘□(E^•)^{×m} (p. 5
 
 ## 6. Realisation: cycle index and type series (Exercise 2.52)
 
-[`cycle_index.py`](../../research/structural-operations/induced-cycle-arithmetic/cycle_index.py) answers Exercise 2.52 (p. 71). For each species it computes fix F[σ] from the cycle type of σ (§§2, 4, 5), then Z_F = Σ_n Σ_{λ⊢n} fix F[λ]·p_λ/z_λ and F̃(x) = Z_F(x, x², x³, …), in exact rational arithmetic. Its output to x¹⁰ (*computational evidence*):
+[cycle_index.py](../../research/structural-operations/induced-cycle-arithmetic/cycle_index.py) answers Exercise 2.52 (p. 71). For each species it computes fix F[σ] from the cycle type of σ (§§2, 4, 5), then Z_F = Σ_n Σ_{λ⊢n} fix F[λ]·p_λ/z_λ and F̃(x) = Z_F(x, x², x³, …), in exact rational arithmetic. Its output to x¹⁰ (*computational evidence*):
 
 | species | F̃(x), coefficients of x⁰ … x¹⁰ |
 |---|---|
