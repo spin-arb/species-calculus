@@ -25,3 +25,7 @@
 ## 2026-12-08 13:00Z: addendum, the instance table's derivative readings
 
 The record's R column (E_{≥2}′ = E − 1, P′ = undirected paths, E₃′ = E₂, L_{≥2}′ ≅ L·L − 1) was stated as unchecked; W4c now compares Z_{B′} = ∂Z_B/∂p₁ (brute-force Z_B) with the cycle index of each reading through degree 5. The first quick run failed for cacti because the witness's own fixed-point count for undirected paths under a reversing involution omitted the halving for reversal (2^t·t! for 2^{t−1}·t!); corrected in the witness, no statement affected. Final run: 3 167 836 checks, 0 failures. Earlier verdicts unchanged.
+
+## 2026-12-08 13:10Z: reconciliation with a concurrent record
+
+Merging master for PR #143 found species-foundations--block-dissymmetry (#140) integrated meanwhile: the same root decomposition and dissymmetry for classes of graph blocks, plus an inversion theorem. Neither investigation read the other before this point. Compared after the fact: every shared statement and every shared value (labelled and unlabelled connected graphs, blocks, cacti, block graphs to n = 6) agrees. This record is repositioned as the general law for arbitrary block species, with block-dissymmetry as its graph case; W4b answers block-dissymmetry §7's unchecked labelled inversion. Conflicts in surface.tsv and dissymmetry-trees.md resolved by keeping master's text and appending pointers. No verdict here changed.

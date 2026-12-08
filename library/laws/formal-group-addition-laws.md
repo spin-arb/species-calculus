@@ -87,15 +87,16 @@ At m = 1 every c is allowed, since (1 − x)^{−c} has integer coefficients; th
 |---|---|---|---|
 | b ≥ 1 | G(X + Y + bXY) ≅ G(X)G(Y) | (1 + bX)^r only | Theorem 3.1, proved |
 | 0 | F(X + Y) ≅ F(X)F(Y) | F_P, P ∈ ℤ[x] monic with real positive roots | multiplicative-species Theorem 4, proved |
-| −1 | G(X + Y) ≅ G(X)G(Y·L(X)) | L, S, products, and others: 1, 2, 5, 7, 10 through degree 5 at c = 1 | two-sort-cut-law; classification open, c_j integral in every solution found |
+| −1 | G(X + Y) ≅ G(X)G(Y·L(X)) | L, S, products, and others: 1, 2, 5, 7, 10 through degree 5 at c = 1 | two-sort-cut-law; classification open, c_j integral (proved in cut-law-logarithm Theorem 2.1; [addition-law-logarithms](addition-law-logarithms.md) Corollary 3.2 places it in the whole family) |
 | −2 | G(X + Y) ≅ G(X)G(Y·L(2X)) | L(2X), S(2X), and many others: 1, 2, 15, 127 through degree 4 at c = 1 | §4; c_{2^k} ∉ ℤ for odd c (Theorem 4.1) |
 
 Read along b, the law tightens as b increases: the additive formal group law sits between a rigid side (b ≥ 1, finite polynomial species) and a side (b ≤ −1) where the right-hand cut leaves the transitive marks free in every degree (two-sort-cut-law Theorem 3.1). At b = 0 integrality of the c_j (c_j = p_j(α)/j need not be an integer, for instance F_{x²−3x+1} has c₂ = 7/2) is replaced by integrality of P.
 
 ## 7. Open
 
-- Whether the (−1)-law forces every c_j to be an integer (two-sort-cut-law §7). Theorem 4.1 shows the congruence that rules integrality out at b = −m, p | m, p ∤ c is vacuous at b = −1, so a proof must use more than the orbit count of one cycle.
+- Whether the (−1)-law forces every c_j to be an integer (two-sort-cut-law §7). Theorem 4.1 shows the congruence that rules integrality out at b = −m, p | m, p ∤ c is vacuous at b = −1, so a proof must use more than the orbit count of one cycle. *Settled:* yes, by the virtual logarithm ([cut-law-logarithm](cut-law-logarithm.md) Theorem 2.1). For every b, the orbit counts of Log G are the necklace transform o_n = (1/q) Σ_{jk=n} λ_k(q) c_j, q = −b, which is the identity exactly at q = 1; it gives c_n modulo ℤ for every b, recovers Theorem 4.1 at k = 1 and explains the c₄ of the b = −2 census ([addition-law-logarithms](addition-law-logarithms.md) Theorem 3.1, Corollaries 3.2, 3.3).
 - Which (m, c) make (1 − mx)^{−c/m} integral, as a statement about species: Proposition 5.1 reduces the free solutions to this classical integrality question and gives m = 4, c = 2; a natural (choice-free) model of Σ C(2n, n)·X^n as a cut-law solution is not given.
+- The virtual logarithm linearises every b-law, not only b = −1 ([addition-law-logarithms](addition-law-logarithms.md) Theorem 1.1), so for b ≥ 1 there are non-zero virtual additive solutions such as Log(1 + bX); Theorem 3.1's rigidity concerns genuine species only.
 - A species-level (virtual two-sort) form of Lemma 1.1, G(X + Y − XY) = G(X)G(Y) for the cut law, and of the sign change X ↦ −X between the b- and (−b)-laws.
 - Classifications at b = −2: which partial solutions extend to all degrees, and whether the additive (−2)-law with c = 2 has C(2X) as its only solution with a closed description.
 - Laws along other formal group laws (x + y + bxy is the general polynomial one; non-polynomial laws such as (x + y)/(1 + xy) would need a two-sort species for the right side).
