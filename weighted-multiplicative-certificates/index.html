@@ -2366,6 +2366,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../weighted-multiplicative-survivors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The last two census survivors
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../lyndon-residue/" class="md-nav__link">
         
   
@@ -3663,7 +3690,7 @@
 <p><strong>Source locators.</strong> no new source reading. Definitions are those fixed by WMS against <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9), pp. 76–79 (Definitions 3.2–3.8, Table 3.1) and p. 88. <a href="../literature/#bll-1998"><code>bll-1998</code></a> not read (no freely available copy); whether it treats any of this is <em>unknown</em>. External, cited as standard: the bijection between closed walks and powers of primitive necklaces; Gauss's lemma over ℤ[t]; Descartes' rule of signs; the values 2 + 2cos(2πk/7), k = 1, 2, 3, as the roots of x³ − 5x² + 6x − 1.</p>
 <p><strong>Dependencies.</strong> <a href="../weighted-multiplicative-species/">weighted-multiplicative-species</a> Theorem 4 (classification), Proposition 5 (fewer parts), Theorem 6 (two roots), Proposition 7 (matrix certificates), Example 8, §7 census, §9 open list; <a href="../multiplicative-species/">multiplicative-species</a> (the unweighted case).</p>
 <p><strong>Record type.</strong> law (an obstruction to matrix certificates of every size, explicit certificates settling eight census survivors, a certificate for any number of roots, irreducible weighted cubics, a model for Example 8)</p>
-<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/c5d992a96dbb712149eaf4fd9ddcc15021dbb350/library/laws/weighted-multiplicative-certificates.md">library/laws/weighted-multiplicative-certificates.md</a> at the revision that last changed it.</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/e7d833852f62564e10899196dadaf6422819daf1/library/laws/weighted-multiplicative-certificates.md">library/laws/weighted-multiplicative-certificates.md</a> at the revision that last changed it.</p>
 </div>
 <h2 id="1-closed-walks-give-necklaces-and-two-survivors-have-none">1. Closed walks give necklaces, and two survivors have none<a class="headerlink" href="#1-closed-walks-give-necklaces-and-two-survivors-have-none" title="Permanent link">&para;</a></h2>
 <p><strong>Theorem 1 (necklace lemma).</strong> <em>Independently proved.</em> Let A be an n × n matrix over ℕ[M′]. Read A as a directed multigraph on {1, …, n} with, for each i, j and each m, as many edges i → j of weight m as the coefficient of [m] in A_{ij}. A primitive closed walk of length d is a cyclic sequence of d edges, head to tail, that is not a proper power. Let a_d(A) ∈ ℕ[M′] be the sum of [weight] over the rotation classes of primitive closed walks of length d. Then for all n ≥ 1,</p>
@@ -3672,7 +3699,7 @@
 <p>ℤ[M′] is torsion-free, so the identities for n = 1, 2, … determine a₁, a₂, … recursively from the power sums. For a certificate of E, tr A^n = p_n, so the a_d are those of E. They are computed in ℤ[M] and do not change in a larger ℤ[M′].</p>
 <p><strong>Corollary 2.</strong> <em>Independently proved (the components are exact computations, witness W2).</em> If some necklace component of E is not in ℕ[M], then E has no certificate of any size over ℕ[M′] for any commutative monoid M′ ⊇ M on which ψ^k acts by k-th powers. For survivor #1, a₂ = 2t − t² + 2t³. For survivor #10, a₁, a₂, a₃ are in ℕ[t] and a₄ = 3 + 8t − t² + 4t³ + 2t⁴ + 3t⁵ + t⁶ + t⁷. So neither has a certificate over ℕ[t], ℕ[t^{1/m}] (M′ the monomials t^{j/m}) or ℕ[t^{±1}]. The other eight survivors have a_d ∈ ℕ[t] for every d ≤ 60 (W2). This also follows for them from Proposition 3. Equivalently, the certificate makes 1/E(−z) = 1/det(I − zA) an Euler product ∏_{cycles c}(1 − [wt c]z^{|c|})^{−1}, and the exponents in that product must be non-negative. This is the zeta function of the weighted graph.</p>
 <p><em>Check of the lemma (W1).</em> For 12 random matrices of size 2 or 3 over ℕ[t], the a_d from the identity equal a direct enumeration of primitive closed walks up to rotation, d ≤ 5 (size 2) or ≤ 4 (size 3). Replacing ψ by the identity is detected (M2).</p>
-<p><strong>Remark (what escapes the obstruction).</strong> <em>Independently proved.</em> (a) A matrix over ℝ_{≥0}[t] (real non-negative coefficients) whose characteristic polynomial is x^j P_E still proves weight-multiplicativity, because tr A^k ∈ ℝ_{≥0}[t] ∩ ℤ[t] = ℕ[t]. The lemma does not obstruct it, since an edge of weight c·t^j contributes c^k t^{jk}, not c·t^{jk}. A 2 × 2 one does not exist for #1 or #10. Taking b = 1 as in WMS Proposition 7, one needs a + d = c₁ with a, d ≥ 0 coefficientwise and ad − c₂ ∈ ℝ_{≥0}[t]. For #1, with a = x + yt + zt², [t²](ad) = x(1 − z) + z(1 − x) + y(2 − y) ≤ 1 + 1 &lt; 3. For #10, the constant term forces x(3 − x) ≥ 2, so x ∈ [1, 2], and then [t²](ad) = x + z(3 − 2x) + y(1 − y) ≤ 2 + 1/4 &lt; 3. (W5 evaluates both bounds on a grid.) Whether a larger real matrix certifies them is <em>unknown</em>. (b) Positive linear recurrences p_k = Σ q_i p_{k−i} with q_i ∈ ℕ[t] cannot work for any r = 2 survivor. At t = 1 the polynomial x^m − Σ q_i(1)x^{m−i} would be divisible by P_E(x)|_{t=1}, which has two positive roots counted with multiplicity (every census survivor is totally positive at t = 1, WMS §7). Descartes' rule allows x^m − Σ q_i(1)x^{m−i} only one positive root counted with multiplicity.</p>
+<p><strong>Remark (what escapes the obstruction).</strong> <em>Independently proved.</em> (a) A matrix over ℝ_{≥0}[t] (real non-negative coefficients) whose characteristic polynomial is x^j P_E still proves weight-multiplicativity, because tr A^k ∈ ℝ_{≥0}[t] ∩ ℤ[t] = ℕ[t]. The lemma does not obstruct it, since an edge of weight c·t^j contributes c^k t^{jk}, not c·t^{jk}. A 2 × 2 one does not exist for #1 or #10. Taking b = 1 as in WMS Proposition 7, one needs a + d = c₁ with a, d ≥ 0 coefficientwise and ad − c₂ ∈ ℝ_{≥0}[t]. For #1, with a = x + yt + zt², [t²](ad) = x(1 − z) + z(1 − x) + y(2 − y) ≤ 1 + 1 &lt; 3. For #10, the constant term forces x(3 − x) ≥ 2, so x ∈ [1, 2], and then [t²](ad) = x + z(3 − 2x) + y(1 − y) ≤ 2 + 1/4 &lt; 3. (W5 evaluates both bounds on a grid.) Whether a larger real matrix certifies them is <em>unknown</em>. (<em>Later:</em> no real matrix of any size does: <a href="../weighted-multiplicative-survivors/">weighted-multiplicative-survivors</a> Corollary 1.1.) (b) Positive linear recurrences p_k = Σ q_i p_{k−i} with q_i ∈ ℕ[t] cannot work for any r = 2 survivor. At t = 1 the polynomial x^m − Σ q_i(1)x^{m−i} would be divisible by P_E(x)|_{t=1}, which has two positive roots counted with multiplicity (every census survivor is totally positive at t = 1, WMS §7). Descartes' rule allows x^m − Σ q_i(1)x^{m−i} only one positive root counted with multiplicity.</p>
 <h2 id="2-eight-survivors-are-weight-multiplicative">2. Eight survivors are weight-multiplicative<a class="headerlink" href="#2-eight-survivors-are-weight-multiplicative" title="Permanent link">&para;</a></h2>
 <p><strong>Proposition 3.</strong> <em>Independently proved (finite identities, checked exactly in W3).</em> The following matrices over ℕ[t] have characteristic polynomial x·P_E(x) (sizes 3) or x²·P_E(x) (size 4) for the survivor named. So by WMS Proposition 7 and Theorem 6, the corresponding F_E is weight-multiplicative. Rows are listed in order, and entries are polynomials in t.</p>
 <table>
@@ -3736,7 +3763,7 @@
 (b) S = ℝ((t^{−1/m})) (Laurent series in t^{−1/m}) and every α_i lies in t^{D_i}·ℝ_{≥0}[[t^{−1/m}]] for some D_i ∈ (1/m)ℤ, i.e. is a power of t times a series in t^{−1/m} with non-negative real coefficients.
 Then φ_E(m_λ) ∈ ℕ[t] for every λ, so F_E is weight-multiplicative (WMS Theorem 4).</p>
 <p><em>Proof.</em> (a) The ring homomorphism Λ → S, f ↦ f(α₁, …, α_r) sends e_n to c_n, and Λ is generated by the e_n. So it agrees with φ_E followed by the inclusion ℤ[t] ⊆ S, and φ_E(m_λ) = m_λ(α). Now m_λ(α) is a sum of products of the α_i, so its coefficients are non-negative reals. It also lies in ℤ[t], so it lies in ℕ[t]. In case (b) the same evaluation lands in S = ℝ((u)), u = t^{−1/m}. Each product of α_i's is a power of t times a series in u with non-negative coefficients, so m_λ(α) is a Laurent series in u with non-negative coefficients. It equals a polynomial in t = u^{−m} with integer coefficients, so it lies in ℕ[t]. ∎</p>
-<p>Every weighted alphabet is case (a) with polynomial α_i ∈ ℕ[t]. Theorem 6 allows irrational coefficients, provided the α_i are conjugate enough for E to have integer coefficients. It controls all m_λ, while a trace certificate controls only the power sums. For r ≥ 3 the power sums do not suffice (WMS Proposition 5: the two-part m_{(a,b)} = p_a p_b − p_{a+b} must also be in ℕ[M]). Theorem 6 does not cover every matrix certificate. Example 8 of WMS has a 2 × 2 certificate, but its smaller root is β = t/2 − t²/8 + t⁴/128 − ⋯ at t = 0 and β = 1 − 1/t + ⋯ at t = ∞. So neither (a) nor (b) applies to it at those expansion points.</p>
+<p><em>Later:</em> <a href="../weighted-multiplicative-survivors/">weighted-multiplicative-survivors</a> Proposition 2 shows that under (a) or (b) every α_i is in fact a polynomial in ℝ≥0[t], so these certificates are real weighted alphabets. Every weighted alphabet is case (a) with polynomial α_i ∈ ℕ[t]. Theorem 6 allows irrational coefficients, provided the α_i are conjugate enough for E to have integer coefficients. It controls all m_λ, while a trace certificate controls only the power sums. For r ≥ 3 the power sums do not suffice (WMS Proposition 5: the two-part m_{(a,b)} = p_a p_b − p_{a+b} must also be in ℕ[M]). Theorem 6 does not cover every matrix certificate. Example 8 of WMS has a 2 × 2 certificate, but its smaller root is β = t/2 − t²/8 + t⁴/128 − ⋯ at t = 0 and β = 1 − 1/t + ⋯ at t = ∞. So neither (a) nor (b) applies to it at those expansion points.</p>
 <p><strong>Corollary 7 (irreducible weighted cubics).</strong> <em>Independently proved.</em> Let θ₁, θ₂, θ₃ = 2 + 2cos(2πk/7), k = 1, 2, 3, be the roots of x³ − 5x² + 6x − 1. All three lie in (0, 4), so they are positive. Then</p>
 <p>E_θ(s) = ∏(1 + (1 + θ_i t)s) = 1 + (3 + 5t)s + (3 + 10t + 6t²)s² + (1 + 5t + 6t² + t³)s³</p>
 <p>is weight-multiplicative by Theorem 6 (a) with m = 1. It is irreducible over ℤ[t]. E_θ is primitive in s (constant term 1), so by Gauss's lemma a factorisation over ℤ[t] has a factor 1 + gs with g | c₃. c₃ = 1 + 5t + 6t² + t³ has no rational root (c₃(1) = 13, c₃(−1) = 1), so as a cubic it is irreducible over ℚ, and g ∈ {±1, ±c₃}. Substituting s = −1/g into E_θ is non-zero in each of the four cases (W6). E_θ is not E₀(ms) for an unweighted E₀ and a monomial m, since c₁ = 3 + 5t has two terms. Its weight-0 part (t = 0) is (1 + s)³, the species E(3X). Its specialisation at t = 1 is the totally positive irreducible cubic x³ − 8x² + 19x − 13. <em>Computational evidence (W6):</em> φ_{E_θ}(m_λ) ∈ ℕ[t] for every |λ| ≤ 16, from the power sums by inclusion–exclusion. Replacing θ by the roots of (x + 1)(x² − 4x + 1), one of which is negative, is detected (M4).</p>
@@ -3750,7 +3777,7 @@ Then φ_E(m_λ) ∈ ℕ[t] for every λ, so F_E is weight-multiplicative (WMS Th
 <p>WMS reduced weighted multiplicativity with two roots to positivity of the power sums. It found that 2 × 2 non-negative matrices prove most of the census and left ten survivors. Matrices of size 3 and 4 prove eight of them. The other two fail for a structural reason. Every matrix certificate is the weighted zeta function of a graph, and zeta functions of graphs with integer edge multiplicities have non-negative Euler-product exponents, the necklace counts. Survivor #1, x² − (1 + t)²x + 3t², would need −1 primitive 2-cycle of weight t². With more than two roots the power sums say too little, and a different certificate works: roots that are themselves non-negative series. That certificate gives irreducible, genuinely weighted cubics, which the finite census could not find because the smallest examples involve a trace-5 totally positive cubic integer.</p>
 <h2 id="6-open">6. Open<a class="headerlink" href="#6-open" title="Permanent link">&para;</a></h2>
 <ul>
-<li><em>Unknown.</em> Whether survivors #1 and #10 are weight-multiplicative. p_k ∈ ℕ[t] holds for k ≤ 3000, and no matrix over ℕ[t] (any size) certifies them. A real-coefficient matrix (Remark (a)) or an analytic positivity proof are the remaining routes. A disproof would need some p_k with a negative coefficient.</li>
+<li><em>Unknown.</em> Whether survivors #1 and #10 are weight-multiplicative. p_k ∈ ℕ[t] holds for k ≤ 3000, and no matrix over ℕ[t] (any size) certifies them. A real-coefficient matrix (Remark (a)) or an analytic positivity proof are the remaining routes. A disproof would need some p_k with a negative coefficient. <em>Later:</em> <a href="../weighted-multiplicative-survivors/">weighted-multiplicative-survivors</a> rules out real-coefficient matrices of every size for both (§1 there, support closure) and proves survivor #1 weight-multiplicative with a removable-cycle certificate (§3 there). Survivor #10 remains <em>unknown</em>.</li>
 <li><em>Unknown.</em> A converse to Corollary 2: whether non-negative necklace components (with a Perron-type condition) imply a certificate over ℕ[t], as the Boyle–Handelman and Kim–Ormes–Roush theorems do over ℤ. That literature was not read for this record, and nothing about it is asserted beyond its existence as a direction.</li>
 <li><em>Unknown.</em> For r ≥ 3, whether a trace certificate together with every c_i ∈ ℕ[M] and every two-part φ_E(m_{(a,b)}) ∈ ℕ[M] suffices. Also unknown is a single certificate covering both Proposition 3 and Theorem 6.</li>
 <li><em>Unknown.</em> A canonical splitting isomorphism for the model of Proposition 8.</li>
@@ -3760,10 +3787,12 @@ Then φ_E(m_λ) ∈ ℕ[t] for every λ, so F_E is weight-multiplicative (WMS Th
 <p><strong>Draws on</strong></p>
 <ul>
 <li><a href="../multiplicative-species/">Multiplicative species: F(X + Y) ≅ F(X)·F(Y) is classified by totally positive integer polynomials</a> — declared dependency</li>
+<li><a href="../weighted-multiplicative-survivors/">The last two census survivors: a support obstruction for real certificates, and a removable-cycle certificate that settles ((1 + t)², 3t²)</a> — cited in the argument</li>
 <li><a href="../weighted-multiplicative-species/">Weighted multiplicative species: necessity for Ex. 2.44 b ii, reduction to one sort, and alphabets of weights</a> — declared dependency; cited in the record's fields</li>
 </ul>
 <p><strong>Used by</strong></p>
 <ul>
+<li><a href="../weighted-multiplicative-survivors/">The last two census survivors: a support obstruction for real certificates, and a removable-cycle certificate that settles ((1 + t)², 3t²)</a> — declared dependency; cited in the record's fields</li>
 <li><a href="../weighted-multiplicative-species/">Weighted multiplicative species: necessity for Ex. 2.44 b ii, reduction to one sort, and alphabets of weights</a> — cited in the argument</li>
 </ul>
 <p><strong>Evidence in the public repository</strong></p>
