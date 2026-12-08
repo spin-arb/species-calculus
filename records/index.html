@@ -345,6 +345,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#block-decomposition" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Assemblies of blocks: the root decomposition and dissymmetry for any species of blocks
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#associated-series" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -1671,6 +1682,33 @@
     
   
   Addition laws along a formal group
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-decomposition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Assemblies of blocks
 
     
   </span>
@@ -4669,6 +4707,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#block-decomposition" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Assemblies of blocks: the root decomposition and dissymmetry for any species of blocks
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#associated-series" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -5838,7 +5887,7 @@
 <div class="eyebrow">Species calculus · Library</div>
 
 <h1 id="records">Records<a class="headerlink" href="#records" title="Permanent link">&para;</a></h1>
-<p>All 104 records in the canonical library, generated from <code>library/</code> at build time. Each page shows the record's statement, standing, source locators, argument and evidence exactly as the record gives them.</p>
+<p>All 105 records in the canonical library, generated from <code>library/</code> at build time. Each page shows the record's statement, standing, source locators, argument and evidence exactly as the record gives them.</p>
 <h2 id="operators">Operators<a class="headerlink" href="#operators" title="Permanent link">&para;</a></h2>
 <h3 id="cardinality-restriction"><a href="../cardinality-restriction/">Cardinality restriction: multisection, interaction laws and residue-graded recursion</a><a class="headerlink" href="#cardinality-restriction" title="Permanent link">&para;</a></h3>
 <div class="record-summary">
@@ -5861,6 +5910,13 @@
 </div>
 <div class="standing">
 <p><strong>Standing.</strong> mixed, marked per assertion. Lemma 1.1, Theorem 2.1, Proposition 2.2, Theorem 3.1, Corollary 3.2, Theorem 4.1 and Proposition 5.1 are <em>independently proved</em> here. §4's census is <em>computational evidence</em>, exhaustive within its degree bounds. No second reader. Witness: <a href="https://github.com/spin-arb/species-calculus/blob/e12f84fabd068f84bf1874c3b99a19fd53effe71/research/structural-identities/formal-group-addition-laws/witness.py">witness.py</a> (imports the Burnside-ring machinery of the two-sort-cut-law witness unmodified), 1 110 checks, 0 failures, 12 named mutations detected (seven wrong logarithms, four in the b = −2 search, one in §5), about 11 s (<a href="https://github.com/spin-arb/species-calculus/blob/e12f84fabd068f84bf1874c3b99a19fd53effe71/research/structural-identities/formal-group-addition-laws/witness-output.txt">witness-output.txt</a>).</p>
+</div>
+<h3 id="block-decomposition"><a href="../block-decomposition/">Assemblies of blocks: the root decomposition and dissymmetry for any species of blocks</a><a class="headerlink" href="#block-decomposition" title="Permanent link">&para;</a></h3>
+<div class="record-summary">
+<p>For every block species B: 1. K_B^• ≅ X·E(B′(K_B^•)), by cutting at the root (Theorem 1); K_B^• is the unique solution of R ≅ X·E(B′(R)). 2. K_B + K_B^{flag} ≅ K_B^• + K_B^{blk}, by the centre of the block–point incidence tree (Theorem 2). Moreover K_B^{flag} ≅ R·B′(R) and K_B^{blk} ≅ B(R), so <strong>K_B + R·B′(R) ≅ R + B(R)</strong>, that is, K_B = R + B(R) − R·B′(R) as virtual species, with R = X·E(B′(R)) (Corollary 5). 3. For B = B_G, the map taking a connected graph to its blocks is a natural isomorphism C ≅ K_{B_G}, so 1 and 2 specialise to <a href="../block-dissymmetry/">block-dissymmetry</a> Theorems 1, 2, with inverse the union of edges (Theorem 3). So C^• ≅ X·E(B_G′(C^•)) and C + C^•·B_G′(C^•) ≅ C^• + B_G(C^•); and for every subspecies B ⊆ B_G, the connected graphs all of whose blocks lie in B form a species isomorphic to K_B (Corollary 6). 4. B = E₂ recovers <a href="../dissymmetry-trees/">dissymmetry-trees</a> (flags are arcs, R is rooted trees); B = E_{≥2} gives hypertrees, equivalently block graphs; B = E₂ + P gives cacti; B = E₃ gives 3-uniform hypertrees (§5).</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> Theorems 1–3, Lemmas A–D and Corollaries 5, 6 independently proved (§§2–4). <em>Relation to <a href="../block-dissymmetry/">block-dissymmetry</a></em>, integrated while this record was in progress: that record proves, for isomorphism-closed classes of graph blocks, the same root decomposition and dissymmetry (its Theorems 1, 2, with B^•(C^•) = C^•·B′(C^•)) and an inversion theorem not treated here. This record was derived concurrently and independently (neither read the other before integration). Its additions: the identities for an arbitrary block species, whose structures need not be graphs (hypertrees, ordered blocks, any B with B[0] = B[1] = ∅), with the graph case obtained by a separate realisation theorem (§4, maximal biconnected sets, every lemma proved); a separate witness. On every shared statement the two agree, including all shared numerical values; that is a second derivation, not a review. Computational evidence in <a href="https://github.com/spin-arb/species-calculus/blob/3095bfde50c3ce435bb1567acdd54d62d534e8d8/research/structural-identities/block-decomposition/witness.py">witness.py</a>: 3 167 836 checks, 0 failures, about 3.5 minutes; four mutation families (six instances), all detected (<a href="https://github.com/spin-arb/species-calculus/blob/3095bfde50c3ce435bb1567acdd54d62d534e8d8/research/structural-identities/block-decomposition/witness-output.txt">witness-output.txt</a>). No second reader.</p>
 </div>
 <h3 id="associated-series"><a href="../associated-series/">Associated series from transport: fixed-point counts, closed cycle indices, and the order-dependent bijections L ≡ S</a><a class="headerlink" href="#associated-series" title="Permanent link">&para;</a></h3>
 <div class="record-summary">

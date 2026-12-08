@@ -431,6 +431,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../block-decomposition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Assemblies of blocks
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../associated-series/" class="md-nav__link">
         
   
@@ -3560,7 +3587,7 @@
 <p><strong>Source locators.</strong> <a href="../literature/#bll-1998"><code>bll-1998</code></a> ch. 4 title only; <a href="../literature/#bll-2013"><code>bll-2013</code></a> p. 3 (Introduction, §0.1), which states the identity as the species isomorphism A + E₂(A) = a + A² (A rooted trees, a trees), calls it "the dissymmetry theorem for trees", derives Otter's formula and the labelled identity 2(n−1)n^{n−2} = Σ C(n,k)k^{k−1}(n−k)^{n−k−1} from it, and refers to Leroux [213] and Leroux–Miloudi [215] (<em>Second reading</em>: located in extracted text; the manuscript gives no proof and no centre argument there, and has no tree chapter). The argument here is the classical centre argument and is self-contained. Cross-check: unlabelled counts 1,1,1,2,3,6,11,23,47,106,235,551 (n = 1..12) agree with independent canonical-form enumerations, n ≤ 8 in the first witness and n ≤ 12 in the second (<em>Second reading</em>; the remembered sequence is no longer needed as evidence).</p>
 <p><strong>Dependencies.</strong> none beyond the definitions above; related: <a href="../species-differential-operators/">species-differential-operators</a> for pointing.</p>
 <p><strong>Record type.</strong> law (natural isomorphism with explicit forward map, inverse, naturality and boundaries; plus its enumerative corollaries)</p>
-<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/22c0e178ea4c194a2707ee7551a08468d0ee55d5/library/laws/dissymmetry-trees.md">library/laws/dissymmetry-trees.md</a> at the revision that last changed it.</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/3095bfde50c3ce435bb1567acdd54d62d534e8d8/library/laws/dissymmetry-trees.md">library/laws/dissymmetry-trees.md</a> at the revision that last changed it.</p>
 </div>
 <h2 id="1-counting-shadow">1. Counting shadow<a class="headerlink" href="#1-counting-shadow" title="Permanent link">&para;</a></h2>
 <p>For a tree on n vertices: |vertices| − |edges| = 1, |arcs| = 2|edges|. So |A^•| + |A^-| = n + (n−1) = 2n−1 = 1 + 2(n−1) = |A| + |A^→| per tree. The theorem upgrades this equality to a natural bijection.</p>
@@ -3586,7 +3613,7 @@
 <h2 id="4-evidence-and-open-ends">4. Evidence and open ends<a class="headerlink" href="#4-evidence-and-open-ends" title="Permanent link">&para;</a></h2>
 <p><em>Computational (witness.py).</em> For all labelled trees with n ≤ 7: Φ is a bijection onto A^• + A^-. Equivariance under all permutations for n ≤ 5, under 6 random permutations each for n = 6, 7. Unlabelled counts from Otter's formula for n ≤ 12 equal a canonical-form enumeration for n ≤ 8.</p>
 <p><em>Second reading.</em> Naturality of Φ on all of S_n follows from naturality on a generating set (if Φ commutes with transport along σ and τ, it commutes along στ); the second witness checks Φ, Φ⁻¹ and commutation with (1 2) and (1 2 … n) on every labelled tree for n ≤ 8, so the finite evidence for naturality is now exhaustive to n = 8. The free-tree counts are enumerated as centre-rooted canonical forms of all rooted trees (rooted counts 1,1,2,4,9,20,48,115,286,719,1842,4766) and equal Otter's formula for n ≤ 12. Read afterwards, the first witness's AHU encoding of bicentral trees concatenates two primitive balanced words without a separator; this is unambiguous, because such a word factors uniquely into primitives.</p>
-<p><em>Open.</em> (i) The same centre argument for the other dissymmetry applications of bll-1998 ch. 4 (connected graphs/blocks, cacti) is not attempted here. <em>Addendum 2026-12-08:</em> done in <a href="../block-dissymmetry/">block-dissymmetry</a>: for any class of blocks, C + B^•(C^•) ≅ C^• + B(C^•) by the centre of the block–vertex tree, which is always a node; this record is its case 𝓑 = {K₂}. (ii) <em>Second reading:</em> settled for R-enriched trees and for every commutative weight in §5; ordered (noncommutative) weights, cf. <a href="../noncommutative-weights/">noncommutative-weights</a>, and multisort trees remain open. (iii) Anchoring to bll-1998's own statement requires someone with the printing; bll-2013's statement is now located (sources).</p>
+<p><em>Open.</em> (i) The same centre argument for the other dissymmetry applications of bll-1998 ch. 4 (connected graphs/blocks, cacti) is not attempted here. <em>Addendum 2026-12-08:</em> done in <a href="../block-dissymmetry/">block-dissymmetry</a>: for any class of blocks, C + B^•(C^•) ≅ C^• + B(C^•) by the centre of the block–vertex tree, which is always a node; this record is its case 𝓑 = {K₂}. The same centre argument for an arbitrary species of blocks (tree-like assemblies, not only graphs: hypertrees, ordered blocks) is in <a href="../block-decomposition/">block-decomposition</a> §3. (ii) <em>Second reading:</em> settled for R-enriched trees and for every commutative weight in §5; ordered (noncommutative) weights, cf. <a href="../noncommutative-weights/">noncommutative-weights</a>, and multisort trees remain open. (iii) Anchoring to bll-1998's own statement requires someone with the printing; bll-2013's statement is now located (sources).</p>
 <h2 id="5-enriched-and-weighted-trees-second-reading-independently-proved">5. Enriched and weighted trees (<em>Second reading</em>, independently proved)<a class="headerlink" href="#5-enriched-and-weighted-trees-second-reading-independently-proved" title="Permanent link">&para;</a></h2>
 <p><strong>Definition.</strong> Let R be a species on one sort. An <em>R-enriched tree</em> on U is a pair (t, s) where t is a tree on U and s assigns to every vertex v an R-structure s_v ∈ R[N(v)] on its set of neighbours. Transport along σ : U → V relabels t and sends s_v to R[σ|N(v)](s_v) at σ(v). Write A_R, and A_R^•, A_R^-, A_R^→ for the vertex-, edge- and arc-pointed versions (the pointer is on the underlying tree; the enrichment is unchanged). R = E gives trees (A_E = A), R = E_{≤k} trees of maximal degree ≤ k, R = 1 + C plane (embedded) trees, R = L trees with a linear order at every neighbourhood. Following bll-2013's references, this generalisation is the subject named by the title of Leroux–Miloudi, <em>Généralisations de la formule d'Otter</em> [215]; that paper was not read, so nothing here is attributed to it.</p>
 <p><strong>Theorem.</strong> (a) A_R + A_R^→ ≅ A_R^• + A_R^- by (t, s, x) ↦ (t, s, Φ_t(x)), with Φ_t the centre map of §2. (b) With B = X·R′(B) (planted R-enriched trees),</p>
@@ -3601,12 +3628,14 @@
 <h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
 <p><strong>Draws on</strong></p>
 <ul>
+<li><a href="../block-decomposition/">Assemblies of blocks: the root decomposition and dissymmetry for any species of blocks</a> — cited in the argument</li>
 <li><a href="../species-differential-operators/">Species differential operators</a> — declared dependency</li>
 <li><a href="../block-dissymmetry/">The dissymmetry identity for connected graphs and blocks</a> — cited in the argument</li>
 <li><a href="../noncommutative-weights/">Weights that do not commute</a> — cited in the argument</li>
 </ul>
 <p><strong>Used by</strong></p>
 <ul>
+<li><a href="../block-decomposition/">Assemblies of blocks: the root decomposition and dissymmetry for any species of blocks</a> — declared dependency; cited in the record's fields; cited in the argument</li>
 <li><a href="../derivative-exercises/">Derivative exercises of the 2013 manuscript: series transfer, ballots, octopuses, trees, higher derivatives, an exponential intertwiner</a> — declared dependency</li>
 <li><a href="../pointing/">Pointing: the operator X·D and what it counts</a> — declared dependency</li>
 <li><a href="../cartesian-with-cycles/">Superposing a cycle: the series of F × C, and of trees × cycles</a> — declared dependency; cited in the argument</li>
