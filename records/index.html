@@ -895,6 +895,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#virtual-antiderivatives" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Virtual antiderivatives and the integrable monoid
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#weighted-multisort-operations" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -2578,6 +2589,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../virtual-antiderivatives/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Virtual antiderivatives and the integrable monoid
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../weighted-multisort-operations/" class="md-nav__link">
         
   
@@ -3623,6 +3661,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#virtual-antiderivatives" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Virtual antiderivatives and the integrable monoid
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#weighted-multisort-operations" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -3780,7 +3829,7 @@
 <div class="eyebrow">Species calculus · Library</div>
 
 <h1 id="records">Records<a class="headerlink" href="#records" title="Permanent link">&para;</a></h1>
-<p>All 62 records in the canonical library, generated from <code>library/</code> at build time. Each page shows the record's statement, standing, source locators, argument and evidence exactly as the record gives them.</p>
+<p>All 63 records in the canonical library, generated from <code>library/</code> at build time. Each page shows the record's statement, standing, source locators, argument and evidence exactly as the record gives them.</p>
 <h2 id="operators">Operators<a class="headerlink" href="#operators" title="Permanent link">&para;</a></h2>
 <h3 id="cardinality-restriction"><a href="../cardinality-restriction/">Cardinality restriction: multisection, interaction laws and residue-graded recursion</a><a class="headerlink" href="#cardinality-restriction" title="Permanent link">&para;</a></h3>
 <div class="record-summary">
@@ -4153,6 +4202,13 @@
 </div>
 <div class="standing">
 <p><strong>Standing.</strong> mixed, marked on each assertion. The source states the two-sort definition (Definition 3.30), the polynomiality condition (Definition 3.31), (3.15) and Exercise 3.28's three questions; it leaves the transport to the reader and states no proof. Every proof below is this record's. Finite checks: <a href="https://github.com/spin-arb/species-calculus/blob/61fec0acaf32a8a2577d4c9ae76de0b41afee1ef/research/enrichment-and-transport/sort-types/witness.py">witness.py</a>, 49 130 checks, 0 failures, three negative controls rejected, exhaustive on every box of total size ≤ 4, about 7 s (§8). <strong>Second reading 8 December 2026</strong> by one reader (§10): every locator confirmed but one (Exercise 3.17, now located), every proof re-derived without finding an error, an independent witness green.</p>
+</div>
+<h3 id="virtual-antiderivatives"><a href="../virtual-antiderivatives/">Virtual antiderivatives and the integrable monoid</a><a class="headerlink" href="#virtual-antiderivatives" title="Permanent link">&para;</a></h3>
+<div class="record-summary">
+<p>(1) <strong>Integration by parts.</strong> For every species A put Y₊ = Σ_{i even} E_{i+1}·A^{(i)} and Y₋ = Σ_{i odd} E_{i+1}·A^{(i)}. Then Y₊′ ≅ A + Y₋′, by an explicit natural isomorphism through M = Σ_{j≥0} E_j·A^{(j)}. (2) <strong>Every species becomes integrable after adding an integrable one</strong>: A + B is integrable with B = Y₋′ integrable. This answers the second open item of <a href="../derivative-as-restriction/">derivative-as-restriction</a> §6 ("whether every species does"): yes. (3) <strong>The derivative is onto on virtual species</strong>, degree by degree and over ℤ; its kernel in degree n ≥ 1 is free abelian of rank c(n) − c(n − 1) (0, 1, 2, 7, 8, 37 for n = 1, …, 6), and two virtual antiderivatives of A differ by an element of it. (4) <strong>No integrable multiple.</strong> For every d ≥ 4, no positive multiple of X^{d−2}·E₂ or of X·E_{d−1} is integrable. (5) <strong>Non-saturation.</strong> For every d ≥ 4 put A_d = X^d + X^{d−2}·E₂. Then k·A_d is integrable iff (d − 1) divides k; explicitly (d − 1)·A_d ≅ (X^{d+1}/⟨(1 2)⟩ + (d − 2)·C_{d+1})′. So I_d generates the whole Burnside group as a group (by (2)), A_d lies in its rational cone, and A_d ∉ I_d: I_d is not saturated, for every d ≥ 4, while I_d is everything for d ≤ 3. (6) <em>Computational evidence.</em> In degree 5, exactly 13 of the 19 molecular species are integrable; the other six (X³·E₂, C₅, E₂·C₃, X²·E₃, X·(X⁴/A₄), X·E₄) have no integrable multiple.</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> independently proved, except where marked <em>computational evidence</em>. Finite checks in <a href="https://github.com/spin-arb/species-calculus/blob/82e50866a8276d82a5c8da2e141c2334a90037b1/research/structural-identities/virtual-antiderivatives/witness.py">witness.py</a> (727 checks, 0 failures, about 12 s; two negative controls, each detected). No second reader.</p>
 </div>
 <h3 id="weighted-multisort-operations"><a href="../weighted-multisort-operations/">Weighted multisort operations: definitions, the laws of chapter 2 in full generality, and where weights break them</a><a class="headerlink" href="#weighted-multisort-operations" title="Permanent link">&para;</a></h3>
 <div class="record-summary">

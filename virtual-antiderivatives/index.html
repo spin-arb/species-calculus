@@ -1,0 +1,2595 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="(1) Integration by parts. For every species A put Y₊ = Σ{i even} E{i+1}·A^{(i)} and Y₋ = Σ{i odd} E{i+1}·A^{(i)}. Then Y₊′ ≅ A + Y₋′, by an explicit natural isomorphism through M = Σ{j≥0} Ej·A^{(j)}. (2) Every species becomes integrable after adding an integrable one: A + B is integrable with B …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/virtual-antiderivatives/">
+      
+      
+      
+        <link rel="prev" href="../sort-types/">
+      
+      
+        <link rel="next" href="../weighted-multisort-operations/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Virtual antiderivatives and the integrable monoid - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Virtual antiderivatives and the integrable monoid
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Operators
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Operators
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cardinality-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cardinality restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../associated-series/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associated series from transport
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-newton-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../product-cancellation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cancellation for the product of species, through unique factorisation of molecular species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-cancellation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cancellation for the substitution of species, through the shift S ↦ S(1 + X)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Chapter 1's open exercises
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../coloured-cycles-lyndon/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Coloured cycles and Lyndon words
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../colouring-identity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Colouring
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compatible-invariants/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compatible invariants of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compositional-roots/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compositional roots are unique
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cut-and-glue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cutting a permutation's cycles and gluing them back
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Derivative exercises of the 2013 manuscript
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../graph-edge-equations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Do Knuth's graph equations characterise the graph species?
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../induced-cycle-arithmetic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Induced cycle arithmetic
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multiplicative-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multiplicative species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort combinatorial Newton iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../polarization-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Polarization operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../group-action-quotients/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Quotients of species by a group of natural automorphisms
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../site-pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Site pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-descriptions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Six ways to give a species, and what each must deliver
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-axioms-and-cycle-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species as S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-fixed-points/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species fixed by differentiation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../commuting-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species that commute under substitution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../structured-words-and-relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structured words, structured relations and pure complexes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Substitution of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sum-and-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Sum and product of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../arithmetic-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The arithmetic product
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ordered-label-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The calculus on totally ordered label sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative calculus, condensed
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dissymmetry-trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The dissymmetry identity for trees
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../introduction-survey/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The introduction's mathematics
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mark-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The mark calculus
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../series-invariant-hierarchy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The three series as invariants of isomorphism (bll-2013 §1.2)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-cut-law/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The two-sort cut law G(X+Y) ≅ G(X)·G(Y·L(X))
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-plethysm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The weighted k-sort plethysm
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-function-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species, further notes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort through any substitution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Virtual antiderivatives and the integrable monoid
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Virtual antiderivatives and the integrable monoid
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-integration-by-parts" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Integration by parts
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-consequences" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Consequences
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-molecular-species-with-no-integrable-multiple" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Molecular species with no integrable multiple
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-the-integrable-monoid-is-not-saturated" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. The integrable monoid is not saturated
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-not-done" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Not done
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multisort-operations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted multisort operations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-species-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted species in practice
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-presentations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ways of presenting a species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_6">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../type-generation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithmic descriptions realised
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../polya-sampling/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exactly uniform isomorphism types from type-series recurrences
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fixed-structures/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structures fixed by a permutation, ranked naturally; exact uniform generation of isomorphism types
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-integration-by-parts" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Integration by parts
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-consequences" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Consequences
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-molecular-species-with-no-integrable-multiple" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Molecular species with no integrable multiple
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-the-integrable-monoid-is-not-saturated" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. The integrable monoid is not saturated
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-not-done" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Not done
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>virtual-antiderivatives</code></div>
+
+<h1 id="virtual-antiderivatives-and-the-integrable-monoid">Virtual antiderivatives and the integrable monoid<a class="headerlink" href="#virtual-antiderivatives-and-the-integrable-monoid" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>(1) <strong>Integration by parts.</strong> For every species A put Y₊ = Σ_{i even} E_{i+1}·A^{(i)} and Y₋ = Σ_{i odd} E_{i+1}·A^{(i)}. Then Y₊′ ≅ A + Y₋′, by an explicit natural isomorphism through M = Σ_{j≥0} E_j·A^{(j)}. (2) <strong>Every species becomes integrable after adding an integrable one</strong>: A + B is integrable with B = Y₋′ integrable. This answers the second open item of <a href="../derivative-as-restriction/">derivative-as-restriction</a> §6 ("whether every species does"): yes. (3) <strong>The derivative is onto on virtual species</strong>, degree by degree and over ℤ; its kernel in degree n ≥ 1 is free abelian of rank c(n) − c(n − 1) (0, 1, 2, 7, 8, 37 for n = 1, …, 6), and two virtual antiderivatives of A differ by an element of it. (4) <strong>No integrable multiple.</strong> For every d ≥ 4, no positive multiple of X^{d−2}·E₂ or of X·E_{d−1} is integrable. (5) <strong>Non-saturation.</strong> For every d ≥ 4 put A_d = X^d + X^{d−2}·E₂. Then k·A_d is integrable iff (d − 1) divides k; explicitly (d − 1)·A_d ≅ (X^{d+1}/⟨(1 2)⟩ + (d − 2)·C_{d+1})′. So I_d generates the whole Burnside group as a group (by (2)), A_d lies in its rational cone, and A_d ∉ I_d: I_d is not saturated, for every d ≥ 4, while I_d is everything for d ≤ 3. (6) <em>Computational evidence.</em> In degree 5, exactly 13 of the 19 molecular species are integrable; the other six (X³·E₂, C₅, E₂·C₃, X²·E₃, X·(X⁴/A₄), X·E₄) have no integrable multiple.</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> independently proved, except where marked <em>computational evidence</em>. Finite checks in <a href="https://github.com/spin-arb/species-calculus/blob/82e50866a8276d82a5c8da2e141c2334a90037b1/research/structural-identities/virtual-antiderivatives/witness.py">witness.py</a> (727 checks, 0 failures, about 12 s; two negative controls, each detected). No second reader.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> A^{(i)} is the i-th derivative, A^{(i)}[U] = A[U ⊔ {★₁, …, ★ᵢ}] with distinct new points (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Definition 2.22, p. 43, iterated); E_k the species of k-sets, E₀ = 1, E₁ = X; X^n/H for H ≤ S_n and D(H), the multiset of S_{n−1}-classes of point stabilisers, one per H-orbit, as in <a href="../derivative-as-restriction/">derivative-as-restriction</a> (so (X^n/H)′ ≅ Σ D(H), its §1). A species Y with Y[∅] = ∅ and Y′ ≅ A is an <em>antiderivative</em> of A; A is <em>integrable</em> if one exists. A <em>virtual antiderivative</em> of A is a pair of species (Y₊, Y₋) with Y₊′ ≅ A + Y₋′. I_d is the set of isomorphism classes of integrable species concentrated in degree d, a submonoid of the free commutative monoid on the c(d) molecular classes of degree d, c(d) the number of conjugacy classes of subgroups of S_d. "≅" is isomorphism of species.</p>
+<p><strong>Hypotheses.</strong> species of structures in the sense of <a href="../literature/#bll-2013"><code>bll-2013</code></a> Definition 1.3 (p. 9), F[U] finite. Arbitrary summable sums are allowed in (1)–(3). Antiderivatives Y have Y[∅] = ∅ (the constant term of an antiderivative is free and irrelevant here).</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9, re-fetched and verified 8 December 2026), read in extracted text, not image-checked: Definition 2.22 (the derivative, p. 43); Remark 2.29 (pp. 46–47), which states the sum and product rules, warns that Y′ = F(X), Y(0) = 0 can have several non-isomorphic solutions (Exercise 2.37, p. 68) and states that Y′ = X·E₃(X), Y(0) = 0 has no species solution. The source does not discuss virtual antiderivatives, multiples, or the monoid of integrable species (text search: no match for "antiderivative"; "integra" occurs in this sense only in Example 2.24, p. 44, where C(x) is obtained from C′ = L by integrating the series). <a href="../literature/#bll-1998"><code>bll-1998</code></a> treats virtual species (§2.5, from p. 120) and molecular species (§2.6, from p. 139), per the printed contents already recorded in <a href="../product-cancellation/">product-cancellation</a>; it was <em>not read</em> (no freely available copy), so whether it states any of (1)–(6) is <code>unknown</code>. The fact that the normal subgroups of S_m for m ≥ 5 are 1, A_m and S_m, and that the Burnside group of a finite group G is free abelian on the classes of transitive G-sets, are standard and used as such.</p>
+<p><strong>Dependencies.</strong> <a href="../derivative-as-restriction/">derivative-as-restriction</a> (§1, (X^n/H)′ ≅ Σ D(H) and the meaning of D; §4, antiderivatives correspond to multisets of classes [H] with Σ D(H) equal to the orbit classes of A, the degree-4 integrable list and the non-integrability of every multiple of X·E₃, which (4) extends to all d ≥ 4); <a href="../derivative-calculus/">derivative-calculus</a> (the sum and product rules with explicit natural maps); <a href="../product-cancellation/">product-cancellation</a> §6 (virtual species as formal differences, a ring without zero divisors); <a href="../species-descriptions/">species-descriptions</a> §5 (species up to isomorphism are families of S_n-sets).</p>
+<p><strong>Record type.</strong> law (a natural isomorphism giving every species a virtual antiderivative, the surjectivity of the derivative on virtual species with its kernel rank, and the failure of saturation of the monoid of integrable species, with two infinite families of non-integrable molecular species)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/82e50866a8276d82a5c8da2e141c2334a90037b1/library/laws/virtual-antiderivatives.md">library/laws/virtual-antiderivatives.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-integration-by-parts">1. Integration by parts<a class="headerlink" href="#1-integration-by-parts" title="Permanent link">&para;</a></h2>
+<p><strong>Two natural maps used throughout.</strong> (a) E_{k+1}′ ≅ E_k: an E_{k+1}-structure on U ⊔ {★} is the set U ⊔ {★} itself, sent to U; this is a bijection (both sides are singletons or both empty, according as |U| = k) commuting with relabellings of U. (b) The product rule (<a href="../literature/#bll-2013"><code>bll-2013</code></a> Remark 2.29, p. 46; proved with explicit maps in <a href="../derivative-calculus/">derivative-calculus</a>): (E_{k+1}·B)′[U] consists of pairs (S, b) with S ⊆ U ⊔ {★}, |S| = k + 1 and b ∈ B[(U ⊔ {★}) ∖ S]; according as ★ ∈ S or not this is an (E_k·B)-structure (S ∖ {★}, b) or an (E_{k+1}·B′)-structure (S, b).</p>
+<p><strong>Theorem 1.</strong> For every species A, with Y₊, Y₋ and M as in the statement, there are natural isomorphisms φ₊ : Y₊′ → M and φ₋ : A + Y₋′ → M. Hence Y₊′ ≅ A + Y₋′.</p>
+<p><em>Construction.</em> An element of (E_{i+1}·A^{(i)})′[U] is (S, a) with S ⊆ U ⊔ {★}, |S| = i + 1 and a ∈ A[((U ⊔ {★}) ∖ S) ⊔ {★₁, …, ★ᵢ}]. Define</p>
+<ul>
+<li>φ(i; S, a) = (j = i; S ∖ {★}, a) ∈ (E_i·A^{(i)})[U] if ★ ∈ S;</li>
+<li>φ(i; S, a) = (j = i + 1; S, a[★ ↦ ★_{i+1}]) ∈ (E_{i+1}·A^{(i+1)})[U] if ★ ∉ S, where a[★ ↦ ★_{i+1}] is the transport of a along the bijection renaming ★ to ★_{i+1} and fixing everything else.</li>
+</ul>
+<p>φ₊ is φ on the terms with i even; φ₋ is φ on the terms with i odd, and sends a ∈ A[U] to (j = 0; ∅, a) ∈ (E₀·A^{(0)})[U].</p>
+<p><em>Inverse.</em> Given (j; S, a) ∈ (E_j·A^{(j)})[U], the preimage under φ₊ is (i = j; S ⊔ {★}, a) if j is even and (i = j − 1; S, a[★_j ↦ ★]) if j is odd; under φ₋ it is (i = j; S ⊔ {★}, a) if j is odd, a itself (in the summand A) if j = 0, and (i = j − 1; S, a[★_j ↦ ★]) if j is even and positive. Each composite is the identity by inspection: the two cases of φ are distinguished by whether ★ ∈ S, and the renaming is undone. Every j ≥ 0 is reached exactly once on each side: on the + side j even from i = j, j odd from i = j − 1 (even); on the − side j odd from i = j, j even positive from i = j − 1 (odd), and j = 0 from A.</p>
+<p><em>Naturality.</em> For a bijection σ : U → V, transport acts on S by σ (fixing ★) and on a by σ extended by the identity on ★, ★₁, ★₂, …. Removing ★ from S, and renaming ★ to ★_{i+1}, both commute with such σ, since σ fixes the new points. So φ₊ and φ₋ commute with transport.</p>
+<p><em>Summability and boundaries.</em> In degree n the term E_{i+1}·A^{(i)} involves only A_{n−1} (the degree n − 1 part of A, through A^{(i)} in degree n − 1 − i), and only i ≤ n − 1 contribute, so Y₊, Y₋ and M are summable for any A, also when A has components in infinitely many degrees; each degree of Y_± is a finite sum. A = 0 gives Y₊ = Y₋ = 0. A = 1 gives Y₊ = X, Y₋ = 0 and the theorem is X′ ≅ 1. A homogeneous of degree m gives Y₊, Y₋ homogeneous of degree m + 1. ∎</p>
+<p><em>Series.</em> Taking exponential generating series, E_{i+1}(x) = x^{i+1}/(i + 1)!, so Y₊(x) − Y₋(x) = Σ_i (−1)^i x^{i+1}/(i + 1)!·a^{(i)}(x) = ∫₀ˣ a(t) dt, the classical repeated integration by parts (Taylor's formula at x for the antiderivative). Theorem 1 lifts it to a natural isomorphism of species; the cancellation that series perform by subtraction is performed by the two-sided bijection through M.</p>
+<p><em>Computational evidence (W1).</em> Y₊ and Y₋ built literally as species (structures and transport) for every molecular species of degree ≤ 4 and two sums (X + E₃, X² + E₂), on [n] for every n up to the degree of Y₊′: φ₊ and φ₋ are injective with the same image, the stated inverses invert them, both commute with every permutation of [n], and Y₊′ and A + Y₋′ have the same multiset of orbit-stabiliser classes (87 species-degree pairs). Negative controls: putting every term into Y₊ (no signs), and using E_i in place of E_{i+1}; both fail and are detected.</p>
+<h2 id="2-consequences">2. Consequences<a class="headerlink" href="#2-consequences" title="Permanent link">&para;</a></h2>
+<p><strong>Corollary 2 (integrable after an integrable addition).</strong> For every species A, A + Y₋′ ≅ Y₊′ is integrable and Y₋′ is integrable (Y₊[∅] = Y₋[∅] = ∅ since every term has a factor E_{i+1} with i + 1 ≥ 1). ∎</p>
+<p><em>Example.</em> A = X·E₃: A′ = E₃ + X·E₂, A″ = 2E₂ + X², A‴ = 4X, A⁗ = 4, so Y₊ = 2X²·E₃ + 2E₂·E₃ + 4E₅ and Y₋ = E₂·E₃ + X·E₂² + 4X·E₄; the series check is 16x⁵/30 − 15x⁵/30 = x⁵/30 = ∫ x⁴/6. The B = Y₋′ of the formula need not be smallest: <a href="../derivative-as-restriction/">derivative-as-restriction</a> §4 already has X·E₃ + E₄ ≅ (X·E₄)′.</p>
+<p><strong>Corollary 3 (the derivative on virtual species).</strong> Let V_n be the group of virtual species concentrated in degree n, free abelian on the c(n) molecular classes (the Burnside group of S_n). The derivative V_n → V_{n−1} is onto for n ≥ 1, and its kernel, the <em>virtual constants</em> of degree n, is free abelian of rank c(n) − c(n − 1). <em>Proof.</em> Theorem 1 applied to a molecular A of degree n − 1 writes A = Y₊′ − Y₋′ with Y_± of degree n; the molecular classes generate V_{n−1}. A surjection of free abelian groups of ranks c(n) and c(n − 1) splits, so the kernel is free of rank c(n) − c(n − 1). Two virtual antiderivatives of A differ by an element with derivative 0. ∎ With c(n) = 1, 1, 2, 4, 11, 19, 56 for n = 0, …, 6 (<em>computational evidence</em>, W2; OEIS A000638 as an external oracle, not as evidence), the kernel ranks for n = 1, …, 6 are 0, 1, 2, 7, 8, 37. The degree-2 generator is 2E₂ − X², the virtual constant already noted in <a href="../commuting-species/">commuting-species</a> §2.</p>
+<p><em>Computational evidence (W3).</em> For n ≤ 6 the matrix of D on molecular classes has full row rank c(n − 1) and its columns span ℤ^{c(n−1)} (lattice index 1, by integer elimination), independently of Theorem 1.</p>
+<p>So integrability is not a question about the group generated by derivatives, which is everything, but about the monoid: which non-negative combinations are reached by non-negative combinations.</p>
+<h2 id="3-molecular-species-with-no-integrable-multiple">3. Molecular species with no integrable multiple<a class="headerlink" href="#3-molecular-species-with-no-integrable-multiple" title="Permanent link">&para;</a></h2>
+<p>By <a href="../derivative-as-restriction/">derivative-as-restriction</a> §4, m·X^d/K (m ≥ 1) is integrable iff some H ≤ S_{d+1} has D(H) supported on the class of K, i.e. every point stabiliser H_i, acting on the other d points, is conjugate to K. (Each D(H) is a non-empty multiset, so a sum of them equal to m·[K] consists of such terms.)</p>
+<p><strong>Theorem 4.</strong> Let d ≥ 4. No positive multiple of X^{d−2}·E₂ and none of X·E_{d−1} is integrable.</p>
+<p><em>Proof for X^{d−2}·E₂.</em> Suppose every H_i, as a permutation group of the other d points, is generated by a transposition fixing the other d − 2 points; as a permutation of [d + 1] it is a transposition t_i not moving i. Not all t_i are equal: if t_i = t = (a b) for every i, then t = t_a moves a, which t_a does not. So H contains two distinct transpositions; together they move at most 4 points, and d + 1 ≥ 5, so some point c is fixed by both, and |H_c| ≥ 3, contradicting |H_c| = |⟨t_c⟩| = 2. ∎</p>
+<p><em>Proof for X·E_{d−1}.</em> Suppose every H_i acts on the other d points with an orbit B_i of size d − 1 (as S_{d−1}) and one fixed point. For an H-orbit O and i ∈ O, both O ∖ {i} and [d + 1] ∖ O are H_i-invariant, hence unions of H_i-orbits, so |O| − 1 ∈ {0, 1, d − 1, d}: every H-orbit has size 1, 2, d or d + 1. The H_i-orbit B_i lies inside an H-orbit, which therefore has size at least d − 1 ≥ 3, so size d or d + 1. <em>Size d:</em> the remaining point j is fixed by H, so H = H_j, which has an orbit of size d − 1 on [d + 1] ∖ {j}; but the H-orbits there are a single orbit of size d. Contradiction. <em>Size d + 1 (H transitive):</em> |H| = (d + 1)·(d − 1)!, of index d in S_{d+1}. The action of S_{d+1} on the cosets of H gives a homomorphism S_{d+1} → S_d whose kernel is normal in S_{d+1}, contained in H, and non-trivial since (d + 1)! &gt; d!. With d + 1 ≥ 5 the kernel is A_{d+1} or S_{d+1}, of order at least (d + 1)!/2, which exceeds |H| = (d + 1)(d − 1)! because d/2 &gt; 1. Contradiction. ∎</p>
+<p><em>Remarks.</em> For d = 4 these are two of the six classes of <a href="../derivative-as-restriction/">derivative-as-restriction</a> §4 (X²·E₂ and X·E₃; the hand proof there of the second is the case d = 4 of the one here, which shortens its intransitive half). Both families are integrable at d ≤ 3 (X·E₂ ≅ E₂(E₂)′ and X² ≅ C₃′, loc. cit.), so d ≥ 4 is sharp for both. <em>Computational evidence (W4).</em> In degree 5 the six molecular species with no integrable multiple are exactly X³·E₂, C₅, E₂·C₃, X²·E₃, X·(X⁴/A₄) and X·E₄ (exhaustive over the 56 subgroup classes of S₆); the other 13 are point stabilisers of the 16 transitive groups of degree 6. That C₅ is among them: a transitive H ≤ S₆ with point stabiliser C₅ would have order 30, and the exhaustive list has none.</p>
+<h2 id="4-the-integrable-monoid-is-not-saturated">4. The integrable monoid is not saturated<a class="headerlink" href="#4-the-integrable-monoid-is-not-saturated" title="Permanent link">&para;</a></h2>
+<p><strong>Lemma 5.</strong> Let d ≥ 4 and H ≤ S_{d+1} with every point stabiliser trivial or generated by a single transposition (equivalently, D(H) supported on the classes of X^d and X^{d−2}·E₂). Then either H acts freely, and D(H) = ((d + 1)/|H|)·X^d, or H = ⟨t⟩ for a transposition t, and D(H) = X^d + (d − 1)·X^{d−2}·E₂.</p>
+<p><em>Proof.</em> If no stabiliser is non-trivial, H acts freely with (d + 1)/|H| orbits, each contributing X^d. Otherwise some H_c = ⟨t⟩ with t = (a b) a transposition. As in Theorem 4, two distinct transpositions in H would have a common fixed point c′ (d + 1 ≥ 5) with |H_{c′}| ≥ 3; so t is the only transposition in H. H_a is trivial or generated by a transposition fixing a, which would be a second transposition; so H_a = 1 and H acts freely on the orbit Q of a. A free action has no non-identity element fixing a point of Q, and t fixes every point outside {a, b}, so Q ⊆ {a, b}; as t moves a to b, Q = {a, b} and |H| = |Q| = 2, H = ⟨t⟩. Its D: the orbit {a, b} with trivial stabiliser gives X^d, and each of the d − 1 fixed points c gives H_c = ⟨t⟩ acting on the other d points as one transposition, X^{d−2}·E₂. ∎</p>
+<p><strong>Theorem 6.</strong> Let d ≥ 4 and A_d = X^d + X^{d−2}·E₂. Then k·A_d is integrable iff (d − 1) divides k. In particular (d − 1)·A_d ≅ (X^{d+1}/⟨(1 2)⟩ + (d − 2)·C_{d+1})′, while A_d, 2A_d, …, (d − 2)A_d are not integrable.</p>
+<p><em>Proof.</em> An antiderivative of k·A_d is a sum of X^{d+1}/H_j with Σ_j D(H_j) = k·A_d, so every H_j is as in Lemma 5. If b of them are ⟨t⟩ and the others act freely, the coefficient of X^{d−2}·E₂ is b(d − 1) = k, so (d − 1) | k. Conversely, for k = b(d − 1), take b copies of ⟨(1 2)⟩ and k − b = b(d − 2) copies of the regular cyclic group C_{d+1} (D(C_{d+1}) = X^d): Σ D = b·X^d + b(d − 1)·X^{d−2}·E₂ + b(d − 2)·X^d = k·A_d. ∎</p>
+<p><strong>Corollary 7.</strong> For every d ≥ 4, I_d is not saturated: A_d lies in the group generated by I_d (all of V_d, by Corollary 3) and in its rational cone (by Theorem 6), but not in I_d; the smallest multiple returning to I_d is d − 1, unbounded in d. For d ≤ 3, I_d is the whole free monoid (every molecular species of degree ≤ 3 is integrable, <a href="../derivative-as-restriction/">derivative-as-restriction</a> §4), hence saturated. ∎</p>
+<p><em>Reading.</em> Corollary 2 says that the obstruction to integrating a species is never global: something integrable can always be added to make it integrable. Theorem 6 says the obstruction is not removed by scaling either, nor detected by any rational (series-like or mark-like) test applied to A alone: A_d and (d − 1)A_d have proportional invariants of every linear kind, yet only the second integrates. What decides is the arithmetic of transitive extensions, here the fact that a transposition can only be the point stabiliser of a group of order 2.</p>
+<p><em>Computational evidence (W4, W5).</em> For d = 4 and d = 5 the generators D(H) supported on {X^d, X^{d−2}·E₂} are exactly those of Lemma 5 ((1, 0), (5, 0), (1, 3) at d = 4; (1, 0), (2, 0), (3, 0), (6, 0), (1, 4) at d = 5), and k·A_d is integrable for k &lt; 3d exactly at the multiples of d − 1. An exhaustive search of species with coefficient sum ≤ 4 (d = 4; 1 364 species) and ≤ 3 (d = 5; 1 539 species) found 63 and 39 species respectively in the rational cone of I_d (exact rational simplex) but not in I_d (exact membership by search), A_d among them; at d ≤ 3 (coefficient sums ≤ 8, 8, 6) none. Minimal generators of I_d (distinct D(H) not sums of others): 1, 2, 4, 16, 31 for d = 1, …, 5.</p>
+<h2 id="5-not-done">5. Not done<a class="headerlink" href="#5-not-done" title="Permanent link">&para;</a></h2>
+<ul>
+<li>A description of I_d for general d (the first open item of <a href="../derivative-as-restriction/">derivative-as-restriction</a> §6) remains open; this record gives its group (everything), two infinite families outside its cone, and one infinite family of holes, not its facets or Hilbert basis.</li>
+<li>The smallest integrable B with A + B integrable, for a given A; Theorem 1's B = Y₋′ is explicit but not minimal.</li>
+<li>Weighted, multisort and L-species versions: for L-species every species is integrable already (<a href="../ordered-label-calculus/">ordered-label-calculus</a> §3), so the phenomenon is specific to 𝔹-species; the multisort statement of Theorem 1 (one formula per sort, through ∂/∂X_i and E_{k}(X_i)) is not written out.</li>
+<li>No second reader; <a href="../literature/#bll-2013"><code>bll-2013</code></a> read in extracted text only; <a href="../literature/#bll-1998"><code>bll-1998</code></a> not read.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../product-cancellation/">Cancellation for the product of species, through unique factorisation of molecular species</a> — declared dependency; cited in the record's fields</li>
+<li><a href="../species-descriptions/">Six ways to give a species, and what each must deliver: algorithms, operations, figures, functors</a> — declared dependency</li>
+<li><a href="../commuting-species/">Species that commute under substitution</a> — cited in the argument</li>
+<li><a href="../ordered-label-calculus/">The calculus on totally ordered label sets: ordinal product, integral, and uniquely solvable differential equations</a> — cited in the argument</li>
+<li><a href="../derivative-as-restriction/">The derivative as restriction</a> — declared dependency; cited in the record's fields; cited in the argument</li>
+<li><a href="../derivative-calculus/">The derivative calculus, condensed</a> — declared dependency; cited in the argument</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/82e50866a8276d82a5c8da2e141c2334a90037b1/research/structural-identities/virtual-antiderivatives/witness.py"><code>research/structural-identities/virtual-antiderivatives/witness.py</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>
