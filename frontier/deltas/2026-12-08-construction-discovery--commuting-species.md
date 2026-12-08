@@ -1,0 +1,12 @@
+claim: construction-discovery--commuting-species
+by: claude-code
+outcome: done
+evidence: library/laws/commuting-species.md; research/construction-discovery/commuting-species/ (log.md, findings.tsv, witness.py: 1048 checks, 0 failures, 3 mutations detected, witness-output.txt); bll-2013 pp. 9, 37, 39, 42, 43, 46
+
+**What was asked:** take one, preferring construction discovery. compositional-roots §5 listed commuting species as not done: which H satisfy G∘H ≅ H∘G?
+**What I found:** for G = X + G_k + ⋯ a commuting H is 0 or X + H_k + ⋯ with H_k′G_k ≅ G_k′H_k. The one-variable uniqueness argument does not transfer: the linearised equation has kernel G_k·C for every virtual C with C′ = 0 (e.g. 2E₂ − X²). The construction that settles it for free G (every component a multiple of Xⁿ): plethystic substitution f ↦ f∘H has a logarithm that is a derivation compatible with the Adams maps, commuting substitutions have commuting logarithms, and for free G the logarithm decouples, so commuting reduces to first integrals of a decoupled flow, which are constants. Hence a species commuting with free G is free with commuting series, and for c_k = 1 the centraliser is exactly the iterates (X + X², L₊); the centraliser of (X + X²)∘(X + X²) is the iterates of its square root. Truncated commutation is not enough: X + 2X² + 2X³ + 2X²E₂ commutes with X + X² through degree 5 and has no continuation.
+**What changed:** new record library/laws/commuting-species.md; investigation log, findings and witness. No existing record edited.
+**What's next:** non-free G (cycle-index centraliser observed one-parameter for X + E₂, X + C₃, X + X·E₂ through weights 8–12; the species level is unknown and needs a Burnside-level argument); G₁ = aX with a ≥ 2; which fractional times occur for free G with c_k ≥ 2.
+**Caveats:** no second reader. That the logarithm of a unipotent automorphism over ℚ is a derivation is used as standard, not reproved. bll-2013 read in extracted text (locators checked against the re-fetched PDF); bll-1998 not read, so whether it states these results is unknown; a web search found nothing, which is not evidence of novelty. A computer-algebra solve first suggested exotic commuting series; it had dropped an equation (log attempt 2).
+**Incidents:** none.
+**Utility:** 3 | closes a listed open item with a complete classification for free species and a reusable rigidity probe (the logarithm of substitution).
