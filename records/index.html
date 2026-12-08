@@ -350,6 +350,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#cut-and-glue" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Cutting a permutation's cycles and gluing them back: k-hole derivatives, marker forms, and what the cut law does not determine
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#derivative-exercises" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -994,6 +1005,33 @@
     
   
   Chapter 1's open exercises
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cut-and-glue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cutting a permutation's cycles and gluing them back
 
     
   </span>
@@ -2323,6 +2361,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#cut-and-glue" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Cutting a permutation's cycles and gluing them back: k-hole derivatives, marker forms, and what the cut law does not determine
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#derivative-exercises" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -2810,7 +2859,7 @@
 <div class="eyebrow">Species calculus · Library</div>
 
 <h1 id="records">Records<a class="headerlink" href="#records" title="Permanent link">&para;</a></h1>
-<p>All 44 records in the canonical library, generated from <code>library/</code> at build time. Each page shows the record's statement, standing, source locators, argument and evidence exactly as the record gives them.</p>
+<p>All 45 records in the canonical library, generated from <code>library/</code> at build time. Each page shows the record's statement, standing, source locators, argument and evidence exactly as the record gives them.</p>
 <h2 id="laws">Laws<a class="headerlink" href="#laws" title="Permanent link">&para;</a></h2>
 <h3 id="associated-series"><a href="../associated-series/">Associated series from transport: fixed-point counts, closed cycle indices, and the order-dependent bijections L ≡ S</a><a class="headerlink" href="#associated-series" title="Permanent link">&para;</a></h3>
 <div class="record-summary">
@@ -2846,6 +2895,13 @@
 </div>
 <div class="standing">
 <p><strong>Standing.</strong> mixed, marked per assertion. Finite checks in research/species-foundations/ch1-exercises/witness.py (74 349 checks, 0 failures, about 2 s; ten mutations, each detected). An independent re-derivation, made concurrently and without reading this record, agrees on every shared assertion and supplies the additions marked <em>Addendum</em> (research/species-foundations/ch1-remaining-units/witness.py: 8 516 checks, 0 failures, eight mutations detected; log and findings beside it). It is a second computation, not a review receipt. <em>Second reading</em> (7 December 2026, research/species-foundations/ch1-exercises-second-reading: log with the reading table, findings.tsv, an independently written witness.py, 5 456 checks, 0 failures, four negative controls detected; both earlier witnesses re-run green): one reader, against the page images of printed pp. 6, 7, 23, 24, 25, 26; every locator, figure reading and argument agrees, with one corrected overstatement (the squares in Ex. 1.21 c are not needed at n = 0, §7), one inverted parenthesis (§8), and two additions: Z_Oct in closed form (§4) and cycle-index collisions in every degree n ≥ 3 (§8).</p>
+</div>
+<h3 id="cut-and-glue"><a href="../cut-and-glue/">Cutting a permutation's cycles and gluing them back: k-hole derivatives, marker forms, and what the cut law does not determine</a><a class="headerlink" href="#cut-and-glue" title="Permanent link">&para;</a></h3>
+<div class="record-summary">
+<p>(1) <strong>Cycles at k holes.</strong> C^{(k)} ≅ C[H]·L^k ≅ (k−1)!·L^k for k ≥ 1: the glue datum is the cyclic order in which the holes are met, and the pieces are the k lists that follow the holes. (2) <strong>Permutations at k holes.</strong> S^{(k)} ≅ S[H]·L^k·S ≅ k!·L^k·S for k ≥ 0: the glue datum is the permutation τ of the holes that sends each hole to the next hole on its cycle, the pieces are the k lists after the holes, and the uncut cycles are left as a permutation. The cycles of τ are exactly the cycles that were cut, so E(uC)^{(k)} ≅ (Σ_{τ∈S[H]} u^{cyc τ})·L^k·E(uC), whose series is d^k/dx^k (1−x)^{−u} = u(u+1)…(u+k−1)(1−x)^{−u−k}. (3) <strong>Markers (two sorts).</strong> L(X+Y) ≅ L(X)·L(Y·L(X)) and S(X+Y) ≅ S(X)·S(Y·L(X)): cut immediately before every Y-point; for lists the glue datum is the order of the markers (linear), for permutations it is a permutation of the markers. (4) <strong>Decode form.</strong> ∂_X S(X+Y) ≅ L(X)·L(Y·L(X))·S(X)·S(Y·L(X)): open the cycle of the pointed element (the primary) at that point, cut it before each marker into a head piece and a linearly ordered sequence of marked segments, and cut the rest; the last factor holds exactly the markers that lie on other cycles. With markers taken among the points themselves, S × ℘ ≅ S·S(X·L), and the marked configurations whose segments all have at most m points have exponential series (1−x)^{−1}(1 − x(1−x^m)/(1−x))^{−1}. (5) <strong>The cut law does not determine the species.</strong> For a species G, G′ ≅ L·G if and only if Ψ = (1−X)·G is a virtual species with Ψ′ = 0, equivalently G ≅ L·Ψ with Ψ′ = 0. Both L (Ψ = 1) and S (Ψ = (1−X)·S) are solutions with G(0) = 1, and they differ from degree 2 on; the solutions with G(0) = 1 number 1, 2, 5, 101 through degrees 1–4. Every solution also satisfies G^{(k)} ≅ k!·L^k·G for all k, so the whole tower of k-hole cut laws carries no more information than the one-hole law; S and L are told apart by the glue data of (2) and of L^{(k)} ≅ k!·L^{k+1}, not by the cut law.</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed and marked on each assertion. Every isomorphism below is <em>independently proved</em> here with forward and inverse maps, inverse checks, naturality and boundaries; §5's classification is <em>independently proved</em>; counts of solutions and kernel dimensions are <em>computational evidence</em>. No second reader. Finite checks: <a href="https://github.com/spin-arb/species-calculus/blob/61e1e950c780fe0a412fca49103d1ef036f0b7dc/research/structural-identities/cut-and-glue/witness.py">witness.py</a>, 288 871 checks, 0 failures, 4 of 4 named mutations detected, about 8 s (<a href="https://github.com/spin-arb/species-calculus/blob/61e1e950c780fe0a412fca49103d1ef036f0b7dc/research/structural-identities/cut-and-glue/witness-output.txt">witness-output.txt</a>).</p>
 </div>
 <h3 id="derivative-exercises"><a href="../derivative-exercises/">Derivative exercises of the 2013 manuscript: series transfer, ballots, octopuses, trees, higher derivatives, an exponential intertwiner</a><a class="headerlink" href="#derivative-exercises" title="Permanent link">&para;</a></h3>
 <div class="record-summary">
