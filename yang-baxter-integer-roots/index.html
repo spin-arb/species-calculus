@@ -14,7 +14,7 @@
       
       
       
-        <link rel="prev" href="../induced-cycle-arithmetic/">
+        <link rel="prev" href="../yang-baxter-sat-census/">
       
       
         <link rel="next" href="../multiplicative-species/">
@@ -871,6 +871,33 @@
     
   
   Induced cycle arithmetic
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../yang-baxter-sat-census/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Involutive Yang–Baxter solutions on six letters
 
     
   </span>
@@ -2929,7 +2956,7 @@
 <p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9) states none of this; it enters only through the operations used by the dependencies (sum, product, E(X + Y) = E(X)E(Y)), with the locators recorded there; not re-read. <a href="../literature/#bll-1998"><code>bll-1998</code></a>: no freely available copy; whether it treats any of this is <em>unknown</em>. External leads, cited and not admitted: for left non-degenerate solutions the map J is the "guitar map" of Etingof, Schedler and Soloviev (<em>Duke Math. J.</em> 100 (1999)), there a bijection; that identification is <em>recalled, not checked</em>. A web search (8 December 2026) found no degree or Hilbert-series result for degenerate involutive solutions; absence of a result is not evidence of novelty.</p>
 <p><strong>Dependencies.</strong> <a href="../associative-multiplicative-species/">associative-multiplicative-species</a> (§1 coordinates, concatenation rule and exchange formula; Theorem 1, reduction to β; Theorem 2, walk formula; Conjecture 6, the question); <a href="../multiplicative-species/">multiplicative-species</a> (F ≅ F_P, P monic integer with positive real roots). Attempts and frozen rules: <a href="https://github.com/spin-arb/species-calculus/blob/699a3247220e6c4594f7a505ab5942086a88f3fe/research/structural-identities/yang-baxter-integer-roots/log.md">log.md</a>; findings: <a href="https://github.com/spin-arb/species-calculus/blob/699a3247220e6c4594f7a505ab5942086a88f3fe/research/structural-identities/yang-baxter-integer-roots/findings.tsv">findings.tsv</a>.</p>
 <p><strong>Record type.</strong> law (a species morphism F_β → E(aX) for every involutive braided β, its fibre symmetry, two arc-transport lemmas, a fixed-pair criterion, a reduction theorem, an exhaustive census and a sharpened conjecture)</p>
-<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/699a3247220e6c4594f7a505ab5942086a88f3fe/library/laws/yang-baxter-integer-roots.md">library/laws/yang-baxter-integer-roots.md</a> at the revision that last changed it.</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/6f53c0226bb0d44ee1aa6caa5c7f53ba6308c176/library/laws/yang-baxter-integer-roots.md">library/laws/yang-baxter-integer-roots.md</a> at the revision that last changed it.</p>
 </div>
 <h2 id="1-theorem-1-the-head-letter-morphism">1. Theorem 1 (the head-letter morphism)<a class="headerlink" href="#1-theorem-1-the-head-letter-morphism" title="Permanent link">&para;</a></h2>
 <p><em>Independently proved.</em> Let (F, θ) = (F_β, θ). For a structure e ∈ F[U] and a point i ∈ U, let h_e(i) ∈ A be the first coordinate of θ_{{i}, U∖{i}}(e) ∈ F[{i}] × F[U∖{i}], read in A through the canonical identification of every F[{u}] with A (dependency §1).</p>
@@ -3016,7 +3043,7 @@
 <p><strong>Why |A| = 6 is not here.</strong> Plain backtracking used 2, 12, 274, 38 594 and 104 008 997 search nodes for |A| = 1, …, 5 (about 2½ minutes at |A| = 5); the growth factor suggests at least 10¹¹ nodes at |A| = 6. Requiring the first row of β to be least under relabellings fixing one letter (which keeps a representative of every isomorphism class) reduced |A| = 5 only to 15 573 345 nodes. A constraint-propagation or SAT search over the local statement C1 alone is the natural next instrument; no solver was available in this environment. <em>Unknown:</em> whether C1 or integer roots hold for |A| = 6.</p>
 <h2 id="7-open">7. Open<a class="headerlink" href="#7-open" title="Permanent link">&para;</a></h2>
 <ul>
-<li><strong>Conjecture 7.</strong> For every finite involutive braided β, the out-degree of D_β is constant along its arcs. By Theorem 5 it implies <a href="../associative-multiplicative-species/">associative-multiplicative-species</a> Conjecture 6, and with it the statement that the species carrying an associative (not necessarily symmetric) multiplicative isomorphism are exactly the products of the T_b. Evidence: Theorem 6.</li>
+<li><strong>Conjecture 7.</strong> For every finite involutive braided β, the out-degree of D_β is constant along its arcs. By Theorem 5 it implies <a href="../associative-multiplicative-species/">associative-multiplicative-species</a> Conjecture 6, and with it the statement that the species carrying an associative (not necessarily symmetric) multiplicative isomorphism are exactly the products of the T_b. Evidence: Theorem 6; extended to |A| = 6 by a validated SAT encoding in <a href="../yang-baxter-sat-census/">yang-baxter-sat-census</a> (solver UNSAT without checked certificate), which with Theorem 5 gives integer roots through six letters.</li>
 <li>Equivalent forms worth attacking, given observation H (fixed ⇔ J constant): the fixed words starting with x are then exactly J^{−1}(xⁿ), so Conjecture 7 says |J_n^{−1}(xⁿ)| = |σ_x^{−1}(x)|^{n−1}: the fibres of the head-letter morphism over constant colourings grow geometrically. For n = 3 this is |(σ_xσ_y)^{−1}(x)| = |σ_x^{−1}(x)| for every arc x → y (true for |A| ≤ 4, exploratory).</li>
 <li>What failed, so that a rescue changes the method: (1) transitivity of D_β (false: the graph of τ); (2) a letterwise bijection N⁺(x) → N⁺(y) for arcs x → y given by a σ/τ expression of small depth in x, y, z (none of the expressions searched works for all solutions on four letters; exploratory, logged); (3) injectivity of the maps of Lemma 3 (they collapse N⁺(y) to y when (u, v) is itself an arc). The proof will need a counting argument, presumably through the fibres of J over the multisets {x, zⁿ} (§2) or a structure theorem for degenerate solutions.</li>
 <li><em>Unknown, not proved here:</em> D1, D2, F and H in general (each holds for |A| ≤ 5); whether every non-degenerate β gives E(aX) beyond |A| = 5 (recalled from the literature, as in the dependency).</li>
@@ -3026,7 +3053,12 @@
 <p><strong>Draws on</strong></p>
 <ul>
 <li><a href="../associative-multiplicative-species/">Associative multiplicative species are involutive Yang–Baxter solutions, and their polynomials have integer roots through |F[1]| ≤ 5</a> — declared dependency; cited in the record's fields; cited in the argument</li>
+<li><a href="../yang-baxter-sat-census/">Involutive Yang–Baxter solutions on six letters: a SAT decision of the out-degree conjecture</a> — cited in the argument</li>
 <li><a href="../multiplicative-species/">Multiplicative species: F(X + Y) ≅ F(X)·F(Y) is classified by totally positive integer polynomials</a> — declared dependency; cited in the record's fields</li>
+</ul>
+<p><strong>Used by</strong></p>
+<ul>
+<li><a href="../yang-baxter-sat-census/">Involutive Yang–Baxter solutions on six letters: a SAT decision of the out-degree conjecture</a> — declared dependency; cited in the record's fields; cited in the argument</li>
 </ul>
 <p><strong>Evidence in the public repository</strong></p>
 <ul>
