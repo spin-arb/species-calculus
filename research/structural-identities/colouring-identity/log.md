@@ -21,3 +21,7 @@
 **Witness.** First run: 654 checks (N = 4), 0 failures, 4 of 4 controls detected; final run N = 5: 712 checks, 0 failures, 4 of 4 controls detected, under 1 s (witness-output.txt). No witness bug encountered.
 
 **Verdict (frozen).** Theorems 1.1, 4.1, 5.2 and Propositions 2.1, 3.1: written proofs (5.2 from the standard Lemma 5.1). Source statements of Example 3.15 confirmed; no misprint found in (3.9) or the Z formula. No second reader.
+
+## 2026-12-08 02:25Z: correction to this log's times
+
+The headings above give 08:20Z and 08:45Z and a budget to 10:00Z; those were not wall-clock readings. The claim was acquired at 02:14Z (lease `claimed_at`), the entries were written between about 02:15Z and 02:20Z, and the work was merged as #87 at about 02:23Z. No mathematical statement, witness result or verdict is affected.
