@@ -7,7 +7,7 @@ letters for the intermediate words.  Statements (C1, D1, D2, F, T) are encoded n
 with relabelling symmetry breaking only, and solved with CaDiCaL through python-sat.
 
 Usage: ybsat.py count A            enumerate all labelled solutions (validation)
-       ybsat.py refute STMT A      try to refute STMT at size A (UNSAT = holds)
+       ybsat.py refute STMT A [nobraid] [solver=NAME]   try to refute STMT at size A (UNSAT = holds)
 Independent of the dependency's census.c and witness.py.
 """
 import itertools
@@ -183,6 +183,15 @@ def negate(e, stmt):
         U = e.unary([e.arc(0, y) for y in range(a)])
         V = e.unary([e.arc(1, y) for y in range(a)])
         e.differ(U, V)
+    elif stmt.startswith("C1case"):   # C1case:i:j  arc 0 -> 1, d+(0) = i, d+(1) = j (i != j)
+        _, i, j = stmt.split(":"); i, j = int(i), int(j)
+        e.cl.append([e.arc(0, 1)])
+        U = e.unary([e.arc(0, y) for y in range(a)])
+        V = e.unary([e.arc(1, y) for y in range(a)])
+        for W, c in ((U, i), (V, j)):
+            e.cl.append([W[c]])
+            if c + 1 < len(W):
+                e.cl.append([-W[c + 1]])
     elif stmt == "D1out":       # vertex 0 has no out-arc
         for y in range(a):
             e.cl.append([-e.arc(0, y)])
@@ -239,20 +248,24 @@ def count(a):
     return n
 
 
-def refute(stmt, a, braid=True):
+def refute(stmt, a, braid=True, solver="cadical195", assume=()):
     e = Enc(a, braid=braid)
+    if "F" in assume:  # add F as clauses: sound only at sizes where F has been decided (UNSAT of Fsig, Ftau)
+        for x in range(a):
+            for z in range(a):
+                e.cl += [[-e.S[x][z][x], e.T[z][x][z]], [e.S[x][z][x], -e.T[z][x][z]]]
     negate(e, stmt)
     t0 = time.time()
-    with Solver(name="cadical195", bootstrap_with=e.cl) as s:
+    with Solver(name=solver, bootstrap_with=e.cl) as s:
         r = s.solve()
         dt = time.time() - t0
         if r:
             b = e.decode(s.get_model())
             ok = is_involutive_braided(b, a)
-            print(f"refute {stmt} a={a} braid={braid}: SAT ({dt:.1f}s); model braided+involutive={ok}; stats={stats(b, a)}", flush=True)
+            print(f"refute {stmt} a={a} braid={braid} solver={solver} assume={assume}: SAT ({dt:.1f}s); model braided+involutive={ok}; stats={stats(b, a)}", flush=True)
             print("  beta =", sorted(b.items()), flush=True)
         else:
-            print(f"refute {stmt} a={a} braid={braid}: UNSAT ({dt:.1f}s; vars {e.n}, clauses {len(e.cl)})", flush=True)
+            print(f"refute {stmt} a={a} braid={braid} solver={solver} assume={assume}: UNSAT ({dt:.1f}s; vars {e.n}, clauses {len(e.cl)})", flush=True)
     return r
 
 
@@ -260,4 +273,7 @@ if __name__ == "__main__":
     if sys.argv[1] == "count":
         count(int(sys.argv[2]))
     elif sys.argv[1] == "refute":
-        refute(sys.argv[2], int(sys.argv[3]), braid=(len(sys.argv) < 5 or sys.argv[4] != "nobraid"))
+        opts = sys.argv[4:]
+        solver = next((o.split("=", 1)[1] for o in opts if o.startswith("solver=")), "cadical195")
+        assume = tuple(o.split("=", 1)[1] for o in opts if o.startswith("assume="))
+        refute(sys.argv[2], int(sys.argv[3]), braid=("nobraid" not in opts), solver=solver, assume=assume)
