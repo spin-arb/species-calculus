@@ -1,0 +1,2674 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="(1) For every expression F over 1, X, E, Ej, L, C, S with +, ·, ∘ (G[∅] = ∅), ′, • and guarded recursion (polya-sampling's hypotheses), there are mutually inverse maps unrankn : [0, tF(n)) → {canonical terms of order n} and rankn, computed from the type-series coefficients of the arguments …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/type-ranking/">
+      
+      
+      
+        <link rel="prev" href="../polya-sampling/">
+      
+      
+        <link rel="next" href="../fixed-structures/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Ranking isomorphism types: a bijection [0, tn) ↔ types from type-series data, with necklaces ranked lexicographically - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Ranking isomorphism types: a bijection [0, tn) ↔ types from type-series data, with necklaces ranked lexicographically
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Operators
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Operators
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cardinality-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cardinality restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../associated-series/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associated series from transport
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-newton-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../product-cancellation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cancellation for the product of species, through unique factorisation of molecular species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-cancellation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cancellation for the substitution of species, through the shift S ↦ S(1 + X)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Chapter 1's open exercises
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../coloured-cycles-lyndon/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Coloured cycles and Lyndon words
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../colouring-identity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Colouring
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compatible-invariants/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compatible invariants of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../iteration-times/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compositional roots and fractional iteration times
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compositional-roots/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compositional roots are unique
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cut-and-glue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cutting a permutation's cycles and gluing them back
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Derivative exercises of the 2013 manuscript
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../graph-edge-equations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Do Knuth's graph equations characterise the graph species?
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../induced-cycle-arithmetic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Induced cycle arithmetic
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multiplicative-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multiplicative species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort combinatorial Newton iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../polarization-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Polarization operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../group-action-quotients/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Quotients of species by a group of natural automorphisms
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../site-pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Site pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-descriptions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Six ways to give a species, and what each must deliver
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-axioms-and-cycle-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species as S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-fixed-points/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species fixed by differentiation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../commuting-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species that commute under substitution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../structured-words-and-relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structured words, structured relations and pure complexes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Substitution of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sum-and-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Sum and product of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../arithmetic-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The arithmetic product
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ordered-label-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The calculus on totally ordered label sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative calculus, condensed
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dissymmetry-trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The dissymmetry identity for trees
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../introduction-survey/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The introduction's mathematics
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mark-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The mark calculus
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../series-invariant-hierarchy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The three series as invariants of isomorphism (bll-2013 §1.2)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-cut-law/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The two-sort cut law G(X+Y) ≅ G(X)·G(Y·L(X))
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-plethysm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The weighted k-sort plethysm
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-function-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species, further notes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort through any substitution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../virtual-antiderivatives/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Virtual antiderivatives and the integrable monoid
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multisort-operations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted multisort operations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-species-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted species in practice
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-presentations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ways of presenting a species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_6">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../type-generation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithmic descriptions realised
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../polya-sampling/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exactly uniform isomorphism types from type-series recurrences
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ranking isomorphism types
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ranking isomorphism types
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-one-path-operations-mixed-radix-codes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. One-path operations: mixed-radix codes
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-sets-the-product-form" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Sets: the product form
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-cycles-lyndon-words-in-lexicographic-order" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Cycles: Lyndon words in lexicographic order
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-an-alternative-cyclic-code-the-involution-principle" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. An alternative cyclic code: the involution principle
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-scope-and-cost" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Scope and cost
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-open-and-unknown" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Open and unknown
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fixed-structures/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structures fixed by a permutation, ranked naturally; exact uniform generation of isomorphism types
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-one-path-operations-mixed-radix-codes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. One-path operations: mixed-radix codes
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-sets-the-product-form" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Sets: the product form
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-cycles-lyndon-words-in-lexicographic-order" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Cycles: Lyndon words in lexicographic order
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-an-alternative-cyclic-code-the-involution-principle" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. An alternative cyclic code: the involution principle
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-scope-and-cost" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Scope and cost
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-open-and-unknown" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Open and unknown
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Realisation · <code>type-ranking</code></div>
+
+<h1 id="ranking-isomorphism-types-a-bijection-0-t_n-types-from-type-series-data-with-necklaces-ranked-lexicographically">Ranking isomorphism types: a bijection [0, t_n) ↔ types from type-series data, with necklaces ranked lexicographically<a class="headerlink" href="#ranking-isomorphism-types-a-bijection-0-t_n-types-from-type-series-data-with-necklaces-ranked-lexicographically" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>(1) For every expression F over 1, X, E, E_j, L, C, S with +, ·, ∘ (G[∅] = ∅), ′, • and guarded recursion (polya-sampling's hypotheses), there are mutually inverse maps unrank_n : [0, t_F(n)) → {canonical terms of order n} and rank_n, computed from the type-series coefficients of the arguments alone, with no partition of n enumerated (§§1–3). (2) For E and E_j the code is the product form Φ_E(w) = Π_m (1 − x^m)^{−a_m}: a multiset is read order by order as a multiplicity k and a k-multiset of [0, a_m) in the combinatorial number system (§2). (3) For C a necklace is a Lyndon word repeated d times, and the Lyndon words of order s over the letters of the argument are ranked in lexicographic order by counting, for any word v, the Lyndon words ≤ v: count_le(v) = lyn_s − G(v), where G(v), the number of primitive necklaces all of whose rotations exceed v, is (1/s)Σ_{d|s} μ(d)W(s/d) with W read off a determinant of a pattern automaton with |v| states, in O(s²) big-integer operations (§3, Theorem 3.4). Ranking a Lyndon word is one such count; unranking takes O(s²) counts. (4) An alternative cyclic code by the Garsia–Milne involution principle between the word code and the Chen–Fox–Lyndon multiset code is also a bijection, with mean chain length at most |B_s|/lyn_s = l_s/lyn_s − 1 over the Lyndon words of order s, but its measured cost grows roughly twentyfold per ten letters on two letters, so it is kept only as a cross-check (§4). (5) No ranking of the types of F×G from type series exists (polya-sampling §6); × is refused (§5).</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> mixed, marked on each assertion. No second reader. Witness: 6 355 finite checks, 0 failures (R1–R5 of the frozen rule).</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> As in <a href="../polya-sampling/">polya-sampling</a>: Φ_F(w) = Z_F(w(x), w(x²), …), an argument w = Φ_{G₁}(⋯Φ_{G_r}(x)) with a_m = [x^m]w (a₀ = 0), t_F(n) = [xⁿ]F̃, and <em>canonical terms</em> as produced by polya-sampling §3 (sorted tuples for E, E_j; least rotation, in Python's order on terms, for C). For a type τ of the argument of order m, rk(τ) ∈ [0, a_m) is its rank; a <strong>letter</strong> is the pair key(τ) = (m, rk(τ)), letters ordered lexicographically (first by order, then by rank). A word is a finite sequence of letters, its order the sum of their orders, l_s the number of words of order s ([x^s] 1/(1 − w)). Words of equal order are compared lexicographically; neither of two distinct words of equal order is a prefix of the other. A <strong>Lyndon word</strong> is a word strictly smaller than each of its proper rotations; lyn_s is the number of Lyndon words of order s. M(a, k) = C(a + k − 1, k), the number of k-multisets of an a-set (M(0, 0) = 1, M(0, k) = 0 for k ≥ 1). μ is the Möbius function.</p>
+<p><strong>Hypotheses.</strong> those of <a href="../polya-sampling/">polya-sampling</a> (finite structures, G[∅] = ∅ in F∘G, guarded recursion with no recursive species inside the outer operand of a substitution in its own definition; termination of the coefficient recursion as there). Ranks depend on the expression, not only on the species: isomorphic expressions can rank the same types differently.</p>
+<p><strong>Source locators.</strong> <a href="../literature/#bll-2013"><code>bll-2013</code></a> (SHA-256 8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9) through the locators of <a href="../polya-sampling/">polya-sampling</a>, not re-read by this participant: Def. 1.8 (p. 15), Thm 1.13 b (p. 18: F̃(x) = Z_F(x, x², …)), (1.13) d (p. 18: Z_E), Thm 2.15 b, c (p. 39), (2.20) (p. 41: Z_C), Prop. 2.38 (p. 52). <a href="../literature/#bll-2013"><code>bll-2013</code></a> states no ranking of types (polya-sampling's and fixed-structures' text searches). <a href="../literature/#bll-1998"><code>bll-1998</code></a> is not accessible to this participant: whether it ranks types is <code>unknown</code>. The combinatorial number system, the Chen–Fox–Lyndon factorisation, Duval's factorisation algorithm, the Knuth–Morris–Pratt failure function, the Garsia–Milne involution principle and the determinant/closed-walk identity are standard combinatorics not located in an admitted source; every step used is proved below. Lexicographic ranking of necklaces and Lyndon words over a fixed finite alphabet is related literature (Kociumaka–Radoszewski–Rytter; Sawada–Williams) neither admitted nor read here: priority and overlap are <code>unknown</code>, nothing below relies on it, and §3 claims nothing about it.</p>
+<p><strong>Dependencies.</strong> <a href="../polya-sampling/">polya-sampling</a> (compiled expressions, coefficients at arguments, canonical terms and structure building, loaded unchanged; this record answers its §7 <em>Unknown</em> on ranking); <a href="../type-generation/">type-generation</a> (types of F∘W as F-types coloured by W-types up to Aut; the brute-force oracle); <a href="../fixed-structures/">fixed-structures</a> (its n!-to-one unranking, which this replaces by a bijection on types). Code: <a href="https://github.com/spin-arb/species-calculus/blob/3a2fbffd206389b0296079cdca5f4dfe5e9e8897/research/computational-realisation/type-ranking/rank.py">rank.py</a>; checks: <a href="https://github.com/spin-arb/species-calculus/blob/3a2fbffd206389b0296079cdca5f4dfe5e9e8897/research/computational-realisation/type-ranking/witness.py">witness.py</a>, transcript <a href="https://github.com/spin-arb/species-calculus/blob/3a2fbffd206389b0296079cdca5f4dfe5e9e8897/research/computational-realisation/type-ranking/witness-output.txt">witness-output.txt</a>; frozen rule and attempts in <a href="https://github.com/spin-arb/species-calculus/blob/3a2fbffd206389b0296079cdca5f4dfe5e9e8897/research/computational-realisation/type-ranking/log.md">log.md</a>.</p>
+<p><strong>Record type.</strong> realisation (an explicit ranking and unranking of the isomorphism types of every non-Cartesian species expression of the library), with the laws that make it a bijection and its cost, an exact but slow alternative for cycles, and the boundary at ×.</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/3a2fbffd206389b0296079cdca5f4dfe5e9e8897/library/realisations/type-ranking.md">library/realisations/type-ranking.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-one-path-operations-mixed-radix-codes">1. One-path operations: mixed-radix codes<a class="headerlink" href="#1-one-path-operations-mixed-radix-codes" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> Each operation below decomposes a type of order n uniquely, so its type count is a sum of products and a mixed-radix code is a bijection.</p>
+<ul>
+<li><strong>1, X.</strong> The unique type of order 0; for X at argument w, the argument's own code at order n.</li>
+<li><strong>F + G.</strong> [0, f_n) codes F, [f_n, f_n + g_n) codes G (f_n = [xⁿ]Φ_F(w), g_n likewise).</li>
+<li><strong>F·G.</strong> The order i of the first factor; block offset Σ_{i′&lt;i} f_{i′}g_{n−i′}; inside the block r = r_F·g_{n−i} + r_G.</li>
+<li><strong>L.</strong> The first entry's order m and rank q, block offset Σ_{m′&lt;m} a_{m′}l_{n−m′}, then q·l_{n−m} plus the code of the rest (l_n = [xⁿ]Φ_L(w)).</li>
+<li><strong>F∘G.</strong> F's code at the argument Φ_G(w) (polya-sampling Prop. 1.1: the types of (F∘G)∘W are F-types over (G∘W)-types, and canonical terms of F∘G at w are those of F at Φ_G(w)).</li>
+<li><strong>′, •, recursion.</strong> The code of the derived expression or recursive body; polya-sampling §4 realises F′ and F• through explicit natural isomorphisms to expressions built from the operations here, and their canonical terms are those of that expression.</li>
+</ul>
+<h2 id="2-sets-the-product-form">2. Sets: the product form<a class="headerlink" href="#2-sets-the-product-form" title="Permanent link">&para;</a></h2>
+<p><strong>Proposition 2.1.</strong> Φ_E(w) = Π_{m≥1}(1 − x^m)^{−a_m}, and Σ_j Φ_{E_j}(w)u^j = Π_m (1 − u x^m)^{−a_m}. <em>Independently proved.</em> From Z_E = exp Σ_k x_k/k ((1.13) d, p. 18): Φ_E(w) = exp Σ_k w(x^k)/k = exp Σ_m a_m Σ_k x^{mk}/k = Π_m exp(−a_m log(1 − x^m)). Marking elements by u replaces x_k by u^k x_k. ∎</p>
+<p>Combinatorially, an E(W)-type is a multiset of W-types (type-generation §2 with Aut = S_k); grouping it by order gives, for each m, a multiset of k_m types among the a_m of order m, and the grouping is unique. Let f(n, m, j) be the number of multisets of total order n with all parts of order ≤ m and j parts (j omitted: any number). Then f(0, m, j) = [j ∈ {0, any}], f(n, 0, j) = 0 for n ≥ 1, and</p>
+<p>f(n, m, j) = Σ_{k ≥ 0, km ≤ n, k ≤ j} M(a_m, k)·f(n − km, m − 1, j − k).</p>
+<p><strong>Theorem 2.2 (set code).</strong> Reading m = n, n − 1, …, 1, a multiset of order n is coded by the block offset Σ_{k′&lt;k} M(a_m, k′)f(n − k′m, m − 1, j − k′) of its multiplicity k at order m, plus c·f(n − km, m − 1, j − k) with c the code of its k-multiset {x₀ ≤ ⋯ ≤ x_{k−1}} ⊂ [0, a_m) of ranks, plus the code of the remaining multiset (parts of order ≤ m − 1). The k-multiset code is c = Σ_i C(x_i + i, i + 1). This is a bijection onto [0, f(n, n, j)), and f(n, n, ·) = [xⁿ]Φ_E(w), f(n, n, j) = [xⁿu^j]. <em>Independently proved.</em> x_i ↦ x_i + i is a bijection from k-multisets of [0, a) to k-subsets of [0, a + k − 1); Σ_i C(c_i, i + 1) over c₀ &lt; ⋯ &lt; c_{k−1} is the combinatorial number system, a bijection from k-subsets of ℕ onto ℕ that maps the subsets of [0, N) onto [0, C(N, k)) (induction on k: the subsets with largest element c are exactly the codes in [C(c, k), C(c + 1, k))). The block structure is a mixed radix over the unique grouping. The counts agree with Prop. 2.1 by expanding each factor (1 − x^m)^{−a_m} = Σ_k M(a_m, k)x^{km}. ∎</p>
+<p><em>Cost.</em> The table f(·, ·, ·) to order N costs Σ_{n ≤ N} Σ_{m ≤ n} n/m = O(N² log N) big-integer products (times j for E_j); one rank or unrank uses O(n) table entries and, per order m used, O(k log a_m) binomial evaluations for the binary search of the number system. Unlike the logarithmic-derivative recurrence that the sampler uses (several choice paths per multiset), this recurrence has one path per type.</p>
+<p><em>Computational evidence (R2).</em> E, E₂, E(C), E(X·E), E₃(X·E), S, S(A), A and their derivatives: unrank is a bijection onto the brute-force S_n-orbits to n = 6 (5 for the heavy species).</p>
+<h2 id="3-cycles-lyndon-words-in-lexicographic-order">3. Cycles: Lyndon words in lexicographic order<a class="headerlink" href="#3-cycles-lyndon-words-in-lexicographic-order" title="Permanent link">&para;</a></h2>
+<p><strong>Lemma 3.1.</strong> The types of C(W) of order n are in bijection with the pairs (d, λ), d | n, λ a Lyndon word of order n/d over the letters of W, by (d, λ) ↦ the necklace of λ^d. <em>Independently proved.</em> A C(W)-type is a sequence of W-types up to rotation (type-generation §2, Aut = cyclic group). Replace each W-type by its letter: a bijection, rotation-equivariant. Every word is u^d for a unique primitive u (whose length divides that of the word), the d-th powers of the rotations of u are the rotations of u^d, and u, being primitive, has as many distinct rotations as letters, exactly one of them least; that least rotation is strictly smaller than its proper rotations, so it is Lyndon, and a Lyndon word is primitive. Orders multiply: order(λ^d) = d·order(λ). ∎</p>
+<p>So C(W)'s code is: blocks for d | n in increasing order, of sizes lyn_{n/d}, and within the block a code of Lyndon words of order n/d. The canonical term is the least rotation of the bead sequence (polya-sampling's convention); the rank recomputes letters, the least rotation in letter order, its primitive period and d.</p>
+<p><strong>Lemma 3.2 (Lyndon counts from Chen–Fox–Lyndon).</strong> Every word factors uniquely as a non-increasing product of Lyndon words (the Chen–Fox–Lyndon theorem, standard; Duval's algorithm computes it), so words of order s are in bijection with multisets of Lyndon words of total order s, and lyn_s = l_s − |B_s|, where B_s, the words with at least two factors, is coded by Theorem 2.2 applied to the Lyndon words of orders &lt; s (parts of order ≤ s − 1). <em>Source of the factorisation theorem:</em> standard combinatorics on words, not located in an admitted source; used only as stated. <em>Independently checked</em>, not proved here: lyn_s + |B_s| = l_s at every s of R5, and Duval's factors agree with the Lyndon test in R3.</p>
+<p><strong>Definition (the pattern automaton of v).</strong> Let v = v₀ ⋯ v_{K−1} be a word of order s and fail its Knuth–Morris–Pratt failure function (border chain J(j) = {j, fail(j), …, 0}). States 0, …, K − 1. From state j put M_j = max{v_{j′} : j′ ∈ J(j)}. A letter c &lt; M_j kills the run; a letter c &gt; M_j leads to state 0; the letter c = M_j leads to j* + 1 with j* = max{j′ ∈ J(j) : v_{j′} = c}, and kills the run if j* + 1 = K.</p>
+<p><strong>Lemma 3.3.</strong> (a) A surviving run reads the text exactly as the Knuth–Morris–Pratt automaton of v does, and dies exactly when the text read so far ends with some v₀⋯v_{j′−1}c with c &lt; v_{j′} or with v itself. (b) For a word y of order t, the periodic word y^∞ contains none of these patterns iff every window of order s read from a letter boundary of y^∞ is strictly greater than v (for t | s these windows are the rotations of y^{s/t}); and then there is exactly one state q from which the run on y returns to q without dying; if y^∞ contains a pattern, no such state exists. <em>Independently proved.</em> (a) A pattern v₀⋯v_{j′−1}c ends at the current letter iff v₀⋯v_{j′−1} is a suffix of the text before it, i.e. j′ lies in the border chain of the current (longest) state; so death iff c &lt; v_{j′} for some j′ ∈ J(j), i.e. c &lt; M_j, or c completes v. Otherwise c ≥ every v_{j′}, the borders that extend are those with v_{j′} = c, which exist iff c = M_j, and the longest extension is j* + 1, as in KMP; c &gt; M_j extends none. (b) Reading the window of order s starting at any position of y^∞ and comparing it with v: it is smaller iff it begins with some v₀⋯v_{j−1}c, c &lt; v_j (the window cannot end inside that prefix, which has order &lt; s), and equal iff it is v; so the windows all exceed v iff no pattern occurs. If no pattern occurs, let q be the KMP state of the left-infinite text ⋯yyy at a boundary (the longest proper prefix of v that is a suffix of it, determined by the last K − 1 letters, hence the same at every boundary); reading y from q follows the true states of y^∞ by (a) and ends at q. Conversely, if the run on y from q returns to q, iterate it: after the first K letters the state no longer depends on q (it is the longest suffix match inside the text read), so the run on y^N computes the true states and detects every pattern occurrence ending in its later copies, which by periodicity are all occurrences; survival means none occurs, and q is then the true state at a boundary, so unique. ∎</p>
+<p><strong>Theorem 3.4 (lexicographic count).</strong> For a word v of order s, the number of Lyndon words of order s that are ≤ v is count_le(v) = lyn_s − G(v), with</p>
+<p>G(v) = (1/s)·Σ_{d | s} μ(d)·W(s/d),  Σ_t W(t)x^t = x R′(x)/(1 − R(x)) + Σ_{C} Σ_{k ≥ 1} |C| x^{k|C|},</p>
+<p>where R is the first-return series at state 0 (walks 0 → advance edges only → an edge back to 0), computed along the single advance path from 0 as R = Σ_{i ≥ 0} x^{o_i}·GT_{j_i}(x) with j_i the i-th state on that path, o_i the order of the letters read so far, and GT_j(x) = Σ_m #{letters of order m greater than M_j}·x^m; and C ranges over the cycles of the advance edges among the states 1, …, K − 1, |C| the order of the letters on C. <em>Independently proved.</em></p>
+<p><em>Proof.</em> Let M(x) be the transfer matrix of the automaton (entry (i, j): Σ x^{order(c)} over letters c taking i to j). By Lemma 3.3 b the words y of order t with no pattern in y^∞ correspond one-to-one to closed walks with a marked start of letter order t. Let W(t) be the number of such words, each weighted by the order of its first letter. Since x d/dx tr(M^k) = k·tr(xM′M^{k−1}) (cyclicity of the trace), x d/dx(−log det(I − M)) = x d/dx Σ_k tr(M^k)/k = Σ_k tr(xM′M^{k−1}) = Σ_t W(t)x^t. Every edge either is an advance edge (at most one per state; it never enters 0, since j* + 1 ≥ 1) or enters 0. The Schur complement at state 0 gives det(I − M) = det(I − A)·(1 − R), with A the advance edges among states ≥ 1 and R = M₀₀ + M_{0,·}(I − A)^{−1}M_{·,0} the first-return series; since A has at most one non-zero entry per row, det(I − A) = Π_C(1 − x^{|C|}) over its (disjoint) cycles. Taking −x d/dx log gives the formula for W. Now W(t) = Σ_{e | t} W_prim(t/e), splitting y = u^e with u primitive (u^∞ = y^∞, same first letter), so by Möbius inversion W_prim(s) = Σ_{d|s} μ(d)W(s/d). The primitive words of order s with no pattern fall into rotation classes (the condition is rotation-invariant), and summing the first-letter order over the distinct rotations of a primitive word sums the orders of its letters, s. So the number of such classes, i.e. of primitive necklaces of order s all of whose rotations exceed v, is W_prim(s)/s = G(v), and those necklaces are exactly the ones whose Lyndon representative exceeds v. ∎</p>
+<p><em>Cost.</em> The failure function, the advance edges and their cycles take O(K²) letter comparisons at most; R, 1/(1 − R) and W take O(s²) big-integer operations; K ≤ s. So count_le is O(s²).</p>
+<p><strong>Corollary 3.5 (Lyndon code).</strong> rank(λ) = count_le(λ) − 1 is a bijection from the Lyndon words of order s onto [0, lyn_s), increasing for the lexicographic order. unrank(r) builds λ letter by letter: with prefix p, the words of order s beginning with p·c form an interval of the lexicographic order whose largest element is maxext(p·c) (append, repeatedly, the largest letter that can still be completed to order s), so the next letter is the least c with count_le(maxext(p·c)) ≥ r + 1, found by scanning orders and then a binary search on ranks. <em>Independently proved</em> from Theorem 3.4 (count_le is the counting function of an ordered set, and the intervals are as stated because distinct words of equal order are never prefixes of each other). <em>Cost:</em> one count for rank; for unrank, at most Σ over letters of (orders scanned + log₂ a_m) ≤ s² + Σ log₂ a_m counts, so O(s⁴) big-integer operations plus the logarithms of the argument's counts.</p>
+<p><em>Computational evidence.</em> R3: count_le(v) equals a brute-force count of Lyndon words ≤ v for every word v of order ≤ 10 over two letters of order 1 (C(X+X)) and over one letter of each order (C(X·L)), and of order ≤ 7 over rooted-tree letters (C(A)); unrank lists the Lyndon words in strictly increasing order and they are Lyndon by Duval. R2: C, C(X+X), C(X·L), C(E₂), C(C), C(A), L(C), S, S(C), S(A), C′, C″, C•, C′(A), C•(A) and others are bijective onto brute-force orbits to their limits.</p>
+<p><em>Observation (not proved).</em> In the 2 300 automata with an advance cycle met by the all-words check (R3), none had a cycle of order exactly s. Only such a cycle survives the Möbius sum (a cycle of order w contributes w·Σ_{d | s/w} μ(d), zero unless w = s), so the cycle term may be idle; whether it can ever be non-zero is <code>unknown</code>, and the code keeps it. Similarly, the deliberately wrong rule that compares a letter only with v_j (not with every border) is inert on every rank computed (R4) but caught by the all-words check: the words the ranking queries are apparently special (prefixes of Lyndon words extended maximally); not proved.</p>
+<h2 id="4-an-alternative-cyclic-code-the-involution-principle">4. An alternative cyclic code: the involution principle<a class="headerlink" href="#4-an-alternative-cyclic-code-the-involution-principle" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> Let φ be the word code (§1, L with letters as entries) on the words A_s of order s, a bijection onto [0, l_s), and ψ the code of B_s (non-Lyndon words, as multisets of smaller Lyndon words, Lemma 3.2 and Theorem 2.2) onto [0, |B_s|). For a Lyndon word λ follow x₀ = λ, x_{i+1} = ψ^{−1}(φ(x_i)) while φ(x_i) &lt; |B_s|, and output φ(x_end) − |B_s|. <strong>Theorem 4.1.</strong> This is a bijection from the Lyndon words of order s onto [0, lyn_s), with inverse: start at φ^{−1}(r + |B_s|) and apply φ^{−1}∘ψ while in B_s. The mean chain length over the Lyndon words of order s is at most |B_s|/lyn_s = l_s/lyn_s − 1. <em>Proof.</em> g = ψ^{−1}∘φ is injective on φ^{−1}([0, |B_s|)) with image B_s, so the functional graph of g has in-degree ≤ 1; Lyndon words have in-degree 0 (they are not in B_s), so chains from them are disjoint paths (no repetition: the first repeated element would have in-degree 2, or be the start, which has in-degree 0) and end at the elements with φ ≥ |B_s|; following predecessors from such an element ends at a Lyndon word, so the ends are in bijection with the starts. The chains are disjoint and all their non-initial elements lie in B_s, so the total length is at most |B_s|. ∎ (The Garsia–Milne involution principle in its simplest form; standard, not located in an admitted source.)</p>
+<p><em>Observation (R5).</em> Over two letters the mean is within 0.2% of the bound (11.21 against 11.23 at s = 12) and the maximum grows (75 at s = 12; 184 at s = 18 in a preliminary run, log Attempt 1); each step unranks a multiset of smaller Lyndon words, each by its own chains, and the time per rank at order 30 was about 1.1 s against 0.02 s for §3, growing roughly twentyfold per ten letters. Over the rooted-tree letters of C(A) the chains are short (mean 1.37 at s = 9, where |B_s|/lyn_s = 1.37), and the code was practical to n ≈ 80. It stays in rank.py as <code>CYCLIC = "gm"</code> and is checked as a second, independent cyclic code (R2 for every species, both codes).</p>
+<h2 id="5-scope-and-cost">5. Scope and cost<a class="headerlink" href="#5-scope-and-cost" title="Permanent link">&para;</a></h2>
+<p><em>Independently proved.</em> The ranking applies exactly where polya-sampling's sampler does: every operation except ×, by polya-sampling §6 (P̃ar = S̃ but (Par×Par)~ ≠ (S×S)~, so no function of type series counts the types of F×G; a code needs counts). For ×, fixed-structures' n!-to-one unranking remains, and a bijective ranking of the types of F×G is <code>unknown</code>.</p>
+<p><em>Observation (R5, one machine, not a benchmark).</em> Rooted trees A at n = 1000 (t_n has 466 digits): counts 2.1 s, an unrank 0.81 s, a rank 0.05 s; E(C) (partitions) at n = 1000: unrank 0.31 s. With §3, C(X+X) at n = 200 (binary necklaces) unranks in 3.9 s and ranks in 0.011 s; C(A) and S(A) at n = 200 unrank in 1.6 s and 1.0 s. At n = 26, C(X+X) unranks in 0.016 s with §3 and 0.39 s with §4. The rank direction is much cheaper than unrank for cycles (one count against O(s²) counts).</p>
+<h2 id="6-open-and-unknown">6. Open and unknown<a class="headerlink" href="#6-open-and-unknown" title="Permanent link">&para;</a></h2>
+<ul>
+<li><em>Unknown:</em> whether a cycle of the advance edges can have order exactly s (§3 observation); if never, Theorem 3.4 simplifies to W = xR′/(1 − R).</li>
+<li><em>Unknown:</em> a ranking whose order is meaningful across species (ranks depend on the expression), and whether the unrank cost O(s²) counts for cycles can be reduced to O(s) counts by ranking letters by binary search over all orders at once.</li>
+<li><em>Open:</em> weighted and multisort versions (several argument series), and functorial composition, as in polya-sampling §7.</li>
+<li><em>Not checked:</em> <a href="../literature/#bll-1998"><code>bll-1998</code></a>; the related literature on necklace ranking, which may contain Theorem 3.4 for a fixed finite alphabet.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../type-generation/">Algorithmic descriptions realised: ranking labelled structures and generating isomorphism types with their automorphism groups</a> — declared dependency</li>
+<li><a href="../polya-sampling/">Exactly uniform isomorphism types from type-series recurrences: Pólya operators and a recursive sampler</a> — declared dependency; cited in the record's fields</li>
+<li><a href="../fixed-structures/">Structures fixed by a permutation, ranked naturally; exact uniform generation of isomorphism types</a> — declared dependency</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/3a2fbffd206389b0296079cdca5f4dfe5e9e8897/research/computational-realisation/type-ranking/rank.py"><code>research/computational-realisation/type-ranking/rank.py</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/3a2fbffd206389b0296079cdca5f4dfe5e9e8897/research/computational-realisation/type-ranking/witness.py"><code>research/computational-realisation/type-ranking/witness.py</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/3a2fbffd206389b0296079cdca5f4dfe5e9e8897/research/computational-realisation/type-ranking/witness-output.txt"><code>research/computational-realisation/type-ranking/witness-output.txt</code></a></li>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/3a2fbffd206389b0296079cdca5f4dfe5e9e8897/research/computational-realisation/type-ranking/log.md"><code>research/computational-realisation/type-ranking/log.md</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>
