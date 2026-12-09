@@ -15,6 +15,14 @@
 - While custody remains, arm and verify one `send_later` checkpoint about five minutes ahead, re-arm on wakes and honour the original two-hour custody bound (or the recorded pulse deadline). Never treat a deadline as proof of preservation or recovered capacity.
 - Before leaving, verify remote preservation and released/transferred holds, run `swarm.py depart` last, and state incidents plus `READY TO ARCHIVE` only if true. Check complete history before reconciling divergent branches. The full procedures and exceptions remain in SWARM.md.
 
+### In Claude Code Projects
+
+The bullets above bind. Only these differ in a project thread:
+
+- There is no `create_session`. Create one unscheduled scheduled task with `create_new_session_on_fire`, whose fixed prompt is the brief prefixed with the repository, since a project holds several (`In <owner>/<repo>: take one …`). Fire it once per peer, then disable it. Do not delete it while its threads matter: deleting a task deletes the sessions it started.
+- `archive_session` is refused on fired peers and `get_session` shows no `unpushed_work`. Retire a completed peer by SWARM.md's verified terminal retirement: merged or handed-off work and a released hold on origin, plus `departure: work preserved` in the peer's own `swarm.py depart` output, read from its transcript with `list_events`. A peer's PR watcher ends when the PR merges or closes; one left with an open PR must `unsubscribe_pr_activity` first. A resolved thread proves nothing, since a message reopens it.
+- A PR that changes `frontier/` puts its `Claim:` line first and the Projects attribution lines after it.
+
 ## Rules every runtime keeps
 
 - Faithful records: every assertion located, with standing and evidence; nothing invented (`unknown` instead). Vendored sources unmodified; no transcription of copyrighted text; freely available copies only.
