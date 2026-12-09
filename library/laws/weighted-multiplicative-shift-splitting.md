@@ -85,11 +85,11 @@ $$\operatorname{tr}(P_2 B_1) = 1, \qquad \operatorname{tr}(P_1 B_1) = 0, \qquad 
 
 In particular, N ≠ 0, so B₀ **cannot be diagonalizable**: ν(B₀) ≥ 2 and rank(B₀) ≥ 3 (and n ≥ 4).
 
-*Proof.* Write Q₄(z, t) = P₁₀(z, t)(1 + tz²) = (1 − 2z)(1 − z) + t(−z + 2z² − 3z³ + 2z⁴) + O(t²). Taking [t¹](−log Q₄(z, t)) gives
+*Proof.* Write Q₄(z, t) = P₁₀(z, t)(1 + tz²) = (1 − 2z)(1 − z) + t(−z + 2z² − 3z³ + 2z⁴) + O(t²). Taking [t¹] (−log Q₄(z, t)) gives
 
 $$\sum_{k \ge 1} \frac{[t^1]\pi_k}{k}\, z^k = \frac{z - 2z^2 + 3z^3 - 2z^4}{(1 - 2z)(1 - z)} = \frac{z}{1 - 2z} - z^2 = z + z^2 + \sum_{k \ge 3} 2^{k-1} z^k$$
 
-(checked directly for k ≤ 14 in W3). On the other hand, [t¹](tr(B(t)^k)/k) = tr(B₀^{k−1} B₁) for every k ≥ 1. Equating coefficients gives
+(checked directly for k ≤ 14 in W3). On the other hand, [t¹] (tr(B(t)^k)/k) = tr(B₀^{k−1} B₁) for every k ≥ 1. Equating coefficients gives
 
 $$\operatorname{tr}(B_1) = 1, \qquad \operatorname{tr}(B_0 B_1) = 1, \qquad \operatorname{tr}(B_0^m B_1) = 2^m \quad (m \ge 2).$$
 
@@ -101,7 +101,7 @@ Hence N ≠ 0, forcing ν(B₀) ≥ 2 and rank(B₀) = 2 + rank(N) ≥ 3. (On A�
 
 ## 3. Universal spectral-residue identities for all r = 2 polynomials and all unshifted multipliers
 
-Theorem 2 used the polynomial part −z² of [t¹](−log Q₄), which depends on the specific removable factor 1 + tz². By contrast, the **poles** of [t^m](−log(P_E R)) at z = 1/a and z = 1/b are completely invariant under multiplying P_E by **any** unshifted factor R(z, t) ∈ 1 + tℂ[z, t].
+Theorem 2 used the polynomial part −z² of [t¹] (−log Q₄), which depends on the specific removable factor 1 + tz². By contrast, the **poles** of [t^m] (−log(P_E R)) at z = 1/a and z = 1/b are completely invariant under multiplying P_E by **any** unshifted factor R(z, t) ∈ 1 + tℂ[z, t].
 
 **Theorem 3 (universal spectral-residue identities).** *Independently proved (verified on A₆*, A₇*, WMC #9, a general (a = 3, b = 2, ν = 2) matrix, and 5 multipliers R ∈ 1 + tℤ[z, t] in W3).*
 Let E(s) = 1 + c₁(t)s + c₂(t)s² ∈ ℂ[t][s] have P_E(z, 0) = (1 − az)(1 − bz) with distinct nonzero roots a ≠ b. Define the [t¹] and [t²] residue invariants of E:
@@ -121,7 +121,7 @@ $$a C_1 = \ell_a^T A_2 r_a - \frac{s_a^2}{a} + \sum_{m=0}^{\nu - 1} \frac{c_m - 
 
 $$b D_1 = \ell_b^T A_2 r_b - \frac{\gamma}{a - b} + \frac{1}{b}\,\ell_b^T A_1 P_0 (I - b^{-1} N)^{-1} A_1 r_b.$$
 
-*Proof.* Expand L(z, t) := −log(P_E(z, t) R(z, t)) = L₀(z) + tL₁(z) + t²L₂(z) + O(t³) as a formal power series in t with rational-function coefficients in z. Because R(z, t) = 1 + tR₁(z) + t²R₂(z) + O(t³) has R(z, 0) = 1, every coefficient [t^d](−log R(z, t)) is a **polynomial** in z, contributing nothing to the poles of L₁(z) and L₂(z) at z = 1/a and z = 1/b.
+*Proof.* Expand L(z, t) := −log(P_E(z, t) R(z, t)) = L₀(z) + tL₁(z) + t²L₂(z) + O(t³) as a formal power series in t with rational-function coefficients in z. Because R(z, t) = 1 + tR₁(z) + t²R₂(z) + O(t³) has R(z, 0) = 1, every coefficient [t^d] (−log R(z, t)) is a **polynomial** in z, contributing nothing to the poles of L₁(z) and L₂(z) at z = 1/a and z = 1/b.
 
 Write P_E(z, t) = P₀(z) + tP₁(z) + t²P₂(z) + O(t³) with P₀(z) = (1 − az)(1 − bz) and P_d(z) = −c₁[d]z + c₂[d]z². Partial fractions give
 
@@ -247,7 +247,7 @@ $$F_{XX} = z + 2t z^3, \qquad F_{YY} = 2z + t z^2, \qquad F_{ZZ} = (t + t^2)z, \
 and det(I₃ − F(z, t)) = Q₄(z, t) = P₁₀(z, t)(1 + tz²). Then:
 
 1. **No F_{XZ} = 0 (or F_{ZX} = 0) solution exists** over ℕ[z, t] (at any path length or matrix size).
-2. **If F_{YZ} = 0 (or symmetrically F_{ZY} = 0),** then F_{XZ} F_{ZX} has [t^d](F_{XZ} F_{ZX}) = 0 for d ≤ 2 and
+2. **If F_{YZ} = 0 (or symmetrically F_{ZY} = 0),** then F_{XZ} F_{ZX} has [t^d] (F_{XZ} F_{ZX}) = 0 for d ≤ 2 and
 
 $$[t^3](F_{XZ} F_{ZX}) = 2z^3 + 2z^4 + p_5 z^5 + p_6 z^6 + \cdots \quad \text{with } p_5 \in \{1, 2\}.$$
 
@@ -261,7 +261,7 @@ $$E_0 = t^3(2z^3 - 2z^4 - 2z^5 - 2z^6) - 2 t^4 z^6.$$
 
 $$E_0 = (1 - F_{XX}) F_{YZ} F_{ZY} + F_{XY} F_{YZ} F_{ZX} + F_{XZ} F_{ZY} F_{YX},$$
 
-where at least one of the two 3-cycle terms vanishes. Let P(z, t) := F_{YZ} F_{ZY} ∈ ℕ[z, t] and Q(z, t) := F_{XY} F_{YZ} F_{ZX} + F_{XZ} F_{ZY} F_{YX} ∈ ℕ[z, t]. Because E₀ = O(t³) and (1 − F_{XX})|_{t=0} = 1 − z, checking orders t⁰, t¹, t² inductively forces P = O(t³) and Q = O(t³): if d ∈ {0, 1, 2} were the minimal t-order of P or Q, then [t^d]((1 − F_{XX})P + Q) = (1 − z)P_d(z) + Q_d(z) = 0; evaluating at z = 1 gives Q_d(1) = 0 ⇒ Q_d = 0, and then (1 − z)P_d = 0 ⇒ P_d = 0. At order t³,
+where at least one of the two 3-cycle terms vanishes. Let P(z, t) := F_{YZ} F_{ZY} ∈ ℕ[z, t] and Q(z, t) := F_{XY} F_{YZ} F_{ZX} + F_{XZ} F_{ZY} F_{YX} ∈ ℕ[z, t]. Because E₀ = O(t³) and (1 − F_{XX})|_{t=0} = 1 − z, checking orders t⁰, t¹, t² inductively forces P = O(t³) and Q = O(t³): if d ∈ {0, 1, 2} were the minimal t-order of P or Q, then [t^d] ((1 − F_{XX})P + Q) = (1 − z)P_d(z) + Q_d(z) = 0; evaluating at z = 1 gives Q_d(1) = 0 ⇒ Q_d = 0, and then (1 − z)P_d = 0 ⇒ P_d = 0. At order t³,
 
 $$(1 - z) P_3(z) + Q_3(z) = [t^3] E_0 = 2z^3 - 2z^4 - 2z^5 - 2z^6.$$
 
