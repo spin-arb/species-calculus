@@ -1,0 +1,4171 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="(1) Every certificate B ∈ Mn(ℕ[t]) of x^{n−4}P₁₀(x)(x² + t), of arbitrary size n, has diagonal of one of four types (up to permutation and zero padding): Type I (2, 1, t + t²), Type II (2, 1, t, t²), Type III (1, 1, 1, t + t²), or Type IV (1, 1, 1, t, t²), with exact 2-cycle sum t, t + t³, 1 + …">
+      
+      
+      
+        <link rel="canonical" href="https://spin-arb.github.io/species-calculus/weighted-multiplicative-survivor-ten-slope-rome/">
+      
+      
+      
+        <link rel="prev" href="../weighted-multiplicative-survivor-ten-positivity/">
+      
+      
+        <link rel="next" href="../weighted-multiplicative-survivor-ten/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/mark.svg">
+      <meta name="generator" content="zensical-0.0.71">
+    
+    
+      
+        <title>Survivor #10 settled via a 7 × 7 removable-cycle certificate, with exact diagonal classification and universal vertex lower bounds - Species calculus</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.68ef4dbf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Species calculus" class="md-header__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Species calculus
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Survivor #10 settled via a 7 × 7 removable-cycle certificate, with exact diagonal classification and universal vertex lower bounds
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Species calculus" class="md-nav__button md-logo" aria-label="Species calculus" data-md-component="logo">
+      
+  <img src="../assets/mark.svg" alt="Species calculus">
+
+    </a>
+    Species calculus
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purpose
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../records/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Records
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Operators
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Operators
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cardinality-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cardinality restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../asymmetry-index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The asymmetric part of a species and its index series Γ_F
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Laws
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Laws
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../formal-group-addition-laws/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Addition laws along a formal group
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-decomposition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Assemblies of blocks
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-type-collisions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Assemblies with equal type series
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../associated-series/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associated series from transport
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../associative-multiplicative-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Associative multiplicative species are involutive Yang–Baxter solutions, and their polynomials have integer roots through |F[1]| ≤ 5
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-newton-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Block Newton iteration, ordered Strahler filtrations and substitution dominance for implicit species systems
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../graph-blocks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Block trees and graphs
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../product-cancellation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cancellation for the product of species, through unique factorisation of molecular species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-cancellation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cancellation for the substitution of species, through the shift S ↦ S(1 + X)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multiplicative-certificates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Certificates for weighted multiplicative species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Chapter 1's open exercises
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../coloured-cycles-lyndon/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Coloured cycles and Lyndon words
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../colouring-identity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Colouring
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compatible-invariants/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compatible invariants of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compositional-factorisation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compositional factorisation of finite species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../iteration-times/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compositional roots and fractional iteration times
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compositional-roots/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compositional roots are unique
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cut-and-glue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cutting a permutation's cycles and gluing them back
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../context-derivation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Derivation at a context is de-substitution through the return code
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Derivative exercises of the 2013 manuscript
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../differentiation-and-forgetting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Differentiation under forgetting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-division/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Division in the species calculus
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../graph-edge-equations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Do Knuth's graph equations characterise the graph species?
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../filtered-tower-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Evaluation along a first-return tower
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../centraliser-prime-kernel-rho0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Fibrewise Möbius mark maps
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composition as restriction along a homomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../centraliser-prime-kernel-genuine/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Genuine species can have a non-zero prime kernel
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../induced-cycle-arithmetic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Induced cycle arithmetic
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../yang-baxter-sat-census/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Involutive Yang–Baxter solutions on six letters
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../yang-baxter-integer-roots/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Involutive Yang–Baxter solutions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../enriched-tree-lagrange/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Lagrange inversion for R-enriched rooted trees
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mark-gaps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Least mark gaps
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../addition-law-logarithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Logarithms of the addition laws
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mark-gap-constructions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Mark gaps realised
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../involution-mark-congruences/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Marks at elements of order p modulo p^k
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multiplicative-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multiplicative species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort combinatorial Newton iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multisort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration and the Strahler filtration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../newton-iteration-virtual-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Newton iteration for implicit species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-newton-strahler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative and valuation-graded multisort Newton–Strahler iteration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Noncommutative evaluation along species structures
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../observational-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Observational evaluation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pointwise-collective/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pointwise against collective evaluation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../polarization-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Polarization operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multiplicative-power-decimation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Power-decimation positivity for two-root weighted multiplicative species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../preorder-quotients/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Preorders as orders of blocks
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../group-action-quotients/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Quotients of species by a group of natural automorphisms
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multiplicative-shifted-removable-factors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Shifted removable-factor certificates, walk-semigroup domination, and survivor #10 proved weight-multiplicative
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../site-pointing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Site pointing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-descriptions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Six ways to give a species, and what each must deliver
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-axioms-and-cycle-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species as S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-differential-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species differential operators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-fixed-points/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species fixed by differentiation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../primitive-power-sums/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species power sums
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-powers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species powers F^(α)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../commuting-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Species that commute under substitution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../structured-words-and-relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structured words, structured relations and pure complexes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Substitution of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sum-and-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Sum and product of species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-with-cycles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Superposing a cycle
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multiplicative-survivor-ten-positivity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Survivor #10 is weight-multiplicative
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Survivor #10 settled via a 7 × 7 removable-cycle certificate, with exact diagonal classification and universal vertex lower bounds
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Survivor #10 settled via a 7 × 7 removable-cycle certificate, with exact diagonal classification and universal vertex lower bounds
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-exact-diagonal-cycle-and-top-slope-classification-for-arbitrary-size" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Exact diagonal, cycle and top-slope classification for arbitrary size
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-length-5-disjointness-and-universal-vertex-lower-bounds" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Length-5 disjointness and universal vertex lower bounds
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-explicit-3-vertex-rome-and-strongly-connected-7--7-certificate" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Explicit 3-vertex rome and strongly connected 7 × 7 certificate
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-open" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Open
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multiplicative-survivor-ten/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Survivor #10
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../arithmetic-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The arithmetic product
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ordered-label-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The calculus on totally ordered label sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-exponential/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian exponential
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cartesian-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Cartesian product as a product of S_n-sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cut-law-logarithm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The cut law is the exponential of a linear law
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-as-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative as restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The derivative calculus, condensed
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../block-dissymmetry/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The dissymmetry identity for connected graphs and blocks
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dissymmetry-trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The dissymmetry identity for trees
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The flow of substitution iterates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../right-division-image/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The image of right compositional division
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../introduction-survey/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The introduction's mathematics
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multiplicative-survivors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The last two census survivors
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lyndon-residue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Lyndon factorisation as a map of species, and the residue E(C̄(X_τ)) − L(X_τ)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mark-calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The mark calculus
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../centraliser-prime-kernel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The prime kernel is a normal-form question
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../series-invariant-hierarchy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The three series as invariants of isomorphism (bll-2013 §1.2)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-cut-law/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The two-sort cut law G(X+Y) ≅ G(X)·G(Y·L(X))
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-plethysm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The weighted k-sort plethysm
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-function-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species, further notes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sort-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two-sort species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types-substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort through any substitution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types-functorial/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort through functorial composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sort-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types according to a sort
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../virtual-antiderivatives/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Virtual antiderivatives and the integrable monoid
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multiplicative-species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted multiplicative species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-multisort-operations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted multisort operations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weighted-species-exercises/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weighted species in practice
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../noncommutative-weights/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weights that do not commute
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../graph-equation-uniqueness/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  When does the edge-derivative equation determine its species?
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Constructions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Constructions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../centraliser-cycle-index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Centralisers at the cycle index
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../centraliser-prime-order/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Centralisers at the marks of prime-order subgroups
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../one-hole-word-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  One-hole word contexts and their composition
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../substitution-lie-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Lie algebra of species substitution, and centralisers of non-free species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch1-presentations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ways of presenting a species
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Realisations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_6">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Realisations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../graded-restriction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  A code graded by the number of pieces for restriction under substitution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../type-generation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithmic descriptions realised
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../molecular-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exact molecular algebra of virtual species, and the dissymmetry isomorphism
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../polya-sampling/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exactly uniform isomorphism types from type-series recurrences
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functorial-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functorial composites realised
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../type-ranking/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ranking isomorphism types
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bivariate-seq-cyc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Seq, Cyc and E on the grade lattice
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tree-asymptotics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Square-root singularities of enriched trees
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fixed-structures/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structures fixed by a permutation, ranked naturally; exact uniform generation of isomorphism types
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bll2013-citation-map/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The bibliography of `bll-2013`
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lyndon-row-inversion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The cone counter's inversion by grouped letter tails; the cycle recurrence by divisors
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lri-t0-repair/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The cone counter's short-complement route, repaired for letters of several pieces
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bll1998-contents-map/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The contents of `bll-1998`
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lyndon-bisection/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The Lyndon unrank below an inflation, counted in the dual cone; sparse strict sets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multisort-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types of multisort species with monomial weights
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../operation-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Types of the asymmetric part, the arithmetic product and cardinality restriction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Relations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literature
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-exact-diagonal-cycle-and-top-slope-classification-for-arbitrary-size" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Exact diagonal, cycle and top-slope classification for arbitrary size
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-length-5-disjointness-and-universal-vertex-lower-bounds" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Length-5 disjointness and universal vertex lower bounds
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-explicit-3-vertex-rome-and-strongly-connected-7--7-certificate" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Explicit 3-vertex rome and strongly connected 7 × 7 certificate
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-open" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Open
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#library-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Connections
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<div class="eyebrow">Law · <code>weighted-multiplicative-survivor-ten-slope-rome</code></div>
+
+<h1 id="survivor-10-settled-via-a-7-7-removable-cycle-certificate-with-exact-diagonal-classification-and-universal-vertex-lower-bounds">Survivor #10 settled via a 7 × 7 removable-cycle certificate, with exact diagonal classification and universal vertex lower bounds<a class="headerlink" href="#survivor-10-settled-via-a-7-7-removable-cycle-certificate-with-exact-diagonal-classification-and-universal-vertex-lower-bounds" title="Permanent link">&para;</a></h1>
+<div class="record-statement">
+<p>(1) Every certificate B ∈ M_n(ℕ[t]) of x^{n−4}P₁₀(x)(x² + t), of arbitrary size n, has diagonal of one of four types (up to permutation and zero padding): Type I (2, 1, t + t²), Type II (2, 1, t, t²), Type III (1, 1, 1, t + t²), or Type IV (1, 1, 1, t, t²), with exact 2-cycle sum t, t + t³, 1 + t, or 1 + t + t³ respectively, exact total multiplicity 4 − s₀ of term-decorated weight-t simple 3-cycles (all avoiding v_T, where s₀ is the sum of weight-1 loops on the unique weight-t 2-cycle C_{2,1}), no weight-t² simple 3-cycles, and top-slope deficit d(W) = 2·len(W) − deg_t(W) ≥ 0 with every simple cycle of length ℓ ≥ 2 satisfying deg_t w(C) ≤ 2ℓ − 3 whenever v_T = v_U. (2) Counting closed walks of length 5 and weight t² gives 5s₀ + 5m_hit ≤ [t²]π₅ = 10, forcing at least m_disj = 4 − s₀ − m_hit ≥ 2 term-decorated weight-t simple 3-cycles vertex-disjoint from both v_T and C_{2,1}. Consequently every certificate of x^j P₁₀(x)(x² + t) has at least 6 vertices — giving a solver-free proof of WMSv Proposition 4.3 (no 4 × 4 certificate) and settling WMSv Evidence 4.4 unconditionally (no 5 × 5 certificate of any t-degree or coefficient size). By the same length-5 count on the two disjoint weight-t 2-cycles of WM10 Proposition 3, every certificate of x^j P₁₀(x)(x⁴ − t²) has at least 8 vertices — improving WM10 Proposition 3's bound of 5 and ruling out all 6 × 6 and 7 × 7 certificates, strongly connected or not. (3) An explicit 3 × 3 rome F(z, t) ∈ M₃(zℕ[t][z]) with F_{YZ} = 0 satisfies det(I − F(z, t)) = Q₄(z, t) identically, and reduces to an explicit strongly connected 7 × 7 matrix A₇* over ℕ[t] (18 nonzero entries, every entry of t-degree ≤ 2 and coefficient ≤ 2, every off-diagonal entry a single monomial) with det(xI − A₇<em>) = x³P₁₀(x)(x² + t). (4) Therefore survivor #10 is <strong>weight-multiplicative</strong> (both via WM10 Proposition 2(a) / Theorem 1 with ε = −1, and via WMSv Theorem 3 without signs using the 9 × 9 certificate A₉ = A₇</em> ⊕ [[0, 1], [t, 0]] of x³P₁₀(x)(x⁴ − t²)). Every case of the two-root census of WMS §7 is now settled.</p>
+</div>
+<div class="standing">
+<p><strong>Standing.</strong> independently proved (every theorem and corollary has a complete written proof here; the finite polynomial identities are checked by hand and by three independent exact routines). Finite checks: <code>research/enrichment-and-transport/survivor-ten-slope-obstruction-and-rome/witness.py</code> (579 checks, 0 failures, under 1 s; 5 named negative controls/mutations M1–M5, each detected). No second reader.</p>
+</div>
+<div class="record-meta">
+<p><strong>Notation.</strong> as in <a href="../weighted-multiplicative-species/">weighted-multiplicative-species</a> (WMS), <a href="../weighted-multiplicative-certificates/">weighted-multiplicative-certificates</a> (WMC), <a href="../weighted-multiplicative-survivors/">weighted-multiplicative-survivors</a> (WMSv) and <a href="../weighted-multiplicative-survivor-ten/">weighted-multiplicative-survivor-ten</a> (WM10). Survivor #10 is E₁₀(s) = 1 + c₁s + c₂s² with c₁ = 3 + t + t², c₂ = 2 + t + 3t², P₁₀(x) = x² − c₁x + c₂, P₁₀(z) = 1 − c₁z + c₂z², and power sums p_k = p_k(E₁₀). Write Q₄(z, t) = P₁₀(z)(1 + tz²) = 1 − (3 + t + t²)z + (2 + 2t + 3t²)z² − (3t + t² + t³)z³ + (2t + t² + 3t³)z⁴, with trace sequence π_k = p_k + 2(−t)^{k/2}[2 | k], and Q₆(z, t) = P₁₀(z)(1 − t²z⁴), with trace sequence N_k = p_k + 4t^{k/2}[4 | k]. A <strong>certificate</strong> of a polynomial R(x) is a square matrix over ℕ[t] whose characteristic polynomial is x^j R(x) for some j ≥ 0. Expand each entry of a matrix over ℕ[t] into monomial terms t^e (with multiplicity given by its integer coefficient) to speak of <strong>term-decorated</strong> edges, loops, cycles and closed walks.</p>
+<p><strong>Hypotheses.</strong> those of WMS, WMC, WMSv and WM10: weighted species of finite sets, weight-preserving isomorphisms, R = ℤ[t] with monomial weights, one sort. For r = 2, F_E is weight-multiplicative iff c₂ ∈ ℕ[t] and every p_k(E) ∈ ℕ[t] (WMS Theorem 6).</p>
+<p><strong>Source locators.</strong> no new source reading. Definitions are inherited from WMS (<a href="../literature/#bll-2013"><code>bll-2013</code></a>, SHA-256 <code>8367784c304dfd690c8d01778e10a29118835236dfe19dbb194da84ddcd445b9</code>, pp. 76–79 and 88). <a href="../literature/#bll-1998"><code>bll-1998</code></a> was not read; whether it treats any of this is <em>unknown</em>.</p>
+<p><strong>Dependencies.</strong> <a href="../weighted-multiplicative-survivor-ten/">weighted-multiplicative-survivor-ten</a> Theorem 1, Proposition 2, Proposition 3 (pinned at <code>0e532e1c</code>); <a href="../weighted-multiplicative-survivors/">weighted-multiplicative-survivors</a> Theorem 3, §4.1 (pinned at <code>0e532e1c</code>); <a href="../weighted-multiplicative-species/">weighted-multiplicative-species</a> Theorem 6.</p>
+<p><strong>Record type.</strong> law (exact four-type diagonal, 2-cycle, 3-cycle and top-slope classification for arbitrary matrix size; elementary length-5 disjointness lower bounds ruling out all 4 × 4 and 5 × 5 certificates of P₁₀(x)(x² + t) and all 6 × 6 and 7 × 7 certificates of P₁₀(x)(x⁴ − t²); an explicit 3-vertex rome and strongly connected 7 × 7 certificate of x³P₁₀(x)(x² + t) over ℕ[t] proving survivor #10 weight-multiplicative)</p>
+<p><strong>Library file.</strong> <a href="https://github.com/spin-arb/species-calculus/blob/8b933d312fd9763aa97730ff30ec94183915f8e2/library/laws/weighted-multiplicative-survivor-ten-slope-rome.md">library/laws/weighted-multiplicative-survivor-ten-slope-rome.md</a> at the revision that last changed it.</p>
+</div>
+<h2 id="1-exact-diagonal-cycle-and-top-slope-classification-for-arbitrary-size">1. Exact diagonal, cycle and top-slope classification for arbitrary size<a class="headerlink" href="#1-exact-diagonal-cycle-and-top-slope-classification-for-arbitrary-size" title="Permanent link">&para;</a></h2>
+<p><strong>Theorem 1 (structural classification for P₁₀(x)(x² + t)).</strong> <em>Independently proved (trace values and exhaustive diagonal filter checked in W1–W2).</em> Let B ∈ M_n(ℕ[t]) be any square matrix with det(I − zB) = Q₄(z, t) = P₁₀(z)(1 + tz²), so its traces are π_k = tr B^k = p_k(E₁₀) + 2(−t)^{k/2}[2 | k]. Then:</p>
+<ol>
+<li>
+<p><strong>Four diagonal types and exact 2-cycle sums.</strong> The loops of B sum to c₁ = 3 + t + t². There is a unique t-loop T at a vertex v_T and a unique t²-loop U at a vertex v_U; neither v_T nor v_U carries a weight-1 loop. Up to permutation and zero padding, the diagonal of B is one of four types, with exact off-diagonal 2-cycle sum Σ_{i&lt;j} B_{ij}B_{ji} = e₂(diag B) − (2 + 2t + 3t²):</p>
+<ul>
+<li><strong>Type I:</strong> (2, 1, t + t², 0, …, 0), with Σ_{i&lt;j} B_{ij}B_{ji} = t;</li>
+<li><strong>Type II:</strong> (2, 1, t, t², 0, …, 0), with Σ_{i&lt;j} B_{ij}B_{ji} = t + t³;</li>
+<li><strong>Type III:</strong> (1, 1, 1, t + t², 0, …, 0), with Σ_{i&lt;j} B_{ij}B_{ji} = 1 + t;</li>
+<li><strong>Type IV:</strong> (1, 1, 1, t, t², 0, …, 0), with Σ_{i&lt;j} B_{ij}B_{ji} = 1 + t + t³.</li>
+</ul>
+</li>
+<li>
+<p><strong>Weight-t 2- and 3-cycles.</strong> There is a unique term-decorated simple 2-cycle C_{2,1} of weight t, on two distinct vertices {a, b} ⊆ V \ {v_T}. Let s₀ = [t⁰](B_{aa} + B_{bb}) ∈ {0, 1, 2, 3} be the number of weight-1 loops on {a, b}. Every term-decorated simple 3-cycle of weight t avoids v_T, there is no weight-t² simple 3-cycle, and the total multiplicity of term-decorated weight-t simple 3-cycles is exactly 4 − s₀. In Types III and IV the unique weight-1 simple 2-cycle C_{2,0} avoids both v_T and v_U.</p>
+</li>
+<li>
+<p><strong>Top-slope deficit bound.</strong> Every closed walk W of length ℓ ≥ 1 and monomial weight t^e has deficit d(W) = 2ℓ − e ≥ 0, with d(W) = 0 iff W = U^ℓ. For every ℓ ≥ 2 and d ∈ {0, 1, 2}, [t^{2ℓ − d}]π_ℓ = C(ℓ, d). Whenever v_T = v_U (Types I and III), these counts are already saturated by words in {U, T}^ℓ, so every simple cycle C of length ℓ ≥ 2 satisfies d(C) ≥ 3, i.e. deg_t w(C) ≤ 2ℓ − 3.</p>
+</li>
+</ol>
+<p><em>Proof.</em> The exact trace coefficients used are π₁ = 3 + t + t², π₂ = 5 + 2t + t² + 2t³ + t⁴, [t]π₃ = 12, [t²]π₃ = 0 and [t²]π₄ = 2 (W1).</p>
+<p>(1) From π₁ there is a unique t-loop T at v_T, a unique t²-loop U at v_U, and three weight-1 loops. A weight-1 loop L at v_T would produce the closed walk T·T·L of length 3 and weight t², contradicting [t²]π₃ = 0. A weight-1 loop L at v_U would produce U·L and L·U of length 2 and weight t², contradicting [t²]π₂ = 1 (which is already saturated by T²). Thus the three weight-1 loops lie on V_L ⊆ V \ {v_T, v_U}. Since e₂(B) = Σ_{i&lt;j}(B_{ii}B_{jj} − B_{ij}B_{ji}) = 2 + 2t + 3t² and every B_{ij}B_{ji} ∈ ℕ[t], we need e₂(diag B) − (2 + 2t + 3t²) ∈ ℕ[t]. Putting all three weight-1 loops at one vertex gives [t⁰]e₂(diag B) = 0 &lt; 2, impossible. The remaining partitions of 3 are (2, 1) and (1, 1, 1); combined with the two choices v_T = v_U or v_T ≠ v_U, this yields exactly Types I–IV and the four stated 2-cycle sums (checked exhaustively over all partitions of 3 + t + t² in W2).</p>
+<p>(2) Since neither v_T nor v_U has a weight-1 loop, no pair of loops at one vertex has weight t, so [t]π₂ = 2 forces a unique term-decorated weight-t simple 2-cycle C_{2,1} on some pair {a, b}. If v_T ∈ {a, b}, then T·C_{2,1} has length 3 and weight t², contradicting [t²]π₃ = 0; hence v_T ∉ {a, b}. The two rotations of C_{2,1}² are closed walks of length 4 and weight t² avoiding v_T, exhausting [t²]π₄ = 2. Therefore: (i) no weight-t simple 3-cycle can visit v_T (else T·A would add a closed walk of length 4 and weight t² through v_T); and (ii) no weight-1 simple 2-cycle C_{2,0} can visit v_T (else T²·C_{2,0} would do the same). In Types III and IV, C_{2,0} also avoids v_U (else U·C_{2,0} has length 3 and weight t², contradicting [t²]π₃ = 0). Any weight-t² simple 3-cycle would contribute 3 to [t²]π₃ = 0, so none exists. Finally, a term-decorated closed walk of length 3 and weight t visits 1, 2 or 3 distinct vertices: 1 vertex requires (t, 1, 1) loops, impossible; 2 vertices requires either C_{2,1} with a weight-1 loop on {a, b} (contributing 3s₀ walks) or C_{2,0} with T (impossible since C_{2,0} avoids v_T); 3 vertices is a term-decorated weight-t simple 3-cycle (3 rotations each). Hence 3s₀ + 3M₃ = [t]π₃ = 12, giving M₃ = 4 − s₀.</p>
+<p>(3) Substitute z = w u² and t = u^{−1} into Q₄(z, t):
+  P₁₀(w u², u^{−1}) = 1 − (1 + u + 3u²)w + (3u² + u³ + 2u⁴)w² = (1 − (1 + u)w) − 3u²w(1 − w) + u³w² + 2u⁴w²,
+and 1 + tz² = 1 + u³w². Hence Q₄(w u², u^{−1}) ≡ (1 − (1 + u)w) − 3u²w(1 − w) (mod u³), with constant term 1 in w and u⁰-part 1 − w. Dividing by 1 − (1 + u)w and taking −log gives
+  Σ_{ℓ≥1} (π_ℓ(u^{−1}) u^{2ℓ} / ℓ) w^ℓ = −log Q₄(w u², u^{−1}) = −log(1 − (1 + u)w) + 3u²w + O(u³)
+  = Σ_{ℓ≥1} ((1 + u)^ℓ / ℓ) w^ℓ + 3u²w + O(u³),
+with no negative powers of u. Thus [t^e]π_ℓ = 0 for e &gt; 2ℓ (so d(W) ≥ 0), [t^{2ℓ}]π_ℓ = 1 (saturated by U^ℓ), and [t^{2ℓ − d}]π_ℓ = C(ℓ, d) for all ℓ ≥ 2 and d ∈ {0, 1, 2}. When v_T = v_U, the words in {U, T}^ℓ at v_T already supply C(ℓ, d) closed walks of length ℓ and deficit d, leaving zero room for any simple cycle of length ℓ ≥ 2 with d(C) ≤ 2. ∎</p>
+<h2 id="2-length-5-disjointness-and-universal-vertex-lower-bounds">2. Length-5 disjointness and universal vertex lower bounds<a class="headerlink" href="#2-length-5-disjointness-and-universal-vertex-lower-bounds" title="Permanent link">&para;</a></h2>
+<p><strong>Theorem 2 (length-5 disjointness).</strong> <em>Independently proved.</em> Let B ∈ M_n(ℕ[t]) be any certificate of x^{n−4}P₁₀(x)(x² + t), with unique term-decorated weight-t 2-cycle C_{2,1} on {a, b} and weight-1 loop sum s₀ = [t⁰](B_{aa} + B_{bb}). Let m_hit be the total multiplicity of term-decorated weight-t simple 3-cycles whose vertex set intersects {a, b}, and m_disj = (4 − s₀) − m_hit the multiplicity of those vertex-disjoint from {a, b}. Then</p>
+<p>5s₀ + 5m_hit ≤ [t²]π₅ = 10,</p>
+<p>so s₀ + m_hit ≤ 2 and m_disj ≥ 2.</p>
+<p><em>Proof.</em> Count term-decorated closed walks of length 5 and weight t² in B (counted without cancellation in [t²]π₅ = 10, W1). We exhibit two disjoint families of such walks:</p>
+<ul>
+<li><strong>Family (I): loop + C_{2,1}².</strong> For each of the s₀ term-decorated weight-1 loops L at a or b, traverse L followed by C_{2,1} twice (starting at the loop's vertex). Each walk has length 5, weight t², and contains exactly one loop edge L, so its 5 cyclic rotations place L at steps 1, 2, 3, 4, 5 and are pairwise distinct. Distinct choices of L give distinct walks, yielding 5s₀ walks.</li>
+<li>
+<p><strong>Family (II): C_{2,1} concatenated with a hitting 3-cycle A.</strong> Fix the unique term-decorated 2-cycle C_{2,1} = (a →^{e₁} b →^{e₂} a). For each term-decorated weight-t simple 3-cycle A whose vertex set meets {a, b}, define a closed walk W(A) of length 5 and weight t² containing no loop edge:</p>
+<ul>
+<li>If |V(A) ∩ {a, b}| = 1, say V(A) ∩ {a, b} = {a} with A = (a → c → d → a), put W(A) = (a →^{e₁} b →^{e₂} a → c → d → a) (and symmetrically if the intersection is {b}). Here W(A) visits 4 distinct vertices {a, b, c, d}, with b visited once between two occurrences of a; deleting this unique 2-step detour a → b → a from the cyclic walk recovers the exact term-decorated directed 3-cycle A.</li>
+<li>If |V(A) ∩ {a, b}| = 2, say V(A) = {a, b, c} with c ∉ {a, b}, then c is visited once in A. If A = (c →^{f₁} a →^{f₂} b →^{f₃} c), insert C_{2,1} at a to form W(A) = (c →^{f₁} a →^{e₁} b →^{e₂} a →^{f₂} b →^{f₃} c); if A = (c →^{f₁} b →^{f₂} a →^{f₃} c), insert C_{2,1} at b to form W(A) = (c →^{f₁} b →^{e₂} a →^{e₁} b →^{f₂} a →^{f₃} c). Here W(A) visits 3 distinct vertices {a, b, c} (so it cannot collide with the 4-vertex walks above), c is the unique vertex visited once, and reading the 5-step walk starting at c uniquely identifies the orientation (c → a vs c → b) and the exact triple of term-decorated edges (f₁, f₂, f₃) of A, because (e₁, e₂) is fixed.</li>
+</ul>
+</li>
+</ul>
+<p>Every walk W(A) has prime length 5 and visits at least 3 distinct vertices, so it is aperiodic and has 5 distinct cyclic rotations. By the recovery arguments above, distinct term-decorated A yield disjoint cyclic orbits of size 5, giving 5m_hit walks in Family (II). Every walk in Family (I) uses a loop edge while no walk in Family (II) does, so the two families are disjoint. Hence 5s₀ + 5m_hit ≤ [t²]π₅ = 10, so s₀ + m_hit ≤ 2 and m_disj = (4 − s₀) − m_hit ≥ 2. ∎</p>
+<p><strong>Corollary 2.1 (n ≥ 6 for P₁₀(x)(x² + t)).</strong> <em>Independently proved.</em> Every certificate of x^j P₁₀(x)(x² + t) over ℕ[t] has at least 6 vertices. In particular, no 4 × 4 certificate exists (an elementary, solver-free proof of WMSv Proposition 4.3) and no 5 × 5 certificate exists for any t-degree or coefficient size (settling WMSv Evidence 4.4 unconditionally).</p>
+<p><em>Proof.</em> By Theorem 2, m_disj ≥ 2 ≥ 1, so there is a weight-t simple 3-cycle A vertex-disjoint from C_{2,1} = {a, b}. By Theorem 1(2), v_T avoids both {a, b} and V(A). Thus {v_T}, {a, b} and V(A) are pairwise disjoint subsets of V(B) of sizes 1, 2 and 3, forcing n ≥ 1 + 2 + 3 = 6. ∎</p>
+<p><strong>Corollary 2.2 (n ≥ 8 for P₁₀(x)(x⁴ − t²)).</strong> <em>Independently proved.</em> Every certificate of x^j P₁₀(x)(x⁴ − t²) over ℕ[t] has at least 8 vertices. In particular, no 6 × 6 or 7 × 7 certificate exists (strongly connected or reducible), improving WM10 Proposition 3's bound of 5 to 8.</p>
+<p><em>Proof.</em> Let A ∈ M_n(ℕ[t]) have det(I − zA) = Q₆(z, t) = P₁₀(z)(1 − t²z⁴), with traces N_k = p_k + 4t^{k/2}[4 | k]. By WM10 Proposition 3, A has a unique t-loop T at v_T (with no weight-1 loop and no weight-1 2-cycle through v_T) and two vertex-disjoint term-decorated weight-t simple 2-cycles C_{2,1}^{(1)}, C_{2,1}^{(2)} on V₁, V₂ ⊆ V \ {v_T}. Their squares already exhaust [t²]N₄ = 4 without touching v_T, so every weight-t simple 3-cycle avoids v_T. Let s_i be the number of weight-1 loops on V_i (i = 1, 2). From [t]N₃ = 12 (W1), the total multiplicity of term-decorated weight-t simple 3-cycles is M₃ = 4 − (s₁ + s₂). Count closed walks of length 5 and weight t² in [t²]N₅ = 10 (W1):</p>
+<ul>
+<li>Family (I): weight-1 loops on V₁ with (C_{2,1}^{(1)})² and on V₂ with (C_{2,1}^{(2)})² give 5(s₁ + s₂) walks (disjoint because V₁ ∩ V₂ = ∅, and all contain a loop edge).</li>
+<li>Family (II_1) and (II_2): for i ∈ {1, 2}, let m_hit^{(i)} count term-decorated weight-t simple 3-cycles whose vertex set meets V_i. The construction of Theorem 2 gives 5m_hit^{(i)} loop-free walks of the form W_i(A) = C_{2,1}^{(i)} · A. Every walk in Family (II_1) visits some vertex of V₁ at least twice, whereas in any walk W₂(A') of Family (II_2) the only vertices visited twice lie in V₂ (since A' is a simple 3-cycle and C_{2,1}^{(2)} adds one visit to each vertex of V₂). Because V₁ ∩ V₂ = ∅, Families (II_1) and (II_2) are disjoint.</li>
+</ul>
+<p>Hence 5(s₁ + s₂) + 5(m_hit^{(1)} + m_hit^{(2)}) ≤ [t²]N₅ = 10, so s₁ + s₂ + m_hit^{(1)} + m_hit^{(2)} ≤ 2. The multiplicity of weight-t simple 3-cycles vertex-disjoint from V₁ ∪ V₂ is at least M₃ − m_hit^{(1)} − m_hit^{(2)} = 4 − (s₁ + s₂ + m_hit^{(1)} + m_hit^{(2)}) ≥ 2 ≥ 1. Choosing one such 3-cycle A yields pairwise disjoint vertex sets {v_T}, V₁, V₂ and V(A) of sizes 1, 2, 2 and 3, forcing n ≥ 8. ∎</p>
+<h2 id="3-explicit-3-vertex-rome-and-strongly-connected-7--7-certificate">3. Explicit 3-vertex rome and strongly connected 7 × 7 certificate<a class="headerlink" href="#3-explicit-3-vertex-rome-and-strongly-connected-7--7-certificate" title="Permanent link">&para;</a></h2>
+<p>Theorem 2 points directly to a tight rome structure of Type I (v_T = v_U = Z, loop t + t²; X with loop 1; Y with loop 2) saturating s₀ = 2, m_hit = 0 and m_disj = 2: place the unique weight-t 2-cycle C_{2,1} on Y (F_{YY} = 2z + tz²), place the two disjoint weight-t 3-cycles on X (F_{XX} = z + 2tz³), and couple X and Y by two weight-t 4-cycles (F_{XY}F_{YX} = 2tz⁴) so that the weight-t series through X and Y cancel the pole at z = 1:</p>
+<p>z²/(1 − 2z) + 2z³/(1 − z) + 2z⁴/((1 − z)(1 − 2z)) = (z² + 2z³)/(1 − 2z).</p>
+<p>Unlike WM10 Proposition 5's uncoupled design (which isolated C_{2,1} from Y and needed 80 vertices to reach mod t⁴ without terminating), this coupled (X, Y) block with (1 − F_{ZZ}) cancels the t⁰, t¹ and t² layers simultaneously with zero off-diagonal t² entries, leaving a 5-term residual that closes identically at all orders with one-way coupling F_{YZ} = 0.</p>
+<p><strong>Theorem 3 (3 × 3 rome and 7 × 7 certificate of P₁₀(x)(x² + t)).</strong> <em>Independently proved (finite identity checked by hand below and by three independent exact routines in W3–W4).</em></p>
+<ol>
+<li>
+<p>Let F(z, t) ∈ M₃(zℕ[t][z]) be the 3-vertex rome matrix on (X, Y, Z) given by</p>
+<p>[ z + 2tz³                 2tz                      t²z         ]
+   F = [ z³                       2z + tz²                 0           ].
+   [ 2tz²(1 + z + z²)         2tz(t + z + tz²)         (t + t²)z   ]</p>
+</li>
+</ol>
+<p>Then det(I − F(z, t)) = Q₄(z, t) = P₁₀(z, t)(1 + tz²).</p>
+<ol>
+<li>Subdividing the paths of F(z, t) with four auxiliary vertices (y₁, y₂ for the shared suffix of F_{YX}, F_{XX} and F_{ZX}; v₁ for F_{YY} and F_{ZY}; w₁ for the length-4 branch of F_{ZX} and length-3 branch of F_{ZY}) yields the strongly connected 7 × 7 matrix over ℕ[t] on vertices (0:X, 1:Y, 2:Z, 3:y₁, 4:y₂, 5:v₁, 6:w₁):<pre><code>  [ 1    2t    t²      2t   0    0   0  ]
+  [ 0    2     0       1    0    t   0  ]
+  [ 0    2t²   t + t²  2t   2t   2t  2t ]
+</code></pre>
+<p>A₇* =  [ 0    0     0       0    1    0   0  ].
+      [ 1    0     0       0    0    0   0  ]
+      [ 0    1     0       0    0    0   0  ]
+      [ 0    0     0       1    0    t   0  ]</p>
+</li>
+</ol>
+<p>Every entry of A₇* lies in ℕ[t] with t-degree ≤ 2 and coefficients ≤ 2 (18 nonzero entries; every off-diagonal entry is a single monomial). Its characteristic polynomial is</p>
+<pre><code> det(xI − A₇*) = x³ (x² − (3 + t + t²)x + 2 + t + 3t²)(x² + t) = x³ P₁₀(x)(x² + t).
+</code></pre>
+<p><em>Proof.</em> (1) Since F_{YZ} = 0, the determinant expands into four terms:
+  det(I − F) = Δ_{XY}(1 − F_{ZZ}) − (1 − F_{YY})F_{XZ}F_{ZX} − F_{XZ}F_{ZY}F_{YX},
+where Δ_{XY} = (1 − F_{XX})(1 − F_{YY}) − F_{XY}F_{YX}. Compute each step directly:</p>
+<ul>
+<li>Δ_{XY} = (1 − z − 2tz³)(1 − 2z − tz²) − 2tz⁴ = 1 − 3z + (2 − t)z² − tz³ + 2tz⁴ + 2t²z⁵.</li>
+<li>
+<p>Multiply by 1 − (t + t²)z:
+    Δ_{XY}(1 − (t + t²)z) = 1 − (3 + t + t²)z + (2 + 2t + 3t²)z² − (3t + t² − t³)z³ + (2t + t² + t³)z⁴ − 2t³z⁵ − (2t³ + 2t⁴)z⁶.
+    Subtracting Q₄(z, t) leaves the 5-term residual
+    E₀ = Δ_{XY}(1 − F_{ZZ}) − Q₄ = t³(2z³ − 2z⁴ − 2z⁵ − 2z⁶) − 2t⁴z⁶.</p>
+</li>
+<li>
+<p>Subtract (1 − F_{YY})F_{XZ}F_{ZX} = (1 − 2z − tz²) · 2t³z³(1 + z + z²) = t³(2z³ − 2z⁴ − 2z⁵ − 4z⁶) − t⁴(2z⁵ + 2z⁶ + 2z⁷):
+    E₀ − (1 − F_{YY})F_{XZ}F_{ZX} = 2t⁴z⁵ + 2t³z⁶ + 2t⁴z⁷.</p>
+</li>
+<li>
+<p>Finally, F_{XZ}F_{ZY}F_{YX} = (t²z)(2tz(t + z + tz²))(z³) = 2t⁴z⁵ + 2t³z⁶ + 2t⁴z⁷, cancelling the remainder to 0 identically.</p>
+</li>
+</ul>
+<p>(2) The vertices {3, 4, 5, 6} induce an acyclic subgraph (edges 6 → 3 → 4 and 6 → 5 only), so {0, 1, 2} is a rome of A₇*. Listing all first-return paths between {0, 1, 2} through {3, 4, 5, 6} gives:</p>
+<ul>
+<li>from 0 (X): 0 → 0 (z), 0 → 3 → 4 → 0 (2tz³), 0 → 1 (2tz), 0 → 2 (t²z);</li>
+<li>from 1 (Y): 1 → 3 → 4 → 0 (z³), 1 → 1 (2z), 1 → 5 → 1 (tz²), none to 2;</li>
+<li>from 2 (Z): 2 → 4 → 0 (2tz²), 2 → 3 → 4 → 0 (2tz³), 2 → 6 → 3 → 4 → 0 (2tz⁴); 2 → 1 (2t²z), 2 → 5 → 1 (2tz²), 2 → 6 → 5 → 1 (2t²z³); 2 → 2 ((t + t²)z).
+This matches F(z, t) entry by entry (checked automatically in W3). By path elimination (Schur complement on the nilpotent block {3, 4, 5, 6}), det(I − zA₇<em>) = det(I − F(z, t)) = Q₄(z, t), so det(xI − A₇</em>) = x³P₁₀(x)(x² + t). Strong connectivity is immediate from the spanning cycle 0 → 2 → 6 → 5 → 1 → 3 → 4 → 0 (verified in W4). <em>Independent checks (W4):</em> direct Leibniz permutation expansion of det(xI − A₇<em>) over ℤ[t][x] (only 14 nonzero permutations out of 7! = 5 040), Faddeev–LeVerrier recursion over ℤ[t], and trace agreement tr((A₇</em>)^k) = π_k for k ≤ 40. ∎</li>
+</ul>
+<p><em>Remark (a 17-entry variant).</em> Replacing F_{XZ}F_{ZX} = 2t³z³(1 + z + z²) by t³z³(2 + 2z + z²) and F_{XZ}F_{ZY}F_{YX} by t³z⁵(1 + 2t + tz²) also cancels E₀ identically, giving a 17-entry 7 × 7 certificate A₇′ obtained from A₇* by setting A₇′[2, 1] = t + 2t², A₇′[2, 5] = 0, A₇′[2, 6] = t (verified in W5). We keep A₇* as primary because every off-diagonal entry is a single monomial.</p>
+<p><strong>Corollary 4 (survivor #10 is weight-multiplicative; 9 × 9 unsigned certificate; mark reading).</strong> <em>Independently proved.</em> For survivor #10, E₁₀(s) = 1 + (3 + t + t²)s + (2 + t + 3t²)s²:</p>
+<ol>
+<li>Every power sum p_k(E₁₀) lies in ℕ[t] for all k ≥ 1, and the associated species F_{E₁₀} is <strong>weight-multiplicative</strong>.</li>
+<li>The 9 × 9 block-diagonal matrix A₉ = A₇* ⊕ [[0, 1], [t, 0]] over ℕ[t] has characteristic polynomial x³P₁₀(x)(x⁴ − t²), giving an unsigned removable-cycle certificate under WMSv Theorem 3 alone.</li>
+<li>
+<p><strong>Mark reading.</strong> In A₇*, the unique weight-t 2-cycle is C_{2,1} = (1 →^{t} 5 →^{1} 1). The weighted number of structures of F_{E₁₀} fixed by a k-cycle is:</p>
+<ul>
+<li>tr((A₇*)^k) when k is odd;</li>
+<li>tr((A₇*)^k) + 2t^{k/2} when k ≡ 2 (mod 4);</li>
+<li>tr((A₇<em>)^k) − 2t^{k/2} when 4 | k, namely the weighted count of closed walks of length k in A₇</em> with a marked start, omitting the two rotations of C_{2,1}^{k/2}.</li>
+</ul>
+</li>
+</ol>
+<p><em>Proof.</em> (1) By Theorem 3(2), A₇* over ℕ[t] has characteristic polynomial x³P₁₀(x)(x² + t). Since [t]p₂(E₁₀) = 4 = 2·1·2, WM10 Proposition 2(a) (and WM10 Theorem 1 with d = 2, w = t, ε = −1, μ = 1) gives p_k(E₁₀) ∈ ℕ[t] for all k ≥ 1. (2) det(xI − A₉) = det(xI − A₇<em>)·(x² − t) = x³P₁₀(x)(x⁴ − t²), checked independently in W4; since [t²]p₄(E₁₀) = 0 ≥ 0, WMSv Theorem 3 with d = 4, w = t² gives p_k(E₁₀) ∈ ℕ[t] for all k ≥ 1 without using signed factors. In either route, c₂ = 2 + t + 3t² ∈ ℕ[t], so WMS Theorem 6 makes F_{E₁₀} weight-multiplicative. (3) By Newton's identities, tr((A₇</em>)^k) = p_k(E₁₀) + 2(−t)^{k/2}[2 | k]. For 4 | k, the two rotations of C_{2,1}^{k/2} contribute 2t^{k/2} to (A₇<em>)^k_{1,1} + (A₇</em>)^k_{5,5} (checked for k ≤ 40 in W4), so subtracting them leaves a non-negative sum of closed walks. ∎</p>
+<p>With survivor #1 proved in WMSv Corollary 4 and survivor #10 proved here, every polynomial in the two-root census of WMS §7 is now settled. Both survivors are weight-multiplicative and both have explicit removable-cycle certificates over ℕ[t] (4 × 4 for #1; 7 × 7 for #10 on the signed target and 9 × 9 on the unsigned target).</p>
+<h2 id="4-open">4. Open<a class="headerlink" href="#4-open" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Minimality gap of 1 vertex (unknown).</strong> By Corollaries 2.1–2.2 and Theorem 3 / Corollary 4, the minimum matrix size n over ℕ[t] satisfies 6 ≤ n_min(P₁₀(x)(x² + t)) ≤ 7 and 8 ≤ n_min(P₁₀(x)(x⁴ − t²)) ≤ 9. Whether a 6 × 6 certificate of x²P₁₀(x)(x² + t) or a strongly connected 8 × 8 certificate of x²P₁₀(x)(x⁴ − t²) exists remains <em>unknown</em>.</li>
+<li><strong>Weighted Kim–Ormes–Roush realisation (unknown).</strong> As noted in WM10 §4, whether non-negativity of all necklace components of 1/Q together with a Perron condition for all t &gt; 0 implies Q(z, t) = det(I − zA) for some A over ℕ[t] remains <em>unknown</em>.</li>
+<li><strong>Signed vs unsigned removable factors (unknown).</strong> Survivor #10 did not separate ε = −1 from ε = +1, since x² + t divides x⁴ − t² and A₉ = A₇* ⊕ C realizes the unsigned factor. Whether WM10 Theorem 1's sign ε = −1 settles any polynomial that ε = +1 does not remains <em>unknown</em>.</li>
+</ul>
+<div class="record-connections">
+<h2 id="library-connections">Connections<a class="headerlink" href="#library-connections" title="Permanent link">&para;</a></h2>
+<p><strong>Draws on</strong></p>
+<ul>
+<li><a href="../weighted-multiplicative-certificates/">Certificates for weighted multiplicative species: closed walks, necklaces, and alphabets of positive series</a> — cited in the record's fields</li>
+<li><a href="../weighted-multiplicative-survivor-ten/">Survivor #10: signed and multiple removable cycles, the forced shape of any certificate, and certificates exact to order t³</a> — declared dependency; cited in the record's fields</li>
+<li><a href="../weighted-multiplicative-survivors/">The last two census survivors: a support obstruction for real certificates, and a removable-cycle certificate that settles ((1 + t)², 3t²)</a> — declared dependency; cited in the record's fields</li>
+<li><a href="../weighted-multiplicative-species/">Weighted multiplicative species: necessity for Ex. 2.44 b ii, reduction to one sort, and alphabets of weights</a> — declared dependency; cited in the record's fields</li>
+</ul>
+<p><strong>Evidence in the public repository</strong></p>
+<ul>
+<li><a href="https://github.com/spin-arb/species-calculus/blob/8b933d312fd9763aa97730ff30ec94183915f8e2/research/enrichment-and-transport/survivor-ten-slope-obstruction-and-rome/witness.py"><code>research/enrichment-and-transport/survivor-ten-slope-obstruction-and-rome/witness.py</code></a></li>
+</ul>
+<p>Evidence is linked at the revision that last changed it, not copied into this site.</p>
+</div>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Species calculus · Independent mathematical research
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.top","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.c47bb847.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a2388154.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="../assets/math.js"></script>
+      
+    
+  </body>
+</html>
