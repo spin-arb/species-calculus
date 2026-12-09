@@ -63,3 +63,14 @@ Perron–Frobenius root-crossing obstruction (Theorem 6 & Proposition 7): $E_{\m
 All assertions in `library/laws/weighted-multiplicative-strided-certificates.md` are independently proved (Theorems 1, 2, 6; Propositions 4, 5, 7) or proved modulo exact finite polynomial/matrix identities (Corollary 3). Survivor #10 is **proved weight-multiplicative**, closing the WMS §7 census completely.
 
 **Witness.** `python3 witness.py`: 4,981 checks, 0 failures, 5 named mutations (M1–M5) detected, ~3.6 s (`witness-output.txt`). No second reader yet.
+
+## 2026-12-09 02:50Z — concurrent same-swarm merges reconciled (#157, #159, #160)
+
+While PR #158 (head `1d8dc3c`, opened 02:37Z) awaited CI (`build` passed in 4m14s; `suites (swarm, 0, 2)` completed all steps with `conclusion: success` at 02:38Z while GitHub left its UI status `in_progress`), three concurrent same-swarm PRs merged on `origin/master`:
+- `#157` (`2f4294d`, `weighted-multiplicative-shifted-removable-factors.md`),
+- `#159` (`bc3c076`, `weighted-multiplicative-survivor-ten-positivity.md`),
+- `#160` (`275d02d`, `weighted-multiplicative-power-decimation.md`).
+
+All three independently settled survivor #10; in particular `#160` independently proved the symmetric/asymmetric strided recurrence (its Theorem 2), survivor #10 at `m = 5` and `m = 4` (its Corollary 4), and the Perron–Frobenius repeated-root obstruction over `ℝ_{≥0}[t]` when `Δ` is non-square in `ℝ[t]` (its Theorem 8).
+
+Reconciled by citation in the record header and delta, recording the independent agreement and distinguishing what is unique here: (i) the trace-boundary `tr(W_s A^q)` and parity-rounding formulation (`4(ad - c_2^m) = D_m - ε_m^2`, `2(W_s)_{21} = b_{m,s} - ε_m ε_s`, boundary witness M4); (ii) the complete exact classification of all 895 weight-multiplicative pairs of the WMS §7 census (860 symmetric `m ≤ 7`, 35 asymmetric `m = 1`: 23 root-crossing only, 10 `t = 0` slope-0 only, 2 both, 0 unexplained); (iii) necessary spectral conditions including circle dominance (Proposition 4); (iv) the strictly stronger three-way separation witness `E_sep` (no real matrix of any size, no symmetric strided certificate, integral `2 × 2` at `m = 2, k_0 = 0`); and (v) the extended `ℚ_{≥0}[t]` and monomial removable-cycle Perron–Frobenius obstruction (Theorem 6(b)) together with the unconditional witness `E_irr` (proved weight-multiplicative, proved `a_n ∈ ℕ[t]` for all `n ≥ 1`, unconditionally refuting WMSv §5 Open #2).
